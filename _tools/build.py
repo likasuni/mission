@@ -783,7 +783,7 @@ def news_line(m, req=False):
     chip = f'<i class="nw-chip{" new" if tag.startswith("교재 신간") else ""}">{e(tag)}</i>'
     _cf = os.path.join(m['_dir'], 'coupang.json')
     _cp = json.load(open(_cf, encoding='utf-8')) if os.path.exists(_cf) else []
-    # 신간 소개 목록 썸네일 = 쿠팡 상품 사진(교재 표지, 쿠팡 서버에서 바로 불러옴 — 우리 서버엔 저장 안 함). 없으면 남색 썸네일. og:image 는 thumb.png 그대로 (2026-11-15 원장님)
+    # 신간 소개 목록 썸네일 = 쿠팡 상품 사진(교재 표지, 쿠팡 서버에서 바로 불러옴 — 우리 서버엔 저장 안 함). 없으면 남색 썸네일. og:image 도 표지 (2026-11-29 원장님, 글 본문엔 썸네일 없음)
     cover = next((b['image'] for b in _cp if b.get('url') and b.get('image')), '') if m.get('cat') == 'book' else ''
     img = (f'<img class="nw-cover" src="{e(cover)}" alt="{e(main)} 표지" loading="lazy" width="84" height="84" referrerpolicy="no-referrer">' if cover
            else f'<img src="{nurl(m)}thumb.png" alt="" loading="lazy" width="84" height="84">' if th else '')
@@ -912,7 +912,11 @@ for m in NEWS + BOOKNEWS:
     PUB[url] = m['date']
     body = open(os.path.join(m['_dir'], 'body.html'), encoding='utf-8').read()
     has_th = os.path.exists(os.path.join(m['_dir'], 'thumb.png'))
-    th_html = (f'<div style="box-sizing:border-box;margin:0 0 16px;max-width:100%;overflow:hidden;text-align:center;width:100%;"><img src="thumb.png" alt="{e(m["title"])}" width="1080" height="1080" loading="eager" style="border-radius:10px;height:auto;max-width:560px;width:100%;"></div>') if has_th else ''
+    th_html = (f'<div style="box-sizing:border-box;margin:0 0 16px;max-width:100%;overflow:hidden;text-align:center;width:100%;"><img src="thumb.png" alt="{e(m["title"])}" width="1080" height="1080" loading="eager" style="border-radius:10px;height:auto;max-width:560px;width:100%;"></div>') if has_th and not isbook else ''
+    # 교재 소식(2026-11-29 원장님): 본문 맨 위 남색 썸네일은 빼고, 대표 이미지(og:image)는 책 표지(쿠팡 상품 사진, 목록과 같은 것). 표지가 없으면 남색 썸네일
+    _cf = os.path.join(m['_dir'], 'coupang.json')
+    cover = next((b['image'] for b in json.load(open(_cf, encoding='utf-8')) if b.get('url') and b.get('image')), '') if isbook and os.path.exists(_cf) else ''
+    og_img = cover or ((SITE + url + 'thumb.png') if has_th else None)
     body = body.replace('<!--THUMB-->', th_html).replace('<!--AD-->', ad())
     body = cp_news(body, m['_dir'], isbook)
     if isbook:  # 신간교재 요청 상자: 끝 표기(※) 바로 앞, 없으면 글 끝
@@ -923,14 +927,14 @@ for m in NEWS + BOOKNEWS:
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": m['title'], "description": m['desc'], "datePublished": m['date'],
            "dateModified": LASTMOD[url], "inLanguage": "ko", "author": {"@type": "Person", "name": "리카수니"},
            "publisher": {"@type": "Organization", "name": "리카수니 자료실"}, "keywords": ', '.join(m.get('keywords', [])), "mainEntityOfPage": SITE + url}
-          | ({"image": SITE + url + 'thumb.png'} if has_th else {})]
+          | ({"image": og_img} if og_img else {})]
     if m.get('faq'):
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q['q'], "acceptedAnswer": {"@type": "Answer", "text": q['a']}} for q in m['faq']]})
     page(url, f'{m["title"]} | 리카수니 자료실', m['desc'], body,
          ([('/', '홈'), ('/books/news/', '신간 소개'), (url, m.get('tag', '교재 소식'))] if isbook else
           [('/', '홈'), ('/naesin/', '코코스학원'), ('/news/', '학원 소식'), (url, m.get('tag', '학원 소식'))]), '/books/news/' if isbook else '/news/', extra_ld=ld, og_type='article',
-         og_image=(SITE + url + 'thumb.png') if has_th else None)
+         og_image=og_img)
     if has_th: shutil.copyfile(os.path.join(m['_dir'], 'thumb.png'), os.path.join(ROOT, url.strip('/'), 'thumb.png'))
 page('/books/news/', '신간 소개 – 고등 영어 부교재 신간 · 개정 교재 정리 | 리카수니 자료실',
      '고등 영어 부교재 신간·개정 소식을 리카수니 원장이 요약해 알려 드려요. 교재 구성과 대상, 출판사 이벤트 정보.',
