@@ -1441,9 +1441,29 @@ WB_CSS = _re.sub(r'\s+', ' ', """
 @media(max-width:640px){.wb-list .tg{display:none}}
 .wb-empty{display:none;padding:16px 4px;color:var(--muted)}
 .mm{max-width:none}
+.wb-pv{display:flex;gap:10px;align-items:flex-end}
+.wb-pv a{display:block;width:104px;border:1px solid #c9d6f5;border-radius:6px;overflow:hidden;background:#fff;box-shadow:0 2px 8px rgba(30,58,138,.12);text-decoration:none}
+.wb-pv a:hover{transform:translateY(-2px)} .wb-pv img{display:block;width:100%;height:auto}
+.wb-pv small{display:block;text-align:center;font-size:.72rem;font-weight:700;color:var(--navy);padding:3px 0;background:#eef4ff}
+.wb-pack .wb-go{display:flex;flex-direction:column;align-items:center;gap:8px}
 """).strip()
 WBS = []
 _wd = os.path.join(ROOT, '_tools', 'workbooks')
+# 매일 아침 예약 작업(코코스 문법 블로그 연재)이 드라이브 '기타자료/문법 워크북/_페이지/'에 올린 페이지 json 을 가져와요
+# (이 Mac 의 구글 드라이브 폴더, 새벽 3:07 sync 빌드 때 → 새 파일은 run.sh 가 커밋·배포). 다른 곳에서 빌드하면 폴더가 없어서 건너뜀
+import glob as _glob
+for _src in _glob.glob(os.path.expanduser('~/Library/CloudStorage/GoogleDrive-*/내 드라이브/깃허브 홈페이지 자료실/기타자료/문법 워크북/_페이지/*.json')):
+    try:
+        _raw = open(_src, 'rb').read(); _w = json.loads(_raw.decode('utf-8'))
+        _dst = os.path.join(_wd, _re.sub(r'[^a-z0-9-]', '', _w['slug']) + '.json')
+        if _w.get('slug') and _w.get('stem') and (not os.path.exists(_dst) or open(_dst, 'rb').read() != _raw):
+            os.makedirs(_wd, exist_ok=True); open(_dst, 'wb').write(_raw)
+    except Exception as _ex:
+        print('워크북 json 건너뜀', os.path.basename(_src), _ex)
+for _src in _glob.glob(os.path.expanduser('~/Library/CloudStorage/GoogleDrive-*/내 드라이브/깃허브 홈페이지 자료실/기타자료/문법 워크북/_페이지/*-p[12].webp')):
+    _dst = os.path.join(_wd, 'img', os.path.basename(_src))  # 미리보기 그림 (1·2쪽)
+    if not os.path.exists(_dst):
+        os.makedirs(os.path.dirname(_dst), exist_ok=True); shutil.copyfile(_src, _dst)
 for f in sorted(os.listdir(_wd)) if os.path.isdir(_wd) else []:
     if f.endswith('.json'):
         w = json.load(open(os.path.join(_wd, f), encoding='utf-8'))
@@ -1455,6 +1475,12 @@ def wb_card(w):
 def wb_cell(c):
     if isinstance(c, dict): return f'<span class="en">{c["en"]}</span><span class="ko">{e(c["ko"])}</span>'
     return c
+def _wpv(w):  # 미리보기 그림 (_tools/workbooks/img/<slug>-p1·p2.webp → /workbook/<slug>/images/p1·p2.webp)
+    srcs = [os.path.join(_wd, 'img', f'{w["slug"]}-p{i}.webp') for i in (1, 2)]
+    if not all(os.path.exists(x) for x in srcs): return False
+    d = os.path.join(ROOT, 'workbook', w['slug'], 'images'); os.makedirs(d, exist_ok=True)
+    for i, x in enumerate(srcs, 1): shutil.copyfile(x, os.path.join(d, f'p{i}.webp'))
+    return True
 def wb_row(i, w):  # 목록 한 줄 (2026-11-29 원장님: 목록형 + 검색)
     srch = ' '.join([w['name'], w['sub'], w.get('title', '')] + w.get('tags', []) + w.get('keywords', [])).lower()
     return (f'<li data-s="{e(srch)}"><a href="/workbook/{w["slug"]}/"><span class="no">{i}</span><span class="tx"><b>{e(w["name"])}</b>'
@@ -1467,7 +1493,9 @@ for w in WBS:
          '<div class="mm-tags"><span class="mm-tag bk">문법 워크북</span>' + ''.join(f'<span class="mm-tag">{e(t)}</span>' for t in [w['level']] + w.get('tags', [])) + '</div>',
          f'<h1>{e(w["h1"])}</h1><p class="sub">{e(w["sub"])}</p>',
          f'<div class="mm-one"><small>✏️ 한 줄 결론</small>{w["one"]}</div>',
-         '<div class="wb-pack"><ul>' + ''.join(f'<li>{e(x)}</li>' for x in w['pack']) + '</ul><a class="btn btn-gold btn-sm" href="#wb-req">📗 워크북 PDF 받기</a></div>']
+         '<div class="wb-pack"><ul>' + ''.join(f'<li>{e(x)}</li>' for x in w['pack']) + '</ul>'
+         + ('<div class="wb-pv">' + ''.join(f'<a href="images/p{i}.webp" target="_blank" rel="noopener" title="크게 보기"><img src="images/p{i}.webp" width="640" height="905" loading="lazy" alt="{e(w["name"])} 워크북 미리보기 {i}쪽"><small>{"개념 정리" if i == 1 else "연습문제"} 🔍</small></a>' for i in (1, 2)) + '</div>' if _wpv(w) else '')
+         + '<div class="wb-go"><a class="btn btn-gold btn-sm" href="#wb-req">📗 워크북 PDF 받기</a></div></div>']
     for sec in w['sections']:
         h.append(f'<h2>{e(sec["h"])}</h2>' + (f'<p>{sec["body"]}</p>' if sec.get('body') else '')
                  + '<table class="wb-tbl"><thead><tr>' + ''.join(f'<th>{e(x)}</th>' for x in sec['head']) + '</tr></thead><tbody>'

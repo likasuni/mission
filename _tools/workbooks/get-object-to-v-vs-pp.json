@@ -1,0 +1,190 @@
+{
+  "no": 14,
+  "slug": "get-object-to-v-vs-pp",
+  "stem": "get_목적어_to_V_vs_pp",
+  "date": "2026-11-30",
+  "name": "get + 목적어 + to V vs p.p.",
+  "level": "중·고등 어법",
+  "tags": [
+    "준사역동사",
+    "get",
+    "have p.p."
+  ],
+  "title": "get + 목적어 + to V vs p.p. 차이 워크북 PDF – have와 비교, 연습문제 20문항·정답 해설",
+  "h1": "get + 목적어 + to V vs p.p. 차이 워크북 PDF – have와 비교하는 연습문제 20문항",
+  "sub": "사람이 직접 하면 to V, 사물이 처리되면 p.p. — have + O + 동사원형과 헷갈리지 않는 법",
+  "desc": "get + 목적어 + to V(~가 …하게 하다)와 get + 목적어 + p.p.(~이 …되게 하다)의 차이, have + O + 동사원형/p.p.와의 비교, get + p.p. 수동 표현과 get it done까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "get 목적어 to V",
+    "get 목적어 p.p.",
+    "get have 차이",
+    "준사역동사 get",
+    "get 문제 pdf",
+    "중학 영어 문법 워크북",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · get으로 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "<b>get + 사람 + to V</b>는 '(설득해서) ~가 …하게 하다', <b>get + 사물 + p.p.</b>는 '~이 …되게 하다(맡기다)'예요. 같은 뜻의 have는 to 없이 <b>동사원형</b>을 써요.",
+  "sections": [
+    {
+      "h": "① get + 목적어 뒤에는 무엇이 오나요?",
+      "body": "목적어가 그 동작을 직접 하면 to V, 당하면 p.p.예요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "get + O + to V",
+          "(설득해서) ~가 …하게 하다",
+          {
+            "en": "I <b class=\"k\">got my sister to lend</b> me her jacket.",
+            "ko": "나는 언니가 재킷을 빌려주게 했다."
+          }
+        ],
+        [
+          "get + O + p.p.",
+          "~이 …되게 하다 (맡기다)",
+          {
+            "en": "I <b class=\"k\">got my phone repaired</b>.",
+            "ko": "나는 휴대폰을 수리받았다."
+          }
+        ],
+        [
+          "get + O + -ing",
+          "~가 …하기 시작하게 하다",
+          {
+            "en": "The music <b class=\"k\">got everyone dancing</b>.",
+            "ko": "그 음악에 모두가 춤추기 시작했다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② have와 비교하면?",
+      "body": "뜻은 거의 같지만 사람 목적어 뒤의 모양이 달라요. have는 동사원형, get은 to V예요. 사물 + p.p.는 둘 다 같아요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "have + O + 동사원형",
+          "~에게 …시키다",
+          {
+            "en": "I <b class=\"k\">had my sister lend</b> me her jacket.",
+            "ko": "나는 언니가 재킷을 빌려주게 했다."
+          }
+        ],
+        [
+          "get + O + to V",
+          "(같은 뜻, to 필요)",
+          {
+            "en": "I <b class=\"k\">got my sister to lend</b> me her jacket.",
+            "ko": "나는 언니가 재킷을 빌려주게 했다."
+          }
+        ],
+        [
+          "have + O + p.p.",
+          "~이 …되게 하다",
+          {
+            "en": "She <b class=\"k\">had her hair cut</b>.",
+            "ko": "그녀는 머리를 잘랐다. (미용실에서)"
+          }
+        ],
+        [
+          "get + O + p.p.",
+          "(같은 뜻)",
+          {
+            "en": "She <b class=\"k\">got her hair cut</b>.",
+            "ko": "그녀는 머리를 잘랐다. (미용실에서)"
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 판단법과 get이 들어간 표현",
+      "body": "목적어가 행동할 수 있는지 먼저 봐요. get + p.p.만 쓰면 '~되다'(수동)라는 뜻이에요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "목적어가 직접 함 → to V",
+          "사람이 행동",
+          {
+            "en": "We <b class=\"k\">got the teacher to explain</b> it again.",
+            "ko": "우리는 선생님이 그것을 다시 설명하시게 했다."
+          }
+        ],
+        [
+          "목적어가 당함 → p.p.",
+          "사물이 처리됨",
+          {
+            "en": "We <b class=\"k\">got the report finished</b>.",
+            "ko": "우리는 보고서를 끝냈다."
+          }
+        ],
+        [
+          "get + p.p. (수동)",
+          "다치다·잡히다 등",
+          {
+            "en": "He <b class=\"k\">got hurt</b> during the game.",
+            "ko": "그는 경기 중에 다쳤다."
+          }
+        ],
+        [
+          "get it done",
+          "끝내다, 해치우다",
+          {
+            "en": "Let's <b class=\"k\">get it done</b> by Friday.",
+            "ko": "금요일까지 끝내자."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "I got my friend (help / to help) me with the move.",
+      "a": "<b>to help</b> — get + 사람 + to V"
+    },
+    {
+      "q": "She got her car (wash / washed) at the gas station.",
+      "a": "<b>washed</b> — 차는 세차를 '당하는' 쪽"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: I got my brother fix my computer.",
+      "a": "<b>fix → to fix</b> — get은 to V (have라면 동사원형)"
+    },
+    {
+      "q": "My mom had me (clean / to clean) the bathroom.",
+      "a": "<b>clean</b> — have + O + 동사원형"
+    }
+  ],
+  "tip": "<b>get을 have처럼 써서 to를 빼는 실수</b>가 가장 많아요(got my brother fix ✗). have는 동사원형, get은 to V예요.",
+  "faq": [
+    {
+      "q": "get + 목적어 + to V와 p.p.의 차이는 무엇인가요?",
+      "a": "목적어가 그 동작을 직접 하면 to V(I got him to fix it), 목적어가 그 동작을 당하면 p.p.(I got it fixed)예요. 사람은 주로 to V, 사물은 주로 p.p.가 와요."
+    },
+    {
+      "q": "get과 have는 어떻게 다른가요?",
+      "a": "'시키다'라는 뜻은 거의 같지만, 사람 목적어 뒤에 have는 동사원형(had him fix), get은 to V(got him to fix)를 써요. 사물 + p.p.는 둘 다 같아요(had/got it fixed)."
+    },
+    {
+      "q": "get + 목적어 + to V vs p.p. 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}
