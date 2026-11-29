@@ -28,6 +28,7 @@ if (location.pathname.startsWith('/notes') && location.hash === '#etc-req') loca
   const user = await getUser();
   renderAuth(user);
   noteRequest(user);
+  wbRequest(user);
   readyBanner(user);
   recentComments();
   talkBoard(user);
@@ -677,6 +678,61 @@ async function noteRequest(user) {
       ${r.left && (r.left.moe > 0 || r.left.book > 0) ? `<p class="meta mt">오늘 더 받을 수 있어요: 모의고사 ${r.left.moe}개 · 부교재 ${r.left.book}개 <a href="#" onclick="location.reload();return false"><b>다른 번호 받기 →</b></a></p>` : `<p class="meta mt">오늘 받을 수 있는 분석노트를 모두 받았어요. ${nextResetText()}.</p>`}</div>` + pushAsk('다음 분석노트가 올라오면 바로 알려 드릴까요?');
     showReady({ ...used, [b.kind]: (used[b.kind] || 0) + 1 });
   }
+}
+
+/* ---------- 문법 워크북 받기 (/workbook/<slug>/ 의 #wb-req, 2026-11-29 원장님) ----------
+   카카오 회원, 하루 2개 (분석노트 한도와 따로). 파일은 드라이브 비공개 '기타자료/문법 워크북' → 함수 note-request kind 'wb' 가 24시간 링크를 카톡으로 */
+const WB_LIMIT = 2; // note-request LIMIT.wb 와 같게
+async function wbRequest(user) {
+  const card = document.getElementById('wb-req');
+  if (!card) return;
+  const stem = card.dataset.wb, title = card.dataset.title || '문법';
+  const isKakao = user && ((user.app_metadata?.providers || [user.app_metadata?.provider]).includes('kakao'));
+  const head = `<h2>📗 ${esc(title)} 워크북 PDF 받기</h2>
+    <p class="muted">카카오로 로그인하면 워크북 PDF(A4)를 <b>카카오톡 '나와의 채팅'</b>으로 보내 드려요. 문법 워크북은 <b>하루 ${WB_LIMIT}개</b>까지 받을 수 있어요 (분석노트 한도와 따로).</p>`;
+  if (!isKakao) { card.innerHTML = head + `<p class="muted">카카오로 로그인한 회원만 받을 수 있어요.</p>${loginButtons()}`; return; }
+  card.innerHTML = head + `<p class="mt"><button type="button" class="btn btn-gold" id="wb-go">카톡으로 워크북 받기</button></p><div id="wb-out"></div>`;
+  const go = document.getElementById('wb-go'), out = document.getElementById('wb-out');
+  function askRole() { // 분석노트 요청과 같은 회원 구분 (회원당 한 번)
+    out.innerHTML = `<div class="info-box"><b>처음 한 번만 알려 주세요. 어떤 분이세요?</b>
+      <div class="row mt" style="gap:8px;flex-wrap:wrap">${Object.entries(ROLE_NAMES).map(([k, v]) => `<button type="button" class="btn btn-navy btn-sm" data-role="${k}">${v}</button>`).join('')}</div>
+      <p class="meta mt">골라 주셔야 자료를 보내 드려요. 다음부터는 묻지 않아요.</p></div>`;
+    out.querySelectorAll('button[data-role]').forEach(x => x.onclick = async () => {
+      out.innerHTML = '저장하는 중...';
+      const { error } = await sb.from('member_roles').insert({ user_id: user.id, role: x.dataset.role });
+      if (error && error.code !== '23505') { out.innerHTML = '<span style="color:var(--danger)">저장하지 못했어요. 잠시 후 다시 눌러 주세요.</span>'; return; }
+      setRole(user.id, x.dataset.role); out.innerHTML = ''; send(false);
+    });
+  }
+  async function send(retried) {
+    if (!getRole(user.id)) {
+      const { data: mr } = await sb.from('member_roles').select('role').eq('user_id', user.id).maybeSingle();
+      if (mr && mr.role) setRole(user.id, mr.role); else return askRole();
+    }
+    go.disabled = true; go.textContent = '보내는 중...';
+    const { data: { session } } = await sb.auth.getSession();
+    if (!session.provider_token && !retried) { // 카톡 발송 권한을 받으러 다녀오면 이어서 받기
+      try { sessionStorage.setItem('wb-pending', stem); } catch (e) { /* 무시 */ }
+      return login('kakao', 'talk_message');
+    }
+    let r = {};
+    try {
+      const res = await fetch(`${SUPABASE_URL}/functions/v1/note-request`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', apikey: SUPABASE_KEY, Authorization: `Bearer ${session.access_token}` },
+        body: JSON.stringify({ kind: 'wb', wb: stem, kakao_token: session.provider_token || '' })
+      });
+      r = await res.json();
+    } catch (e) { r = { error: '요청 중 오류가 났어요. 잠시 후 다시 시도해 주세요.' }; }
+    go.disabled = false; go.textContent = '카톡으로 워크북 받기';
+    if (r.error) { out.innerHTML = `<p style="color:var(--danger)">${esc(r.error)}</p>`; return; }
+    try { gtag('event', 'wb_get', { wb: stem }); } catch (e) { /* 무시 */ }
+    out.innerHTML = `<div class="info-box"><b>${esc(r.label)}</b> — ${r.kakao ? '카카오톡 <b>\'나와의 채팅\'</b>으로 보냈어요!' : '준비됐어요. (카톡 발송이 안 돼서 아래 버튼으로 바로 열어 주세요)'}
+      <br><span class="meta">링크는 ${fmtDate(r.expires_at)}까지(24시간) 열려요. 오늘 더 받을 수 있는 워크북: ${r.left ? r.left.wb : 0}개</span>
+      <p class="mt"><a class="btn btn-gold btn-sm" href="${esc(r.link)}" target="_blank" rel="noopener">지금 열기</a> <a class="btn btn-line btn-sm" href="/workbook/">다른 워크북 보기</a></p></div>` + pushAsk('새 문법 워크북이 올라오면 알려 드릴까요?');
+  }
+  go.onclick = () => send(false);
+  try { if (sessionStorage.getItem('wb-pending') === stem) { sessionStorage.removeItem('wb-pending'); send(true); } } catch (e) { /* 무시 */ }
 }
 
 /* ---------- 학교별 내신 분석 (코코스 학원생 전용): 카카오 로그인 → 인증 신청 → 원장님 승인 → 분석 글 ---------- */

@@ -250,7 +250,7 @@ def bysubj(rs):
 # 메뉴 (2026-11-01 원장님 확정, 2026-11-14 쇼핑 → 신간 소개): 홈 · 모의고사▾ · 부교재 · 자료 요청 · 신간 소개 · 코코스학원
 # 쿠팡 링크는 신간 소개(교재 소식) 글 안에만 (2026-11-14 원장님: 회차·해설·기출 페이지 쿠팡 상자, /shop/, /books/kit/ 뺌)
 # '모의고사'는 누르면 아래 줄(nav-sub)이 펼쳐짐 — 묶음 페이지(PDF 자료받기·전자책·기출시험지)에선 처음부터 펼쳐져 탭 줄 역할
-NAV = [('/', '홈'), ('moe', '모의고사'), ('/books/', '부교재'), ('/notes/', '자료 요청'), ('/books/news/', '신간 소개'), ('https://www.cocosedu.co.kr/', '코코스학원')]  # 코코스학원 = 학원 홈페이지로 바로 (2026-11-23 원장님, 블로그 메뉴와 같게). 내신 분석·학원 소식(/naesin/)은 첫 화면 띠·바닥 안내로
+NAV = [('/', '홈'), ('moe', '모의고사'), ('/books/', '부교재'), ('/workbook/', '문법 워크북'), ('/notes/', '자료 요청'), ('/books/news/', '신간 소개'), ('https://www.cocosedu.co.kr/', '코코스학원')]  # 코코스학원 = 학원 홈페이지로 바로 (2026-11-23 원장님, 블로그 메뉴와 같게). 내신 분석·학원 소식(/naesin/)은 첫 화면 띠·바닥 안내로
 LIM_NOTE = '<p class="lim-note"><b>📌 하루 최대 2개</b><span class="lim-pair"><span class="lim-k">모의고사 1개</span>+<span class="lim-k">부교재 1개</span></span><small>각각 1개씩만 돼요. 모의고사 2개, 부교재 2개는 안 돼요. (요청·받기 모두, 한국 시간 자정에 다시 채워져요)</small></p>'  # 2026-11-27 원장님, lib.js LIM_NOTE 와 같게
 MOE_NAV = [('/english/', '영어 PDF 자료받기'), ('/posts/', '📘 분석노트 전자책'), ('/exams/', '전과목 기출시험지')]  # /posts/ = 전자책 + 문항별 해설 (옛 '수업자료')
 
@@ -386,7 +386,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
 /* 로그인·댓글 기능은 필요할 때만 불러옴: 로그인했던 회원 / 댓글 영역 근처까지 스크롤 / 로그인 버튼 클릭 */
 (function () {{
   if (location.pathname.indexOf('/notes') === 0 && location.hash === '#etc-req') {{ location.replace('/#talk'); return; }}  /* 옛 기타 자료 요청 → 자료 문의 (2026-11-14) */
-  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=4', '/lib.js?v=57'];
+  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=4', '/lib.js?v=58'];
   function next(i) {{ if (i >= srcs.length) {{ if (after) after(); return; }} var s = document.createElement('script'); s.src = srcs[i]; s.onload = function () {{ next(i + 1); }}; document.body.appendChild(s); }}
   function go() {{ if (!done) {{ done = true; next(0); }} }}
   window.lazyLogin = function () {{ after = function () {{ showLogin(); }}; if (done) {{ if (window.showLogin) showLogin(); }} else go(); }};
@@ -394,7 +394,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
   addEventListener('load', function () {{ setTimeout(function () {{ if (window.adsbygoogle && window.adsbygoogle.loaded) return; document.querySelectorAll('.ad-slot').forEach(function (d) {{ d.style.display = 'none'; }}); }}, 8000); }});
   var had = false; try {{ had = !!localStorage.getItem('sb-iiyhmskvdjgstoikonwu-auth-token'); }} catch (e) {{}}
   if (had || location.hash.indexOf('access_token') > -1) {{ go(); return; }}
-  var els = ['note-req', 'comments', 'recent-cmt', 'talk', 'ns-member'].map(function (id) {{ return document.getElementById(id); }}).filter(Boolean);
+  var els = ['note-req', 'wb-req', 'comments', 'recent-cmt', 'talk', 'ns-member'].map(function (id) {{ return document.getElementById(id); }}).filter(Boolean);
   if (els.length && 'IntersectionObserver' in window) {{
     var io = new IntersectionObserver(function (es) {{ if (es.some(function (x) {{ return x.isIntersecting; }})) {{ io.disconnect(); go(); }} }}, {{ rootMargin: '600px' }});
     els.forEach(function (el) {{ io.observe(el); }});
@@ -1106,6 +1106,7 @@ body = f'''<section class="hero"><h1>리카수니 영어 자료실</h1>
 {LIM_NOTE}
 <div class="rq-box-btns"><a class="rqb r1" href="/notes/"><b>모의고사 분석노트</b><small>18~45번 · 하루 1개 무료</small></a>
 <a class="rqb r2" href="/notes/?book=%EC%88%98%EB%8A%A5%ED%8A%B9%EA%B0%95%20%EB%9D%BC%EC%9D%B4%ED%8A%B8"><b>부교재 분석노트</b><small>수능특강 라이트·올림포스 등 · 하루 1개</small></a>
+<a class="rqb r4" href="/workbook/"><b>문법 워크북</b><small>중·고등 어법 개념+연습문제 PDF · 하루 2개</small></a>
 <a class="rqb r3" href="/#talk"><b>신간교재 요청</b><small>신간 교재·목록에 없는 자료 문의</small></a></div>
 <p class="rq-box-ft">자료는 카톡 <b>'나와의 채팅'</b>으로 와요. · <a href="https://contents.premium.naver.com/likasuni/cocos/category" rel="noopener">부교재 강 단위 구매</a> · <a href="https://drive.google.com/open?id=105f20gSuhZvR44gCK6oW5mxn2-ZFG12J" target="_blank" rel="noopener">분석노트 샘플 보기</a></p></section>
 <section id="recent-cmt"><div class="rc-head"><span class="rc-live"><i></i>실시간</span><b class="rc-title">자료 요청 · 신간교재 요청</b></div>
@@ -1402,13 +1403,88 @@ page('/', '리카수니 자료실 | 모의고사·수능 기출문제 PDF, 영�
      extra_ld=[{"@context": "https://schema.org", "@type": "WebSite", "name": "리카수니 자료실",  # 검색 결과 사이트 이름
                 "alternateName": ["리카수니", "Likasuni"], "url": SITE + '/'}])
 
+# ---------- 문법 워크북 (_tools/workbooks/<slug>.json → /workbook/<slug>/, 2026-11-29 원장님) ----------
+# 네이버 문법 연재 글의 수업용 워크북. 페이지엔 개념 정리·문제 미리보기를 공개(검색·광고), PDF 는 카카오 회원 하루 2개 카톡 받기
+# (#wb-req → lib.js wbRequest → 함수 note-request kind 'wb'). PDF 는 드라이브 비공개 '기타자료/문법 워크북/<stem>_워크북.pdf'
+WB_CSS = _re.sub(r'\s+', ' ', """
+.wb-tbl{width:100%;border-collapse:collapse;margin:8px 0 6px;font-size:.93rem}
+.wb-tbl th{background:var(--navy);color:#fff;padding:8px 10px;text-align:left;font-weight:700}
+.wb-tbl td{border:1px solid var(--line);padding:8px 10px;vertical-align:middle;line-height:1.5}
+.wb-tbl tr:nth-child(even) td{background:#f8fafc} .wb-tbl td:first-child{font-weight:700;color:var(--navy-d)}
+.wb-tbl .en{font-family:Georgia,'Times New Roman',serif;font-size:1rem} .wb-tbl .ko{display:block;color:var(--muted);font-size:.84rem}
+.wb-tbl b.k{color:#dc2626}
+@media(max-width:640px){.wb-tbl{font-size:.86rem}.wb-tbl th,.wb-tbl td{padding:6px 7px}}
+.wb-pack{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;background:#eef4ff;border:1px solid #c9d6f5;border-radius:12px;padding:12px 16px;margin:12px 0 4px}
+.wb-pack ul{margin:0;padding-left:18px;flex:1 1 260px} .wb-pack li{margin:2px 0}
+.wb-tip{border:1.5px dashed #f3d48a;background:#fffaf0;border-radius:12px;padding:12px 16px;margin:10px 0}
+.wb-tip b{color:#92400e}
+.wb-cards{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.wb-cards a{display:block;height:100%;border:1px solid var(--line);border-radius:12px;padding:14px 16px;background:#fff;color:inherit;text-decoration:none}
+.wb-cards a:hover{border-color:#c9d6f5;box-shadow:0 2px 8px rgba(30,58,138,.08)} .wb-cards a:hover b{text-decoration:underline}
+.wb-cards small{color:var(--muted);font-size:.78rem} .wb-cards b{display:block;color:var(--navy-d);font-size:1.02rem;margin:3px 0} .wb-cards span{color:#475569;font-size:.9rem}
+@media(max-width:640px){.wb-cards{grid-template-columns:1fr}}
+""").strip()
+WBS = []
+_wd = os.path.join(ROOT, '_tools', 'workbooks')
+for f in sorted(os.listdir(_wd)) if os.path.isdir(_wd) else []:
+    if f.endswith('.json'):
+        w = json.load(open(os.path.join(_wd, f), encoding='utf-8'))
+        if w['date'] <= TODAY: WBS.append(w)
+WBS.sort(key=lambda w: (w['date'], w['slug']), reverse=True)
+def wb_card(w):
+    return (f'<li><a href="/workbook/{w["slug"]}/"><small>{w["date"][5:].replace("-", ".")} · {e(w["level"])} · {e(w["pack_short"])}</small>'
+            f'<b>{e(w["name"])} 워크북</b><span>{e(w["sub"])}</span></a></li>')
+def wb_cell(c):
+    if isinstance(c, dict): return f'<span class="en">{c["en"]}</span><span class="ko">{e(c["ko"])}</span>'
+    return c
+for w in WBS:
+    url = f'/workbook/{w["slug"]}/'
+    LASTMOD[url] = w.get('updated', w['date'])
+    PUB[url] = w['date']
+    h = [f'<style>{MEMO_CSS}{WB_CSS}</style><article class="mm card">',
+         '<div class="mm-tags"><span class="mm-tag bk">문법 워크북</span>' + ''.join(f'<span class="mm-tag">{e(t)}</span>' for t in [w['level']] + w.get('tags', [])) + '</div>',
+         f'<h1>{e(w["h1"])}</h1><p class="sub">{e(w["sub"])}</p>',
+         f'<div class="mm-one"><small>✏️ 한 줄 결론</small>{w["one"]}</div>',
+         '<div class="wb-pack"><ul>' + ''.join(f'<li>{e(x)}</li>' for x in w['pack']) + '</ul><a class="btn btn-gold btn-sm" href="#wb-req">📗 워크북 PDF 받기</a></div>']
+    for sec in w['sections']:
+        h.append(f'<h2>{e(sec["h"])}</h2>' + (f'<p>{sec["body"]}</p>' if sec.get('body') else '')
+                 + '<table class="wb-tbl"><thead><tr>' + ''.join(f'<th>{e(x)}</th>' for x in sec['head']) + '</tr></thead><tbody>'
+                 + ''.join('<tr>' + ''.join(f'<td>{wb_cell(c)}</td>' for c in row) + '</tr>' for row in sec['rows']) + '</tbody></table>')
+    h.append(ad(True) + '</article>')  # 개념 정리 상자 맨 아래 (받기 버튼과 떨어진 자리)
+    h.append('<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">워크북 문제 미리보기</h2>'
+             f'<p class="muted">워크북 {e(w["pack_short"])} 중 일부예요. 전체 문제와 정답·해설은 PDF에 있어요.</p>'
+             + ''.join(f'<div class="mm-q"><p>{i + 1}. {q["q"]}</p><details><summary>정답 보기</summary><p>{q["a"]}</p></details></div>' for i, q in enumerate(w['preview']))
+             + (f'<div class="wb-tip"><b>✏️ 수업에서 가장 많이 틀리는 부분</b><br>{w["tip"]}</div>' if w.get('tip') else '') + '</section>')
+    h.append(f'<section class="mm card" id="wb-req" data-wb="{e(w["stem"])}" data-title="{e(w["name"])}" style="margin-top:16px"><h2>📗 {e(w["name"])} 워크북 PDF 받기</h2><p class="muted">불러오는 중...</p></section>')
+    if w.get('faq'):
+        h.append('<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">자주 묻는 질문</h2><div class="faq">'
+                 + ''.join(f'<details><summary>{e(q["q"])}</summary><p>{e(q["a"])}</p></details>' for q in w['faq']) + '</div></section>')
+    others = [x for x in WBS if x is not w][:4]
+    if others:
+        h.append(f'<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">다른 문법 워크북</h2><ul class="wb-cards">{"".join(wb_card(x) for x in others)}</ul></section>')
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": w['h1'], "description": w['desc'], "datePublished": w['date'],
+           "dateModified": LASTMOD[url], "inLanguage": "ko", "author": {"@type": "Person", "name": "리카수니"},
+           "publisher": {"@type": "Organization", "name": "리카수니 자료실"}, "keywords": ', '.join(w.get('keywords', [])), "mainEntityOfPage": SITE + url}]
+    if w.get('faq'):
+        ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q['q'], "acceptedAnswer": {"@type": "Answer", "text": q['a']}} for q in w['faq']]})
+    page(url, f'{w["title"]} | 리카수니 자료실', w['desc'], ''.join(h),
+         [('/', '홈'), ('/workbook/', '문법 워크북'), (url, w['name'])], '/workbook/', comments=(f'wb-{w["slug"]}', f'{w["name"]} 워크북'), extra_ld=ld, og_type='article')
+page('/workbook/', '문법 워크북 PDF – 중·고등 영어 어법 개념 정리·연습문제·정답 해설 | 리카수니 자료실',
+     '리카수니 원장이 수업에서 쓰는 중·고등 영어 문법 워크북 PDF. 사역동사·지각동사 등 헷갈리는 어법을 개념 정리와 연습문제 20문항, 정답·해설로 정리했어요. 카카오 로그인 후 하루 2개 카톡으로 받아요.',
+     f'<style>{MEMO_CSS}{WB_CSS}</style><section class="hero"><h1>문법 워크북</h1><p>수업에서 바로 쓰는 중·고등 영어 문법 워크북이에요. 개념 정리 → 연습문제 → 정답·해설 순서로 A4에 정리했어요. '
+     '페이지에서 개념과 문제 일부를 보고, PDF는 카카오 로그인 후 <b>하루 2개</b>까지 카톡으로 받아요.</p></section>'
+     + (f'<div class="card mm"><ul class="wb-cards">{"".join(wb_card(w) for w in WBS)}</ul></div>' if WBS else '<div class="card"><p class="muted">곧 첫 워크북이 올라와요.</p></div>'),
+     [('/', '홈'), ('/workbook/', '문법 워크북')], '/workbook/')
+
 # ---------- sitemap / robots ----------
 # 사이트맵: 구글이 새 사이트를 조금씩 읽으니 내용 많은 페이지만, 중요한 순서로 (얇은 영어 외 과목 페이지는 사이트엔 그대로 두고 사이트맵에서만 뺌)
 def _sm_rank(p):
     q = p.strip('/').split('/')
     if p == '/': return 0
     if q[0] == 'naesin': return 1
-    if p in ('/english/', '/posts/', '/books/', '/variants/', '/exams/', '/notes/', '/memo/', '/news/'): return 2
+    if p in ('/english/', '/posts/', '/books/', '/variants/', '/exams/', '/notes/', '/memo/', '/news/', '/workbook/'): return 2
+    if q[0] == 'workbook': return 3  # 문법 워크북
     if q[0] == 'news': return 3  # 학원 소식
     if p == '/books/news/': return 2  # 신간 소개 목록
     if q[0] == 'books' and len(q) == 3 and q[1] == 'news': return 3  # 교재 소식

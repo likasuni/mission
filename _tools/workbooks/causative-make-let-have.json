@@ -1,0 +1,48 @@
+{
+  "slug": "causative-make-let-have",
+  "stem": "사역동사_make_let_have",
+  "date": "2026-11-29",
+  "name": "사역동사 make·let·have",
+  "level": "중·고등 어법",
+  "tags": ["사역동사", "목적격보어", "수동태"],
+  "title": "사역동사 make let have 워크북 PDF – 차이 정리·연습문제 20문항·정답 해설",
+  "h1": "사역동사 make let have 워크북 PDF – 차이 정리와 연습문제 20문항",
+  "sub": "뜻은 셋이 다르고, 뒤에 오는 형태는 셋이 같다 — 개념 정리 + 연습문제 + 정답·해설",
+  "desc": "사역동사 make, let, have의 뜻 차이와 목적어 뒤 동사원형·p.p. 구별, get·help·allow 비교, be made to V 수동태까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함. 이매동 코코스학원 리카수니 원장.",
+  "keywords": ["사역동사 워크북", "사역동사 문제 pdf", "사역동사 연습문제", "make let have 차이", "사역동사 수동태", "have 목적어 p.p.", "중학 영어 문법 워크북", "고등 영어 어법"],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": ["개념 정리 1쪽 (뜻 차이 · 목적어 뒤 형태 · get/help/allow · 수동태)", "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 수동태로 바꾸기 3 · 영작 4", "정답과 해설 1쪽 (문항마다 한 줄 근거)", "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"],
+  "one": "사역동사 <b>make</b>는 '억지로 ~하게 하다', <b>let</b>은 '~하도록 허락하다', <b>have</b>는 '~하게 시키다·맡기다'예요. 목적어가 직접 하면 <b>동사원형</b>, 목적어가 당하면 <b>p.p.</b>(let은 be p.p.)를 써요.",
+  "sections": [
+    {"h": "① 세 동사의 뜻 차이", "body": "세 동사는 '누가 원해서 하는 일인가'가 달라요. 형태는 모두 <b>주어 + 사역동사 + 목적어 + 동사원형</b>이에요.",
+     "head": ["형태", "뜻", "예문"],
+     "rows": [["make + O + 동사원형", "(억지로) ~하게 만들다", {"en": "The rain <b class=\"k\">made us cancel</b> the picnic.", "ko": "비 때문에 우리는 소풍을 취소해야 했다."}],
+              ["let + O + 동사원형", "~하도록 허락하다, 두다", {"en": "My dad <b class=\"k\">let me drive</b> his car.", "ko": "아빠는 내가 아빠 차를 운전하게 해 주셨다."}],
+              ["have + O + 동사원형", "~하게 시키다, 맡기다", {"en": "The teacher <b class=\"k\">had Minho read</b> the first line.", "ko": "선생님은 민호에게 첫 줄을 읽게 하셨다."}]]},
+    {"h": "② 목적어 뒤 형태 고르기 — 직접 하나, 당하나?", "body": "목적어가 그 동작을 직접 하면 동사원형, 당하면 과거분사(p.p.)예요. let은 p.p.를 바로 쓰지 않고 <b>let + O + be p.p.</b>로 써요.",
+     "head": ["관계", "형태", "예문"],
+     "rows": [["목적어가 직접 함", "+ 동사원형", {"en": "She <b class=\"k\">made him apologize</b>.", "ko": "그녀는 그가 사과하게 했다."}],
+              ["목적어가 당함 (have)", "have + 사물 + p.p.", {"en": "I <b class=\"k\">had my laptop repaired</b>.", "ko": "나는 노트북을 수리받았다."}],
+              ["목적어가 당함 (make)", "make oneself + p.p.", {"en": "He spoke slowly to <b class=\"k\">make himself understood</b>.", "ko": "그는 자기 말이 이해되도록 천천히 말했다."}],
+              ["목적어가 당함 (let)", "let + O + be p.p.", {"en": "She didn't <b class=\"k\">let herself be fooled</b>.", "ko": "그녀는 속아 넘어가지 않았다."}]]},
+    {"h": "③ 헷갈리는 비슷한 동사와 수동태", "body": "get·allow는 to부정사, help는 동사원형과 to부정사 둘 다 써요. 수동태가 되면 make는 <b>be made to V</b>로 to가 다시 붙고, let은 <b>be allowed to V</b>로 바꿔요.",
+     "head": ["구분", "형태", "예문"],
+     "rows": [["get", "get + O + to V", {"en": "I <b class=\"k\">got my brother to help</b> me.", "ko": "나는 남동생이 나를 돕게 했다."}],
+              ["help", "help + O + (to) V", {"en": "She <b class=\"k\">helped me (to) carry</b> the boxes.", "ko": "그녀는 내가 상자 나르는 것을 도와주었다."}],
+              ["allow (let과 비교)", "allow + O + to V", {"en": "She <b class=\"k\">allowed him to leave</b> early.", "ko": "그녀는 그가 일찍 떠나도록 허락했다."}],
+              ["make의 수동태", "be made to V", {"en": "We <b class=\"k\">were made to wait</b> for an hour.", "ko": "우리는 한 시간 동안 억지로 기다려야 했다."}],
+              ["let의 수동태", "be allowed to V", {"en": "Students <b class=\"k\">are allowed to use</b> the library.", "ko": "학생들은 도서관을 이용할 수 있다."}]]}
+  ],
+  "preview": [
+    {"q": "My mom made me (clean / to clean) my room before dinner.", "a": "<b>clean</b> — make + O + 동사원형"},
+    {"q": "I had my hair (dye / dyed) brown last weekend.", "a": "<b>dyed</b> — 머리카락은 염색을 '당하는' 쪽 → have + 사물 + p.p."},
+    {"q": "어법상 틀린 곳을 고치세요: Mina allowed her sister use her laptop.", "a": "<b>use → to use</b> — allow는 사역동사가 아니라 allow + O + to V"},
+    {"q": "수동태로 바꾸세요: The teacher made the students write an essay.", "a": "<b>The students were made to write an essay (by the teacher).</b> — be made + to V"}
+  ],
+  "tip": "to를 넣는 실수보다 <b>have 뒤에 무조건 동사원형을 쓰는 실수</b>가 더 많아요. \"I had my bike (fix / fixed).\"에서 자전거는 고쳐지는 쪽이라 정답은 fixed예요. 동사원형을 고르기 전에 \"목적어가 이 동작을 직접 할 수 있나?\"부터 확인해 보세요.",
+  "faq": [
+    {"q": "사역동사 make, let, have의 차이는 무엇인가요?", "a": "make는 억지로 시키는 것, let은 원하는 것을 하게 허락하는 것, have는 맡겨서 하게 하는 것(부탁·지시)이에요. 세 동사 모두 목적어가 직접 하면 목적어 뒤에 동사원형을 써요."},
+    {"q": "사역동사 뒤에 to부정사를 쓰면 왜 틀리나요?", "a": "능동태 문장에서 make, let, have의 목적격보어 자리에는 to부정사를 쓸 수 없고 동사원형만 써요. 같은 뜻의 allow, get, ask, tell은 to부정사를 쓰기 때문에 시험에서 이 차이를 자주 물어요."},
+    {"q": "사역동사 워크북 PDF는 어떻게 받나요?", "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."}
+  ]
+}

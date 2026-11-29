@@ -103,6 +103,10 @@
         html += btn('btn-line', '/notes/?g=' + q.g + '&y=' + q.y + '&m=' + q.m, '같은 회차 다른 번호 받기', 'more');
         show(html, name + ' 영어 ' + q.n + '번을 받았어요. 같은 회차 자료를 이어서 볼 수 있어요.');
       });
+    } else if (info.kind === 'wb') { // 문법 워크북 (2026-11-29~)
+      html += btn('btn-navy', '/workbook/', '📗 다른 문법 워크북 보기', 'workbook');
+      html += btn('btn-line', '/notes/', '분석노트 요청하기', 'more');
+      show(html, '문법 워크북은 하루 2개까지 받을 수 있어요.');
     } else if (info.kind === 'book') {
       html += btn('btn-line', '/books/', '부교재 자료·문항별 해설 보기', 'books');
       html += btn('btn-line', '/notes/', '다른 강·번호 받기', 'more');
@@ -130,6 +134,7 @@
     if (info.expired) { stop(ERR.expired); return; }
     document.getElementById('lbl').textContent = info.label;
     if (info.kind === 'etc') document.getElementById('ttl').textContent = '📦 요청하신 자료가 도착했어요';
+    if (info.kind === 'wb') document.getElementById('ttl').textContent = '📗 문법 워크북이 도착했어요';
     msg.textContent = until(info.expires_at) + '까지 열 수 있어요.';
     nextLinks(info);
   }).catch(function () {

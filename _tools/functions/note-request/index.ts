@@ -1,11 +1,14 @@
-// 분석노트 요청: 카카오 로그인 회원, 하루 모의고사 1개 · 부교재 1개 (한국 시간 기준)
+// 분석노트 요청: 카카오 로그인 회원, 하루 모의고사 1개 · 부교재 1개 (한국 시간 기준) + 문법 워크북 하루 2개 (kind 'wb', 2026-11-29~)
 // 구글드라이브 분석노트 폴더에서 파일을 찾아 24시간짜리 링크를 만들고 카카오톡 '나에게 보내기'로 전송
 // 파일이 없으면 'missing'으로 기록 → 관리자 페이지에 알림
 import { createClient } from 'npm:@supabase/supabase-js@2';
 
 const LINK_HOURS = 24;
-const LIMIT: Record<string, number> = { moe: 1, book: 1 }; // 하루에 받을 수 있는 개수 (lib.js NOTE_LIMIT 와 같게)
-const LIMIT_MSG: Record<string, string> = { moe: '모의고사 분석노트는 하루 1개', book: '부교재 분석노트는 하루 1개' };
+const LIMIT: Record<string, number> = { moe: 1, book: 1, wb: 2 }; // 하루에 받을 수 있는 개수 (lib.js NOTE_LIMIT·WB_LIMIT 와 같게)
+const LIMIT_MSG: Record<string, string> = { moe: '모의고사 분석노트는 하루 1개', book: '부교재 분석노트는 하루 1개', wb: '문법 워크북은 하루 2개' };
+// 문법 워크북 (2026-11-29 원장님): 드라이브 비공개 '기타자료/문법 워크북' 폴더의 '<이름>_워크북.pdf' 를 찾아 24시간 링크로 카톡 발송
+// 자료실 페이지 /workbook/<slug>/ 의 data-wb 값 = 파일 이름에서 '_워크북.pdf' 를 뺀 부분 (build.py _tools/workbooks/*.json 의 stem)
+const WB_FOLDER = '문법 워크북';
 const ORIGINS = ['https://data.likasuni.com', 'http://localhost:8765'];
 // 부교재 목록 → 단위(강/회). 이름의 각 단어가 드라이브 폴더 이름에 들어가야 함 (lib.js NOTE_BOOK_CFG 와 같게)
 const BOOKS: Record<string, string> = { '수능특강 라이트': '강', '리딩파워 기본': '강', '리딩파워 완성': '강', '올림포스 영어독해 기본1': '강', '하루 6개 1등급 모의고사 고1': '회', '하루 6개 1등급 모의고사 고2': '회', '올림포스 전국연합학력평가 기출문제집 고1': '강', '올림포스 전국연합학력평가 기출문제집 고2': '강' };
@@ -148,9 +151,50 @@ function dayStartIso() {
 async function todayCounts(db: any, uid: string) {
   const dayStart = dayStartIso();
   const { data } = await db.from('note_orders').select('kind').eq('user_id', uid).eq('status', 'sent').gte('created_at', dayStart);
-  const c: Record<string, number> = { moe: 0, book: 0 };
+  const c: Record<string, number> = { moe: 0, book: 0, wb: 0 };
   for (const r of data || []) c[r.kind] = (c[r.kind] || 0) + 1;
   return c;
+}
+
+// 문법 워크북 받기: 하루 2개 (같은 워크북을 오늘 다시 받는 건 세지 않음). 파일이 없으면 기록 없이 안내만
+async function workbook(req: Request, db: any, user: any, name: string, b: any) {
+  const stem = String(b.wb || '').normalize('NFC').trim();
+  if (!/^[\w가-힣.-]{2,80}$/.test(stem)) return reply(req, 400, { error: '워크북을 확인해 주세요.' });
+  const label = `문법 워크북 ${stem.replace(/_/g, ' ')}`;
+  const { data: got } = await db.from('note_orders').select('label').eq('user_id', user.id).eq('kind', 'wb').eq('status', 'sent').gte('created_at', dayStartIso());
+  const labels = new Set((got || []).map((r: any) => r.label));
+  if (!labels.has(label) && labels.size >= LIMIT.wb) return reply(req, 429, { error: `${LIMIT_MSG.wb}까지 받을 수 있어요. 내일 다시 받아 주세요.` });
+  const { data: g } = await db.from('private_config').select('k,v').in('k', ['gas_url', 'gas_key']);
+  const url = g?.find((x: any) => x.k === 'gas_url')?.v, key = g?.find((x: any) => x.k === 'gas_key')?.v;
+  if (!url || !key) return reply(req, 503, { error: '자료 연결 준비 중이에요. 잠시 후 다시 시도해 주세요.' });
+  const j = await (await fetch(`${url}?action=list&scope=etc&key=${encodeURIComponent(key)}`)).json().catch(() => null);
+  const want = `${stem}_워크북.pdf`;
+  const f = (j?.files || []).find((x: any) => String(x.name).normalize('NFC') === want && (x.path || []).some((p: string) => String(p).normalize('NFC') === WB_FOLDER));
+  if (!f) return reply(req, 404, { error: '이 워크북 파일은 아직 준비 중이에요. 조금 뒤에 다시 눌러 주세요.' });
+
+  const token = Array.from(crypto.getRandomValues(new Uint8Array(16))).map((x) => x.toString(16).padStart(2, '0')).join('');
+  const expires = new Date(Date.now() + LINK_HOURS * 3600e3);
+  const link = `https://data.likasuni.com/get/?t=${token}`;
+  let kakao = false, kakaoError = '';
+  if (b.kakao_token) {
+    const until = new Date(expires.getTime() + 9 * 3600e3).toISOString().slice(5, 16).replace('-', '/').replace('T', ' ');
+    const template = { object_type: 'text', text: `[리카수니 자료실]\n📗 ${label}\n\n링크는 ${until}까지(24시간) 열 수 있어요.`,
+      link: { web_url: link, mobile_web_url: link }, button_title: '워크북 받기' };
+    const k = await fetch('https://kapi.kakao.com/v2/api/talk/memo/default/send', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${b.kakao_token}`, 'Content-Type': 'application/x-www-form-urlencoded;charset=utf-8' },
+      body: new URLSearchParams({ template_object: JSON.stringify(template) }),
+    });
+    kakao = k.ok;
+    if (!k.ok) { kakaoError = await k.text(); console.log('kakao send fail (wb)', k.status, kakaoError); }
+  }
+  await db.from('note_orders').insert({
+    user_id: user.id, author_name: name, kind: 'wb', label, query: { wb: stem }, status: 'sent',
+    drive_id: f.id, file_name: [...(f.path || []), f.name].join('/'), link_token: token, expires_at: expires.toISOString(), kakao_sent: kakao,
+  });
+  const used = labels.has(label) ? labels.size : labels.size + 1;
+  return reply(req, 200, { ok: true, label, link, left: { wb: Math.max(0, LIMIT.wb - used) }, expires_at: expires.toISOString(), kakao,
+    kakao_scope: kakaoError.includes('insufficient') || kakaoError.includes('-402') });
 }
 
 Deno.serve(async (req) => {
@@ -229,6 +273,8 @@ Deno.serve(async (req) => {
     }
     return reply(req, 200, { ready, today, limit: LIMIT });
   }
+
+  if (b.kind === 'wb') return await workbook(req, db, user, name, b);
 
   const n = Number(b.n);
   if (!(n >= (b.kind === 'book' ? 0 : 1) && n <= 60)) return reply(req, 400, { error: '문항 번호를 확인해 주세요.' });
