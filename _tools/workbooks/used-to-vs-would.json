@@ -1,0 +1,190 @@
+{
+  "no": 1,
+  "slug": "used-to-vs-would",
+  "stem": "used_to_vs_would",
+  "date": "2026-11-29",
+  "name": "used to vs would",
+  "level": "중·고등 어법",
+  "tags": [
+    "조동사",
+    "과거 습관",
+    "be used to"
+  ],
+  "title": "used to vs would 차이 워크북 PDF – 과거 습관·상태 구별, 연습문제 20문항·정답 해설",
+  "h1": "used to vs would 차이 워크북 PDF – 과거 습관·상태 구별과 연습문제 20문항",
+  "sub": "둘 다 '~하곤 했다'지만, 상태(be·have·live)에는 used to만 — be used to -ing까지 정리",
+  "desc": "used to와 would의 차이(과거 습관·과거 상태), 상태동사에 would를 못 쓰는 이유, be used to -ing·be used to V·get used to 구별까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "used to would 차이",
+    "used to 워크북",
+    "used to 문제 pdf",
+    "be used to ing",
+    "과거 습관 used to",
+    "중학 영어 문법 워크북",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · used to로 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "<b>used to</b>는 과거의 습관과 <b>상태</b>를 모두 나타내고, <b>would</b>는 과거에 반복된 <b>동작</b>만 나타내요. be·have·live 같은 상태동사에는 would를 쓰지 않아요.",
+  "sections": [
+    {
+      "h": "① used to와 would의 뜻 차이",
+      "body": "둘 다 '(예전에) ~하곤 했다'로 해석하지만, used to는 <b>지금은 그렇지 않다</b>는 느낌이 강하고 상태에도 써요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "used to + 동사원형",
+          "과거의 습관 (지금은 아님)",
+          {
+            "en": "I <b class=\"k\">used to walk</b> to school.",
+            "ko": "나는 예전에 걸어서 학교에 다녔다."
+          }
+        ],
+        [
+          "would + 동사원형",
+          "과거에 반복된 동작",
+          {
+            "en": "On rainy days, we <b class=\"k\">would play</b> board games.",
+            "ko": "비 오는 날이면 우리는 보드게임을 하곤 했다."
+          }
+        ],
+        [
+          "used to + 상태동사",
+          "과거의 상태 (would 불가)",
+          {
+            "en": "There <b class=\"k\">used to be</b> a bakery on this corner.",
+            "ko": "이 모퉁이에 예전엔 빵집이 있었다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 상태동사에는 왜 would를 못 쓰나요?",
+      "body": "would는 '반복해서 한 행동'만 나타내요. be, have, live, know처럼 계속되는 <b>상태</b>는 반복할 수 없어서 used to를 써요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "used to be / have / live (O)",
+          "과거의 상태",
+          {
+            "en": "She <b class=\"k\">used to have</b> long hair.",
+            "ko": "그녀는 예전에 머리가 길었다."
+          }
+        ],
+        [
+          "would be / have / live (X)",
+          "상태에는 쓸 수 없음",
+          {
+            "en": "She <s>would have</s> long hair. (X)",
+            "ko": "상태동사 have에는 would를 쓰지 않는다"
+          }
+        ],
+        [
+          "would + 동작동사 (O)",
+          "반복된 행동",
+          {
+            "en": "Grandpa <b class=\"k\">would tell</b> us old stories.",
+            "ko": "할아버지는 옛날이야기를 들려주시곤 했다."
+          }
+        ],
+        [
+          "didn't use to / Did ~ use to?",
+          "부정·의문 (use에 d 없음)",
+          {
+            "en": "I <b class=\"k\">didn't use to like</b> vegetables.",
+            "ko": "나는 예전엔 채소를 좋아하지 않았다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ be used to -ing · be used to V와 구별하기",
+      "body": "be동사·get이 앞에 있으면 '익숙하다/익숙해지다'이고 뒤에 <b>-ing나 명사</b>가 와요. 단, be used to + 동사원형은 '~하는 데 사용되다'(수동태)예요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "be used to + -ing/명사",
+          "~에 익숙하다",
+          {
+            "en": "He <b class=\"k\">is used to getting up</b> early.",
+            "ko": "그는 일찍 일어나는 데 익숙하다."
+          }
+        ],
+        [
+          "get used to + -ing/명사",
+          "~에 익숙해지다",
+          {
+            "en": "You'll <b class=\"k\">get used to</b> the new school soon.",
+            "ko": "너는 곧 새 학교에 익숙해질 거야."
+          }
+        ],
+        [
+          "be used to + 동사원형",
+          "~하는 데 사용되다",
+          {
+            "en": "This app <b class=\"k\">is used to translate</b> menus.",
+            "ko": "이 앱은 메뉴를 번역하는 데 사용된다."
+          }
+        ],
+        [
+          "used to + 동사원형",
+          "(예전에) ~하곤 했다",
+          {
+            "en": "He <b class=\"k\">used to get up</b> late.",
+            "ko": "그는 예전에 늦게 일어나곤 했다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "My family (used to / would) live in Busan.",
+      "a": "<b>used to</b> — live는 상태동사라 would를 쓸 수 없어요."
+    },
+    {
+      "q": "She is used to (drive / driving) on the left.",
+      "a": "<b>driving</b> — be used to + -ing = ~에 익숙하다"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: Did you used to wear glasses?",
+      "a": "<b>used to → use to</b> — 의문문·부정문에서는 did가 과거를 맡아요."
+    },
+    {
+      "q": "Water is used to (cool / cooling) the engine.",
+      "a": "<b>cool</b> — be used to + 동사원형 = ~하는 데 사용되다"
+    }
+  ],
+  "tip": "가장 많이 틀리는 건 <b>would have, would live처럼 상태동사에 would를 쓰는 실수</b>예요. 문장의 동사가 '반복한 행동'인지 '계속된 상태'인지 먼저 확인해 보세요.",
+  "faq": [
+    {
+      "q": "used to와 would의 차이는 무엇인가요?",
+      "a": "둘 다 과거의 습관을 나타내지만, used to는 과거의 상태(be, have, live 등)에도 쓸 수 있고 would는 반복된 동작에만 써요. 그래서 'There used to be ~'는 맞고 'There would be ~'는 이 뜻으로 쓰지 않아요."
+    },
+    {
+      "q": "used to와 be used to -ing는 어떻게 다른가요?",
+      "a": "used to + 동사원형은 '예전에 ~하곤 했다', be used to + -ing는 '~에 익숙하다'예요. be used to + 동사원형은 '~하는 데 사용되다'라는 수동태라서 세 가지를 구별해야 해요."
+    },
+    {
+      "q": "used to vs would 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

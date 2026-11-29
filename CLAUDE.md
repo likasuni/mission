@@ -45,6 +45,8 @@
 - 네이버 블로그 문법 연재(매일 2편, 예약 작업) 주제를 **수업용 워크북 PDF**(A4 4쪽: 개념 정리 1쪽 · 연습문제 20문항 · 정답·해설 1쪽, 리카수니·코코스학원 표시)로 만들고, 자료실에 워크북 페이지를 올려요. 메뉴 홈 · 모의고사 · 부교재 · **문법 워크북** · 자료 요청 · 신간 소개 · 코코스학원, 첫 화면 '자료 요청' 상자 4번째 카드(`.rqb.r4`).
 - 페이지 파일 `_tools/workbooks/<slug>.json` → `/workbook/<slug>/` (build.py '문법 워크북' 부분, 목록 `/workbook/`, 사이트맵 3순위). 칸: slug·stem·date·name·level·tags·title·h1·sub·desc·keywords·pack_short·pack·one·sections(h·body·head·rows, 예문 칸은 {en, ko})·preview(q·a)·tip·faq. 개념 정리·문제 미리보기는 공개(검색·광고), 광고는 개념 정리 상자 맨 아래 1개(받기 버튼과 떨어진 자리). 페이지마다 댓글(page_key `wb-<slug>`).
 - **PDF 받기**: 카카오 회원 **하루 2개**(분석노트 한도와 따로), `#wb-req`(data-wb = stem) → lib.js `wbRequest` → 함수 `note-request` `kind:'wb'` (`workbook()`) → 24시간 `/get/?t=` 링크를 카톡 '나와의 채팅'으로. note_orders kind `wb`(SQL `_tools/sql/2026-11-29_note_orders_kind_wb.sql`). 파일이 없으면 기록 없이 '준비 중' 안내만 (분석노트처럼 요청 대기열을 만들지 않음).
+- **목록 `/workbook/`** (2026-11-29 원장님: 목록형 + 검색): 연재 번호(json `no`) 순서 한 줄 목록, 위에 검색창(이름·부제·태그·키워드에서 찾음, `?q=` 지원)과 분류 칩(워크북마다 첫 태그). 없으면 '신간교재 요청'으로 안내.
+- 워크북 PDF·json 은 클라우드에서 `wb_gen.py`(주제 데이터 → PDF + 페이지 json)로 만들어요: 1쪽 표 3개 합계 11행 안팎(넘치면 꼬리말과 겹침).
 - **드라이브**: 비공개 '기타자료' 폴더 안 **'문법 워크북'** 폴더에 `<stem>_워크북.pdf` (예: `사역동사_make_let_have_워크북.pdf`). 함수가 Apps Script `list&scope=etc` 로 찾고 note-download 가 같은 통로로 받아 와요 (Apps Script 수정 필요 없음). 폴더·파일은 공개하지 않아요.
 - 새 워크북: PDF 를 드라이브 폴더에 올리고 → json 1개 추가 → 빌드·배포. 예문은 모두 새로 쓴 문장(교재 예문 금지), '예비초·예비중·예비고·선행' 단어 금지('선행사'도 '앞 명사').
 

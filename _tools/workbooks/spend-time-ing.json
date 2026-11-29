@@ -1,0 +1,190 @@
+{
+  "no": 2,
+  "slug": "spend-time-ing",
+  "stem": "spend_시간_ing",
+  "date": "2026-11-29",
+  "name": "spend 시간 -ing",
+  "level": "중·고등 어법",
+  "tags": [
+    "동명사",
+    "관용 표현",
+    "It takes"
+  ],
+  "title": "spend 시간 -ing 용법 워크북 PDF – spend on·It takes 비교, 연습문제 20문항·정답 해설",
+  "h1": "spend 시간 -ing 용법 워크북 PDF – spend on·It takes 비교와 연습문제 20문항",
+  "sub": "spend 뒤 동사는 -ing, 명사는 on — It takes ~ to V와 섞지 않는 법까지",
+  "desc": "spend + 시간/돈 + -ing, spend + 시간/돈 + on + 명사, have trouble -ing·be busy -ing, It takes 사람 시간 to V 바꿔 쓰기까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "spend 시간 ing",
+    "spend ing 용법",
+    "spend on 차이",
+    "It takes 시간 to",
+    "동명사 관용표현 문제 pdf",
+    "중학 영어 문법 워크북",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · spend로 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "<b>spend + 시간/돈 + -ing</b>는 '~하는 데 시간·돈을 쓰다'예요. 뒤에 명사가 오면 <b>spend + 시간/돈 + on + 명사</b>, to부정사는 쓰지 않아요.",
+  "sections": [
+    {
+      "h": "① spend 시간 -ing 기본 형태",
+      "body": "spend 뒤에는 <b>쓰는 대상(시간·돈)</b>이 먼저 오고, 무엇을 하며 썼는지는 <b>-ing</b>로 붙여요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "spend + 시간 + -ing",
+          "~하며 시간을 보내다",
+          {
+            "en": "I <b class=\"k\">spent two hours cleaning</b> my room.",
+            "ko": "나는 방을 청소하며 두 시간을 보냈다."
+          }
+        ],
+        [
+          "spend + 돈 + -ing",
+          "~하는 데 돈을 쓰다",
+          {
+            "en": "She <b class=\"k\">spent 20,000 won buying</b> snacks.",
+            "ko": "그녀는 간식을 사는 데 2만 원을 썼다."
+          }
+        ],
+        [
+          "spend + 시간/돈 + on + 명사",
+          "~에 시간·돈을 쓰다",
+          {
+            "en": "He <b class=\"k\">spends a lot of money on</b> games.",
+            "ko": "그는 게임에 돈을 많이 쓴다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② to부정사를 쓰면 왜 틀리나요?",
+      "body": "spend 시간 뒤의 동사는 관용적으로 동명사(-ing)만 써요. 원래 있던 in은 보통 생략해요. waste도 같은 모양이에요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "spend 시간 -ing (O)",
+          "동명사",
+          {
+            "en": "We <b class=\"k\">spent the weekend painting</b> the fence.",
+            "ko": "우리는 울타리를 칠하며 주말을 보냈다."
+          }
+        ],
+        [
+          "spend 시간 to V (X)",
+          "to부정사 불가",
+          {
+            "en": "We spent the weekend <s>to paint</s> the fence. (X)",
+            "ko": "spend 뒤에는 to부정사를 쓰지 않는다"
+          }
+        ],
+        [
+          "spend 시간 (in) -ing",
+          "in은 보통 생략",
+          {
+            "en": "They <b class=\"k\">spent hours (in) discussing</b> the plan.",
+            "ko": "그들은 그 계획을 의논하며 몇 시간을 보냈다."
+          }
+        ],
+        [
+          "waste 시간 -ing",
+          "~하며 시간을 낭비하다",
+          {
+            "en": "Don't <b class=\"k\">waste time worrying</b> about it.",
+            "ko": "그거 걱정하느라 시간 낭비하지 마."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 비슷한 -ing 표현과 It takes 비교",
+      "body": "같은 '시간이 걸리다'라도 <b>It takes + 사람 + 시간 + to V</b>는 to부정사를 써요. 주어가 사람이면 spend -ing로 바꿔 쓸 수 있어요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "have trouble (in) -ing",
+          "~하는 데 어려움을 겪다",
+          {
+            "en": "I <b class=\"k\">had trouble finding</b> the station.",
+            "ko": "나는 역을 찾는 데 애를 먹었다."
+          }
+        ],
+        [
+          "be busy -ing",
+          "~하느라 바쁘다",
+          {
+            "en": "Mom <b class=\"k\">is busy preparing</b> dinner.",
+            "ko": "엄마는 저녁을 준비하느라 바쁘시다."
+          }
+        ],
+        [
+          "It takes + 사람 + 시간 + to V",
+          "~하는 데 시간이 걸리다",
+          {
+            "en": "<b class=\"k\">It took me an hour to finish</b> the report.",
+            "ko": "보고서를 끝내는 데 한 시간이 걸렸다."
+          }
+        ],
+        [
+          "사람 + spend + 시간 + -ing",
+          "(같은 뜻) 주어가 사람",
+          {
+            "en": "I <b class=\"k\">spent an hour finishing</b> the report.",
+            "ko": "나는 보고서를 끝내는 데 한 시간을 썼다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "I spent the whole afternoon (read / reading) comics.",
+      "a": "<b>reading</b> — spend + 시간 + -ing"
+    },
+    {
+      "q": "She spends too much money (on / in) clothes.",
+      "a": "<b>on</b> — 명사가 오면 spend + 돈 + on + 명사"
+    },
+    {
+      "q": "It took him three days (fixing / to fix) the bike.",
+      "a": "<b>to fix</b> — It takes + 사람 + 시간 + to V"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: Minho had difficulty to answer the question.",
+      "a": "<b>to answer → answering</b> — have difficulty (in) -ing"
+    }
+  ],
+  "tip": "spend 뒤에 to부정사를 쓰는 실수가 가장 많아요. 특히 <b>It takes ~ to V와 뜻이 같아서 섞어 쓰기 쉬워요</b>. 문장 맨 앞이 It이면 to V, 사람이 spend하면 -ing예요.",
+  "faq": [
+    {
+      "q": "spend 시간 뒤에는 왜 -ing를 쓰나요?",
+      "a": "원래 'spend 시간 in -ing'에서 in이 생략된 관용 표현이라 동명사(-ing)를 써요. to부정사는 쓰지 않고, 뒤에 명사가 오면 on을 넣어 'spend 시간 on 명사'로 써요."
+    },
+    {
+      "q": "spend와 It takes는 어떻게 바꿔 쓰나요?",
+      "a": "'It took me two hours to write it.'은 'I spent two hours writing it.'과 같은 뜻이에요. It takes는 to부정사, spend는 -ing를 쓴다는 점만 기억하면 돼요."
+    },
+    {
+      "q": "spend 시간 -ing 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

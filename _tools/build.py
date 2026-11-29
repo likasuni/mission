@@ -1423,6 +1423,23 @@ WB_CSS = _re.sub(r'\s+', ' ', """
 .wb-cards a:hover{border-color:#c9d6f5;box-shadow:0 2px 8px rgba(30,58,138,.08)} .wb-cards a:hover b{text-decoration:underline}
 .wb-cards small{color:var(--muted);font-size:.78rem} .wb-cards b{display:block;color:var(--navy-d);font-size:1.02rem;margin:3px 0} .wb-cards span{color:#475569;font-size:.9rem}
 @media(max-width:640px){.wb-cards{grid-template-columns:1fr}}
+.wb-search{display:flex;gap:8px;margin:0 0 10px}
+.wb-search input{flex:1;min-width:0;font-size:1rem;padding:12px 14px;border:1.5px solid #c9d6f5;border-radius:10px;outline:none}
+.wb-search input:focus{border-color:var(--navy)}
+.wb-chips{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}
+.wb-chips button{font:inherit;font-size:.82rem;font-weight:700;padding:5px 11px;border-radius:999px;border:1px solid #c9d6f5;background:#eef4ff;color:var(--navy);cursor:pointer}
+.wb-chips button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.wb-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.wb-list li{border-bottom:1px solid var(--line)}
+.wb-list a{display:flex;align-items:center;gap:12px;padding:12px 4px;color:inherit;text-decoration:none}
+.wb-list a:hover b{text-decoration:underline}
+.wb-list .no{flex:none;width:30px;color:var(--muted);font-size:.85rem;text-align:right}
+.wb-list .tx{flex:1;min-width:0} .wb-list b{display:block;color:var(--navy-d);font-size:1rem}
+.wb-list small{display:block;color:var(--muted);font-size:.84rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.wb-list .tg{flex:none;display:flex;gap:4px} .wb-list .tg i{font-style:normal;font-size:.74rem;padding:2px 8px;border-radius:999px;background:#f1f5f9;color:#475569}
+.wb-list .go{flex:none;font-size:.8rem;font-weight:700;color:#14532d;background:#e8f5ee;border-radius:8px;padding:4px 9px}
+@media(max-width:640px){.wb-list .tg{display:none}}
+.wb-empty{display:none;padding:16px 4px;color:var(--muted)}
 """).strip()
 WBS = []
 _wd = os.path.join(ROOT, '_tools', 'workbooks')
@@ -1470,11 +1487,28 @@ for w in WBS:
             {"@type": "Question", "name": q['q'], "acceptedAnswer": {"@type": "Answer", "text": q['a']}} for q in w['faq']]})
     page(url, f'{w["title"]} | 리카수니 자료실', w['desc'], ''.join(h),
          [('/', '홈'), ('/workbook/', '문법 워크북'), (url, w['name'])], '/workbook/', comments=(f'wb-{w["slug"]}', f'{w["name"]} 워크북'), extra_ld=ld, og_type='article')
+def wb_row(i, w):  # 목록 한 줄 (2026-11-29 원장님: 목록형 + 검색)
+    srch = ' '.join([w['name'], w['sub'], w.get('title', '')] + w.get('tags', []) + w.get('keywords', [])).lower()
+    return (f'<li data-s="{e(srch)}"><a href="/workbook/{w["slug"]}/"><span class="no">{i}</span><span class="tx"><b>{e(w["name"])}</b>'
+            f'<small>{e(w["sub"])}</small></span><span class="tg">' + ''.join(f'<i>{e(t)}</i>' for t in w.get('tags', [])[:2]) + '</span><span class="go">PDF</span></a></li>')
+WB_TAGS = []
+for w in sorted(WBS, key=lambda w: (w.get('no', 999), w['date'])):
+    for t in w.get('tags', [])[:1]:  # 칩은 워크북마다 첫 태그(문법 분류)만, 나머지 태그·키워드는 검색으로
+        if t not in WB_TAGS: WB_TAGS.append(t)
+WB_JS = '''<script>(function(){var q=document.getElementById('wb-q'),items=[].slice.call(document.querySelectorAll('.wb-list li')),em=document.getElementById('wb-empty'),cs=[].slice.call(document.querySelectorAll('.wb-chips button'));
+function run(){var v=q.value.trim().toLowerCase().replace(/\s+/g,' '),n=0;items.forEach(function(li){var ok=!v||v.split(' ').every(function(w){return li.dataset.s.indexOf(w)>-1});li.style.display=ok?'':'none';if(ok)n++});em.style.display=n?'none':'block';cs.forEach(function(b){b.classList.toggle('on',b.dataset.t.toLowerCase()===v)})}
+q.addEventListener('input',run);cs.forEach(function(b){b.onclick=function(){q.value=q.value.trim().toLowerCase()===b.dataset.t.toLowerCase()?'':b.dataset.t;run()}});
+var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;run()}})();</script>'''
 page('/workbook/', '문법 워크북 PDF – 중·고등 영어 어법 개념 정리·연습문제·정답 해설 | 리카수니 자료실',
      '리카수니 원장이 수업에서 쓰는 중·고등 영어 문법 워크북 PDF. 사역동사·지각동사 등 헷갈리는 어법을 개념 정리와 연습문제 20문항, 정답·해설로 정리했어요. 카카오 로그인 후 하루 2개 카톡으로 받아요.',
      f'<style>{MEMO_CSS}{WB_CSS}</style><section class="hero"><h1>문법 워크북</h1><p>수업에서 바로 쓰는 중·고등 영어 문법 워크북이에요. 개념 정리 → 연습문제 → 정답·해설 순서로 A4에 정리했어요. '
      '페이지에서 개념과 문제 일부를 보고, PDF는 카카오 로그인 후 <b>하루 2개</b>까지 카톡으로 받아요.</p></section>'
-     + (f'<div class="card mm"><ul class="wb-cards">{"".join(wb_card(w) for w in WBS)}</ul></div>' if WBS else '<div class="card"><p class="muted">곧 첫 워크북이 올라와요.</p></div>'),
+     + (f'<div class="card mm"><div class="wb-search"><input id="wb-q" type="search" placeholder="문법 검색 (예: used to, 사역동사, to부정사)" aria-label="문법 워크북 검색"></div>'
+        + '<div class="wb-chips">' + ''.join(f'<button type="button" data-t="{e(t)}">{e(t)}</button>' for t in WB_TAGS) + '</div>'
+        + f'<p class="meta" style="margin:0 0 6px">전체 {len(WBS)}개 · 이름을 누르면 개념 정리와 문제 미리보기, PDF 받기가 있어요.</p>'
+        + '<ul class="wb-list">' + ''.join(wb_row(i + 1, w) for i, w in enumerate(sorted(WBS, key=lambda w: (w.get('no', 999), w['date'])))) + '</ul>'
+        + '<p class="wb-empty" id="wb-empty">찾는 문법 워크북이 아직 없어요. <a href="/#talk"><b>신간교재 요청</b></a>에 필요한 문법을 남겨 주시면 만들어 드릴게요.</p></div>' + WB_JS
+        if WBS else '<div class="card"><p class="muted">곧 첫 워크북이 올라와요.</p></div>'),
      [('/', '홈'), ('/workbook/', '문법 워크북')], '/workbook/')
 
 # ---------- sitemap / robots ----------

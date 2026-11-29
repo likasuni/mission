@@ -1,0 +1,182 @@
+{
+  "no": 4,
+  "slug": "too-to-vs-enough-to",
+  "stem": "too_to_vs_enough_to",
+  "date": "2026-11-29",
+  "name": "too ~ to vs enough to",
+  "level": "중·고등 어법",
+  "tags": [
+    "to부정사",
+    "enough 위치",
+    "so ~ that"
+  ],
+  "title": "too ~ to vs enough to 차이 워크북 PDF – enough 위치·so ~ that 바꿔 쓰기, 연습문제 20문항",
+  "h1": "too ~ to vs enough to 차이 워크북 PDF – enough 위치와 바꿔 쓰기 연습문제 20문항",
+  "sub": "too는 '너무 ~해서 못 한다', enough는 '충분히 ~해서 할 수 있다' — enough 위치와 목적어 중복까지",
+  "desc": "too ~ to(너무 ~해서 …할 수 없다)와 enough to(…할 만큼 충분히 ~하다)의 차이, enough의 위치, for + 목적격 의미상 주어, so ~ that 바꿔 쓰기와 목적어 중복 실수까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항·정답 해설 포함.",
+  "keywords": [
+    "too to enough to 차이",
+    "too to 용법",
+    "enough 위치",
+    "too to so that 전환",
+    "to부정사 문제 pdf",
+    "중학 영어 문법 워크북",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "<b>too + 형용사 + to V</b>는 '너무 ~해서 …할 수 없다', <b>형용사 + enough + to V</b>는 '…할 만큼 충분히 ~하다'예요. enough는 <b>형용사·부사 뒤, 명사 앞</b>에 와요.",
+  "sections": [
+    {
+      "h": "① too ~ to와 enough to는 어떻게 다른가요?",
+      "body": "too는 문장에 not이 없어도 <b>부정의 뜻</b>(할 수 없다), enough는 <b>긍정의 뜻</b>(할 수 있다)이에요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "too + 형용사/부사 + to V",
+          "너무 ~해서 …할 수 없다",
+          {
+            "en": "She is <b class=\"k\">too young to drive</b>.",
+            "ko": "그녀는 너무 어려서 운전할 수 없다."
+          }
+        ],
+        [
+          "형용사/부사 + enough + to V",
+          "…할 만큼 충분히 ~하다",
+          {
+            "en": "He is <b class=\"k\">tall enough to reach</b> the shelf.",
+            "ko": "그는 선반에 닿을 만큼 키가 크다."
+          }
+        ],
+        [
+          "enough + 명사 + to V",
+          "…할 만큼 충분한 (명사)",
+          {
+            "en": "We have <b class=\"k\">enough time to finish</b> it.",
+            "ko": "우리는 그것을 끝낼 충분한 시간이 있다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② enough의 위치와 의미상 주어",
+      "body": "enough는 형용사·부사 <b>뒤</b>, 명사 <b>앞</b>이에요. to부정사의 주어가 문장 주어와 다르면 <b>for + 목적격</b>을 to 앞에 써요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "thick enough (O) / enough thick (X)",
+          "형용사·부사 뒤",
+          {
+            "en": "The ice is <b class=\"k\">thick enough to walk on</b>.",
+            "ko": "얼음은 위를 걸을 수 있을 만큼 두껍다."
+          }
+        ],
+        [
+          "enough money (O)",
+          "명사 앞",
+          {
+            "en": "I don't have <b class=\"k\">enough money to buy</b> it.",
+            "ko": "나는 그것을 살 돈이 충분하지 않다."
+          }
+        ],
+        [
+          "too ~ for 목적격 to V",
+          "의미상 주어",
+          {
+            "en": "This book is <b class=\"k\">too difficult for me to understand</b>.",
+            "ko": "이 책은 내가 이해하기에 너무 어렵다."
+          }
+        ],
+        [
+          "형 enough for 목적격 to V",
+          "의미상 주어",
+          {
+            "en": "The bag is <b class=\"k\">light enough for a child to carry</b>.",
+            "ko": "그 가방은 아이가 들 수 있을 만큼 가볍다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ so ~ that으로 바꿔 쓰면?",
+      "body": "too ~ to는 so ~ that S <b>can't</b>, enough to는 so ~ that S <b>can</b>으로 바꿔요. to부정사에선 빠졌던 목적어(it)가 that절에선 다시 필요해요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "too ~ to V = so ~ that S can't V",
+          "부정의 뜻",
+          {
+            "en": "He was too busy to call me. → He was <b class=\"k\">so busy that he couldn't call</b> me.",
+            "ko": "그는 너무 바빠서 내게 전화할 수 없었다."
+          }
+        ],
+        [
+          "enough to V = so ~ that S can V",
+          "긍정의 뜻",
+          {
+            "en": "She is smart enough to solve it. → She is <b class=\"k\">so smart that she can solve</b> it.",
+            "ko": "그녀는 그것을 풀 수 있을 만큼 똑똑하다."
+          }
+        ],
+        [
+          "목적어 중복 주의",
+          "to V 뒤엔 it X, that절엔 it O",
+          {
+            "en": "The box is too heavy for me <b class=\"k\">to lift</b>. → ... that I can't <b class=\"k\">lift it</b>.",
+            "ko": "그 상자는 너무 무거워서 나는 들 수 없다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "She didn't have (enough money / money enough) to buy the ticket.",
+      "a": "<b>enough money</b> — enough는 명사 앞"
+    },
+    {
+      "q": "This coffee is too hot (to drink / to drink it).",
+      "a": "<b>to drink</b> — 주어(coffee)가 drink의 목적어라 it을 또 쓰지 않아요."
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: She is enough old to watch the movie.",
+      "a": "<b>enough old → old enough</b> — enough는 형용사 뒤"
+    },
+    {
+      "q": "The math problem was too hard (for / of) me to solve.",
+      "a": "<b>for</b> — 의미상 주어는 for + 목적격"
+    }
+  ],
+  "tip": "<b>enough의 위치(enough old ✗)와 to V 뒤에 it을 한 번 더 쓰는 실수</b>가 가장 많아요. that절로 바꿀 땐 it이 필요하지만, to부정사에서는 빼야 해요.",
+  "faq": [
+    {
+      "q": "too ~ to와 enough to의 차이는 무엇인가요?",
+      "a": "too + 형용사 + to V는 '너무 ~해서 …할 수 없다'는 부정의 뜻, 형용사 + enough + to V는 '…할 만큼 충분히 ~하다'는 긍정의 뜻이에요."
+    },
+    {
+      "q": "enough는 형용사 앞에 오나요, 뒤에 오나요?",
+      "a": "형용사·부사에는 뒤(old enough, clearly enough), 명사에는 앞(enough money, enough time)에 와요."
+    },
+    {
+      "q": "too ~ to vs enough to 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

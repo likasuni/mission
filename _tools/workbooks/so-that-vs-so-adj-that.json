@@ -1,0 +1,190 @@
+{
+  "no": 3,
+  "slug": "so-that-vs-so-adj-that",
+  "stem": "so_that_vs_so_형용사_that",
+  "date": "2026-11-29",
+  "name": "so that vs so ~ that",
+  "level": "중·고등 어법",
+  "tags": [
+    "접속사",
+    "목적·결과",
+    "such ~ that"
+  ],
+  "title": "so that vs so ~ that 차이 워크북 PDF – 목적·결과 구별, such·too 바꿔 쓰기 20문항",
+  "h1": "so that vs so ~ that 차이 워크북 PDF – 목적·결과 구별과 연습문제 20문항",
+  "sub": "붙어 있으면 '~하기 위해서', 사이에 형용사가 끼면 '너무 ~해서' — such·in order to·too 바꿔 쓰기까지",
+  "desc": "so that(목적: ~하기 위해서)과 so ~ that(결과: 너무 ~해서)의 차이, such (a) 형용사 명사 that, in order to·so as to, too ~ to·enough to 바꿔 쓰기까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "so that so that 차이",
+    "so 형용사 that",
+    "so that 목적",
+    "such that 차이",
+    "so that 문제 pdf",
+    "중학 영어 문법 워크북",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "<b>so that + 주어 + can</b>은 '~하기 위해서'(목적), <b>so + 형용사/부사 + that</b>은 '너무 ~해서 …하다'(결과)예요. 사이에 'a + 형용사 + 명사'가 끼면 <b>such</b>를 써요.",
+  "sections": [
+    {
+      "h": "① so that과 so ~ that은 어떻게 다른가요?",
+      "body": "so와 that이 <b>붙어 있으면 목적</b>, 사이에 형용사·부사가 <b>끼어 있으면 결과</b>예요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "so that + 주어 + can/will V",
+          "~하기 위해서 (목적)",
+          {
+            "en": "I left early <b class=\"k\">so that I could catch</b> the bus.",
+            "ko": "나는 버스를 타기 위해 일찍 나섰다."
+          }
+        ],
+        [
+          "so + 형용사/부사 + that S V",
+          "너무 ~해서 …하다 (결과)",
+          {
+            "en": "The soup was <b class=\"k\">so hot that</b> I couldn't eat it.",
+            "ko": "수프가 너무 뜨거워서 먹을 수 없었다."
+          }
+        ],
+        [
+          "such (a/an) + 형용사 + 명사 + that",
+          "너무 ~한 (명사)라서",
+          {
+            "en": "It was <b class=\"k\">such a long movie that</b> I fell asleep.",
+            "ko": "너무 긴 영화라서 나는 잠들었다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 목적의 so that을 다른 말로 바꾸면?",
+      "body": "주어가 같으면 <b>in order to V / so as to V</b>로 짧게 쓸 수 있어요. '~하지 않도록'은 so that ~ won't / so as not to V예요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "so that + S + can V",
+          "목적 (절)",
+          {
+            "en": "She practiced every day <b class=\"k\">so that she could win</b>.",
+            "ko": "그녀는 이기기 위해 매일 연습했다."
+          }
+        ],
+        [
+          "in order to V / so as to V",
+          "목적 (주어가 같을 때)",
+          {
+            "en": "She practiced every day <b class=\"k\">in order to win</b>.",
+            "ko": "그녀는 이기기 위해 매일 연습했다."
+          }
+        ],
+        [
+          "so that + S + won't V",
+          "~하지 않도록",
+          {
+            "en": "Write it down <b class=\"k\">so that you won't forget</b>.",
+            "ko": "잊지 않도록 적어 둬."
+          }
+        ],
+        [
+          "so as not to V",
+          "~하지 않기 위해",
+          {
+            "en": "Write it down <b class=\"k\">so as not to forget</b>.",
+            "ko": "잊지 않기 위해 적어 둬."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 결과의 so ~ that을 바꿔 쓰면?",
+      "body": "<b>so ~ that S can't V = too ~ to V</b>, <b>so ~ that S can V = 형용사 + enough to V</b>예요. to부정사로 바꿀 땐 목적어 it을 빼요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "so + 형 + that S can't V",
+          "너무 ~해서 …할 수 없다",
+          {
+            "en": "He was <b class=\"k\">so tired that he couldn't study</b>.",
+            "ko": "그는 너무 피곤해서 공부할 수 없었다."
+          }
+        ],
+        [
+          "too + 형 + to V",
+          "(같은 뜻)",
+          {
+            "en": "He was <b class=\"k\">too tired to study</b>.",
+            "ko": "그는 너무 피곤해서 공부할 수 없었다."
+          }
+        ],
+        [
+          "so + 형 + that S can V",
+          "충분히 ~해서 …할 수 있다",
+          {
+            "en": "The box was <b class=\"k\">so light that I could carry</b> it.",
+            "ko": "상자가 아주 가벼워서 내가 들 수 있었다."
+          }
+        ],
+        [
+          "형 + enough + (for 목적격) + to V",
+          "(같은 뜻)",
+          {
+            "en": "The box was <b class=\"k\">light enough for me to carry</b>.",
+            "ko": "상자는 내가 들 수 있을 만큼 가벼웠다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "Speak louder (so that / so) everyone can hear you.",
+      "a": "<b>so that</b> — '모두가 들을 수 있도록'(목적)"
+    },
+    {
+      "q": "It was (so / such) a nice day that we went on a picnic.",
+      "a": "<b>such</b> — a + 형용사 + 명사 앞에는 such"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: The bag was such heavy that I couldn't lift it.",
+      "a": "<b>such → so</b> — 형용사만 있으면 so"
+    },
+    {
+      "q": "The coffee was (too / so) hot to drink.",
+      "a": "<b>too</b> — too + 형용사 + to V"
+    }
+  ],
+  "tip": "<b>so와 such를 헷갈리는 실수</b>가 가장 많아요. 'a + 형용사 + 명사'가 보이면 such, 형용사·부사만 있으면 so예요. 과거 문장이면 that절의 can도 could로 맞춰 주세요.",
+  "faq": [
+    {
+      "q": "so that과 so ~ that의 차이는 무엇인가요?",
+      "a": "so that이 붙어 있으면 '~하기 위해서'라는 목적, so와 that 사이에 형용사나 부사가 있으면 '너무 ~해서 …하다'라는 결과예요. 예: so that I could catch(타기 위해서) / so hot that I couldn't eat(너무 뜨거워서 못 먹었다)."
+    },
+    {
+      "q": "so ~ that과 such ~ that은 어떻게 구별하나요?",
+      "a": "형용사나 부사만 있으면 so, 'a/an + 형용사 + 명사'가 있으면 such를 써요. so heavy that / such a heavy bag that처럼 구별해요."
+    },
+    {
+      "q": "so that vs so ~ that 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}
