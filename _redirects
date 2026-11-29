@@ -4,3 +4,8 @@
 /moe/go1/2026-11/* /moe/go1/2026-10/eng/ 302
 /moe/go2/2026-11 /moe/go2/2026-10/eng/ 302
 /moe/go2/2026-11/* /moe/go2/2026-10/eng/ 302
+# 2026-11-29: 옛 주소(쇼핑·준비물 키트)는 신간 소개로 영구 이동 (네이버 '리다이렉션' 진단 정리, 페이지 안 meta refresh 대신 301)
+/books/kit /books/news/ 301
+/books/kit/ /books/news/ 301
+/shop /books/news/ 301
+/shop/ /books/news/ 301
