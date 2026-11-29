@@ -1,0 +1,45 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 34,
+  "type": "빈칸 추론",
+  "points": 3,
+  "answer": 3,
+  "topic": "새 기술의 분명한 측면과 시간이 지나며 쌓이는 미묘한 변화 (전자레인지와 가족 저녁 식사)",
+  "date": "2026-11-29",
+  "keywords": ["2026년 9월 고2 모의고사 영어 34번", "2026 9월 고2 영어 34번 해설", "고2 9월 모의고사 34번 정답", "고2 모의고사 빈칸 추론", "microwave oven family dinner 지문", "accumulate over time but are not apparent day to day"],
+  "lead": "2026년 9월 고2 모의고사 영어 34번은 새 기술의 분명한 측면만 보고 미묘한 변화를 놓친다는 글의 빈칸 추론(3점) 문항이에요. 전자레인지는 요리 시간을 줄여 주었지만, 그 때문에 가족이 함께 저녁을 먹는 일이 점점 줄어든 건 당시엔 예상하지 못했어요. 그래서 우리가 놓치는 변화는 '시간이 지나며 쌓이지만 매일매일은 드러나지 않는' 것, 정답은 ③이에요.",
+  "flow": [
+    ["주장", "미디어의 분명한 측면에 집중하면 ( ) 변화를 놓친다. 우리는 새 매체·기술의 분명한 측면은 알아차리지만 미묘한 측면은 놓친다."],
+    ["예시: 전자레인지", "1980년대 초에 도입되어 음식 준비를 혁신했다. 예전엔 오후 대부분을 들여 저녁을 준비했는데, 이제 빠르게 준비할 수 있어 요리하던 사람들(주로 여성)에게 해방감을 주었다."],
+    ["놓친 장기적 영향", "편리함이라는 단기적·분명한 영향 때문에, 한 사람이 가족을 위해 음식을 준비하지 않게 되는 장기적 영향(저녁을 함께 먹는 일)은 간과되었다."],
+    ["결과", "시간이 흐르며 함께 저녁을 먹는 가족은 점점 줄었고, 오래 걸리는 식사는 특별한 경우의 사치가 되었다. 이런 영향은 예상되지 않았고 예측하기도 어려웠을 것이다."]
+  ],
+  "evidence": [
+    {"en": "Most of us notice the obvious aspects of a new medium or technology while missing the more subtle aspects.", "ko": "우리 대부분은 새 매체나 기술의 분명한 측면을 알아차리면서 더 미묘한 측면은 놓친다.", "note": "근거 1. 빈칸은 '분명한 측면'과 반대인 '미묘한' 변화를 설명하는 말이 와야 해요."},
+    {"en": "But the short-term, obvious implications of greater convenience made it easy to overlook the long-term implications of no longer having one person fix food for the family to eat together at an evening meal.", "ko": "하지만 더 큰 편리함이라는 단기적이고 분명한 영향 때문에, 더 이상 한 사람이 가족이 저녁 식사 때 함께 먹을 음식을 준비하지 않게 되는 것의 장기적 영향은 간과하기 쉬웠다.", "note": "근거 2. 단기적·분명한 영향 vs 장기적 영향(간과됨). fix food = 음식을 준비하다."},
+    {"en": "As time went on, fewer and fewer families sat down together to eat dinner. … The effects of the microwave oven on family life were not anticipated and would have been difficult to foresee.", "ko": "시간이 흐르면서 점점 더 적은 가족이 함께 앉아 저녁을 먹었다. … 전자레인지가 가족생활에 미친 영향은 예상되지 않았고 예측하기도 어려웠을 것이다.", "note": "최종 근거. 시간이 흐르며(over time) 서서히 드러났고, 당시엔 알 수 없었어요(not apparent day to day)."}
+  ],
+  "choices": [
+    {"en": "① strengthen family bonds in ways we did not anticipate", "ko": "예상하지 못한 방식으로 가족 유대를 강화하는", "why": "글과 반대. 전자레인지 때문에 가족이 함께 먹는 일이 오히려 줄었어요."},
+    {"en": "② are solely technical and have no social consequences", "ko": "오로지 기술적이고 사회적 결과가 없는", "why": "가족 저녁 식사가 줄어든 것은 분명한 사회적 결과예요."},
+    {"en": "③ accumulate over time but are not apparent day to day", "ko": "시간이 지나며 쌓이지만 매일매일은 드러나지 않는", "why": "정답. 미묘한 측면 = 시간이 흐르며(As time went on) 서서히 드러나고, 당시엔 예상하기 어려웠던 변화예요."},
+    {"en": "④ slowly reshape the global economy and labor market", "ko": "세계 경제와 노동 시장을 서서히 재편하는", "why": "글은 경제·노동 시장이 아니라 가족생활 이야기예요."},
+    {"en": "⑤ gradually harm our health without any symptoms", "ko": "아무 증상 없이 서서히 우리의 건강을 해치는", "why": "건강 피해 이야기는 나오지 않아요. 'gradually'만 보고 고르면 안 돼요."}
+  ],
+  "grammar": [
+    {"t": "주격 관계대명사 that / while + 분사", "ex": "Most of us notice the obvious aspects of a new medium or technology while missing the more subtle aspects.", "d": "빈칸 앞 the changes that ~ 은 주격 관계대명사절이에요. while missing은 '~을 놓치면서'(접속사 + 분사)."},
+    {"t": "spend + 시간 + -ing", "ex": "Traditionally, one person spent the better part of an afternoon fixing an evening meal for a family.", "d": "'~하는 데 시간을 보내다'. the better part of = ~의 대부분."},
+    {"t": "수량 + of whom", "ex": "this shortening of preparation time was liberating for the cooks in the family, most of whom tended to be women.", "d": "콤마 뒤 '그들 대부분은'. 접속사 없이 most of them으로 쓰면 틀려요(them X)."},
+    {"t": "make it easy to V (가목적어 it)", "ex": "the short-term, obvious implications of greater convenience made it easy to overlook the long-term implications …", "d": "it = to overlook ~. '~을 간과하기 쉽게 만들었다'."},
+    {"t": "비교급 and 비교급 / would have p.p.", "ex": "As time went on, fewer and fewer families sat down together to eat dinner. … would have been difficult to foresee.", "d": "fewer and fewer = 점점 더 적은. would have been = (그때) ~했을 것이다."}
+  ],
+  "vocab": [["obvious", "분명한"], ["aspect", "측면"], ["subtle", "미묘한"], ["medium", "매체"], ["revolutionize", "혁신하다"], ["the better part of", "~의 대부분"], ["fix", "(음식을) 준비하다"], ["liberating", "해방감을 주는"], ["implication", "영향, 함의"], ["convenience", "편리함"], ["overlook", "간과하다"], ["luxury", "사치"], ["occasion", "경우"], ["anticipate", "예상하다"], ["foresee", "예측하다"], ["accumulate", "쌓이다"], ["apparent", "분명한"], ["build up", "쌓이다"]],
+  "summary": {"en": "We notice the obvious effects of new technology but miss subtle changes that build up over time, like the microwave's effect on family dinners.", "ko": "우리는 새 기술의 분명한 효과는 알아차리지만, 전자레인지가 가족 저녁 식사에 미친 영향처럼 시간이 지나며 쌓이는 미묘한 변화는 놓친다."},
+  "writing": {"en": "The effects of the microwave oven on family life were not anticipated.", "ko": "전자레인지가 가족생활에 미친 영향은 예상되지 않았다."},
+  "tip": "빈칸이 첫 문장에 있으면 뒤의 예시에서 '시간 표현'을 찾아보세요. As time went on, long-term, not anticipated 같은 말이 빈칸의 성격(시간이 지나며 쌓임, 당시엔 안 보임)을 알려 줘요. fix food 는 '음식을 고치다'가 아니라 '음식을 준비하다'예요.",
+  "faq": [
+    ["2026년 9월 고2 모의고사 영어 34번 정답은?", "③ accumulate over time but are not apparent day to day예요. 전자레인지가 가족 저녁 식사에 미친 영향처럼 시간이 지나며 쌓이지만 당시엔 드러나지 않는 변화를 놓친다는 글이에요."],
+    ["2026 9월 고2 34번은 어떤 유형인가요?", "빈칸 추론(3점)이에요. 새 기술의 분명한 측면과 미묘한 측면을 전자레인지 예시로 설명하는 지문이에요."],
+    ["most of whom 자리에 most of them을 쓰면 안 되나요?", "안 돼요. 콤마 앞뒤를 이어 줄 접속사가 없으니 관계대명사 whom이 필요해요. 'and most of them'이면 가능해요."]
+  ]
+}
