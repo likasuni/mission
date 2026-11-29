@@ -1101,6 +1101,7 @@ body = f'''<section class="hero"><h1>리카수니 영어 자료실</h1>
 <a class="svc-c c2" href="/variants/"><b>변형문제</b><span>문항별 변형문제 PDF 전체 공개</span><em>{len(var_sess)}개 회차 · {var_files}개 문항</em></a>
 <a class="svc-c c5" href="/english/#words"><b>영어 단어 총정리</b><span>회차별 18~45번 핵심 어휘 정리</span><em>{len(word_sess)}개 회차</em></a>
 <a class="svc-c c4" href="/books/"><b>부교재 자료</b><span>수능특강 라이트·올림포스 등 분석노트·단어</span><em>{{NBOOKS}}권</em></a>
+<a class="svc-c c1" href="/workbook/"><b>문법 워크북</b><span>중·고등 어법 개념 정리 + 연습문제 20문항 PDF, 하루 2개 카톡</span><em>{{NWB}}개 문법</em></a>
 </div>
 <section class="rq-box"><div class="rq-box-h"><b>자료 요청</b><span>필요한 자료를 고르면 카카오톡으로 받아요</span></div>
 {LIM_NOTE}
@@ -1418,7 +1419,7 @@ def notices_html():
                  f'<b>{e(n["title"])}</b><span class="pn-b">{e(n.get("body", ""))}</span></a></li>' for n in items[:10])
     return f'<section class="card" id="push-news"{"" if li else " hidden"}><h2>📢 공지사항</h2><ul>{li}</ul></section>'
 page('/', '리카수니 자료실 | 모의고사·수능 기출문제 PDF, 영어 변형문제, 분석노트',
-     '고1·고2·고3 모의고사와 수능 기출문제 전과목 PDF, 리카수니 영어 변형문제와 문항별 분석노트를 무료로. 리카수니 자료실', body.replace('{NBOOKS}', str(len(BOOKS))).replace('{NOTICES}', notices_html()), (), '/',
+     '고1·고2·고3 모의고사와 수능 기출문제 전과목 PDF, 리카수니 영어 변형문제와 문항별 분석노트를 무료로. 리카수니 자료실', body.replace('{NBOOKS}', str(len(BOOKS))).replace('{NOTICES}', notices_html()).replace('{NWB}', str(sum(1 for f in _glob.glob(os.path.join(ROOT, '_tools', 'workbooks', '*.json')) if json.load(open(f, encoding='utf-8'))['date'] <= TODAY))), (), '/',
      extra_ld=[{"@context": "https://schema.org", "@type": "WebSite", "name": "리카수니 자료실",  # 검색 결과 사이트 이름
                 "alternateName": ["리카수니", "Likasuni"], "url": SITE + '/'}])
 
