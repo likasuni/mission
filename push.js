@@ -48,27 +48,36 @@
   }
   btns.forEach(function (b) { b.addEventListener('click', click); });
 
-  // 첫 화면 '최근 알림' (#push-news): 가장 최근 1개만 보이고, 나머지 4개는 '이전 알림 보기'로 펼침. 없으면 칸을 숨긴 채로 둠
+  // 첫 화면 '공지사항' (#push-news, 옛 '최근 알림'): 공지(빌드 때 그림) + 알림을 날짜순으로, 처음 3개만 보이고 나머지는 '이전 공지 보기'
   function recent() {
     var box = document.getElementById('push-news');
     if (!box) return;
     fetch(FN, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{"action":"recent"}' })
       .then(function (r) { return r.json(); }).then(function (j) {
         var it = (j && j.items) || [];
-        if (!it.length) return;
         var esc = function (t) { return String(t || '').replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
-        box.querySelector('ul').innerHTML = it.map(function (x) {
+        var ul = box.querySelector('ul');
+        // 공지(빌드 때 그려 둔 li[data-t]) + 알림을 날짜순으로 합침 (2026-11-29 '공지사항')
+        var rows = [].slice.call(ul.querySelectorAll('li[data-t]')).map(function (li) { return { t: li.getAttribute('data-t'), h: li.outerHTML }; });
+        it.forEach(function (x) {
           var d = new Date(x.created_at), when = (d.getMonth() + 1) + '/' + d.getDate();
+          var kst = new Date(d.getTime() + 9 * 3600e3).toISOString().slice(0, 10) + 'T' + d.toISOString().slice(11, 19);
           var href = String(x.url || '/').replace(/^https:\/\/data\.likasuni\.com/, '') || '/';
-          return '<li><a href="' + esc(href) + '"><span class="pn-d">' + when + '</span><b>' + esc(x.title) + '</b><span class="pn-b">' + esc(x.body) + '</span></a></li>';
-        }).join('');
+          rows.push({ t: kst, h: '<li data-t="' + kst + '"><a href="' + esc(href) + '"><span class="pn-d">' + when + '</span><b>' + esc(x.title) + '</b><span class="pn-b">' + esc(x.body) + '</span></a></li>' });
+        });
+        if (!rows.length) return;
+        rows.sort(function (a, b) { return a.t < b.t ? 1 : a.t > b.t ? -1 : 0; });
+        rows = rows.slice(0, 10);
+        ul.innerHTML = rows.map(function (r) { return r.h; }).join('');
         var old = box.querySelector('.pn-more');
         if (old) old.remove();
-        if (it.length > 1) {
+        var SHOW = 3;
+        if (rows.length > SHOW) {
           var b = document.createElement('button');
           b.type = 'button'; b.className = 'pn-more';
-          b.textContent = '이전 알림 ' + (it.length - 1) + '개 보기 ▾';
-          b.onclick = function () { var o = box.classList.toggle('open'); b.textContent = o ? '접기 ▴' : '이전 알림 ' + (it.length - 1) + '개 보기 ▾'; };
+          var lab = function () { return '이전 공지 ' + (rows.length - SHOW) + '개 보기 ▾'; };
+          b.textContent = lab();
+          b.onclick = function () { var o = box.classList.toggle('open'); b.textContent = o ? '접기 ▴' : lab(); };
           box.appendChild(b);
         }
         box.hidden = false;

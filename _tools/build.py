@@ -380,7 +380,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
 <a href="/privacy.html">개인정보처리방침</a> <a href="/admin.html" rel="nofollow">관리자</a>
 <div class="biz">기출문제 저작권은 한국교육과정평가원·각 시도교육청에 있으며, 학습 목적으로 공개 자료를 정리해 제공합니다.<br>상호: 리카수니</div>
 </footer>
-<script src="/push.js?v=5" defer></script>
+<script src="/push.js?v=6" defer></script>
 {VISIT_JS}
 <script>
 /* 로그인·댓글 기능은 필요할 때만 불러옴: 로그인했던 회원 / 댓글 영역 근처까지 스크롤 / 로그인 버튼 클릭 */
@@ -1094,7 +1094,7 @@ body = f'''<section class="hero"><h1>리카수니 영어 자료실</h1>
 <li><b>끄기</b>: '알림 켜짐' 칸을 다시 누르면 꺼져요.</li>
 <li><b>알림이 안 오면</b>: 휴대폰·브라우저 설정에서 data.likasuni.com 알림이 '허용'인지 확인해 주세요.</li>
 </ol>''' + ad() + f'''</div></div>
-<section class="card" id="push-news" hidden><h2>최근 알림</h2><ul></ul></section>
+{{NOTICES}}
 <h2 class="sec-h">영어 모의고사 핵심 자료</h2>
 <div class="svc">
 <a class="svc-c c3" href="/english/"><b>문항별 분석노트</b><span>18~20·25~29·41~45번 바로 보기, 21~24·30~40번은 카톡 요청</span><em>{note_files}개 문항</em></a>
@@ -1398,8 +1398,27 @@ for slug in sorted({b['bslug'] for b in BPOSTS}):
          + ad() + f'<div class="card"><h2>분석노트 PDF 받기</h2><p class="muted">끊어읽기·해석까지 담은 분석노트는 카카오톡으로 하루 1개 무료로 받아요.</p><div class="dl"><a href="/notes/?book={urllib.parse.quote(bs[0]["book"])}#note-req">카톡으로 분석노트 요청</a></div></div>',
          [('/', '홈'), ('/books/', '부교재'), (f'/books/{slug}/', '수능특강 라이트 해설')], '/books/', comments=(f'books-{slug}', f'{full} 해설'))
 
+# 첫 화면 '공지사항' (#push-news, 2026-11-29 원장님: 옛 '최근 알림'): _tools/notices.json(직접 쓰는 공지) + 새 문법 워크북이 공개된 날 자동 공지
+# + 웹 푸시 알림(push.js 가 불러와 날짜순으로 합침). 처음엔 3개만 보이고 나머지는 '이전 공지 보기'
+def notices_html():
+    items = []
+    _nf = os.path.join(ROOT, '_tools', 'notices.json')
+    for n in (json.load(open(_nf, encoding='utf-8')) if os.path.exists(_nf) else []):
+        if n['date'] <= TODAY: items.append(n)
+    _days = collections.defaultdict(list)
+    for f in sorted(_glob.glob(os.path.join(ROOT, '_tools', 'workbooks', '*.json'))):
+        w = json.load(open(f, encoding='utf-8'))
+        if '2026-11-29' < w['date'] <= TODAY: _days[w['date']].append(w)
+    for d, ws in _days.items():
+        ws.sort(key=lambda w: w.get('no', 999))
+        items.append({'date': d, 'title': f'📗 문법 워크북 {len(ws)}개 추가', 'body': ' · '.join(w['name'] for w in ws),
+                      'url': f'/workbook/{ws[0]["slug"]}/' if len(ws) == 1 else '/workbook/'})
+    items.sort(key=lambda n: n['date'], reverse=True)
+    li = ''.join(f'<li data-t="{n["date"]}"><a href="{e(n.get("url", "/"))}"><span class="pn-d">{int(n["date"][5:7])}/{int(n["date"][8:10])}</span>'
+                 f'<b>{e(n["title"])}</b><span class="pn-b">{e(n.get("body", ""))}</span></a></li>' for n in items[:10])
+    return f'<section class="card" id="push-news"{"" if li else " hidden"}><h2>📢 공지사항</h2><ul>{li}</ul></section>'
 page('/', '리카수니 자료실 | 모의고사·수능 기출문제 PDF, 영어 변형문제, 분석노트',
-     '고1·고2·고3 모의고사와 수능 기출문제 전과목 PDF, 리카수니 영어 변형문제와 문항별 분석노트를 무료로. 리카수니 자료실', body.replace('{NBOOKS}', str(len(BOOKS))), (), '/',
+     '고1·고2·고3 모의고사와 수능 기출문제 전과목 PDF, 리카수니 영어 변형문제와 문항별 분석노트를 무료로. 리카수니 자료실', body.replace('{NBOOKS}', str(len(BOOKS))).replace('{NOTICES}', notices_html()), (), '/',
      extra_ld=[{"@context": "https://schema.org", "@type": "WebSite", "name": "리카수니 자료실",  # 검색 결과 사이트 이름
                 "alternateName": ["리카수니", "Likasuni"], "url": SITE + '/'}])
 
