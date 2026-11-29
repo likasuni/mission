@@ -1073,8 +1073,21 @@ def memo_card(m):  # 첫 화면 썸네일 카드 (한 줄 가로 나열, 넘치�
 def memo_mini(m):  # 첫 화면: 그림 없이 제목 한 줄 (2026-11-15 원장님: 자료 요청 흐름 아래로 작게)
     return (f'<li><a href="/memo/{m["slug"]}/" style="padding:7px 0"><small>{m["date"][5:].replace("-", ".")} · {e(m["book"])} {e(m["where"])}</small> '
             f'<b style="font-size:.95rem">{e(m["h1"])}</b></a></li>')
-memo_home = (f'<section class="card mm-home"><style>{MEMO_CSS}</style><h2 style="margin:0 0 4px;font-size:1.05rem">✏️ 원장님 노트 <small class="muted" style="font-size:.8rem;font-weight:600">분석노트 만들며 정리한 포인트</small></h2>'
-             f'<ul class="mm-list">{"".join(memo_mini(m) for m in MEMOS[:4])}</ul><p style="margin:6px 0 0"><a href="/memo/">원장님 노트 전체 보기 →</a></p></section>') if MEMOS else ''
+# 첫 화면 '원장님 노트' 자리 → '문법 워크북' (2026-11-29 원장님). 원장님 노트는 /memo/ 에 그대로 있어요
+def _wb_home():
+    ws = []
+    for f in _glob.glob(os.path.join(ROOT, '_tools', 'workbooks', '*.json')):
+        w = json.load(open(f, encoding='utf-8'))
+        if w['date'] <= TODAY: ws.append(w)
+    if not ws: return ''
+    ws.sort(key=lambda w: (w['date'], w.get('no', 0)), reverse=True)
+    li = ''.join(f'<li><a href="/workbook/{w["slug"]}/" style="padding:7px 0"><small>{w["date"][5:].replace("-", ".")} · {e(w.get("level", ""))} · {e(w.get("pack_short", ""))}</small> '
+                 f'<b style="font-size:.95rem">{e(w["name"])} 워크북 PDF</b></a></li>' for w in ws[:4])
+    return (f'<section class="card mm-home"><style>{MEMO_CSS}</style><h2 style="margin:0 0 4px;font-size:1.05rem">📗 문법 워크북 <small class="muted" style="font-size:.8rem;font-weight:600">개념 정리 + 연습문제 20문항 + 정답 해설 · {len(ws)}종</small></h2>'
+            '<form action="/workbook/" method="get" style="display:flex;gap:6px;margin:8px 0 4px"><input name="q" type="search" placeholder="문법 검색 (예: used to, 관계대명사)" aria-label="문법 워크북 검색" '
+            'style="flex:1;min-width:0;font-size:.95rem;padding:9px 12px;border:1.5px solid #c9d6f5;border-radius:10px"><button class="btn btn-navy btn-sm" type="submit">검색</button></form>'
+            f'<ul class="mm-list">{li}</ul><p style="margin:6px 0 0"><a href="/workbook/">문법 워크북 전체 보기 →</a></p></section>')
+memo_home = _wb_home()
 
 var_files = sum(len(dict(VAR[k])) for k in var_sess)
 tiles = f'''<div class="grid4">
