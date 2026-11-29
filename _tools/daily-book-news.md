@@ -23,7 +23,7 @@
 - 형식: 기존 교재 소식(_tools/news/ybm-booster-2026-new/, _tools/news/mothertongue-mock-2027/)과 같은 폴더 구조 — meta.json(slug·"cat": "book"·date=오늘·tag·title·desc·summary·keywords·faq 2~3개·**types**(["독해","기출"…] 중)·**pub**(출간일, 서점마다 다르면 "2026-11-16~2026-11-23")) + body.html + thumb.png + coupang.json.
 - 원장님 말투(쉬운 존댓말)로 '누구에게 맞는지·어떻게 쓰면 좋은지'를 원장님 수업 관점에서 짧게. 확인할 수 없는 통계·학생 사례는 쓰지 않아요. 학원 홍보 표현 규칙(예비·선행 금지)도 지켜요.
 - 제목은 검색어를 앞에: `<책 이름> 2027 — <대상·구성 한 줄>` 꼴.
-- thumb.png: 1080×1080, 남색 그라데이션, 골드 #FFC857, '교재 소식 · 리카수니 자료실' 알약, data.likasuni.com. HTML 을 만들어 headless Chrome `--screenshot` 으로 캡처.
+- thumb.png (2026-11-29~ 글 본문엔 안 보이고, 쿠팡 표지를 못 찾았을 때만 대표 이미지로 쓰여요. 대표 이미지는 보통 책 표지): 1080×1080, 남색 그라데이션, 골드 #FFC857, '교재 소식 · 리카수니 자료실' 알약, data.likasuni.com. HTML 을 만들어 headless Chrome `--screenshot` 으로 캡처.
 - 쿠팡: coupang.json = [{"key","name","query","must","not","url":""}] + body.html 에 <!--CPDIS-->(n-lead 앞) 하나와 끝 표기 "출판사로부터 받은 대가는 없어요.<!--CPNOTE-->". 구매 카드는 빌드가 맨 위에 한 번만 크게 넣어요 (<!--BUY:key-->·<!--BUYBOX--> 는 넣지 않아도 됨). 글 끝 '📮 이 교재 자료가 필요하다면?' 상자도 빌드가 자동으로 넣어요.
   링크 채우기: `COUPANG_ACCESS_KEY=$(security find-generic-password -s likasuni-COUPANG_ACCESS_KEY -w) COUPANG_SECRET_KEY=$(security find-generic-password -s likasuni-COUPANG_SECRET_KEY -w) DRY_RUN=0 python3 _tools/coupang_links.py` (열쇠 값은 화면에 내지 않음). 못 찾은 책은 버튼이 자리째 안 보여서 괜찮아요.
 
