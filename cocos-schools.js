@@ -51,7 +51,7 @@
   }
 
   // 학년: 제목의 '고1·중3·초5' 또는 '2학년' (범위 '3~6학년'·학년 표시 없음은 '기타') — 2026-11-21 원장님: 학년별로 보이게
-  var GRADE_RE = /(?:^|[^~\d])(?:고|중|초)\s*([1-6])(?![\d~])|(?:^|[^~\d])([1-6])\s*학년/; // 옛 아이폰 사파리도 되게 뒤보기(?<!) 안 씀
+  var GRADE_RE = /(?:^|[^~\d])(?:고|중|초)\s*([1-6])(?![\d~]|\s*학기)|(?:^|[^~\d])([1-6])\s*학년/; // '돌마초 2학기'를 초2로 읽지 않게 (2026-11-29) // 옛 아이폰 사파리도 되게 뒤보기(?<!) 안 씀
   var gradeOf = function (t) { var m = t.match(GRADE_RE); return m ? (m[1] || m[2]) + '학년' : '기타'; };
   var tabBtn = 'margin:0 6px 6px 0;padding:3px 10px;border:1px solid #e0e6ee;border-radius:4px;font:inherit;font-size:13px;cursor:pointer;';
 
