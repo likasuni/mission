@@ -113,7 +113,7 @@
       btn.type = 'button';
       btn.className = 'cx-chip';
       btn.setAttribute('aria-expanded', 'false');
-      btn.style.cssText = 'font:inherit;font-size:13px;cursor:pointer;border-style:solid;margin-left:' + (chips.children.length ? '8px' : '0');
+      btn.style.cssText = 'font:inherit;font-size:13px;cursor:pointer;border-style:solid;margin:0'; // 간격은 테마의 gap(8px)
       btn.innerHTML = '학교정보 ' + ps.length + ' <span aria-hidden="true">▾</span>';
       chips.appendChild(btn);
       if (!ps.length) btn.style.display = 'none';
@@ -144,11 +144,11 @@
         var b = document.createElement('button');
         b.type = 'button'; b.className = 'cx-chip'; b.textContent = sj;
         b.setAttribute('aria-expanded', 'false');
-        b.style.cssText = 'font:inherit;font-size:13px;cursor:pointer;border-style:solid;margin-left:' + (btn.previousElementSibling ? '8px' : '0');
+        b.style.cssText = 'font:inherit;font-size:13px;cursor:pointer;border-style:solid;margin:0';
         b.onclick = function () { toggle(b, sp); };
         chips.insertBefore(b, btn); all.push(b);
       });
-      btn.style.marginLeft = btn.previousElementSibling ? '8px' : '0';
+      var nm = row.querySelector('strong'); if (nm) { nm.style.whiteSpace = 'nowrap'; nm.style.flex = 'none'; } // 휴대폰에서 '이매/중'으로 꺾이지 않게
       // 줄 사이에 끼운 패널이 다음 순서 줄보다 먼저 오도록, 다음 학교는 패널 뒤에서 시작
       row.setAttribute('data-lv', s[0]); panel.setAttribute('data-lv', s[0]);
       first = panel.nextSibling;
