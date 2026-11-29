@@ -1440,6 +1440,7 @@ WB_CSS = _re.sub(r'\s+', ' ', """
 .wb-list .go{flex:none;font-size:.8rem;font-weight:700;color:#14532d;background:#e8f5ee;border-radius:8px;padding:4px 9px}
 @media(max-width:640px){.wb-list .tg{display:none}}
 .wb-empty{display:none;padding:16px 4px;color:var(--muted)}
+.mm{max-width:none}
 """).strip()
 WBS = []
 _wd = os.path.join(ROOT, '_tools', 'workbooks')
@@ -1454,6 +1455,10 @@ def wb_card(w):
 def wb_cell(c):
     if isinstance(c, dict): return f'<span class="en">{c["en"]}</span><span class="ko">{e(c["ko"])}</span>'
     return c
+def wb_row(i, w):  # 목록 한 줄 (2026-11-29 원장님: 목록형 + 검색)
+    srch = ' '.join([w['name'], w['sub'], w.get('title', '')] + w.get('tags', []) + w.get('keywords', [])).lower()
+    return (f'<li data-s="{e(srch)}"><a href="/workbook/{w["slug"]}/"><span class="no">{i}</span><span class="tx"><b>{e(w["name"])}</b>'
+            f'<small>{e(w["sub"])}</small></span><span class="tg">' + ''.join(f'<i>{e(t)}</i>' for t in w.get('tags', [])[:2]) + '</span><span class="go">PDF</span></a></li>')
 for w in WBS:
     url = f'/workbook/{w["slug"]}/'
     LASTMOD[url] = w.get('updated', w['date'])
@@ -1476,9 +1481,10 @@ for w in WBS:
     if w.get('faq'):
         h.append('<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">자주 묻는 질문</h2><div class="faq">'
                  + ''.join(f'<details><summary>{e(q["q"])}</summary><p>{e(q["a"])}</p></details>' for q in w['faq']) + '</div></section>')
-    others = [x for x in WBS if x is not w][:4]
+    others = sorted([x for x in WBS if x is not w], key=lambda x: abs(x.get('no', 999) - w.get('no', 999)))[:4]  # 연재 번호가 가까운 워크북
+    others.sort(key=lambda x: x.get('no', 999))
     if others:
-        h.append(f'<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">다른 문법 워크북</h2><ul class="wb-cards">{"".join(wb_card(x) for x in others)}</ul></section>')
+        h.append('<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">다른 문법 워크북 <a href="/workbook/" style="font-size:.85rem;font-weight:700">전체 목록·검색 →</a></h2><ul class="wb-list">' + ''.join(wb_row(x.get('no', ''), x) for x in others) + '</ul></section>')
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": w['h1'], "description": w['desc'], "datePublished": w['date'],
            "dateModified": LASTMOD[url], "inLanguage": "ko", "author": {"@type": "Person", "name": "리카수니"},
            "publisher": {"@type": "Organization", "name": "리카수니 자료실"}, "keywords": ', '.join(w.get('keywords', [])), "mainEntityOfPage": SITE + url}]
@@ -1487,10 +1493,6 @@ for w in WBS:
             {"@type": "Question", "name": q['q'], "acceptedAnswer": {"@type": "Answer", "text": q['a']}} for q in w['faq']]})
     page(url, f'{w["title"]} | 리카수니 자료실', w['desc'], ''.join(h),
          [('/', '홈'), ('/workbook/', '문법 워크북'), (url, w['name'])], '/workbook/', comments=(f'wb-{w["slug"]}', f'{w["name"]} 워크북'), extra_ld=ld, og_type='article')
-def wb_row(i, w):  # 목록 한 줄 (2026-11-29 원장님: 목록형 + 검색)
-    srch = ' '.join([w['name'], w['sub'], w.get('title', '')] + w.get('tags', []) + w.get('keywords', [])).lower()
-    return (f'<li data-s="{e(srch)}"><a href="/workbook/{w["slug"]}/"><span class="no">{i}</span><span class="tx"><b>{e(w["name"])}</b>'
-            f'<small>{e(w["sub"])}</small></span><span class="tg">' + ''.join(f'<i>{e(t)}</i>' for t in w.get('tags', [])[:2]) + '</span><span class="go">PDF</span></a></li>')
 WB_TAGS = []
 for w in sorted(WBS, key=lambda w: (w.get('no', 999), w['date'])):
     for t in w.get('tags', [])[:1]:  # 칩은 워크북마다 첫 태그(문법 분류)만, 나머지 태그·키워드는 검색으로
