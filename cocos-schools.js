@@ -29,7 +29,8 @@
     ['고등', '판교고', /판교고/]
   ];
 
-  var SUBJ = ['영어', '수학', '과학', '국어']; // 과목 버튼 순서 (중등·고등은 네 과목 모두, 초등은 글 있는 과목만)
+  var SUBJ = ['영어', '수학', '과학', '국어']; // 과목 버튼 순서 (중등·고등은 네 과목 모두)
+  var SUBJ_E = ['영어', '수학']; // 초등은 영어·수학 두 버튼을 늘 (2026-11-29 원장님)
 
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   // 글 목록 날짜는 미국 시간으로 와서 한국 날짜로 바꿔요
@@ -99,8 +100,7 @@
     });
     var first = list.firstChild;
     SCHOOLS.forEach(function (s) {
-      var name = s[1], ps = by[name], full = s[0] !== '초등'; // 중등·고등은 글이 없어도 줄·과목 버튼을 보여요 (2026-11-29 원장님)
-      if (!ps.length && !full) return;
+      var name = s[1], ps = by[name], full = true; // 글이 없어도 줄·과목 버튼을 보여요 (2026-11-29 원장님)
       var row = rows[name];
       if (!row) { // 목록에 없는 학교는 같은 모양으로 새 줄
         row = document.createElement('div');
@@ -137,7 +137,7 @@
       }
       btn.onclick = function () { toggle(btn, ps); };
       var have = [].map.call(chips.children, function (c) { return c.textContent.trim(); });
-      SUBJ.forEach(function (sj) {
+      (s[0] === '초등' ? SUBJ_E : SUBJ).forEach(function (sj) {
         if (have.indexOf(sj) >= 0) return;
         var sp = ps.filter(function (p) { return p.t.indexOf(sj) >= 0; });
         if (!sp.length && !full) return;
