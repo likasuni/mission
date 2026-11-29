@@ -27,6 +27,8 @@
     ['고등', '판교고', /판교고/]
   ];
 
+  var SUBJ = ['영어', '수학', '과학']; // 과목 버튼 순서
+
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   // 글 목록 날짜는 미국 시간으로 와서 한국 날짜로 바꿔요
   var kst = function (t) { var d = new Date(t); return isNaN(d) ? '' : new Date(d.getTime() + 9 * 3600e3).toISOString().slice(0, 10).replace(/-/g, '.'); };
@@ -105,14 +107,35 @@
       var panel = document.createElement('div');
       panel.style.cssText = B + 'width:100%;display:none;margin-top:-1px';
       row.parentNode.insertBefore(panel, row.nextSibling);
-      btn.onclick = function () {
-        var open = panel.style.display === 'none';
-        if (open) drawPanel(panel, ps);
+      // 과목 버튼 (2026-11-29 원장님: 영어 글이 있는데 '영어' 버튼이 없는 학교) — 테마에 이미 있는 과목은 그대로 두고,
+      // 없는 과목만 제목에 그 과목 이름이 든 글이 있으면 붙여요. 누르면 그 과목 글만 아래에 펼쳐요.
+      var shown = null, all = [btn];
+      function toggle(b, list) {
+        var open = !(panel.style.display === 'block' && shown === b);
+        if (open) drawPanel(panel, list);
         panel.style.display = open ? 'block' : 'none';
-        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-        btn.querySelector('span').textContent = open ? '▴' : '▾';
-        btn.style.background = open ? '#2456c7' : ''; btn.style.color = open ? '#fff' : '';
-      };
+        shown = open ? b : null;
+        all.forEach(function (x) {
+          var on = open && x === b;
+          x.setAttribute('aria-expanded', on ? 'true' : 'false');
+          var arrow = x.querySelector('span'); if (arrow) arrow.textContent = on ? '▴' : '▾';
+          x.style.background = on ? '#2456c7' : ''; x.style.color = on ? '#fff' : '';
+        });
+      }
+      btn.onclick = function () { toggle(btn, ps); };
+      var have = [].map.call(chips.children, function (c) { return c.textContent.trim(); });
+      SUBJ.forEach(function (sj) {
+        if (have.indexOf(sj) >= 0) return;
+        var sp = ps.filter(function (p) { return p.t.indexOf(sj) >= 0; });
+        if (!sp.length) return;
+        var b = document.createElement('button');
+        b.type = 'button'; b.className = 'cx-chip'; b.textContent = sj;
+        b.setAttribute('aria-expanded', 'false');
+        b.style.cssText = 'font:inherit;font-size:13px;cursor:pointer;border-style:solid;margin-left:' + (btn.previousElementSibling ? '8px' : '0');
+        b.onclick = function () { toggle(b, sp); };
+        chips.insertBefore(b, btn); all.push(b);
+      });
+      btn.style.marginLeft = btn.previousElementSibling ? '8px' : '0';
       // 줄 사이에 끼운 패널이 다음 순서 줄보다 먼저 오도록, 다음 학교는 패널 뒤에서 시작
       row.setAttribute('data-lv', s[0]); panel.setAttribute('data-lv', s[0]);
       first = panel.nextSibling;
