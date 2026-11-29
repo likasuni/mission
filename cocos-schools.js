@@ -19,6 +19,8 @@
     ['중등', '이매중', /이매중/],
     ['중등', '매송중', /매송중/],
     ['중등', '야탑중', /야탑중/],
+    ['중등', '하탑중', /하탑중/],
+    ['중등', '송림중', /송림중/],
     ['고등', '태원고', /태원고/],
     ['고등', '송림고', /송림고/],
     ['고등', '이매고', /이매고/],
@@ -27,7 +29,7 @@
     ['고등', '판교고', /판교고/]
   ];
 
-  var SUBJ = ['영어', '수학', '과학']; // 과목 버튼 순서
+  var SUBJ = ['영어', '수학', '과학', '국어']; // 과목 버튼 순서 (중등·고등은 네 과목 모두, 초등은 글 있는 과목만)
 
   var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   // 글 목록 날짜는 미국 시간으로 와서 한국 날짜로 바꿔요
@@ -70,6 +72,16 @@
     draw(tabs.length ? '전체' : order[0]);
   }
 
+  // 아직 글이 없는 과목: 준비 중 + 상담 안내 (학교 홈페이지 자료로 채워 가요)
+  function drawEmpty(panel, school, subj) {
+    var a = 'display:inline-block;margin:4px 6px 0 0;padding:7px 14px;border-radius:6px;font-size:14px;font-weight:700;text-decoration:none;';
+    panel.innerHTML = '<div style="' + B + 'width:100%;padding:14px 16px;margin:0 0 4px;background:#f6f8fc;border-bottom:1px solid #dbe3ec;color:#142943;line-height:1.7;word-break:keep-all">'
+      + '<b>' + esc(school) + ' ' + esc(subj) + '</b> 자료는 준비 중이에요.<br>'
+      + '<span style="font-size:14px;color:#53647a">시험 범위·교과서·평가계획이 궁금하시면 편하게 물어보세요. 학교별로 확인해서 안내해 드려요.</span><br>'
+      + '<a href="https://talk.naver.com/profile/c/cocos" target="_blank" rel="noopener" style="' + a + 'background:#2456c7;color:#fff">💬 톡톡으로 묻기</a>'
+      + '<a href="tel:0317060505" style="' + a + 'background:#fff;color:#2456c7;border:1px solid #c9d6ee">📞 031-706-0505</a></div>';
+  }
+
   function listHtml(ps) {
     return '<ul style="' + B + 'width:100%;margin:0;padding:0 0 4px;list-style:none">' + ps.map(function (p, i) {
       return '<li style="' + B + 'display:flex;gap:12px;align-items:baseline;padding:9px 0;' + (i ? 'border-top:1px solid #eef2f7' : '') + '">'
@@ -87,8 +99,8 @@
     });
     var first = list.firstChild;
     SCHOOLS.forEach(function (s) {
-      var name = s[1], ps = by[name];
-      if (!ps.length) return;
+      var name = s[1], ps = by[name], full = s[0] !== '초등'; // 중등·고등은 글이 없어도 줄·과목 버튼을 보여요 (2026-11-29 원장님)
+      if (!ps.length && !full) return;
       var row = rows[name];
       if (!row) { // 목록에 없는 학교는 같은 모양으로 새 줄
         row = document.createElement('div');
@@ -104,6 +116,7 @@
       btn.style.cssText = 'font:inherit;font-size:13px;cursor:pointer;border-style:solid;margin-left:' + (chips.children.length ? '8px' : '0');
       btn.innerHTML = '학교정보 ' + ps.length + ' <span aria-hidden="true">▾</span>';
       chips.appendChild(btn);
+      if (!ps.length) btn.style.display = 'none';
       var panel = document.createElement('div');
       panel.style.cssText = B + 'width:100%;display:none;margin-top:-1px';
       row.parentNode.insertBefore(panel, row.nextSibling);
@@ -112,7 +125,7 @@
       var shown = null, all = [btn];
       function toggle(b, list) {
         var open = !(panel.style.display === 'block' && shown === b);
-        if (open) drawPanel(panel, list);
+        if (open) { if (list.length) drawPanel(panel, list); else drawEmpty(panel, name, b.textContent.trim()); }
         panel.style.display = open ? 'block' : 'none';
         shown = open ? b : null;
         all.forEach(function (x) {
@@ -127,7 +140,7 @@
       SUBJ.forEach(function (sj) {
         if (have.indexOf(sj) >= 0) return;
         var sp = ps.filter(function (p) { return p.t.indexOf(sj) >= 0; });
-        if (!sp.length) return;
+        if (!sp.length && !full) return;
         var b = document.createElement('button');
         b.type = 'button'; b.className = 'cx-chip'; b.textContent = sj;
         b.setAttribute('aria-expanded', 'false');
