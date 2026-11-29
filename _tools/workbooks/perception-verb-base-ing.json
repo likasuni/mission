@@ -1,0 +1,181 @@
+{
+  "no": 12,
+  "slug": "perception-verb-base-ing",
+  "stem": "지각동사_see_hear_동사원형_ing",
+  "date": "2026-11-29",
+  "name": "지각동사 see·hear + 동사원형 vs -ing",
+  "level": "중·고등 어법",
+  "tags": [
+    "지각동사",
+    "목적격보어",
+    "수동태"
+  ],
+  "title": "지각동사 see hear + 동사원형 vs -ing 워크북 PDF – 목적격보어·수동태, 연습문제 20문항",
+  "h1": "지각동사 see hear + 동사원형 vs -ing 워크북 PDF – 목적격보어와 수동태 연습문제 20문항",
+  "sub": "동작 전체면 동사원형, 진행 중인 순간이면 -ing — 당하면 p.p., 수동태는 be seen to V",
+  "desc": "지각동사(see, watch, hear, feel, notice) + 목적어 + 동사원형 vs -ing의 차이, 목적어가 당할 때의 p.p., 능동태에서 to부정사를 쓰지 않는 이유, be seen to V 수동태까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "지각동사 동사원형 ing",
+    "지각동사 용법",
+    "지각동사 수동태",
+    "목적격보어 문제 pdf",
+    "중학 영어 문법 워크북",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 수동태로 바꾸기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "지각동사 뒤 목적어 다음에 <b>동사원형</b>을 쓰면 동작 전체를, <b>-ing</b>를 쓰면 진행 중인 순간을 본(들은) 거예요. 능동태에서 <b>to부정사는 쓸 수 없고</b>, 수동태가 되면 <b>be seen to V</b>로 to가 다시 붙어요.",
+  "sections": [
+    {
+      "h": "① 동사원형과 -ing는 어떻게 다른가요?",
+      "body": "둘 다 맞는 형태이고 초점만 달라요. 시험에서는 to부정사·p.p.와 구별하는 문제가 더 많아요.",
+      "head": [
+        "형태",
+        "초점",
+        "예문"
+      ],
+      "rows": [
+        [
+          "see + O + 동사원형",
+          "동작 전체 (처음부터 끝까지)",
+          {
+            "en": "I <b class=\"k\">saw the boy cross</b> the street.",
+            "ko": "나는 소년이 길을 (끝까지) 건너는 것을 보았다."
+          }
+        ],
+        [
+          "see + O + -ing",
+          "진행 중인 순간",
+          {
+            "en": "I <b class=\"k\">saw the boy crossing</b> the street.",
+            "ko": "나는 소년이 길을 건너고 있는 것을 보았다."
+          }
+        ],
+        [
+          "hear + O + -ing",
+          "소리가 나고 있는 중",
+          {
+            "en": "We <b class=\"k\">heard the baby crying</b> upstairs.",
+            "ko": "우리는 위층에서 아기가 울고 있는 소리를 들었다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 목적어 뒤에 올 수 있는 형태",
+      "body": "목적어가 직접 하면 동사원형·-ing, 당하면 p.p.예요. 능동태에서 to부정사는 쓰지 않아요. 지각동사: see, watch, notice, hear, listen to, feel, smell.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "동사원형 / -ing (O)",
+          "목적어가 직접 함",
+          {
+            "en": "Nobody <b class=\"k\">noticed him leave(leaving)</b> the room.",
+            "ko": "아무도 그가 방을 나가는 것을 알아차리지 못했다."
+          }
+        ],
+        [
+          "to V (X)",
+          "능동태에서 불가",
+          {
+            "en": "Nobody noticed him <s>to leave</s> the room. (X)",
+            "ko": "능동태 지각동사 뒤 to부정사는 틀린 표현"
+          }
+        ],
+        [
+          "p.p.",
+          "목적어가 당함",
+          {
+            "en": "I <b class=\"k\">heard my name called</b> twice.",
+            "ko": "나는 내 이름이 두 번 불리는 것을 들었다."
+          }
+        ],
+        [
+          "smell + O + -ing",
+          "냄새는 주로 -ing",
+          {
+            "en": "I <b class=\"k\">smelled something burning</b>.",
+            "ko": "나는 뭔가 타는 냄새를 맡았다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 지각동사의 수동태",
+      "body": "능동태의 동사원형은 수동태에서 <b>to V</b>로 바뀌고, -ing는 그대로 남아요. 능동은 to 빼고, 수동은 to 넣고!",
+      "head": [
+        "능동태",
+        "수동태",
+        "예문"
+      ],
+      "rows": [
+        [
+          "see + O + 동사원형",
+          "be seen to V",
+          {
+            "en": "He <b class=\"k\">was seen to enter</b> the building.",
+            "ko": "그가 그 건물에 들어가는 것이 목격되었다."
+          }
+        ],
+        [
+          "see + O + -ing",
+          "be seen -ing",
+          {
+            "en": "He <b class=\"k\">was seen entering</b> the building.",
+            "ko": "그가 그 건물에 들어가고 있는 것이 목격되었다."
+          }
+        ],
+        [
+          "hear + O + 동사원형",
+          "be heard to V",
+          {
+            "en": "She <b class=\"k\">was heard to laugh</b> loudly.",
+            "ko": "그녀가 크게 웃는 소리가 들렸다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "I heard someone (knock / to knock) on the door.",
+      "a": "<b>knock</b> — 능동태 지각동사 뒤 동사원형"
+    },
+    {
+      "q": "The thief was seen (climb / to climb) over the wall.",
+      "a": "<b>to climb</b> — 수동태 be seen to V"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: He saw his car tow away.",
+      "a": "<b>tow → towed</b> — 차는 견인을 '당하는' 쪽"
+    },
+    {
+      "q": "I smelled something (burning / to burn) in the kitchen.",
+      "a": "<b>burning</b> — smell + O + -ing"
+    }
+  ],
+  "tip": "<b>수동태로 바뀌는 순간 to를 빠뜨리는 실수</b>가 가장 많아요. '능동은 to 빼고, 수동은 to 넣고' — 사역동사 make와 함께 외워 두세요.",
+  "faq": [
+    {
+      "q": "지각동사 뒤 동사원형과 -ing의 차이는 무엇인가요?",
+      "a": "동사원형은 동작을 처음부터 끝까지 다 본(들은) 것, -ing는 동작이 진행 중인 순간을 본(들은) 것을 강조해요. 둘 다 문법적으로 맞아요."
+    },
+    {
+      "q": "지각동사를 수동태로 바꾸면 어떻게 되나요?",
+      "a": "동사원형은 to V로 바뀌어 be seen to V, be heard to V가 되고, -ing는 그대로 be seen -ing가 돼요. 능동태에서는 to를 쓰지 않는다는 점과 반대예요."
+    },
+    {
+      "q": "지각동사 see·hear + 동사원형 vs -ing 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

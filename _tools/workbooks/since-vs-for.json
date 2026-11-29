@@ -1,0 +1,182 @@
+{
+  "no": 7,
+  "slug": "since-vs-for",
+  "stem": "since_vs_for",
+  "date": "2026-11-29",
+  "name": "since vs for",
+  "level": "중·고등 어법",
+  "tags": [
+    "전치사",
+    "현재완료",
+    "접속사"
+  ],
+  "title": "since vs for 차이 워크북 PDF – 기간·시점 구별, It has been ~ since, 연습문제 20문항",
+  "h1": "since vs for 차이 워크북 PDF – 기간·시점 구별과 연습문제 20문항",
+  "sub": "'얼마 동안'이면 for, '언제부터'면 since — since 뒤 절의 시제와 이유의 since까지",
+  "desc": "for(기간)와 since(시작 시점)의 차이, since + 주어 + 과거동사, How long 질문의 답, It has been 기간 since 과거 바꿔 쓰기, 이유를 나타내는 since까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "since for 차이",
+    "since 용법",
+    "for since 현재완료",
+    "It has been since",
+    "since for 문제 pdf",
+    "중학 영어 문법 워크북",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "<b>for</b>는 '~ 동안'(기간: two hours, ten years), <b>since</b>는 '~ 이후로'(시작 시점: 2020, Monday, I was ten)예요. since 뒤에 절이 오면 그 절은 <b>과거시제</b>예요.",
+  "sections": [
+    {
+      "h": "① since와 for는 어떻게 다른가요?",
+      "body": "둘 다 현재완료와 자주 쓰지만 뒤에 오는 말이 달라요. 숫자로 된 길이면 for, 시작한 때면 since예요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "for + 기간",
+          "~ 동안",
+          {
+            "en": "I have studied English <b class=\"k\">for six years</b>.",
+            "ko": "나는 6년 동안 영어를 공부해 왔다."
+          }
+        ],
+        [
+          "since + 시점",
+          "~ 이후로 (지금까지)",
+          {
+            "en": "I have studied English <b class=\"k\">since 2020</b>.",
+            "ko": "나는 2020년부터 영어를 공부해 왔다."
+          }
+        ],
+        [
+          "since + 주어 + 과거동사",
+          "~한 이후로",
+          {
+            "en": "She has lived here <b class=\"k\">since she was born</b>.",
+            "ko": "그녀는 태어났을 때부터 여기 살아 왔다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 헷갈리는 짝 구별하기",
+      "body": "for는 현재완료가 아닌 과거·미래 문장에도 써요. How long 질문에는 둘 다로 답할 수 있어요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "for two days / a long time",
+          "기간 (얼마나 오래)",
+          {
+            "en": "We have waited <b class=\"k\">for a long time</b>.",
+            "ko": "우리는 오랫동안 기다려 왔다."
+          }
+        ],
+        [
+          "since Monday / last year",
+          "시점 (언제부터)",
+          {
+            "en": "He has been sick <b class=\"k\">since Monday</b>.",
+            "ko": "그는 월요일부터 아팠다."
+          }
+        ],
+        [
+          "for (과거·미래 문장)",
+          "현재완료가 아니어도 씀",
+          {
+            "en": "I stayed in Busan <b class=\"k\">for a week</b>.",
+            "ko": "나는 일주일 동안 부산에 머물렀다."
+          }
+        ],
+        [
+          "How long ~?",
+          "for·since 둘 다로 답함",
+          {
+            "en": "How long have you been here? – <b class=\"k\">For an hour</b>. / <b class=\"k\">Since noon</b>.",
+            "ko": "여기 얼마나 있었니? – 한 시간. / 정오부터."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ It has been ~ since와 이유의 since",
+      "body": "'~한 지 (기간)이 되었다'는 It has been + 기간 + since + 과거시제예요. 문장 맨 앞의 since는 '~ 때문에'일 때가 많아요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "It has been + 기간 + since + 과거",
+          "~한 지 (기간)이 되었다",
+          {
+            "en": "<b class=\"k\">It has been three years since</b> we moved here.",
+            "ko": "우리가 이곳으로 이사 온 지 3년이 되었다."
+          }
+        ],
+        [
+          "기간 + have passed since",
+          "(같은 뜻)",
+          {
+            "en": "<b class=\"k\">Three years have passed since</b> we moved here.",
+            "ko": "우리가 이사 온 지 3년이 지났다."
+          }
+        ],
+        [
+          "since (이유)",
+          "~ 때문에 (= because)",
+          {
+            "en": "<b class=\"k\">Since</b> it was late, we took a taxi.",
+            "ko": "늦었기 때문에 우리는 택시를 탔다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "I have played the violin (for / since) seven years.",
+      "a": "<b>for</b> — seven years는 기간"
+    },
+    {
+      "q": "They have been married (for / since) 2015.",
+      "a": "<b>since</b> — 2015는 시작 시점"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: I have lived in Seongnam since ten years.",
+      "a": "<b>since → for</b> — ten years는 기간"
+    },
+    {
+      "q": "It has been two years (for / since) I last saw her.",
+      "a": "<b>since</b> — It has been + 기간 + since + 과거"
+    }
+  ],
+  "tip": "<b>since 뒤에 기간(ten years)을 쓰는 실수</b>가 가장 많아요. '얼마 동안'이면 for, '언제부터'면 since예요. 해석해 보면 바로 보여요.",
+  "faq": [
+    {
+      "q": "since와 for의 차이는 무엇인가요?",
+      "a": "for 뒤에는 기간(two hours, ten years), since 뒤에는 시작 시점(2020, Monday, last year)이나 '주어 + 과거동사'가 와요. for는 '~ 동안', since는 '~ 이후로'예요."
+    },
+    {
+      "q": "since 뒤 절에는 왜 과거시제를 쓰나요?",
+      "a": "since 뒤에는 '시작한 때'가 오는데, 그 시작은 이미 끝난 과거의 한 시점이라서 과거시제를 써요. 예: since I started teaching (have started X)."
+    },
+    {
+      "q": "since vs for 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

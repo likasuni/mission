@@ -1,0 +1,182 @@
+{
+  "no": 9,
+  "slug": "which-vs-where",
+  "stem": "관계대명사_which_vs_관계부사_where",
+  "date": "2026-11-29",
+  "name": "관계대명사 which vs 관계부사 where",
+  "level": "중·고등 어법",
+  "tags": [
+    "관계부사",
+    "관계대명사",
+    "전치사 + which"
+  ],
+  "title": "관계대명사 which vs 관계부사 where 차이 워크북 PDF – 뒤 문장 완전·불완전 구별, 연습문제 20문항",
+  "h1": "관계대명사 which vs 관계부사 where 차이 워크북 PDF – 완전·불완전 구별 연습문제 20문항",
+  "sub": "장소 명사만 보지 말고 뒤 문장을 보세요 — 빠진 게 있으면 which, 완전하면 where",
+  "desc": "관계대명사 which와 관계부사 where의 차이(뒤 문장이 불완전한지 완전한지), where = 전치사 + which, when·why·how 관계부사까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "which where 차이",
+    "관계부사 where",
+    "관계대명사 관계부사 구별",
+    "in which where",
+    "관계부사 문제 pdf",
+    "중학 영어 문법 워크북",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 한 문장으로 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "뒤 문장에 주어·목적어가 <b>빠져 있으면 which</b>, 빠진 것 없이 <b>완전하면 where</b>예요. 앞에 장소 명사가 있다고 무조건 where가 아니에요. <b>where = in/at/on + which</b>예요.",
+  "sections": [
+    {
+      "h": "① which와 where는 어떻게 다른가요?",
+      "body": "같은 장소 명사 the house도 뒤 문장의 모양에 따라 which와 where가 갈려요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "장소 명사 + which + 불완전",
+          "which가 주어·목적어 역할",
+          {
+            "en": "This is the house <b class=\"k\">which my grandpa built</b>.",
+            "ko": "이것은 할아버지가 지으신 집이다."
+          }
+        ],
+        [
+          "장소 명사 + where + 완전",
+          "where = 전치사 + which",
+          {
+            "en": "This is the house <b class=\"k\">where my grandpa lives</b>.",
+            "ko": "이것은 할아버지가 사시는 집이다."
+          }
+        ],
+        [
+          "where = in/at/on + which",
+          "같은 뜻",
+          {
+            "en": "This is the house <b class=\"k\">in which</b> my grandpa lives.",
+            "ko": "이것은 할아버지가 사시는 집이다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 뒤 문장으로 구별하는 법",
+      "body": "관계사 뒤 동사가 목적어를 필요로 하는데 없거나, 전치사가 홀로 남아 있으면 which예요.",
+      "head": [
+        "뒤 문장",
+        "판단",
+        "예문"
+      ],
+      "rows": [
+        [
+          "목적어가 빠짐",
+          "→ which",
+          {
+            "en": "Seoul is the city <b class=\"k\">which I visited</b> last year.",
+            "ko": "서울은 내가 작년에 방문한 도시다."
+          }
+        ],
+        [
+          "빠진 것 없이 완전",
+          "→ where",
+          {
+            "en": "Seoul is the city <b class=\"k\">where I was born</b>.",
+            "ko": "서울은 내가 태어난 도시다."
+          }
+        ],
+        [
+          "전치사가 끝에 남아 있음",
+          "→ which",
+          {
+            "en": "This is the town <b class=\"k\">which I lived in</b>.",
+            "ko": "이곳은 내가 살았던 마을이다."
+          }
+        ],
+        [
+          "주어가 빠짐",
+          "→ which",
+          {
+            "en": "I like the park <b class=\"k\">which is near the river</b>.",
+            "ko": "나는 강 근처에 있는 공원을 좋아한다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 다른 관계부사: when, why, how",
+      "body": "시간은 when, 이유는 why를 써요. the way와 how는 둘 중 하나만 써요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "시간 명사 + when",
+          "= on/in/at which",
+          {
+            "en": "I remember the day <b class=\"k\">when we first met</b>.",
+            "ko": "나는 우리가 처음 만난 날을 기억한다."
+          }
+        ],
+        [
+          "the reason + why",
+          "= for which",
+          {
+            "en": "Tell me the reason <b class=\"k\">why you were late</b>.",
+            "ko": "네가 늦은 이유를 말해 줘."
+          }
+        ],
+        [
+          "the way + how (X)",
+          "the way 또는 how 하나만",
+          {
+            "en": "This is <b class=\"k\">how</b> I solved it. / This is <b class=\"k\">the way</b> I solved it.",
+            "ko": "이것이 내가 그것을 푼 방법이다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "This is the restaurant (which / where) we had dinner.",
+      "a": "<b>where</b> — we had dinner는 완전한 문장"
+    },
+    {
+      "q": "This is the restaurant (which / where) my aunt runs.",
+      "a": "<b>which</b> — runs의 목적어가 빠짐"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: Jeju is the island where has beautiful beaches.",
+      "a": "<b>where → which</b> — 주어가 빠짐"
+    },
+    {
+      "q": "Tell me the reason (which / why) you left early.",
+      "a": "<b>why</b> — 이유 + 완전한 문장"
+    }
+  ],
+  "tip": "<b>'장소니까 where'라고 바로 고르는 실수</b>가 가장 많아요. 같은 restaurant라도 '우리가 저녁을 먹은'은 where, '이모가 운영하는'은 which예요.",
+  "faq": [
+    {
+      "q": "관계대명사 which와 관계부사 where는 어떻게 구별하나요?",
+      "a": "관계사 뒤 문장을 보세요. 주어나 목적어가 빠졌거나 전치사가 혼자 남아 있으면 which, 빠진 것 없이 완전하면 where예요. 앞 명사가 장소인지는 판단 기준이 아니에요."
+    },
+    {
+      "q": "where 대신 in which를 써도 되나요?",
+      "a": "네. where는 '전치사 + which'와 같아서 the house where he lives = the house in which he lives예요. 단, where 문장 끝에 전치사(in)를 또 쓰면 틀려요."
+    },
+    {
+      "q": "관계대명사 which vs 관계부사 where 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

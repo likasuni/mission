@@ -1,0 +1,189 @@
+{
+  "no": 8,
+  "slug": "that-vs-what",
+  "stem": "관계대명사_that_vs_what",
+  "date": "2026-11-29",
+  "name": "관계대명사 that vs what",
+  "level": "중·고등 어법",
+  "tags": [
+    "관계대명사",
+    "명사절",
+    "접속사 that"
+  ],
+  "title": "관계대명사 that vs what 차이 워크북 PDF – 앞 명사 유무·접속사 that 구별, 연습문제 20문항",
+  "h1": "관계대명사 that vs what 차이 워크북 PDF – 앞 명사 유무로 구별하는 연습문제 20문항",
+  "sub": "앞에 명사가 있으면 that, 없으면 what — 접속사 that, 전치사·콤마 뒤 that 금지까지",
+  "desc": "관계대명사 that과 what의 차이(앞 명사가 있는지), what = the thing(s) which, 주어·목적어·보어로 쓰이는 what절, 접속사 that과의 구별, 전치사·콤마 뒤에 that을 쓰지 않는 규칙까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "관계대명사 that what 차이",
+    "what 관계대명사",
+    "that what 구별",
+    "관계대명사 문제 pdf",
+    "중학 영어 문법 워크북",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 한 문장으로 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "<b>that</b>은 앞에 꾸며 줄 <b>명사가 있을 때</b>, <b>what</b>은 앞에 명사가 <b>없을 때</b> '~하는 것'이라는 뜻으로 써요. 뒤 문장이 완전하면 관계대명사가 아니라 <b>접속사 that</b>이에요.",
+  "sections": [
+    {
+      "h": "① that과 what은 어떻게 다른가요?",
+      "body": "둘 다 뒤에 주어나 목적어가 빠진 문장이 오지만, what은 앞 명사를 품고 있어서 앞에 명사가 오지 않아요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "명사 + that + 불완전한 문장",
+          "관계대명사 that (앞 명사 수식)",
+          {
+            "en": "This is the bag <b class=\"k\">that I bought</b> yesterday.",
+            "ko": "이것은 내가 어제 산 가방이다."
+          }
+        ],
+        [
+          "what + 불완전한 문장",
+          "~하는 것 (= the thing which)",
+          {
+            "en": "This is <b class=\"k\">what I bought</b> yesterday.",
+            "ko": "이것이 내가 어제 산 것이다."
+          }
+        ],
+        [
+          "that + 완전한 문장",
+          "접속사 that (~라는 것)",
+          {
+            "en": "I know <b class=\"k\">that he is honest</b>.",
+            "ko": "나는 그가 정직하다는 것을 안다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② what절은 문장에서 어떤 역할을 하나요?",
+      "body": "what이 이끄는 절은 하나의 명사처럼 주어·목적어·보어 자리에 들어가요.",
+      "head": [
+        "역할",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "주어",
+          "~하는 것은",
+          {
+            "en": "<b class=\"k\">What he said</b> was true.",
+            "ko": "그가 말한 것은 사실이었다."
+          }
+        ],
+        [
+          "목적어",
+          "~하는 것을",
+          {
+            "en": "I can't believe <b class=\"k\">what I saw</b>.",
+            "ko": "나는 내가 본 것을 믿을 수 없다."
+          }
+        ],
+        [
+          "보어",
+          "~하는 것이다",
+          {
+            "en": "This is <b class=\"k\">what I want</b>.",
+            "ko": "이것이 내가 원하는 것이다."
+          }
+        ],
+        [
+          "what = the thing(s) which",
+          "앞 명사를 품고 있음",
+          {
+            "en": "Show me <b class=\"k\">what you have</b>. = Show me the things which you have.",
+            "ko": "네가 가진 것을 보여 줘."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ that을 쓸 수 없는 자리, 주로 쓰는 자리",
+      "body": "앞 명사가 있으면 what은 안 돼요. 전치사 뒤·콤마 뒤에는 that 대신 which·whom을, all·everything 뒤에는 주로 that을 써요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "명사 + what (X)",
+          "앞 명사가 있으면 what 불가",
+          {
+            "en": "the book <s>what</s> I read (X) → the book <b class=\"k\">that</b> I read",
+            "ko": "내가 읽은 책"
+          }
+        ],
+        [
+          "전치사 + that (X)",
+          "전치사 뒤엔 which·whom",
+          {
+            "en": "the house <b class=\"k\">in which</b> he lives",
+            "ko": "그가 사는 집"
+          }
+        ],
+        [
+          ", that (X)",
+          "콤마 뒤엔 which·who",
+          {
+            "en": "My bike, <b class=\"k\">which</b> is red, is new.",
+            "ko": "내 자전거는 빨간색인데, 새것이다."
+          }
+        ],
+        [
+          "all / everything / the only + that",
+          "that을 주로 씀",
+          {
+            "en": "This is all <b class=\"k\">that</b> I know.",
+            "ko": "이것이 내가 아는 전부다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "This is the movie (that / what) I watched last night.",
+      "a": "<b>that</b> — 앞 명사 the movie가 있음"
+    },
+    {
+      "q": "(That / What) I need now is some sleep.",
+      "a": "<b>What</b> — 앞 명사 없음, need의 목적어가 빠짐"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: The book what I borrowed is very interesting.",
+      "a": "<b>what → that(which)</b> — 앞 명사 the book이 있음"
+    },
+    {
+      "q": "Do you believe (that / what) ghosts exist?",
+      "a": "<b>that</b> — 뒤 문장이 완전 → 접속사 that"
+    }
+  ],
+  "tip": "<b>the book what처럼 앞 명사 뒤에 what을 쓰는 실수</b>가 가장 많아요. what은 '~하는 것'이라는 뜻을 이미 품고 있어서 앞에 명사가 또 오면 안 돼요.",
+  "faq": [
+    {
+      "q": "관계대명사 that과 what의 차이는 무엇인가요?",
+      "a": "that은 앞에 꾸며 줄 명사가 있을 때(the bag that I bought), what은 앞에 명사가 없을 때 '~하는 것'이라는 뜻(what I bought)으로 써요. what = the thing which예요."
+    },
+    {
+      "q": "관계대명사 that과 접속사 that은 어떻게 구별하나요?",
+      "a": "뒤 문장을 보면 돼요. 주어나 목적어가 빠진 불완전한 문장이면 관계대명사, 빠진 것 없이 완전한 문장이면 접속사 that이에요."
+    },
+    {
+      "q": "관계대명사 that vs what 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

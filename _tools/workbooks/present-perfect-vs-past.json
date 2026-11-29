@@ -1,0 +1,189 @@
+{
+  "no": 6,
+  "slug": "present-perfect-vs-past",
+  "stem": "현재완료_vs_과거시제",
+  "date": "2026-11-29",
+  "name": "현재완료 vs 과거시제",
+  "level": "중·고등 어법",
+  "tags": [
+    "시제",
+    "현재완료",
+    "have been to"
+  ],
+  "title": "현재완료 vs 과거시제 차이 워크북 PDF – 4가지 용법·ago 함께 못 쓰는 이유, 연습문제 20문항",
+  "h1": "현재완료 vs 과거시제 차이 워크북 PDF – 용법 구별과 연습문제 20문항",
+  "sub": "끝난 과거면 과거시제, 지금까지 이어지면 현재완료 — ago·When과 함께 못 쓰는 이유, have been to까지",
+  "desc": "현재완료(have p.p.)와 과거시제의 차이, 경험·계속·완료·결과 4가지 용법, yesterday·ago·When과 현재완료를 함께 쓰지 않는 이유, have been to vs have gone to까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "현재완료 과거시제 차이",
+    "현재완료 용법",
+    "have been to have gone to",
+    "현재완료 문제 pdf",
+    "중학 영어 문법 워크북",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 현재완료로 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "<b>과거시제</b>는 지금과 끊긴 과거의 일, <b>현재완료(have p.p.)</b>는 과거의 일이 <b>지금까지 이어지거나 영향을 주는</b> 일이에요. yesterday·ago·When처럼 명확한 과거 시점과는 현재완료를 쓰지 않아요.",
+  "sections": [
+    {
+      "h": "① 현재완료와 과거시제는 어떻게 다른가요?",
+      "body": "한국어로는 둘 다 '~했다'라서 헷갈려요. 지금과 연결되는지가 기준이에요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "과거시제 (V-ed)",
+          "끝난 과거의 일",
+          {
+            "en": "I <b class=\"k\">lost</b> my umbrella yesterday.",
+            "ko": "나는 어제 우산을 잃어버렸다."
+          }
+        ],
+        [
+          "현재완료 (have p.p.)",
+          "과거 일이 지금까지 영향",
+          {
+            "en": "I <b class=\"k\">have lost</b> my umbrella.",
+            "ko": "나는 우산을 잃어버렸다. (지금도 없다)"
+          }
+        ],
+        [
+          "과거 + 시점 표현",
+          "yesterday, ago, last ~, in 2020",
+          {
+            "en": "She <b class=\"k\">moved</b> here two years ago.",
+            "ko": "그녀는 2년 전에 이곳으로 이사 왔다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 현재완료의 4가지 용법",
+      "body": "함께 자주 쓰는 단어로 용법을 알아볼 수 있어요.",
+      "head": [
+        "용법",
+        "함께 쓰는 말",
+        "예문"
+      ],
+      "rows": [
+        [
+          "경험",
+          "ever, never, before, once",
+          {
+            "en": "<b class=\"k\">Have</b> you ever <b class=\"k\">eaten</b> durian?",
+            "ko": "너는 두리안을 먹어 본 적 있니?"
+          }
+        ],
+        [
+          "계속",
+          "for, since, how long",
+          {
+            "en": "We <b class=\"k\">have lived</b> here for ten years.",
+            "ko": "우리는 10년 동안 여기 살아 왔다."
+          }
+        ],
+        [
+          "완료",
+          "just, already, yet",
+          {
+            "en": "I <b class=\"k\">have just finished</b> my homework.",
+            "ko": "나는 방금 숙제를 끝냈다."
+          }
+        ],
+        [
+          "결과",
+          "lose, go 등 (결과가 남음)",
+          {
+            "en": "He <b class=\"k\">has gone</b> to London.",
+            "ko": "그는 런던에 가 버렸다. (지금 여기 없음)"
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 함께 쓸 수 없는 표현과 have been to",
+      "body": "명확한 과거 시점, When으로 묻는 문장에는 과거시제를 써요. 경험은 have been to, '가 버림'은 have gone to예요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "have p.p. + yesterday·ago (X)",
+          "명확한 과거 시점과 함께 X",
+          {
+            "en": "I <s>have seen</s> him yesterday. (X) → I <b class=\"k\">saw</b> him yesterday.",
+            "ko": "나는 어제 그를 봤다."
+          }
+        ],
+        [
+          "When + 현재완료? (X)",
+          "When은 과거시제로",
+          {
+            "en": "<b class=\"k\">When did</b> you <b class=\"k\">arrive</b>?",
+            "ko": "너는 언제 도착했니?"
+          }
+        ],
+        [
+          "have been to",
+          "~에 가 본 적 있다 (경험)",
+          {
+            "en": "I <b class=\"k\">have been to</b> Jeju twice.",
+            "ko": "나는 제주에 두 번 가 봤다."
+          }
+        ],
+        [
+          "have gone to",
+          "~에 가 버렸다 (지금 없음)",
+          {
+            "en": "She <b class=\"k\">has gone to</b> Busan.",
+            "ko": "그녀는 부산에 가 버렸다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "I (saw / have seen) that movie last weekend.",
+      "a": "<b>saw</b> — last weekend는 명확한 과거 시점"
+    },
+    {
+      "q": "She (lived / has lived) in Incheon since 2019.",
+      "a": "<b>has lived</b> — since + 시점, 지금까지 계속"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: When have you started learning English?",
+      "a": "<b>have you started → did you start</b> — When은 과거시제"
+    },
+    {
+      "q": "My dad (has gone / has been) to Japan, so he isn't home now.",
+      "a": "<b>has gone</b> — 가 버려서 지금 없음"
+    }
+  ],
+  "tip": "<b>ago, yesterday가 있는데 현재완료를 쓰는 실수</b>가 가장 많아요. 한국어로는 둘 다 '~했다'예요. 문장에 '명확한 과거 시점'이 있는지 먼저 찾으세요.",
+  "faq": [
+    {
+      "q": "현재완료와 과거시제의 차이는 무엇인가요?",
+      "a": "과거시제는 지금과 관계없는 끝난 과거의 일, 현재완료는 과거에 일어난 일이 지금까지 계속되거나 지금에 영향을 주는 일이에요. I lost my key(어제 잃어버렸다) / I have lost my key(잃어버려서 지금도 없다)."
+    },
+    {
+      "q": "현재완료는 왜 ago, yesterday와 함께 못 쓰나요?",
+      "a": "현재완료는 '지금'과 연결된 시제라서, 이미 끝난 과거의 한 시점을 콕 집는 ago·yesterday·last week·When과는 함께 쓰지 않고 과거시제를 써요."
+    },
+    {
+      "q": "현재완료 vs 과거시제 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}
