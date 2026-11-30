@@ -1626,9 +1626,16 @@ _WBMAP = json.dumps({w['stem']: {'s': w['slug'], 'n': w['name']} for w in WBS}, 
 page('/my/', '내 자료함 | 리카수니 자료실', '내가 요청한 분석노트·워크북과 받은 자료를 한곳에서 확인해요.',
      '<style>.my-sec{margin:0 0 18px}.my-sec h2{font-size:1.05rem;margin:0 0 8px;color:var(--navy-d)}.my-sec h2 small{color:var(--muted);font-weight:600;font-size:.8rem}'
      '.my-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}.my-list li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:10px 2px;border-bottom:1px solid var(--line)}'
-     '.my-list li>span:first-child{flex:1 1 220px;min-width:0;font-weight:600;color:var(--navy-d)}.my-go{display:flex;flex-wrap:wrap;gap:6px}</style>'
+     '.my-list li>span:first-child{flex:1 1 220px;min-width:0;font-weight:600;color:var(--navy-d)}.my-go{display:flex;flex-wrap:wrap;gap:6px}.my-how ol{margin:6px 0 8px;padding-left:20px;line-height:1.75}.my-how li{margin:0 0 6px}.my-how h2{font-size:1.05rem;margin:0 0 6px}</style>'
      '<section class="hero"><h1>📦 내 자료함</h1><p>요청한 자료가 완성됐는지, 지금 만드는 중인지, 최근에 받은 자료가 무엇인지 한곳에서 볼 수 있어요. 받은 분석노트는 다운로드 없이 전자책으로 다시 볼 수 있어요.</p></section>'
-     f'<script>window.WB_MAP={_WBMAP};</script><div class="card" id="my-box"><p class="muted">불러오는 중...</p></div>',
+     f'<script>window.WB_MAP={_WBMAP};</script><div class="card" id="my-box"><p class="muted">불러오는 중...</p></div>'
+     '<section class="card my-how" id="how"><h2>📖 내 자료함 이렇게 써요</h2><ol>'
+     '<li><b>카카오로 로그인해요.</b> 로그인하면 화면 오른쪽 위에 <b>📦 내 자료함</b> 버튼이 생겨요. (휴대폰에선 📦 모양만 보여요)</li>'
+     '<li><b>✅ 받을 수 있어요</b>: 요청한 분석노트가 완성되면 여기에 나타나요. <b>[카톡으로 받기]</b>를 누르면 카카오톡 \'나와의 채팅\'으로 와요.</li>'
+     '<li><b>⏳ 원장님이 만드는 중</b>: 아직 만드는 자료와 요청한 날짜가 보여요. 보통 1~2일 걸리고, 처음 요청한 1개는 완성되면 카톡으로 자동으로 보내 드려요.</li>'
+     '<li><b>📥 받은 자료</b>: 최근 30일 동안 받은 분석노트·워크북이 모여 있어요. 모의고사 분석노트는 <b>[📘 전자책 보기]</b>로 다운로드 없이 바로 다시 볼 수 있어요.</li>'
+     '<li><b>카톡 링크가 닫혔다면</b>: 카톡 링크는 24시간 동안만 열려요. 지난 자료는 <b>[다시 받기]</b>를 누르세요. (다시 받기도 그날 받는 개수에 들어가요: 분석노트 모의고사 1개·부교재 1개, 워크북 문법 2개·어휘 2개)</li>'
+     '</ol><p class="meta">카톡이 안 온다면 카카오 로그인 때 <b>\'카카오톡 메시지 전송\'</b>에 동의했는지 확인해 주세요. 궁금한 점은 첫 화면 <a href="/#talk">신간교재 요청</a> 게시판에 남겨 주세요.</p></section>',
      [('/', '홈'), ('/my/', '내 자료함')], '/my/')
 
 # ---------- sitemap / robots ----------
