@@ -9,6 +9,8 @@
 import html, os, re, subprocess, sys, tempfile
 
 CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+if not os.path.exists(CHROME):  # 클라우드(리눅스)에서는 미리 깔린 크로미움으로
+    CHROME = '/opt/pw-browsers/chromium'
 
 THUMB = '''<!doctype html><meta charset="utf-8"><style>
 html,body{{margin:0;width:1080px;height:1080px;overflow:hidden}}
@@ -175,7 +177,7 @@ def main():
     d = os.path.dirname(os.path.abspath(src))
     with tempfile.NamedTemporaryFile('w', suffix='.html', delete=False, encoding='utf-8') as f:
         f.write(THUMB.format(t=top, b=badge, s=sub, f=foot))
-    subprocess.run([CHROME, '--headless', '--disable-gpu', '--hide-scrollbars', '--window-size=1080,1080',
+    subprocess.run([CHROME, '--headless', '--no-sandbox', '--disable-gpu', '--hide-scrollbars', '--window-size=1080,1080',
                     f'--screenshot={os.path.join(d, thumb)}', 'file://' + f.name], capture_output=True)
     os.unlink(f.name)
     print(src[:-4] + '.html', os.path.join(d, thumb))
