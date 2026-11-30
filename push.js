@@ -48,7 +48,7 @@
   }
   btns.forEach(function (b) { b.addEventListener('click', click); });
 
-  // 첫 화면 '공지사항' (#push-news, 옛 '최근 알림'): 공지(빌드 때 그림) + 알림을 날짜순으로, 처음 3개만 보이고 나머지는 '이전 공지 보기'
+  // 첫 화면 '공지사항' (#push-news, 옛 '최근 알림'): 공지(빌드 때 그림) + 알림을 날짜순으로, 처음 1개만 보이고 나머지는 '이전 공지 보기'
   function recent() {
     var box = document.getElementById('push-news');
     if (!box) return;
@@ -71,7 +71,8 @@
         ul.innerHTML = rows.map(function (r) { return r.h; }).join('');
         var old = box.querySelector('.pn-more');
         if (old) old.remove();
-        var SHOW = 3;
+        var SHOW = 1; // 2026-12-01: 가장 새 공지 1개만 먼저 (첫 화면 띠의 '공지사항' 버튼이 전체를 펼쳐 줌)
+        var cnt = document.querySelector('[data-pn-count]'); if (cnt) cnt.textContent = '최근 ' + rows.length + '개';
         if (rows.length > SHOW) {
           var b = document.createElement('button');
           b.type = 'button'; b.className = 'pn-more';
@@ -79,6 +80,7 @@
           b.textContent = lab();
           b.onclick = function () { var o = box.classList.toggle('open'); b.textContent = o ? '접기 ▴' : lab(); };
           box.appendChild(b);
+          [].forEach.call(document.querySelectorAll('[data-pn-open]'), function (x) { x.addEventListener('click', function () { if (!box.classList.contains('open')) b.click(); }); });
         }
         box.hidden = false;
       }).catch(function () {});

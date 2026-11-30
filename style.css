@@ -665,7 +665,7 @@ a.nb:hover { filter: brightness(1.12); }
 .pv-go { display: block; text-align: center; padding: 11px; border-radius: 10px; background: var(--navy); color: #fff; font-weight: 800; text-decoration: none; }
 
 /* 첫 화면 '최근 알림': 최근 1개만, 나머지는 펼쳐서 */
-#push-news:not(.open) li:nth-child(n+4) { display: none; } /* 공지사항: 처음 3개 (2026-11-29) */
+#push-news:not(.open) li:nth-child(n+2) { display: none; } /* 공지사항: 가장 새 1개만 먼저 (2026-12-01, 띠의 '공지사항' 버튼·'이전 공지 보기'로 펼침) */
 .pn-more { margin-top: 8px; border: 1px solid var(--line); background: #fff; border-radius: 999px; padding: 5px 14px; font-size: .82rem; font-weight: 700; color: var(--navy); cursor: pointer; }
 
 /* 카톡 받기 동의가 꺼진 학생에게 보이는 안내 (분석노트 요청 칸) */
