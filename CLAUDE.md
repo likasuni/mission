@@ -99,6 +99,7 @@
 - **온라인 실장 주간 루틴** (예약 작업 `weekly-online-manager`, 매주 월 아침): 주간 보고만 해요 (교재 소식 초안은 2026-11-24부터 매일 작업 `daily-book-news` 로 옮김).
 - 교습비·주소는 학원 홈페이지(수강료 페이지)와 같게 써요 (교습비 표시 규정). 주소는 "경기 성남시 분당구 판교로 476 2층".
 
+- **회원 요청 워크북** (2026-11-30 원장님: 자동 제작·바로 발송): /workbook/·/vocab/ 아래 '✍️ 원하는 문법/단어 워크북 요청하기'(`#wb-ask`, build.py `WB_ASK`, lib.js `wbAsk`) → note-request `kind:'wbreq'` → note_orders kind `wb`, status missing, query `{req, cat, topic}` (회원당 하루 문법 1개·어휘 1개). 이 Mac 예약 작업 **`workbook-requests`(매일 10:20·19:20, 지시문 `_tools/workbook-requests.md`)** 가 있는 워크북으로 충분하면 연결, 아니면 새로 만들어(문법 드라이브 '문법 워크북/_도구/wb_gen_mac.py', 어휘 vocab_gen.py, 한 번에 최대 3개) 공개 → query 에 wb(stem)·name 넣고 resolved → note-deliver 가 카톡 발송(드라이브 반영 전이면 매시 5분 재시도). 카톡 동의가 없으면 /my/ '받을 수 있어요'에 [워크북 받기], 직접 받으면 요청 done. 첫 화면 워크북 칸에 '✍️ 없는 문법/단어 요청' 링크.
 - **카톡 메시지에 링크 주소를 글자로도** (2026-11-30): 휴대폰 카톡에서 '받기' 버튼이 안 보이는 경우가 있어서 note-request(워크북·분석노트)·note-deliver·etc-notify 메시지 본문에 `👉 https://data.likasuni.com/get/?t=…` 를 넣어요(카톡이 글자 주소를 링크로 바꿔 줌, 본문 200자 이내).
 
 ## 자료 완료 알림 (원장님이 "완료"라고 하면)

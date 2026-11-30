@@ -392,7 +392,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
 /* 로그인·댓글 기능은 필요할 때만 불러옴: 로그인했던 회원 / 댓글 영역 근처까지 스크롤 / 로그인 버튼 클릭 */
 (function () {{
   if (location.pathname.indexOf('/notes') === 0 && location.hash === '#etc-req') {{ location.replace('/#talk'); return; }}  /* 옛 기타 자료 요청 → 자료 문의 (2026-11-14) */
-  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=5', '/lib.js?v=60'];
+  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=5', '/lib.js?v=61'];
   function next(i) {{ if (i >= srcs.length) {{ if (after) after(); return; }} var s = document.createElement('script'); s.src = srcs[i]; s.onload = function () {{ next(i + 1); }}; document.body.appendChild(s); }}
   function go() {{ if (!done) {{ done = true; next(0); }} }}
   window.lazyLogin = function () {{ after = function () {{ showLogin(); }}; if (done) {{ if (window.showLogin) showLogin(); }} else go(); }};
@@ -400,7 +400,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
   addEventListener('load', function () {{ setTimeout(function () {{ if (window.adsbygoogle && window.adsbygoogle.loaded) return; document.querySelectorAll('.ad-slot').forEach(function (d) {{ d.style.display = 'none'; }}); }}, 8000); }});
   var had = false; try {{ had = !!localStorage.getItem('sb-iiyhmskvdjgstoikonwu-auth-token'); }} catch (e) {{}}
   if (had || location.hash.indexOf('access_token') > -1) {{ go(); return; }}
-  var els = ['note-req', 'wb-req', 'comments', 'recent-cmt', 'talk', 'ns-member', 'my-box'].map(function (id) {{ return document.getElementById(id); }}).filter(Boolean);
+  var els = ['note-req', 'wb-req', 'comments', 'recent-cmt', 'talk', 'ns-member', 'my-box', 'wb-ask'].map(function (id) {{ return document.getElementById(id); }}).filter(Boolean);
   if (els.length && 'IntersectionObserver' in window) {{
     var io = new IntersectionObserver(function (es) {{ if (es.some(function (x) {{ return x.isIntersecting; }})) {{ io.disconnect(); go(); }} }}, {{ rootMargin: '600px' }});
     els.forEach(function (el) {{ io.observe(el); }});
@@ -1094,7 +1094,7 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' 2단 (2026-11-30 원장님)
                      f'<b style="font-size:.95rem">{e(w["name"])}</b></a></li>' for w in lst[:4])
         return (f'<div class="wbh-c"><h3>{title} <small>{len(lst)}종</small></h3>'
                 f'<form action="{act}" method="get" class="wbh-f"><input name="q" type="search" placeholder="{ph}" aria-label="{e(more)} 검색"><button class="btn btn-navy btn-sm" type="submit">검색</button></form>'
-                f'<ul class="mm-list">{li}</ul><p style="margin:6px 0 0"><a href="{act}">{more} 전체 보기 →</a></p></div>')
+                f'<ul class="mm-list">{li}</ul><p style="margin:6px 0 0"><a href="{act}">{more} 전체 보기 →</a> · <a href="{act}#wb-ask">✍️ 없는 {"문법" if "문법" in more else "단어"} 요청</a></p></div>')
     g = [w for w in ws if w.get('cat') != 'vocab']; v = [w for w in ws if w.get('cat') == 'vocab']
     css = ('<style>.wbh-cols{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px}.wbh-c{min-width:0}.wbh-c h3{margin:6px 0 2px;font-size:1rem;color:var(--navy-d)}'
            '.wbh-c h3 small{color:var(--muted);font-size:.78rem;font-weight:600}.wbh-f{display:flex;gap:6px;margin:6px 0 2px}.wbh-f input{flex:1;min-width:0;font-size:.95rem;padding:9px 12px;border:1.5px solid #c9d6f5;border-radius:10px}'
@@ -1483,6 +1483,7 @@ WB_CSS = _re.sub(r'\s+', ' ', """
 .wb-list .go{flex:none;font-size:.8rem;font-weight:700;color:#14532d;background:#e8f5ee;border-radius:8px;padding:4px 9px}
 @media(max-width:640px){.wb-list .tg{display:none}}
 .wb-empty{display:none;padding:16px 4px;color:var(--muted)}
+.wb-ask{margin-top:16px;border:2px dashed #c9d6f5}.wb-ask h2{margin-top:0}.wb-ask .row{display:flex;gap:8px;flex-wrap:wrap}.wb-ask input{flex:1 1 220px;min-width:0;font-size:1rem;padding:11px 14px;border:1.5px solid #c9d6f5;border-radius:10px}
 .wb-cols{display:grid;grid-template-columns:1.35fr 1fr;gap:8px 28px;align-items:start}
 .wb-col{min-width:0}.wb-col h2{display:flex;align-items:baseline;gap:8px;font-size:1.05rem;margin:4px 0 8px;color:var(--navy-d)}.wb-col h2 small{color:var(--muted);font-weight:600;font-size:.8rem}
 .wb-col .wb-list .tg i+i{display:none}
@@ -1592,6 +1593,11 @@ WB_JS = '''<script>(function(){var q=document.getElementById('wb-q'),items=[].sl
 function run(){var v=q.value.trim().toLowerCase().replace(/\s+/g,' '),n=0;items.forEach(function(li){var ok=!v||v.split(' ').every(function(w){return li.dataset.s.indexOf(w)>-1});li.style.display=ok?'':'none';if(ok)n++});em.style.display=n?'none':'block';cs.forEach(function(b){b.classList.toggle('on',b.dataset.t.toLowerCase()===v)})}
 q.addEventListener('input',run);cs.forEach(function(b){b.onclick=function(){q.value=q.value.trim().toLowerCase()===b.dataset.t.toLowerCase()?'':b.dataset.t;run()}});
 var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;run()}})();</script>'''
+def WB_ASK(cat):  # 워크북 만들어 주세요 요청 (2026-11-30 원장님): 회원이 원하는 문법·단어 → 하루 2번 제작 → 완성되면 카톡 (lib.js wbAsk, note-request kind 'wbreq')
+    g = cat == 'grammar'
+    return (f'<section class="card wb-ask" id="wb-ask" data-cat="{cat}"><h2>✍️ 원하는 {"문법" if g else "단어"} 워크북 요청하기</h2>'
+            f'<p class="muted">찾는 워크북이 없으면 {"문법 이름" if g else "헷갈리는 단어"}을 적어 주세요. 원장님이 워크북을 만들어 올리고, 완성되면 <b>카카오톡으로 보내 드려요</b>. '
+            f'(보통 하루 안, 카카오 로그인 · {"문법" if g else "어휘"} 요청 하루 1개)</p><p class="muted">불러오는 중...</p></section>')
 _WB_HERO = '페이지에서 정리와 문제 일부를 보고, PDF는 카카오 로그인 후 카톡으로 받아요 (<b>문법 하루 2개 · 어휘 하루 2개</b>).'
 page('/workbook/', '문법 워크북 PDF – 중·고등 영어 어법 개념 정리·연습문제·정답 해설 | 리카수니 자료실',
      '리카수니 원장이 수업에서 쓰는 중·고등 영어 문법 워크북 PDF. 사역동사·지각동사 등 헷갈리는 어법을 개념 정리와 연습문제 20문항, 정답·해설로 정리했어요. 카카오 로그인 후 하루 2개 카톡으로 받아요.',
@@ -1601,7 +1607,7 @@ page('/workbook/', '문법 워크북 PDF – 중·고등 영어 어법 개념 �
         + '<div class="wb-chips">' + ''.join(f'<button type="button" data-t="{e(t)}">{e(t)}</button>' for t in WB_TAGS) + '</div>'
         + f'<p class="meta" style="margin:0 0 6px">전체 {len(WB_G)}개 · 이름을 누르면 개념 정리와 문제 미리보기, PDF 받기가 있어요.</p>'
         + '<ul class="wb-list">' + ''.join(wb_row(i + 1, w) for i, w in enumerate(WB_G)) + '</ul>'
-        + '<p class="wb-empty" id="wb-empty">찾는 문법 워크북이 아직 없어요. <a href="/#talk"><b>신간교재 요청</b></a>에 필요한 문법을 남겨 주시면 만들어 드릴게요.</p></div>' + WB_JS
+        + '<p class="wb-empty" id="wb-empty">찾는 문법 워크북이 아직 없어요. 아래 <a href="#wb-ask"><b>워크북 요청하기</b></a>에 필요한 문법을 적어 주시면 만들어서 카톡으로 보내 드려요.</p></div>' + WB_JS + WB_ASK('grammar')
         if WB_G else '<div class="card"><p class="muted">곧 첫 워크북이 올라와요.</p></div>'),
      [('/', '홈'), ('/workbook/', '문법 워크북')], '/workbook/')
 page('/vocab/', '어휘 워크북 PDF – 헷갈리는 영어 단어(혼동 어휘) 정리·연습문제·정답 해설 | 리카수니 자료실',
@@ -1610,7 +1616,7 @@ page('/vocab/', '어휘 워크북 PDF – 헷갈리는 영어 단어(혼동 어�
      + (f'<div class="card mm"><div class="wb-search"><input id="wb-q" type="search" placeholder="단어 검색 (예: adapt, lie, affect, 민감한)" aria-label="어휘 워크북 단어 검색"></div>'
         + f'<p class="meta" style="margin:0 0 6px">전체 {len(WB_V)}개 · 영어 단어나 우리말 뜻으로 찾을 수 있어요. 이름을 누르면 짝별 정리와 PDF 받기가 있어요.</p>'
         + '<ul class="wb-list">' + ''.join(vocab_row(i + 1, w) for i, w in enumerate(WB_V)) + '</ul>'
-        + '<p class="wb-empty" id="wb-empty">이 단어가 든 어휘 워크북이 아직 없어요. <a href="/#talk"><b>신간교재 요청</b></a>에 헷갈리는 단어를 남겨 주시면 만들어 드릴게요.</p></div>' + WB_JS
+        + '<p class="wb-empty" id="wb-empty">이 단어가 든 어휘 워크북이 아직 없어요. 아래 <a href="#wb-ask"><b>워크북 요청하기</b></a>에 헷갈리는 단어를 적어 주시면 만들어서 카톡으로 보내 드려요.</p></div>' + WB_JS + WB_ASK('vocab')
         if WB_V else '<div class="card"><p class="muted">곧 첫 어휘 워크북이 올라와요.</p></div>'),
      [('/', '홈'), ('/vocab/', '어휘 워크북')], '/vocab/')
 

@@ -195,9 +195,31 @@ async function workbook(req: Request, db: any, user: any, name: string, b: any) 
     user_id: user.id, author_name: name, kind: 'wb', label, query: { wb: stem }, status: 'sent',
     drive_id: f.id, file_name: [...(f.path || []), f.name].join('/'), link_token: token, expires_at: expires.toISOString(), kakao_sent: kakao,
   });
+  // 요청해 둔 워크북(완성됨)을 직접 받으면 그 요청은 끝 (내 자료함 '받을 수 있어요'에서 빠짐)
+  await db.from('note_orders').update({ status: 'done' }).eq('user_id', user.id).eq('kind', 'wb').in('status', ['missing', 'resolved']).eq('query->>wb', stem);
   const used = labels.has(label) ? labels.size : labels.size + 1;
   return reply(req, 200, { ok: true, label, link, left: { wb: Math.max(0, LIMIT.wb - used) }, expires_at: expires.toISOString(), kakao,
     kakao_scope: kakaoError.includes('insufficient') || kakaoError.includes('-402') });
+}
+
+// 워크북 만들어 주세요 요청 (2026-11-30 원장님): 회원이 원하는 문법·단어를 쓰면 note_orders(kind 'wb', status missing, query {req, cat, topic})로 남김
+// → 이 Mac 예약 작업 workbook-requests 가 하루 2번 만들어 자료실에 올리고 query.wb(파일 이름)를 채워 resolved 로 → note-deliver 가 카톡 발송. 하루 문법 1개·어휘 1개
+async function wbAsk(req: Request, db: any, user: any, name: string, b: any) {
+  const cat = b.cat === 'vocab' ? 'vocab' : 'grammar';
+  const topic = String(b.topic || '').replace(/\s+/g, ' ').trim().slice(0, 40);
+  if (topic.length < 2) return reply(req, 400, { error: '원하는 문법이나 단어를 2글자 이상 써 주세요.' });
+  if (/@|\d{3,4}[- ]?\d{4}|https?:|www\./i.test(topic)) return reply(req, 400, { error: '이메일·전화번호·주소는 쓸 수 없어요.' });
+  const kindName = cat === 'vocab' ? '어휘 워크북' : '문법 워크북';
+  const label = `${kindName} 요청: ${topic}`;
+  const { data: open } = await db.from('note_orders').select('id').eq('user_id', user.id).eq('kind', 'wb').eq('label', label).in('status', ['missing', 'resolved']).limit(1);
+  if (open?.length) return reply(req, 200, { ok: true, dup: true, label });
+  const { data: mine } = await db.from('note_orders').select('query').eq('user_id', user.id).eq('kind', 'wb').gte('created_at', dayStartIso());
+  if ((mine || []).filter((r: any) => r.query?.req && r.query?.cat === cat).length >= 1)
+    return reply(req, 429, { error: `${kindName} 요청은 하루 1개까지 할 수 있어요. 내일 다시 요청해 주세요.` });
+  const talk = await talkScope(db, user.id, b.kakao_token);
+  await db.from('note_orders').insert({ user_id: user.id, author_name: name, kind: 'wb', label, query: { req: true, cat, topic }, status: 'missing',
+    ...(talk === false ? { kakao_issue: 'no_consent', kakao_issue_at: new Date().toISOString() } : {}) });
+  return reply(req, 200, { ok: true, label, talk });
 }
 
 Deno.serve(async (req) => {
@@ -278,6 +300,7 @@ Deno.serve(async (req) => {
   }
 
   if (b.kind === 'wb') return await workbook(req, db, user, name, b);
+  if (b.kind === 'wbreq') return await wbAsk(req, db, user, name, b);
 
   const n = Number(b.n);
   if (!(n >= (b.kind === 'book' ? 0 : 1) && n <= 60)) return reply(req, 400, { error: '문항 번호를 확인해 주세요.' });

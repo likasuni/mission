@@ -110,6 +110,24 @@ function findFiles(all: Entry[], sp: Spec) {
   });
 }
 
+// 카카오 토큰 (만료 10분 전이면 새로 받음) — 워크북 요청 발송용 (2026-11-30)
+async function kakaoAccess(db: any, uid: string, REST: string, SECRET: string): Promise<string | null> {
+  const { data: tk } = await db.from('kakao_tokens').select('*').eq('user_id', uid).maybeSingle();
+  if (!tk) return null;
+  let access = tk.access_token as string | null;
+  if (!access || !tk.access_expires || new Date(tk.access_expires).getTime() < Date.now() + 10 * 60e3) {
+    const p = new URLSearchParams({ grant_type: 'refresh_token', client_id: REST, refresh_token: tk.refresh_token });
+    if (SECRET) p.set('client_secret', SECRET);
+    const r = await fetch('https://kauth.kakao.com/oauth/token', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=utf-8' }, body: p });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok || !j.access_token) return null;
+    access = j.access_token;
+    await db.from('kakao_tokens').update({ access_token: access, access_expires: new Date(Date.now() + (j.expires_in || 3600) * 1000).toISOString(),
+      ...(j.refresh_token ? { refresh_token: j.refresh_token } : {}), updated_at: new Date().toISOString() }).eq('user_id', uid);
+  }
+  return access;
+}
+
 Deno.serve(async (req) => {
   const db = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!);
   const { data: keyRow } = await db.from('private_config').select('v').eq('k', 'cron_key').maybeSingle();
@@ -218,6 +236,42 @@ Deno.serve(async (req) => {
     await db.from('comments').update({ reply: `${w.label} 완성돼서 카카오톡으로 보내 드렸어요. 공부에 도움이 되면 좋겠어요!`, replied_at: new Date().toISOString() })
       .eq('user_id', uid).eq('content', `[자료 요청] ${w.label} 부탁드려요.`).not('reply', 'like', '%보내 드렸어요%');
     log.push(`${uid}: sent ${w.label}`);
+  }
+  // 워크북 요청 (2026-11-30 원장님): 예약 작업 workbook-requests 가 만들어 query.wb(파일 이름)를 채우고 resolved 로 바꾼 요청 → 카톡 발송
+  // (요청 자체가 하루 문법 1개·어휘 1개라 따로 한도 없음. 못 보내면 kakao_issue 를 남기고 3일 뒤 아래 정리 규칙으로 정리)
+  const { data: wbw } = await db.from('note_orders').select('id,user_id,author_name,label,query,kakao_issue').eq('kind', 'wb').eq('status', 'resolved').limit(200);
+  const wbReady = (wbw || []).filter((o: any) => o.query?.req && o.query?.wb && !o.kakao_issue);
+  if (wbReady.length) {
+    const { data: g } = await db.from('private_config').select('k,v').in('k', ['gas_url', 'gas_key']);
+    const gurl = g?.find((x: any) => x.k === 'gas_url')?.v, gkey = g?.find((x: any) => x.k === 'gas_key')?.v;
+    const j = gurl && gkey ? await (await fetch(`${gurl}?action=list&scope=etc&key=${encodeURIComponent(gkey)}`)).json().catch(() => null) : null;
+    for (const o of wbReady) {
+      const stem = String(o.query.wb).normalize('NFC');
+      const f = (j?.files || []).find((x: any) => String(x.name).normalize('NFC') === `${stem}_워크북.pdf` && (x.path || []).some((p: string) => ['문법 워크북', '어휘 워크북'].includes(String(p).normalize('NFC'))));
+      if (!f) { log.push(`${o.user_id}: wb file not yet ${stem}`); continue; }
+      const access = await kakaoAccess(db, o.user_id, REST, SECRET);
+      if (!access) { await db.from('note_orders').update({ kakao_issue: 'no_token', kakao_issue_at: new Date().toISOString() }).eq('id', o.id); log.push(`${o.user_id}: wb no token`); continue; }
+      const token = Array.from(crypto.getRandomValues(new Uint8Array(16))).map((x) => x.toString(16).padStart(2, '0')).join('');
+      const expires = new Date(Date.now() + LINK_HOURS * 3600e3);
+      const link = `https://data.likasuni.com/get/?t=${token}`;
+      const until = new Date(expires.getTime() + 9 * 3600e3).toISOString().slice(5, 16).replace('-', '/').replace('T', ' ');
+      const kindName = stem.startsWith('어휘_') ? '어휘 워크북' : '문법 워크북';
+      const text = (`[리카수니 자료실]\n요청하신 ${kindName}이 완성됐어요 📗\n${o.query.name || o.query.topic}\n\n👉 ${link}\n링크는 ${until}까지(24시간) 열려요.`).slice(0, 200);
+      const k = await fetch('https://kapi.kakao.com/v2/api/talk/memo/default/send', {
+        method: 'POST', headers: { Authorization: `Bearer ${access}`, 'Content-Type': 'application/x-www-form-urlencoded;charset=utf-8' },
+        body: new URLSearchParams({ template_object: JSON.stringify({ object_type: 'text', text, link: { web_url: link, mobile_web_url: link }, button_title: '워크북 받기' }) }),
+      });
+      if (!k.ok) {
+        const err = await k.text();
+        await db.from('note_orders').update({ kakao_issue: /-402|insufficient/.test(err) ? 'no_consent' : 'fail', kakao_issue_at: new Date().toISOString() }).eq('id', o.id);
+        log.push(`${o.user_id}: wb send fail ${k.status}`); continue;
+      }
+      const sentLabel = stem.startsWith('어휘_') ? `어휘 워크북 ${stem.slice(3).replace(/_/g, ' ')}` : `문법 워크북 ${stem.replace(/_/g, ' ')}`; // note-request workbook() 과 같은 이름
+      await db.from('note_orders').insert({ user_id: o.user_id, author_name: o.author_name, kind: 'wb', label: sentLabel, query: { wb: stem, auto: true, req: true }, status: 'sent',
+        drive_id: f.id, file_name: [...(f.path || []), f.name].join('/'), link_token: token, expires_at: expires.toISOString(), kakao_sent: true });
+      await db.from('note_orders').update({ status: 'done' }).eq('id', o.id);
+      log.push(`${o.user_id}: wb sent ${stem}`);
+    }
   }
   // 연락이 안 되는 요청 정리: 완성됐지만 카톡을 못 보내고(동의 없음·연결 없음·발송 실패, 2026-11-20 셋 다로 넓힘) 3일 동안 받으러 오지 않으면
   // 목록(첫 화면 '받을 수 있어요'·관리자 '직접 안내 필요')에서 빼고, 답글로 다시 요청하도록 안내 (자료는 이미 있어서 다시 요청하면 바로 받음)

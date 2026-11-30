@@ -29,6 +29,7 @@ if (location.pathname.startsWith('/notes') && location.hash === '#etc-req') loca
   renderAuth(user);
   noteRequest(user);
   wbRequest(user);
+  wbAsk(user);
   readyBanner(user);
   myPage(user);
   recentComments();
@@ -411,7 +412,7 @@ async function myPage(user) {
   const m = await myNotes(user) || { ready: [], making: [] };
   const since = new Date(Date.now() - 30 * 86400e3).toISOString();
   const [{ data: waits }, { data: sent }] = await Promise.all([
-    sb.from('note_orders').select('label,created_at').eq('user_id', user.id).in('status', ['missing', 'resolved']).order('created_at', { ascending: true }),
+    sb.from('note_orders').select('label,created_at,kind,status,query').eq('user_id', user.id).in('status', ['missing', 'resolved']).order('created_at', { ascending: true }),
     sb.from('note_orders').select('kind,label,query,created_at').eq('user_id', user.id).eq('status', 'sent').gte('created_at', since).order('created_at', { ascending: false }).limit(60),
   ]);
   const eb = await ebList();
@@ -420,6 +421,10 @@ async function myPage(user) {
   const askedAt = {}; (waits || []).forEach(w => { if (!askedAt[w.label]) askedAt[w.label] = w.created_at; });
   const seen = new Set(), got = (sent || []).filter(o => !seen.has(o.label) && seen.add(o.label));
   const WB = window.WB_MAP || {};
+  // 요청한 워크북이 완성됨(resolved + query.wb) → 받을 수 있어요 칸에 그 워크북 받기로 (만드는 중에서는 뺌)
+  const wbDone = (waits || []).filter(w => w.kind === 'wb' && w.status === 'resolved' && w.query && w.query.wb && WB[w.query.wb]);
+  m.making = m.making.filter(l => !wbDone.some(w => w.label === l));
+  m.ready = m.ready.concat(wbDone.map(w => ({ kind: 'wb', label: (/^어휘_/.test(w.query.wb) ? '어휘 워크북 · ' : '문법 워크북 · ') + WB[w.query.wb].n, href: `/workbook/${WB[w.query.wb].s}/#wb-req` })));
   const again = o => {
     if (o.kind === 'wb') { const w = WB[o.query && o.query.wb]; return w ? `<a class="btn btn-line btn-sm" href="/workbook/${w.s || w}/#wb-req">워크북 다시 받기</a>` : ''; }
     if (o.kind === 'moe' || o.kind === 'book') return `<button type="button" class="btn btn-line btn-sm" data-get='${esc(JSON.stringify({ kind: o.kind, ...(o.query || {}), auto: undefined }))}'>다시 받기</button>`;
@@ -428,7 +433,7 @@ async function myPage(user) {
   const icon = k => ({ moe: '📘', book: '📗', wb: '📒', etc: '📎' }[k] || '📄');
   box.innerHTML =
     `<section class="my-sec"><h2>✅ 받을 수 있어요 <small>${m.ready.length}개</small></h2>` +
-    (m.ready.length ? `<ul class="my-list">${m.ready.map(x => `<li><span>${icon(x.kind)} ${short(x.label)}</span><button type="button" class="btn btn-gold btn-sm" data-get='${esc(JSON.stringify({ kind: x.kind, ...x.query }))}'>카톡으로 받기</button></li>`).join('')}</ul>`
+    (m.ready.length ? `<ul class="my-list">${m.ready.map(x => `<li><span>${icon(x.kind)} ${short(x.label)}</span>${x.href ? `<a class="btn btn-gold btn-sm" href="${x.href}">워크북 받기</a>` : `<button type="button" class="btn btn-gold btn-sm" data-get='${esc(JSON.stringify({ kind: x.kind, ...x.query }))}'>카톡으로 받기</button>`}</li>`).join('')}</ul>`
       : '<p class="muted">지금 받을 자료가 없어요. 요청한 자료가 완성되면 여기에 나타나요.</p>') + '</section>' +
     `<section class="my-sec"><h2>⏳ 원장님이 만드는 중 <small>${m.making.length}개</small></h2>` +
     (m.making.length ? `<ul class="my-list">${m.making.map(l => `<li><span>${short(l)}</span><span class="meta">${askedAt[l] ? day(askedAt[l]) + ' 요청' : ''}</span></li>`).join('')}</ul><p class="meta">보통 1~2일 걸려요. 처음 요청한 1개는 완성되면 카톡으로 자동으로 보내 드려요.</p>`
@@ -782,6 +787,65 @@ async function wbRequest(user) {
   }
   go.onclick = () => send(false);
   try { if (sessionStorage.getItem('wb-pending') === stem) { sessionStorage.removeItem('wb-pending'); send(true); } } catch (e) { /* 무시 */ }
+}
+
+/* ---------- 워크북 만들어 주세요 (/workbook/·/vocab/ 의 #wb-ask, 2026-11-30 원장님) ----------
+   회원이 원하는 문법·단어를 적으면 note_orders(kind 'wb', missing) → 이 Mac 예약 작업이 하루 2번 만들어 올리고 → note-deliver 가 카톡으로. 하루 문법 1개·어휘 1개 */
+async function wbAsk(user) {
+  const card = document.getElementById('wb-ask');
+  if (!card) return;
+  const g = card.dataset.cat !== 'vocab', what = g ? '문법' : '단어';
+  const head = `<h2>✍️ 원하는 ${what} 워크북 요청하기</h2>
+    <p class="muted">찾는 워크북이 없으면 ${g ? '문법 이름' : '헷갈리는 단어'}을 적어 주세요. 원장님이 워크북(정리 + 연습문제 20문항 + 정답·해설)을 만들어 자료실에 올리고, 완성되면 <b>카카오톡 '나와의 채팅'으로 보내 드려요</b>. 보통 하루 안에 와요. (${g ? '문법' : '어휘'} 요청은 하루 1개)</p>`;
+  const isKakao = user && ((user.app_metadata?.providers || [user.app_metadata?.provider]).includes('kakao'));
+  if (!isKakao) { card.innerHTML = head + `<p class="muted">카카오로 로그인한 회원만 요청할 수 있어요.</p>${loginButtons()}`; return; }
+  card.innerHTML = head + `<div class="row"><input id="wa-topic" maxlength="40" placeholder="${g ? '예: 관계대명사 what, 가정법 과거, 분사구문' : '예: compose / comprise, economic / economical'}">
+    <button type="button" class="btn btn-navy" id="wa-go">만들어 주세요</button></div><div id="wa-out"></div>`;
+  const inp = document.getElementById('wa-topic'), go = document.getElementById('wa-go'), out = document.getElementById('wa-out');
+  const q = document.getElementById('wb-q'); // 검색해도 없을 때 그 말을 그대로 옮겨 줌
+  if (q) q.addEventListener('input', () => { if (!inp.dataset.typed) inp.value = q.value.trim(); });
+  inp.addEventListener('input', () => { inp.dataset.typed = '1'; });
+  try { const p = sessionStorage.getItem('wa-pending'); if (p) { const o = JSON.parse(p); if (o.cat === card.dataset.cat) { sessionStorage.removeItem('wa-pending'); inp.value = o.topic; setTimeout(() => send(true), 0); } } } catch (e) { /* 무시 */ }
+  async function send(retried) {
+    const topic = inp.value.trim().replace(/\s+/g, ' ');
+    if (topic.length < 2) { toast(`원하는 ${what}을 2글자 이상 적어 주세요.`); return inp.focus(); }
+    if (!getRole(user.id)) {
+      const { data: mr } = await sb.from('member_roles').select('role').eq('user_id', user.id).maybeSingle();
+      if (mr && mr.role) setRole(user.id, mr.role);
+      else {
+        out.innerHTML = `<div class="info-box"><b>처음 한 번만 알려 주세요. 어떤 분이세요?</b><div class="row mt" style="gap:8px;flex-wrap:wrap">${Object.entries(ROLE_NAMES).map(([k, v]) => `<button type="button" class="btn btn-navy btn-sm" data-role="${k}">${v}</button>`).join('')}</div></div>`;
+        out.querySelectorAll('button[data-role]').forEach(x => x.onclick = async () => {
+          const { error } = await sb.from('member_roles').insert({ user_id: user.id, role: x.dataset.role });
+          if (error && error.code !== '23505') { out.innerHTML = '<span style="color:var(--danger)">저장하지 못했어요. 잠시 후 다시 눌러 주세요.</span>'; return; }
+          setRole(user.id, x.dataset.role); out.innerHTML = ''; send(retried);
+        });
+        return;
+      }
+    }
+    const { data: { session } } = await sb.auth.getSession();
+    if (!session.provider_token && !retried) { // 카톡 받기 동의를 확인하러 다녀오면 이어서 요청
+      try { sessionStorage.setItem('wa-pending', JSON.stringify({ cat: card.dataset.cat, topic })); } catch (e) { /* 무시 */ }
+      return login('kakao', 'talk_message');
+    }
+    go.disabled = true; go.textContent = '요청하는 중...';
+    let r = {};
+    try {
+      const res = await fetch(`${SUPABASE_URL}/functions/v1/note-request`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', apikey: SUPABASE_KEY, Authorization: `Bearer ${session.access_token}` },
+        body: JSON.stringify({ kind: 'wbreq', cat: card.dataset.cat, topic, kakao_token: session.provider_token || '' })
+      });
+      r = await res.json();
+    } catch (e) { r = { error: '요청 중 오류가 났어요. 잠시 후 다시 시도해 주세요.' }; }
+    go.disabled = false; go.textContent = '만들어 주세요';
+    if (r.error) { out.innerHTML = `<p style="color:var(--danger)">${esc(r.error)}</p>`; return; }
+    try { gtag('event', 'wb_ask', { cat: card.dataset.cat }); } catch (e) { /* 무시 */ }
+    out.innerHTML = `<div class="info-box"><b>✅ ${esc(topic)}</b> — ${r.dup ? '이미 요청해 둔 워크북이에요. 완성되면 카톡으로 보내 드려요.' : '요청 접수됐어요! 완성되면 카카오톡으로 보내 드려요.'}
+      <br><span class="meta">진행 상황은 <a href="/my/">📦 내 자료함</a>에서 볼 수 있어요.</span></div>` + (r.talk === false ? talkWarn(true) : pushAsk('워크북이 완성되면 알림으로도 받아 볼까요?'));
+    inp.value = ''; delete inp.dataset.typed;
+  }
+  go.onclick = () => send(false);
+  inp.addEventListener('keydown', ev => { if (ev.key === 'Enter') send(false); });
 }
 
 /* ---------- 학교별 내신 분석 (코코스 학원생 전용): 카카오 로그인 → 인증 신청 → 원장님 승인 → 분석 글 ---------- */
