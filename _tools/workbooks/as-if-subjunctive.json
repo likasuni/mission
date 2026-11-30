@@ -1,0 +1,181 @@
+{
+  "no": 17,
+  "slug": "as-if-subjunctive",
+  "stem": "as_if_subjunctive",
+  "date": "2026-12-02",
+  "name": "as if 가정법",
+  "level": "중·고등 어법",
+  "tags": [
+    "가정법",
+    "접속사",
+    "시제"
+  ],
+  "title": "as if 가정법 워크북 PDF – as if + 과거 vs had p.p., 직설법 전환, as though, 연습문제 20문항",
+  "h1": "as if 가정법 워크북 PDF – as if + 과거 vs had p.p.와 연습문제 20문항",
+  "sub": "주절과 같은 때면 as if + 과거, 주절보다 앞선 때면 as if + had p.p. — 직설법 as if와 as though까지",
+  "desc": "as if + 가정법 과거(마치 ~인 것처럼)와 as if + 가정법 과거완료(마치 ~였던 것처럼)의 차이, 주절 시제와 관계없이 시제 정하는 법, In fact 직설법 전환, 사실일 가능성이 있을 때의 as if + 직설법, as though, as if to V까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "as if 가정법",
+    "as if 과거완료",
+    "as if 직설법 전환",
+    "as though 뜻",
+    "as if 문제 pdf",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · as if로 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "<b>as if + 과거동사</b>는 '(주절과 같은 때) 마치 ~인 것처럼', <b>as if + had p.p.</b>는 '(주절보다 앞선 때) 마치 ~였던 것처럼'이에요. 주절이 현재든 과거든 as if 뒤 시제는 이 기준으로만 정해요.",
+  "sections": [
+    {
+      "h": "① as if + 과거와 as if + had p.p.는 어떻게 다른가요?",
+      "body": "둘 다 사실과 반대되는 상상이에요. 주절과 같은 때의 상상이면 과거, 주절보다 앞선 때의 상상이면 had p.p.예요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "as if + 과거동사 (be → were)",
+          "마치 ~인 것처럼",
+          {
+            "en": "He talks <b class=\"k\">as if he were</b> a doctor.",
+            "ko": "그는 마치 의사인 것처럼 말한다. (실제로는 의사가 아니다)"
+          }
+        ],
+        [
+          "as if + had p.p.",
+          "마치 ~였던 것처럼",
+          {
+            "en": "She talks <b class=\"k\">as if she had seen</b> the accident.",
+            "ko": "그녀는 마치 그 사고를 봤던 것처럼 말한다. (실제로는 보지 못했다)"
+          }
+        ],
+        [
+          "주절 과거 + as if + 과거",
+          "(그때) 마치 ~인 것처럼",
+          {
+            "en": "He acted <b class=\"k\">as if he knew</b> everything.",
+            "ko": "그는 마치 모든 것을 아는 것처럼 행동했다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 시제 정하기와 직설법 전환",
+      "body": "기준은 주절의 때예요. 주절보다 앞선 일이면 주절이 과거여도 had p.p.를 써요. 직설법은 In fact로 바꿔요.",
+      "head": [
+        "형태",
+        "포인트",
+        "예문"
+      ],
+      "rows": [
+        [
+          "주절 현재 + as if + 과거",
+          "지금 = 지금",
+          {
+            "en": "She acts <b class=\"k\">as if she were</b> the boss.",
+            "ko": "그녀는 마치 자기가 사장인 것처럼 행동한다."
+          }
+        ],
+        [
+          "주절 과거 + as if + had p.p.",
+          "주절보다 앞선 때",
+          {
+            "en": "He looked <b class=\"k\">as if he had not slept</b> for days.",
+            "ko": "그는 며칠 동안 잠을 못 잔 것처럼 보였다."
+          }
+        ],
+        [
+          "직설법 전환 ①",
+          "as if + 과거 → In fact + 현재",
+          {
+            "en": "He talks as if he were rich. = <b class=\"k\">In fact, he is not rich.</b>",
+            "ko": "그는 부자인 것처럼 말한다. = 사실 그는 부자가 아니다."
+          }
+        ],
+        [
+          "직설법 전환 ②",
+          "as if + had p.p. → In fact + 과거",
+          {
+            "en": "She talks as if she had been there. = <b class=\"k\">In fact, she was not there.</b>",
+            "ko": "그녀는 거기 있었던 것처럼 말한다. = 사실 그녀는 거기 없었다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ as if + 직설법, as though, as if to V",
+      "body": "사실일 가능성이 있는 추측이면 as if 뒤에 직설법을 써요. as though는 as if와 같은 뜻이에요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "as if + 직설법",
+          "~인 것 같다 (실제 가능성)",
+          {
+            "en": "It looks <b class=\"k\">as if it is going to rain</b>.",
+            "ko": "비가 올 것 같다."
+          }
+        ],
+        [
+          "as though",
+          "as if와 같은 뜻",
+          {
+            "en": "He speaks <b class=\"k\">as though he were</b> an expert.",
+            "ko": "그는 마치 전문가인 것처럼 말한다."
+          }
+        ],
+        [
+          "as if to V",
+          "마치 ~하려는 듯이",
+          {
+            "en": "She opened her mouth <b class=\"k\">as if to say</b> something.",
+            "ko": "그녀는 무언가 말하려는 듯 입을 열었다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "He talks as if he (is / were) a famous singer. (사실 그는 가수가 아니다)",
+      "a": "<b>were</b> — 현재 사실의 반대 → as if + 과거"
+    },
+    {
+      "q": "She talks as if she (saw / had seen) the movie last week.",
+      "a": "<b>had seen</b> — 주절보다 앞선 때 → as if + had p.p."
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: He talks as if he has met the president before.",
+      "a": "<b>has met → had met</b> — 앞선 때의 상상"
+    },
+    {
+      "q": "He talks as if he knew her well. = In fact, he (doesn't know / didn't know) her well.",
+      "a": "<b>doesn't know</b> — as if + 과거 → 현재 직설법"
+    }
+  ],
+  "tip": "<b>주절이 과거니까 as if 뒤도 과거</b>라고 착각하는 실수가 가장 많아요. as if 뒤 시제는 주절과 '같은 때'인지 '앞선 때'인지로만 정해요.",
+  "faq": [
+    {
+      "q": "as if + 과거와 as if + had p.p.의 차이는 무엇인가요?",
+      "a": "as if + 과거는 주절과 같은 때의 사실과 반대(마치 ~인 것처럼), as if + had p.p.는 주절보다 앞선 때의 사실과 반대(마치 ~였던 것처럼)예요. 주절의 시제와 상관없이 이 기준으로 정해요."
+    },
+    {
+      "q": "as if 뒤에 현재시제를 써도 되나요?",
+      "a": "네, 사실일 가능성이 있는 추측이면 직설법을 써요. 예: It looks as if it is going to rain.(비가 올 것 같다) 사실과 반대인 상상일 때만 가정법(과거·had p.p.)을 써요."
+    },
+    {
+      "q": "as if 가정법 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

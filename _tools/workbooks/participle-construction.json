@@ -1,0 +1,181 @@
+{
+  "no": 18,
+  "slug": "participle-construction",
+  "stem": "participle_construction",
+  "date": "2026-12-02",
+  "name": "분사구문 만드는 법",
+  "level": "중·고등 어법",
+  "tags": [
+    "분사",
+    "접속사",
+    "시제"
+  ],
+  "title": "분사구문 만드는 법 워크북 PDF – 3단계 만들기, 수동·완료·부정 분사구문, 독립분사구문, 연습문제 20문항",
+  "h1": "분사구문 만드는 법 워크북 PDF – 3단계 만들기와 연습문제 20문항",
+  "sub": "접속사 지우기 → 같은 주어 지우기 → 동사를 -ing로 — Having p.p., p.p., Not -ing, 독립분사구문까지",
+  "desc": "부사절을 분사구문으로 바꾸는 3단계(접속사 생략, 같은 주어 생략, 동사 → -ing), 수동 분사구문(Being 생략, p.p.), 완료 분사구문(Having p.p.), 부정(Not + 분사), 주어가 다른 독립분사구문, 비인칭 독립분사구문, 접속사 + 분사까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "분사구문 만드는 법",
+    "분사구문 바꾸기",
+    "완료 분사구문",
+    "독립분사구문",
+    "분사구문 문제 pdf",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 분사구문으로 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "분사구문은 <b>① 접속사 지우기 → ② 주절과 같은 주어 지우기 → ③ 동사를 -ing로</b> 바꾸면 만들어져요. 수동이면 p.p.(Being 생략), 주절보다 앞선 일이면 Having p.p., 주어가 다르면 주어를 남겨요.",
+  "sections": [
+    {
+      "h": "① 분사구문은 어떻게 만드나요?",
+      "body": "부사절(When, Because, As, After 등)을 짧게 줄인 것이 분사구문이에요. 아래 3단계를 순서대로 해요.",
+      "head": [
+        "단계",
+        "방법",
+        "예문"
+      ],
+      "rows": [
+        [
+          "① 접속사 지우기",
+          "뜻이 분명하면 생략",
+          {
+            "en": "<b class=\"k\">When</b> I opened the door, I saw a cat.",
+            "ko": "문을 열었을 때 나는 고양이를 보았다."
+          }
+        ],
+        [
+          "② 같은 주어 지우기",
+          "주절과 주어가 같을 때만",
+          {
+            "en": "<b class=\"k\">(I)</b> opened the door, I saw a cat.",
+            "ko": "주절의 주어도 I라서 생략"
+          }
+        ],
+        [
+          "③ 동사 → -ing",
+          "능동이면 -ing",
+          {
+            "en": "<b class=\"k\">Opening the door</b>, I saw a cat.",
+            "ko": "문을 열었을 때 나는 고양이를 보았다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 수동·완료·부정 분사구문",
+      "body": "주어가 '~되는' 쪽이면 p.p., 주절보다 앞선 일이면 Having p.p., 부정은 분사 바로 앞에 Not을 써요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "(Being) p.p.",
+          "수동 (Being은 보통 생략)",
+          {
+            "en": "<b class=\"k\">Written</b> in easy English, the book is popular.",
+            "ko": "쉬운 영어로 쓰여 있어서 그 책은 인기가 있다."
+          }
+        ],
+        [
+          "Having p.p.",
+          "주절보다 앞선 때",
+          {
+            "en": "<b class=\"k\">Having finished</b> my homework, I went out.",
+            "ko": "숙제를 끝낸 후 나는 밖에 나갔다."
+          }
+        ],
+        [
+          "Not / Never + 분사",
+          "부정은 분사 앞에",
+          {
+            "en": "<b class=\"k\">Not knowing</b> what to say, she stayed quiet.",
+            "ko": "무슨 말을 해야 할지 몰라서 그녀는 조용히 있었다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 주어가 다를 때와 접속사를 남기는 경우",
+      "body": "부사절 주어가 주절 주어와 다르면 주어를 남겨요(독립분사구문). 뜻을 분명히 하려고 접속사를 남기기도 해요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "주어 + -ing",
+          "주어가 다를 때 (독립분사구문)",
+          {
+            "en": "<b class=\"k\">It being</b> cold, we stayed inside.",
+            "ko": "추워서 우리는 안에 머물렀다."
+          }
+        ],
+        [
+          "Frankly speaking 등",
+          "관용 표현 (비인칭 독립분사구문)",
+          {
+            "en": "<b class=\"k\">Frankly speaking</b>, I don't like it.",
+            "ko": "솔직히 말하면 나는 그것이 싫다."
+          }
+        ],
+        [
+          "접속사 + 분사",
+          "뜻을 분명히 할 때",
+          {
+            "en": "<b class=\"k\">While walking</b> home, I met Tom.",
+            "ko": "집에 걸어가는 동안 나는 Tom을 만났다."
+          }
+        ],
+        [
+          "분사구문의 뜻",
+          "시간·이유·조건·동시동작",
+          {
+            "en": "<b class=\"k\">Turning</b> left, you will find the bank.",
+            "ko": "왼쪽으로 돌면 은행이 보일 것이다. (조건)"
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "(Feeling / Felt) tired, I went to bed early.",
+      "a": "<b>Feeling</b> — 내가 피곤함을 느낌 → 능동 -ing"
+    },
+    {
+      "q": "(Seeing / Seen) from the sky, the island looks like a heart.",
+      "a": "<b>Seen</b> — 섬이 '보여지는' 것 → 수동 p.p."
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: Knowing not the answer, I asked my teacher.",
+      "a": "<b>Knowing not → Not knowing</b> — 부정어는 분사 앞"
+    },
+    {
+      "q": "After she had eaten lunch, she took a nap. → 분사구문으로",
+      "a": "<b>Having eaten lunch</b>, she took a nap. — 앞선 때 → Having p.p."
+    }
+  ],
+  "tip": "<b>주어가 다른데 주어를 지워 버리는 실수</b>가 가장 많아요. 분사구문을 만들기 전에 '두 주어가 같은가?'부터 확인하세요. 다르면 It being ~처럼 주어를 남겨요.",
+  "faq": [
+    {
+      "q": "분사구문은 어떻게 만드나요?",
+      "a": "① 접속사를 지우고 ② 주절과 같은 주어를 지운 뒤 ③ 동사를 -ing로 바꿔요. 예: When I opened the door → Opening the door. 수동이면 p.p., 주절보다 앞선 일이면 Having p.p.를 써요."
+    },
+    {
+      "q": "분사구문에서 -ing와 p.p.는 어떻게 고르나요?",
+      "a": "생략된 주어(= 주절의 주어)가 그 동작을 직접 하면 -ing, 그 동작을 당하면 p.p.예요. 예: Seen from the sky, the island ~ (섬은 보여지는 것)."
+    },
+    {
+      "q": "분사구문 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}
