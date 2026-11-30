@@ -1544,7 +1544,8 @@ for w in WBS:
     for sec in w['sections']:
         h.append(f'<h2>{e(sec["h"])}</h2>' + (f'<p>{sec["body"]}</p>' if sec.get('body') else '')
                  + '<table class="wb-tbl"><thead><tr>' + ''.join(f'<th>{e(x)}</th>' for x in sec['head']) + '</tr></thead><tbody>'
-                 + ''.join('<tr>' + ''.join(f'<td>{wb_cell(c)}</td>' for c in row) + '</tr>' for row in sec['rows']) + '</tbody></table>')
+                 + ''.join('<tr>' + ''.join(f'<td>{wb_cell(c)}</td>' for c in row) + '</tr>' for row in sec['rows']) + '</tbody></table>'
+                 + ('<div class="wb-tip"><b>💡 구별 요령</b><ul style="margin:6px 0 0;padding-left:18px">' + ''.join(f'<li>{e(x)}</li>' for x in sec['tips']) + '</ul></div>' if sec.get('tips') else ''))  # 혼동 어휘 (2026-11-30)
     h.append(ad(True) + '</article>')  # 개념 정리 상자 맨 아래 (받기 버튼과 떨어진 자리)
     h.append('<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">워크북 문제 미리보기</h2>'
              f'<p class="muted">워크북 {e(w["pack_short"])} 중 일부예요. 전체 문제와 정답·해설은 PDF에 있어요.</p>'
