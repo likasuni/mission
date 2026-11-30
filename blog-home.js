@@ -23,6 +23,9 @@
     + '#lkh .pr-btn.s:hover,#lkh .srch button:hover{background:#0086cb!important}'
     + '#lkh .go:hover{background:#0074b5!important;border-color:#0074b5!important;color:#fff!important}'
     + '#lkh .srch input:focus,#lkh .srch .x:hover{border-color:#0074b5!important}'
+    // 바닥글 띠(Blogger 에 붙은 footer.html, 옛 남색)도 같은 하늘색·노랑으로 덮어써요 (2026-12-01). 원본 footer.html 도 같은 색
+    + '#lkf .band{background:linear-gradient(105deg,#0074b5 0%,#0086cb 48%,#01a0e9 100%)!important}#lkf .band small{color:#fff!important}'
+    + '#lkf .b1{background:#ffe103!important;color:#10243f!important}#lkf .b2{background:rgba(255,255,255,.14)!important;border-color:rgba(255,255,255,.7)!important}'
     + '.cgm-item .cgm-direct{font-weight:500!important;font-size:17px!important;padding-left:20px!important;padding-right:20px!important;letter-spacing:-.01em!important}';
   document.head.appendChild(gf);
   var p = location.pathname;
