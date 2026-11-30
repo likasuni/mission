@@ -38,8 +38,9 @@ def _box(inner, bg, border='', pad=14, white=False):
     b = f'border:{border};' if border else ''
     if white:
         inner = f'<font color="#ffffff">{inner}</font>'
-    return (f'<table width="100%" cellpadding="{pad}" cellspacing="0" border="0" style="width:100%;border-collapse:collapse;margin:0 0 18px;">'
-            f'<tr><td bgcolor="{bg}" style="background:{bg};{b}font-size:15px;line-height:1.85;">{inner}</td></tr></table>')
+    # td 에도 width="100%" — 네이버 에디터는 칸 너비를 보고 표를 좌우로 꽉 채움 (2026-12-01)
+    return (f'<table width="100%" cellpadding="0" cellspacing="0" border="0" style="width:100%;border-collapse:collapse;margin:0 0 18px;">'
+            f'<tr><td width="100%" bgcolor="{bg}" style="width:100%;background-color:{bg};{b}padding:{pad}px {pad + 4}px;font-size:15px;line-height:1.85;">{inner}</td></tr></table>')
 
 
 def _vocab_split(t):
@@ -53,11 +54,11 @@ def _vocab_split(t):
 def _vocab_table(items):
     td = 'padding:7px 10px;border:1px solid #dfe3ea;'
     th = 'background:#f1f4fa;text-align:left;padding:8px 10px;'
-    rows = ''.join(f'<tr><td style="{td}"><b>{html.escape(a)}</b></td><td style="{td}">{html.escape(b)}</td></tr>'
+    rows = ''.join(f'<tr><td width="40%" style="width:40%;{td}"><b>{html.escape(a)}</b></td><td width="60%" style="width:60%;{td}">{html.escape(b)}</td></tr>'
                    for a, b in map(_vocab_split, items))
     return (f'<table width="100%" cellpadding="0" cellspacing="0" border="1" style="width:100%;border-collapse:collapse;border:1px solid #dfe3ea;'
-            f'font-size:15px;line-height:1.6;margin:0 0 18px;"><tr><th width="40%" bgcolor="#f1f4fa" style="{th}">영어</th>'
-            f'<th bgcolor="#f1f4fa" style="{th}">뜻</th></tr>{rows}</table>')
+            f'font-size:15px;line-height:1.6;margin:0 0 18px;"><tr><th width="40%" bgcolor="#f1f4fa" style="width:40%;{th}">영어</th>'
+            f'<th width="60%" bgcolor="#f1f4fa" style="width:60%;{th}">뜻</th></tr>{rows}</table>')
 
 
 def _line(t):
