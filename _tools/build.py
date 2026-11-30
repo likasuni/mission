@@ -256,7 +256,7 @@ def bysubj(rs):
 # 메뉴 (2026-11-01 원장님 확정, 2026-11-14 쇼핑 → 신간 소개): 홈 · 모의고사▾ · 부교재 · 자료 요청 · 신간 소개 · 코코스학원
 # 쿠팡 링크는 신간 소개(교재 소식) 글 안에만 (2026-11-14 원장님: 회차·해설·기출 페이지 쿠팡 상자, /shop/, /books/kit/ 뺌)
 # '모의고사'는 누르면 아래 줄(nav-sub)이 펼쳐짐 — 묶음 페이지(PDF 자료받기·전자책·기출시험지)에선 처음부터 펼쳐져 탭 줄 역할
-NAV = [('/', '홈'), ('moe', '모의고사'), ('/books/', '부교재'), ('/workbook/', '문법·어휘 워크북'), ('/notes/', '자료 요청'), ('/books/news/', '신간 소개'), ('https://www.cocosedu.co.kr/', '코코스학원')]  # 코코스학원 = 학원 홈페이지로 바로 (2026-11-23 원장님, 블로그 메뉴와 같게). 내신 분석·학원 소식(/naesin/)은 첫 화면 띠·바닥 안내로
+NAV = [('/', '홈'), ('moe', '모의고사'), ('/books/', '부교재'), ('/workbook/', '문법 워크북'), ('/vocab/', '어휘 워크북'), ('/notes/', '자료 요청'), ('/books/news/', '신간 소개'), ('https://www.cocosedu.co.kr/', '코코스학원')]  # 코코스학원 = 학원 홈페이지로 바로 (2026-11-23 원장님, 블로그 메뉴와 같게). 내신 분석·학원 소식(/naesin/)은 첫 화면 띠·바닥 안내로
 LIM_NOTE = '<p class="lim-note"><b>📌 하루 최대 2개</b><span class="lim-pair"><span class="lim-k">모의고사 1개</span>+<span class="lim-k">부교재 1개</span></span><small>각각 1개씩만 돼요. 모의고사 2개, 부교재 2개는 안 돼요. (요청·받기 모두, 한국 시간 자정에 다시 채워져요)</small></p>'  # 2026-11-27 원장님, lib.js LIM_NOTE 와 같게
 MOE_NAV = [('/english/', '영어 PDF 자료받기'), ('/posts/', '📘 분석노트 전자책'), ('/exams/', '전과목 기출시험지')]  # /posts/ = 전자책 + 문항별 해설 (옛 '수업자료')
 
@@ -1082,19 +1082,27 @@ def memo_mini(m):  # 첫 화면: 그림 없이 제목 한 줄 (2026-11-15 원장
     return (f'<li><a href="/memo/{m["slug"]}/" style="padding:7px 0"><small>{m["date"][5:].replace("-", ".")} · {e(m["book"])} {e(m["where"])}</small> '
             f'<b style="font-size:.95rem">{e(m["h1"])}</b></a></li>')
 # 첫 화면 '원장님 노트' 자리 → '문법 워크북' (2026-11-29 원장님). 원장님 노트는 /memo/ 에 그대로 있어요
-def _wb_home():
+def _wb_home():  # 첫 화면 '워크북 PDF 받기' 2단 (2026-11-30 원장님): 왼쪽 문법 · 오른쪽 어휘, 칸마다 검색 → 신간교재 요청 게시판 바로 위
     ws = []
     for f in _glob.glob(os.path.join(ROOT, '_tools', 'workbooks', '*.json')):
         w = json.load(open(f, encoding='utf-8'))
         if w['date'] <= TODAY: ws.append(w)
     if not ws: return ''
     ws.sort(key=lambda w: (w['date'], w.get('no', 0)), reverse=True)
-    li = ''.join(f'<li><a href="/workbook/{w["slug"]}/" style="padding:7px 0"><small>{w["date"][5:].replace("-", ".")} · {e(w.get("level", ""))} · {e(w.get("pack_short", ""))}</small> '
-                 f'<b style="font-size:.95rem">{e(w["name"])} 워크북 PDF</b></a></li>' for w in ws[:4])
-    return (f'<section class="card mm-home"><style>{MEMO_CSS}</style><h2 style="margin:0 0 4px;font-size:1.05rem">📗 문법·어휘 워크북 <small class="muted" style="font-size:.8rem;font-weight:600">개념 정리 + 연습문제 20문항 + 정답 해설 · {len(ws)}종</small></h2>'
-            '<form action="/workbook/" method="get" style="display:flex;gap:6px;margin:8px 0 4px"><input name="q" type="search" placeholder="문법 검색 (예: used to, 관계대명사)" aria-label="문법 워크북 검색" '
-            'style="flex:1;min-width:0;font-size:.95rem;padding:9px 12px;border:1.5px solid #c9d6f5;border-radius:10px"><button class="btn btn-navy btn-sm" type="submit">검색</button></form>'
-            f'<ul class="mm-list">{li}</ul><p style="margin:6px 0 0"><a href="/workbook/">문법 워크북 전체 보기 →</a></p></section>')
+    def col(title, lst, act, ph, more):
+        li = ''.join(f'<li><a href="/workbook/{w["slug"]}/" style="padding:7px 0"><small>{w["date"][5:].replace("-", ".")} · {e(w.get("pack_short", ""))}</small> '
+                     f'<b style="font-size:.95rem">{e(w["name"])}</b></a></li>' for w in lst[:4])
+        return (f'<div class="wbh-c"><h3>{title} <small>{len(lst)}종</small></h3>'
+                f'<form action="{act}" method="get" class="wbh-f"><input name="q" type="search" placeholder="{ph}" aria-label="{e(more)} 검색"><button class="btn btn-navy btn-sm" type="submit">검색</button></form>'
+                f'<ul class="mm-list">{li}</ul><p style="margin:6px 0 0"><a href="{act}">{more} 전체 보기 →</a></p></div>')
+    g = [w for w in ws if w.get('cat') != 'vocab']; v = [w for w in ws if w.get('cat') == 'vocab']
+    css = ('<style>.wbh-cols{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px}.wbh-c{min-width:0}.wbh-c h3{margin:6px 0 2px;font-size:1rem;color:var(--navy-d)}'
+           '.wbh-c h3 small{color:var(--muted);font-size:.78rem;font-weight:600}.wbh-f{display:flex;gap:6px;margin:6px 0 2px}.wbh-f input{flex:1;min-width:0;font-size:.95rem;padding:9px 12px;border:1.5px solid #c9d6f5;border-radius:10px}'
+           '@media(max-width:760px){.wbh-cols{grid-template-columns:1fr}.wbh-c+.wbh-c{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}}</style>')
+    return (f'<section class="card mm-home" id="workbooks"><style>{MEMO_CSS}</style>{css}<h2 style="margin:0 0 2px;font-size:1.05rem">📚 워크북 PDF 받기 '
+            '<small class="muted" style="font-size:.8rem;font-weight:600">정리 + 연습문제 20문항 + 정답 해설 · 카카오 로그인 후 하루 2개 카톡</small></h2>'
+            '<div class="wbh-cols">' + col('📗 문법 워크북', g, '/workbook/', '문법 검색 (예: used to, 관계대명사)', '문법 워크북')
+            + col('📘 어휘 워크북', v, '/vocab/', '단어 검색 (예: adapt, lie)', '어휘 워크북') + '</div></section>')
 memo_home = _wb_home()
 
 var_files = sum(len(dict(VAR[k])) for k in var_sess)
@@ -1148,7 +1156,7 @@ body = f'''<section class="hero"><h1>리카수니 영어 자료실</h1>
 <p><a href="/english/">영어 모의고사 전체 회차 보기 →</a></p></div>''' + f'''
 <h2 class="sec-h">전과목 기출문제</h2>
 <p class="muted">국어·수학·사회·과학·한국사까지 전과목 문제지·정답·해설 PDF도 함께 제공해요. 총 {len(sessions)}개 회차, {len(R):,}개 파일.</p>''' + tiles
-body = body.replace('<!--NSBAN-->', memo_home + f'''<a class="ns-banner" href="/naesin/"><b>🔒 학교별 영어 내신 분석 <small>코코스 학원생 전용</small></b><span>{" · ".join(x["short"] for x in NAESIN)}</span><em>학교 목록 보기 →</em></a>''')  # 내신 띠: 자료 요청 상자 바로 아래 (2026-11-15)
+body = body.replace('<section id="recent-cmt">', memo_home + '<section id="recent-cmt">', 1).replace('<!--NSBAN-->', f'''<a class="ns-banner" href="/naesin/"><b>🔒 학교별 영어 내신 분석 <small>코코스 학원생 전용</small></b><span>{" · ".join(x["short"] for x in NAESIN)}</span><em>학교 목록 보기 →</em></a>''')  # 내신 띠: 자료 요청 상자 바로 아래 (2026-11-15)
 
 # ---------- 영어 모의고사 허브 ----------
 # 2026-11-27 원장님: 숫자 표(분석노트·변형문제·단어 개수)는 오해가 생겨서 빼고, 회차만 누르기 쉽게 연도별 버튼으로.
@@ -1560,10 +1568,11 @@ for w in WBS:
     if w.get('faq'):
         h.append('<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">자주 묻는 질문</h2><div class="faq">'
                  + ''.join(f'<details><summary>{e(q["q"])}</summary><p>{e(q["a"])}</p></details>' for q in w['faq']) + '</div></section>')
-    others = sorted([x for x in WBS if x is not w], key=lambda x: abs(x.get('no', 999) - w.get('no', 999)))[:4]  # 연재 번호가 가까운 워크북
+    _voc = w.get('cat') == 'vocab'; _lp, _ln = ('/vocab/', '어휘 워크북') if _voc else ('/workbook/', '문법 워크북')  # 문법·어휘 메뉴 따로 (2026-11-30)
+    others = sorted([x for x in WBS if x is not w and (x.get('cat') == 'vocab') == _voc], key=lambda x: abs(x.get('no', 999) - w.get('no', 999)))[:4]  # 같은 종류, 번호가 가까운 워크북
     others.sort(key=lambda x: x.get('no', 999))
     if others:
-        h.append('<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">다른 워크북 <a href="/workbook/" style="font-size:.85rem;font-weight:700">전체 목록·검색 →</a></h2><ul class="wb-list">' + ''.join(wb_row(x.get('no', ''), x) for x in others) + '</ul></section>')
+        h.append(f'<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">다른 {_ln} <a href="{_lp}" style="font-size:.85rem;font-weight:700">전체 목록·검색 →</a></h2><ul class="wb-list">' + ''.join(wb_row(x.get('no', ''), x) for x in others) + '</ul></section>')
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": w['h1'], "description": w['desc'], "datePublished": w['date'],
            "dateModified": LASTMOD[url], "inLanguage": "ko", "author": {"@type": "Person", "name": "리카수니"},
            "publisher": {"@type": "Organization", "name": "리카수니 자료실"}, "keywords": ', '.join(w.get('keywords', [])), "mainEntityOfPage": SITE + url}]
@@ -1571,29 +1580,48 @@ for w in WBS:
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q['q'], "acceptedAnswer": {"@type": "Answer", "text": q['a']}} for q in w['faq']]})
     page(url, f'{w["title"]} | 리카수니 자료실', w['desc'], ''.join(h),
-         [('/', '홈'), ('/workbook/', '문법·어휘 워크북'), (url, w['name'])], '/workbook/', comments=(f'wb-{w["slug"]}', f'{w["name"]} 워크북'), extra_ld=ld, og_type='article')
-WB_TAGS = []  # 문법·어휘는 2단 칸으로 나눠서(2026-11-30) 칩은 주제만
-for w in sorted(WBS, key=lambda w: (w.get('no', 999), w['date'])):
+         [('/', '홈'), (_lp, _ln), (url, w['name'])], _lp, comments=(f'wb-{w["slug"]}', f'{w["name"]} 워크북'), extra_ld=ld, og_type='article')
+# 문법 워크북 /workbook/ · 어휘 워크북 /vocab/ — 메뉴·목록·검색을 따로 (2026-11-30 원장님). 어휘 상세 주소는 /workbook/<slug>/ 그대로
+WBS_SORTED = sorted(WBS, key=lambda w: (w.get('no', 999), w['date']))
+WB_G = [w for w in WBS_SORTED if w.get('cat') != 'vocab']
+WB_V = [w for w in WBS_SORTED if w.get('cat') == 'vocab']
+WB_TAGS = []
+for w in WB_G:
     for t in w.get('tags', [])[:1]:  # 칩은 워크북마다 첫 태그(문법 분류)만, 나머지 태그·키워드는 검색으로
         if t not in WB_TAGS: WB_TAGS.append(t)
-WBS_SORTED = sorted(WBS, key=lambda w: (w.get('no', 999), w['date']))
+def _vwords(w):  # 어휘 워크북에 든 단어 (단어 하나로 검색, 2026-11-30): sections 표 첫 칸 'rise (rose-risen)' → 'rise'
+    return [_re.sub(r'\s*\(.*', '', r[0]).strip() for sec in w.get('sections', []) for r in sec['rows']]
+def vocab_row(i, w):
+    ws = _vwords(w)
+    pairs = ' · '.join(f'{a}/{b}' for a, b in zip(ws[::2], ws[1::2]))
+    srch = ' '.join([w['name'], w['sub'], w.get('title', '')] + ws + [str(r[1]) for sec in w.get('sections', []) for r in sec['rows']] + w.get('tags', []) + w.get('keywords', [])).lower()
+    return (f'<li data-s="{e(srch)}"><a href="/workbook/{w["slug"]}/"><span class="no">{i}</span><span class="tx"><b>{e(w["name"])}</b>'
+            f'<small>{e(pairs)}</small></span><span class="go">PDF</span></a></li>')
 WB_JS = '''<script>(function(){var q=document.getElementById('wb-q'),items=[].slice.call(document.querySelectorAll('.wb-list li')),em=document.getElementById('wb-empty'),cs=[].slice.call(document.querySelectorAll('.wb-chips button'));
 function run(){var v=q.value.trim().toLowerCase().replace(/\s+/g,' '),n=0;items.forEach(function(li){var ok=!v||v.split(' ').every(function(w){return li.dataset.s.indexOf(w)>-1});li.style.display=ok?'':'none';if(ok)n++});em.style.display=n?'none':'block';cs.forEach(function(b){b.classList.toggle('on',b.dataset.t.toLowerCase()===v)})}
 q.addEventListener('input',run);cs.forEach(function(b){b.onclick=function(){q.value=q.value.trim().toLowerCase()===b.dataset.t.toLowerCase()?'':b.dataset.t;run()}});
 var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;run()}})();</script>'''
-page('/workbook/', '문법·어휘 워크북 PDF – 중·고등 영어 어법·혼동 어휘 정리·연습문제·정답 해설 | 리카수니 자료실',
-     '리카수니 원장이 수업에서 쓰는 중·고등 영어 문법·어휘 워크북 PDF. 사역동사·지각동사 같은 헷갈리는 어법과 adapt/adopt 같은 혼동 어휘를 정리와 연습문제 20문항, 정답·해설로 담았어요. 카카오 로그인 후 하루 2개 카톡으로 받아요.',
-     f'<style>{MEMO_CSS}{WB_CSS}</style><section class="hero"><h1>문법·어휘 워크북</h1><p>수업에서 바로 쓰는 중·고등 영어 <b>문법 워크북</b>과 헷갈리는 짝을 모은 <b>어휘 워크북</b>이에요. 정리 → 연습문제 → 정답·해설 순서로 A4에 담았어요. '
-     '페이지에서 개념과 문제 일부를 보고, PDF는 카카오 로그인 후 <b>하루 2개</b>까지 카톡으로 받아요.</p></section>'
-     + (f'<div class="card mm"><div class="wb-search"><input id="wb-q" type="search" placeholder="검색 (예: used to, 사역동사, adapt adopt)" aria-label="워크북 검색"></div>'
+_WB_HERO = '페이지에서 정리와 문제 일부를 보고, PDF는 카카오 로그인 후 <b>하루 2개</b>까지 카톡으로 받아요 (문법·어휘 합쳐서).'
+page('/workbook/', '문법 워크북 PDF – 중·고등 영어 어법 개념 정리·연습문제·정답 해설 | 리카수니 자료실',
+     '리카수니 원장이 수업에서 쓰는 중·고등 영어 문법 워크북 PDF. 사역동사·지각동사 등 헷갈리는 어법을 개념 정리와 연습문제 20문항, 정답·해설로 정리했어요. 카카오 로그인 후 하루 2개 카톡으로 받아요.',
+     f'<style>{MEMO_CSS}{WB_CSS}</style><section class="hero"><h1>문법 워크북</h1><p>수업에서 바로 쓰는 중·고등 영어 문법 워크북이에요. 개념 정리 → 연습문제 → 정답·해설 순서로 A4에 정리했어요. ' + _WB_HERO
+     + ' 헷갈리는 단어는 <a href="/vocab/"><b>어휘 워크북</b></a>에 있어요.</p></section>'
+     + (f'<div class="card mm"><div class="wb-search"><input id="wb-q" type="search" placeholder="문법 검색 (예: used to, 사역동사, to부정사)" aria-label="문법 워크북 검색"></div>'
         + '<div class="wb-chips">' + ''.join(f'<button type="button" data-t="{e(t)}">{e(t)}</button>' for t in WB_TAGS) + '</div>'
-        + f'<p class="meta" style="margin:0 0 6px">전체 {len(WBS)}개 · 이름을 누르면 개념 정리와 문제 미리보기, PDF 받기가 있어요.</p>'
-        + '<div class="wb-cols">' + ''.join(  # 왼쪽 문법 · 오른쪽 어휘 (2026-11-30 원장님)
-            f'<section class="wb-col"><h2>{t} <small>{len(ws)}개</small></h2><ul class="wb-list">' + ''.join(wb_row(i + 1, w) for i, w in enumerate(ws)) + '</ul></section>'
-            for t, ws in (('📗 문법 워크북', [w for w in WBS_SORTED if w.get('cat') != 'vocab']), ('📘 어휘 워크북', [w for w in WBS_SORTED if w.get('cat') == 'vocab'])) if ws) + '</div>'
-        + '<p class="wb-empty" id="wb-empty">찾는 워크북이 아직 없어요. <a href="/#talk"><b>신간교재 요청</b></a>에 필요한 문법·어휘를 남겨 주시면 만들어 드릴게요.</p></div>' + WB_JS
-        if WBS else '<div class="card"><p class="muted">곧 첫 워크북이 올라와요.</p></div>'),
-     [('/', '홈'), ('/workbook/', '문법·어휘 워크북')], '/workbook/')
+        + f'<p class="meta" style="margin:0 0 6px">전체 {len(WB_G)}개 · 이름을 누르면 개념 정리와 문제 미리보기, PDF 받기가 있어요.</p>'
+        + '<ul class="wb-list">' + ''.join(wb_row(i + 1, w) for i, w in enumerate(WB_G)) + '</ul>'
+        + '<p class="wb-empty" id="wb-empty">찾는 문법 워크북이 아직 없어요. <a href="/#talk"><b>신간교재 요청</b></a>에 필요한 문법을 남겨 주시면 만들어 드릴게요.</p></div>' + WB_JS
+        if WB_G else '<div class="card"><p class="muted">곧 첫 워크북이 올라와요.</p></div>'),
+     [('/', '홈'), ('/workbook/', '문법 워크북')], '/workbook/')
+page('/vocab/', '어휘 워크북 PDF – 헷갈리는 영어 단어(혼동 어휘) 정리·연습문제·정답 해설 | 리카수니 자료실',
+     '리카수니 원장이 수업에서 쓰는 영어 혼동 어휘 워크북 PDF. adapt/adopt, affect/effect, rise/raise, lie/lay처럼 헷갈리는 짝을 뜻·예문·구별 요령과 연습문제 20문항, 정답·해설로 정리했어요. 단어 하나로 검색할 수 있어요.',
+     f'<style>{MEMO_CSS}{WB_CSS}</style><section class="hero"><h1>어휘 워크북</h1><p>철자는 비슷한데 뜻이 다른 영어 단어를 <b>짝으로</b> 모은 워크북이에요. 뜻·예문·구별 요령 → 연습문제 → 정답·해설 순서로 A4에 정리했어요. ' + _WB_HERO + '</p></section>'
+     + (f'<div class="card mm"><div class="wb-search"><input id="wb-q" type="search" placeholder="단어 검색 (예: adapt, lie, affect, 민감한)" aria-label="어휘 워크북 단어 검색"></div>'
+        + f'<p class="meta" style="margin:0 0 6px">전체 {len(WB_V)}개 · 영어 단어나 우리말 뜻으로 찾을 수 있어요. 이름을 누르면 짝별 정리와 PDF 받기가 있어요.</p>'
+        + '<ul class="wb-list">' + ''.join(vocab_row(i + 1, w) for i, w in enumerate(WB_V)) + '</ul>'
+        + '<p class="wb-empty" id="wb-empty">이 단어가 든 어휘 워크북이 아직 없어요. <a href="/#talk"><b>신간교재 요청</b></a>에 헷갈리는 단어를 남겨 주시면 만들어 드릴게요.</p></div>' + WB_JS
+        if WB_V else '<div class="card"><p class="muted">곧 첫 어휘 워크북이 올라와요.</p></div>'),
+     [('/', '홈'), ('/vocab/', '어휘 워크북')], '/vocab/')
 
 # ---------- sitemap / robots ----------
 # 사이트맵: 구글이 새 사이트를 조금씩 읽으니 내용 많은 페이지만, 중요한 순서로 (얇은 영어 외 과목 페이지는 사이트엔 그대로 두고 사이트맵에서만 뺌)
@@ -1601,7 +1629,7 @@ def _sm_rank(p):
     q = p.strip('/').split('/')
     if p == '/': return 0
     if q[0] == 'naesin': return 1
-    if p in ('/english/', '/posts/', '/books/', '/variants/', '/exams/', '/notes/', '/memo/', '/news/', '/workbook/'): return 2
+    if p in ('/english/', '/posts/', '/books/', '/variants/', '/exams/', '/notes/', '/memo/', '/news/', '/workbook/', '/vocab/'): return 2
     if q[0] == 'workbook': return 3  # 문법 워크북
     if q[0] == 'news': return 3  # 학원 소식
     if p == '/books/news/': return 2  # 신간 소개 목록
