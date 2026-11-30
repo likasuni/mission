@@ -576,7 +576,7 @@ a.nb:hover { filter: brightness(1.12); }
 .btn-cocos { display: inline-block; padding: 9px 16px; border-radius: 10px; background: var(--navy); color: #fff; font-weight: 800; text-decoration: none; }
 .ns-banner { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin: 12px 0 0; padding: 14px 18px; border-radius: 14px; background: linear-gradient(135deg, #0f766e, #14b8a6); color: #fff; text-decoration: none; }
 .ns-banner b { font-size: 1.05rem; } .ns-banner b small { margin-left: 6px; font-size: .78rem; opacity: .9; }
-.ns-banner span { flex: 1; font-size: .86rem; opacity: .95; } .ns-banner em { font-style: normal; font-weight: 800; font-size: .86rem; }
+.ns-banner span { flex: 1 1 220px; font-size: .86rem; opacity: .95; } /* 2026-11-30: 좁은 화면에서 학교 이름이 세로로 쌓이지 않게 한 줄로 내려감 */ .ns-banner em { font-style: normal; font-weight: 800; font-size: .86rem; }
 .ns-form { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
 .ns-form label { display: flex; flex-direction: column; gap: 4px; font-size: .84rem; font-weight: 700; color: var(--navy); }
 .ns-form input, .ns-form select { padding: 9px 10px; border: 1px solid var(--line); border-radius: 8px; font: inherit; min-width: 110px; }
