@@ -1,0 +1,232 @@
+{
+  "no": 102,
+  "cat": "vocab",
+  "slug": "confusing-words-2",
+  "stem": "어휘_헷갈리는_어휘_2",
+  "date": "2026-11-30",
+  "name": "헷갈리는 어휘 ② rise·raise 등 8쌍",
+  "level": "중·고등 어휘",
+  "tags": [
+    "혼동 어휘",
+    "어휘",
+    "수능 어휘"
+  ],
+  "title": "혼동 어휘 워크북 PDF – rise raise, lie lay, imaginary imaginative 차이와 연습문제 20문항",
+  "h1": "혼동 어휘 워크북 PDF – rise raise, lie lay 차이와 연습문제 20문항",
+  "sub": "목적어로 갈리는 동사 짝 + 끝부분으로 갈리는 형용사 짝 — 구별 요령 + 연습문제 + 정답·해설",
+  "desc": "rise/raise, lie/lay, fall/fell, imaginary/imaginative, literal/literary, successful/successive, industrial/industrious, historic/historical 8쌍의 뜻 차이와 구별 요령, 모의고사 어휘 문항 형식의 연습문제 20문항과 정답·해설을 담은 수업용 혼동 어휘 워크북 PDF. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "혼동 어휘 워크북",
+    "혼동 어휘 pdf",
+    "rise raise 차이",
+    "lie lay 차이",
+    "imaginary imaginative 차이",
+    "literal literary 차이",
+    "successful successive 차이",
+    "industrial industrious 차이",
+    "수능 혼동 어휘"
+  ],
+  "pack_short": "A4 4쪽 · 8쌍 · 20문항",
+  "pack": [
+    "어휘 정리 1쪽 (헷갈리는 8쌍 · 뜻 · 예문 · 구별 요령)",
+    "연습문제 20문항: 알맞은 말 고르기 8 · 쓰임이 틀린 낱말 고치기 5 · 빈칸 채우기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "동사 짝은 <b>뒤에 목적어가 있는지</b>로, 형용사 짝은 <b>끝부분(-ary·-ive·-al·-ous)</b>으로 구별해요. <b>raise·lay·fell</b>은 '~을'이 붙는 동사예요.",
+  "sections": [
+    {
+      "h": "① 목적어로 갈리는 동사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "rise (rose-risen)",
+          "오르다, 뜨다",
+          {
+            "en": "The sun <b class=\"k\">rises</b> in the east.",
+            "ko": "해는 동쪽에서 뜬다."
+          }
+        ],
+        [
+          "raise (raised-raised)",
+          "~을 올리다; 기르다; (문제를) 제기하다",
+          {
+            "en": "<b class=\"k\">Raise</b> your hand if you know the answer.",
+            "ko": "답을 알면 손을 드세요."
+          }
+        ],
+        [
+          "lie (lay-lain)",
+          "눕다, 놓여 있다",
+          {
+            "en": "The cat is <b class=\"k\">lying</b> on the sofa.",
+            "ko": "고양이가 소파에 누워 있다."
+          }
+        ],
+        [
+          "lay (laid-laid)",
+          "~을 놓다; (알을) 낳다",
+          {
+            "en": "She <b class=\"k\">laid</b> the baby on the bed.",
+            "ko": "그녀는 아기를 침대에 눕혔다."
+          }
+        ],
+        [
+          "fall (fell-fallen)",
+          "떨어지다, 넘어지다",
+          {
+            "en": "Leaves <b class=\"k\">fall</b> in autumn.",
+            "ko": "가을에는 나뭇잎이 떨어진다."
+          }
+        ],
+        [
+          "fell (felled-felled)",
+          "(나무를) 베어 넘어뜨리다",
+          {
+            "en": "The workers <b class=\"k\">felled</b> the old tree.",
+            "ko": "일꾼들이 오래된 나무를 베어 넘어뜨렸다."
+          }
+        ]
+      ],
+      "tips": [
+        "rise = 스스로 오르다(목적어 X) / raise = ~을 올리다(목적어 O)",
+        "lie = 눕다(목적어 X) / lay = ~을 놓다(목적어 O). lay는 lie의 과거형이기도 해요",
+        "fall = 떨어지다(목적어 X) / fell = ~을 베어 넘기다(목적어 O). fell은 fall의 과거형이기도 해요"
+      ]
+    },
+    {
+      "h": "② 끝부분으로 갈리는 형용사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "imaginary",
+          "상상 속의, 가상의",
+          {
+            "en": "He talked to an <b class=\"k\">imaginary</b> friend.",
+            "ko": "그는 상상 속의 친구와 이야기했다."
+          }
+        ],
+        [
+          "imaginative",
+          "상상력이 풍부한",
+          {
+            "en": "She is an <b class=\"k\">imaginative</b> writer.",
+            "ko": "그녀는 상상력이 풍부한 작가다."
+          }
+        ],
+        [
+          "literal",
+          "문자 그대로의",
+          {
+            "en": "What is the <b class=\"k\">literal</b> meaning of this word?",
+            "ko": "이 단어의 문자 그대로의 뜻은 뭐야?"
+          }
+        ],
+        [
+          "literary",
+          "문학의",
+          {
+            "en": "This novel is a famous <b class=\"k\">literary</b> work.",
+            "ko": "이 소설은 유명한 문학 작품이다."
+          }
+        ],
+        [
+          "successful",
+          "성공한, 성공적인",
+          {
+            "en": "The festival was very <b class=\"k\">successful</b>.",
+            "ko": "축제는 아주 성공적이었다."
+          }
+        ],
+        [
+          "successive",
+          "연속적인, 잇따른",
+          {
+            "en": "It rained for three <b class=\"k\">successive</b> days.",
+            "ko": "사흘 연속 비가 왔다."
+          }
+        ],
+        [
+          "industrial",
+          "산업의, 공업의",
+          {
+            "en": "Factories produce <b class=\"k\">industrial</b> waste.",
+            "ko": "공장은 산업 폐기물을 만든다."
+          }
+        ],
+        [
+          "industrious",
+          "부지런한, 근면한",
+          {
+            "en": "Ants are <b class=\"k\">industrious</b> insects.",
+            "ko": "개미는 부지런한 곤충이다."
+          }
+        ],
+        [
+          "historic",
+          "역사적으로 중요한",
+          {
+            "en": "It was a <b class=\"k\">historic</b> day for the country.",
+            "ko": "그날은 나라에 역사적인 날이었다."
+          }
+        ],
+        [
+          "historical",
+          "역사의, 역사에 관한",
+          {
+            "en": "The library has many <b class=\"k\">historical</b> records.",
+            "ko": "그 도서관에는 역사 기록이 많다."
+          }
+        ]
+      ],
+      "tips": [
+        "-ary = 상상 '속의'(실제로 없음) / -ive = 상상력이 풍부한(사람)",
+        "-al = 글자 그대로의 / -ary = 문학의(literature)",
+        "-ful = 성공이 가득한 / -ive = 계속 이어지는(succession)",
+        "-al = 산업의 / -ous = 부지런한(사람)",
+        "historic = 역사에 남을 만큼 중요한 / historical = 역사와 관련된"
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "Prices (rose / raised) sharply last year.",
+      "a": "<b>rose</b> — 목적어 없이 '오르다' → rise의 과거형"
+    },
+    {
+      "q": "The hen (lay / laid) three eggs this morning.",
+      "a": "<b>laid</b> — 알을 '낳다', 목적어 eggs → lay의 과거형"
+    },
+    {
+      "q": "쓰임 고치기: Please <u>lie</u> the books on the table.",
+      "a": "<b>lie → lay</b> — 책을 '놓다', 목적어가 있으면 lay"
+    },
+    {
+      "q": "쓰임 고치기: She wants to study <u>literal</u> works such as poems and novels.",
+      "a": "<b>literal → literary</b> — 시·소설은 '문학' 작품"
+    }
+  ],
+  "tip": "학생들이 가장 많이 틀리는 건 <b>lie(눕다)의 과거형 lay</b>와 <b>lay(놓다)</b>가 같은 모양이라는 점이에요. 문장에 목적어가 있으면 lay(놓다), 없으면 lie의 과거형 lay(누웠다)예요.",
+  "faq": [
+    {
+      "q": "rise와 raise는 어떻게 구별하나요?",
+      "a": "rise는 '스스로 오르다'라서 뒤에 목적어가 없고, raise는 '~을 올리다'라서 뒤에 목적어가 와요. 손을 들 때는 raise your hand, 해가 뜰 때는 the sun rises예요."
+    },
+    {
+      "q": "lie와 lay는 왜 헷갈리나요?",
+      "a": "lie(눕다)의 과거형이 lay인데, '~을 놓다'라는 동사 lay와 모양이 같기 때문이에요. 형태를 lie-lay-lain, lay-laid-laid로 한 줄씩 외우고 목적어가 있는지 확인하세요."
+    },
+    {
+      "q": "워크북은 어떻게 받나요?",
+      "a": "자료실 페이지에서 카카오로 로그인한 뒤 [워크북 PDF 받기]를 누르면 카톡 '나와의 채팅'으로 A4 PDF를 보내 드려요. 워크북은 문법·어휘 합쳐서 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}
