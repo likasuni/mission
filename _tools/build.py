@@ -473,6 +473,11 @@ for idx, k in enumerate(keys_sorted):
     if k[0] == 'moe' and '영어' in subs:
         note_banner = (f'<a class="banner note" href="/notes/?y={s_year(k)}&m={k[3]}&g={k[1]}"><b>이 회차 영어 문항별 분석노트, 카톡으로 받기</b>'
                        '<p>번호만 고르면 카카오톡으로 바로 보내드려요. 하루 모의고사 1개 + 부교재 1개 (같은 종류 2개는 안 돼요) · 링크 24시간</p></a>')
+    # 기출 → 영어 해설 띠 (2026-11-30 원장님: 광고가 있는 해설·전자책 페이지로 한 장 더 보게)
+    _ep = [x for x in POSTS_BY.get(k, []) if x['subj'] == '영어']
+    if _ep:
+        note_banner = (f'<a class="banner note" href="{subj_url(k, "영어")}#read"><b>📘 이 회차 영어 해설·분석노트, 화면으로 바로 보기</b>'
+                       f'<p>문항별 정답 근거·오답 풀이·핵심 어휘 {len(_ep)}개 문항 · 로그인 없이 바로 읽어요</p></a>') + note_banner
     info_html = ''
     if inf.get('summary'):
         info_html += '<div class="card"><h2>시험 요약</h2>' + (f'<p class="muted">{e(inf["date"])}</p>' if inf.get('date') else '') + \
@@ -495,8 +500,9 @@ for idx, k in enumerate(keys_sorted):
 <tr><th>과목</th><td>{e(sub_names)}</td></tr>
 </table></div>
 {info_html}
+{ad(True) if info_html else ''}
 {rows}
-{ad()}
+{'' if info_html else ad(True)}
 {pn}'''
     page(s_url(k), f'{name} ({s_alias(k)}) ' + ('등급컷 · ' if inf.get('rows') else '') + '전과목 기출문제·정답·해설 PDF | 리카수니 자료실',
          # 설명에 과목 이름을 다 나열하지 않음 (2026-11-27, 검색 결과에서 잘리고 키워드 나열로 보임)
@@ -570,11 +576,11 @@ for idx, k in enumerate(keys_sorted):
 <!--READ-->
 {files}
 {sinfo}
-{ad()}
+{ad(True) if sinfo else ''}
 {extra}
 <div class="card"><h2>{e(name)} 다른 과목</h2>{sibs}</div>
-{rel}
-{ad()}'''
+{'' if sinfo else ad(True)}
+{rel}'''
         if POSTS_BY.get(k) and any(p['subj'] == s for p in POSTS_BY[k]):
             # 수능 영어 등 en_top 이 없는 회차도 해설 번호 칩을 PDF 위에 (2026-11-20, 해설이 맨 아래라 안 보였음)
             body = body.replace('<!--READ-->', post_quick([p for p in POSTS_BY[k] if p['subj'] == s]))
@@ -648,6 +654,13 @@ for p in POSTS:
     faq = ''.join(f'<details><summary>{e(q)}</summary><p>{e(a)}</p></details>' for q, a in p.get('faq', []))
     sm, wr = p.get('summary'), p.get('writing')
     others = [x for x in POSTS_BY[k] if x is not p]
+    _seq = sorted([x for x in POSTS_BY[k] if x['subj'] == p['subj']], key=lambda x: x['n'])
+    _i = _seq.index(p)
+    _pv, _nx = (_seq[_i - 1] if _i else None), (_seq[_i + 1] if _i + 1 < len(_seq) else None)
+    pn2 = ('<nav class="pn2" aria-label="이전·다음 문항">'
+           + (f'<a class="pv" href="{post_url(_pv)}"><small>← 이전</small><b>{post_no(_pv)}번 {e(_pv["type"])}</b></a>' if _pv else '<span></span>')
+           + (f'<a class="nx" href="{post_url(_nx)}"><small>다음 →</small><b>{post_no(_nx)}번 {e(_nx["type"])}</b></a>' if _nx
+              else f'<a class="nx" href="{subj_url(k, p["subj"])}"><small>끝까지 봤어요</small><b>회차 자료 전체 보기</b></a>') + '</nav>') if len(_seq) > 1 else ''
     # 같은 번호 변형문제가 있으면 제목·본문에 연결 (41~42 같은 묶음 번호도 포함)
     def _cov(r):
         a = [int(x) for x in _re.findall(r'\d+', r)]
@@ -675,6 +688,7 @@ for p in POSTS:
 {f'<div class="card"><h2>서술형 대비 문장</h2><p class="en">{e(wr["en"])}</p><p class="ko">{e(wr["ko"])}</p></div>' if wr else ''}
 {vcard}
 {f'<div class="card faq"><h2>자주 묻는 질문</h2>{faq}</div>' if faq else ''}
+{pn2}
 <div class="card"><h2>함께 보면 좋은 자료</h2><div class="chips">
 <a class="chip" href="{subj_url(k, p['subj'])}">{e(s_name(k))} {e(sn)} 기출 원본 PDF</a>
 <a class="chip" href="/notes/">분석노트 카톡 요청</a><a class="chip" href="/posts/">전자책·해설 전체</a></div></div>
