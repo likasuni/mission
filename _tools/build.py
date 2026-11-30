@@ -1126,7 +1126,7 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' 2단 (2026-11-30 원장님)
             '<div class="wbh-cols">' + col('📗 문법 워크북', g, '/workbook/', '문법 검색 (예: used to, 관계대명사)', '문법 워크북')
             + col('📘 어휘 워크북', v, '/vocab/', '단어 검색 (예: adapt, lie)', '어휘 워크북') + '</div>'
             # 원하는 워크북 요청 칸 (2026-11-30 원장님: 첫 화면에도) — [문법][어휘] 골라서 요청, lib.js wbAsk
-            '<div class="wb-ask wb-ask-home" id="wb-ask" data-cat="grammar" data-home="1"><h2>✍️ 원하는 워크북 요청하기</h2><p class="muted">불러오는 중...</p></div></section>')
+            '<p style="margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line)">✍️ 원하는 주제가 없나요? <a href="/workbook/#wb-ask"><b>문법 워크북 요청</b></a> · <a href="/vocab/#wb-ask"><b>어휘 워크북 요청</b></a> — 만들어서 카톡으로 보내 드려요.</p></section>')
 memo_home = _wb_home()
 
 var_files = sum(len(dict(VAR[k])) for k in var_sess)
@@ -1165,7 +1165,7 @@ body = f'''<section class="hero"><h1>리카수니 영어 자료실</h1>
 <h2 class="sec-h">최근 영어 모의고사</h2>
 <div class="card"><div class="chips chip-grid">''' + ''.join(
     f'<a class="chip" href="{subj_url(k, "영어")}">{e(s_name(k))}</a>' for k in sorted(en_sess, key=lambda k: (-s_year(k), -k[3], k[1]))[:6]) + '''</div>
-<p><a href="/english/">영어 모의고사 전체 회차 보기 →</a></p></div>''' + f'''
+<p><a href="/english/">영어 모의고사 전체 회차 보기 →</a> · <a href="/exams/">전과목 기출문제(국어·수학·탐구) 보기 →</a></p></div>''' + f'''
 <!--WBHOME-->
 <section id="recent-cmt">{RQ_CSS}<div class="rc-head"><span class="rc-live"><i></i>실시간</span><b class="rc-title">자료 요청 · 신간교재 요청</b></div>
 <div class="rc-body"><div class="rq-box-btns rq-in"><a class="rqb r1" href="/notes/"><b>모의고사 분석노트</b><small>18~45번 요청</small></a>
@@ -1177,8 +1177,7 @@ body = f'''<section class="hero"><h1>리카수니 영어 자료실</h1>
 <div id="talk" class="tk-in"><div class="tk-h"><b>신간교재 요청</b><span>"이 신간 교재 자료도 받을 수 있나요?" 원장님께 물어보세요 · 목록에 없는 자료 문의도 여기에</span></div>
 <div class="tk-form"></div><div class="tk-list"><p class="muted">불러오는 중...</p></div></div></div></section>
 <!--NSBAN-->''' + f'''
-<h2 class="sec-h">전과목 기출문제</h2>
-<p class="muted" style="margin:-4px 0 10px">전과목 문제지·정답·해설 PDF · {len(sessions)}개 회차</p>''' + tiles
+'''
 body = body.replace('<!--WBHOME-->', memo_home, 1).replace('<!--NSBAN-->', f'''<a class="ns-banner" href="/naesin/"><b>🔒 학교별 영어 내신 분석 <small>코코스 학원생 전용</small></b><span>{" · ".join(x["short"] for x in NAESIN)}</span><em>학교 목록 보기 →</em></a>''')  # 내신 띠: 자료 요청 상자 바로 아래 (2026-11-15)
 
 # 블로그(likasuni.com) 첫 화면 위젯 blog-home.js (2026-11-30 원장님: 블로그도 자료실과 같은 구성) — 최근 회차·워크북 목록을 넣어 날마다 새로 만듦
