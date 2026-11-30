@@ -9,6 +9,7 @@ const LIMIT_MSG: Record<string, string> = { moe: '모의고사 분석노트는 �
 // 문법 워크북 (2026-11-29 원장님): 드라이브 비공개 '기타자료/문법 워크북' 폴더의 '<이름>_워크북.pdf' 를 찾아 24시간 링크로 카톡 발송
 // 자료실 페이지 /workbook/<slug>/ 의 data-wb 값 = 파일 이름에서 '_워크북.pdf' 를 뺀 부분 (build.py _tools/workbooks/*.json 의 stem)
 const WB_FOLDER = '문법 워크북';
+const VOCAB_FOLDER = '어휘 워크북'; // 어휘 워크북은 '기타자료/어휘 워크북' (2026-11-30 원장님: 폴더 나눔)
 const ORIGINS = ['https://data.likasuni.com', 'http://localhost:8765'];
 // 부교재 목록 → 단위(강/회). 이름의 각 단어가 드라이브 폴더 이름에 들어가야 함 (lib.js NOTE_BOOK_CFG 와 같게)
 const BOOKS: Record<string, string> = { '수능특강 라이트': '강', '리딩파워 기본': '강', '리딩파워 완성': '강', '올림포스 영어독해 기본1': '강', '하루 6개 1등급 모의고사 고1': '회', '하루 6개 1등급 모의고사 고2': '회', '올림포스 전국연합학력평가 기출문제집 고1': '강', '올림포스 전국연합학력평가 기출문제집 고2': '강' };
@@ -170,7 +171,7 @@ async function workbook(req: Request, db: any, user: any, name: string, b: any) 
   if (!url || !key) return reply(req, 503, { error: '자료 연결 준비 중이에요. 잠시 후 다시 시도해 주세요.' });
   const j = await (await fetch(`${url}?action=list&scope=etc&key=${encodeURIComponent(key)}`)).json().catch(() => null);
   const want = `${stem}_워크북.pdf`;
-  const f = (j?.files || []).find((x: any) => String(x.name).normalize('NFC') === want && (x.path || []).some((p: string) => String(p).normalize('NFC') === WB_FOLDER));
+  const f = (j?.files || []).find((x: any) => String(x.name).normalize('NFC') === want && (x.path || []).some((p: string) => [WB_FOLDER, VOCAB_FOLDER].includes(String(p).normalize('NFC'))));
   if (!f) return reply(req, 404, { error: '이 워크북 파일은 아직 준비 중이에요. 조금 뒤에 다시 눌러 주세요.' });
 
   const token = Array.from(crypto.getRandomValues(new Uint8Array(16))).map((x) => x.toString(16).padStart(2, '0')).join('');

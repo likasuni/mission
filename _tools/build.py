@@ -1449,7 +1449,7 @@ page('/', '리카수니 자료실 | 모의고사·수능 기출문제 PDF, 영�
 
 # ---------- 문법 워크북 (_tools/workbooks/<slug>.json → /workbook/<slug>/, 2026-11-29 원장님) ----------
 # 네이버 문법 연재 글의 수업용 워크북. 페이지엔 개념 정리·문제 미리보기를 공개(검색·광고), PDF 는 카카오 회원 하루 2개 카톡 받기
-# (#wb-req → lib.js wbRequest → 함수 note-request kind 'wb'). PDF 는 드라이브 비공개 '기타자료/문법 워크북/<stem>_워크북.pdf'
+# (#wb-req → lib.js wbRequest → 함수 note-request kind 'wb'). PDF 는 드라이브 비공개 '기타자료/문법 워크북/<stem>_워크북.pdf' (어휘는 '기타자료/어휘 워크북/어휘_…_워크북.pdf')
 WB_CSS = _re.sub(r'\s+', ' ', """
 .wb-tbl{width:100%;border-collapse:collapse;margin:8px 0 6px;font-size:.93rem}
 .wb-tbl th{background:var(--navy);color:#fff;padding:8px 10px;text-align:left;font-weight:700}
@@ -1496,7 +1496,8 @@ _wd = os.path.join(ROOT, '_tools', 'workbooks')
 # 매일 아침 예약 작업(코코스 문법 블로그 연재)이 드라이브 '기타자료/문법 워크북/_페이지/'에 올린 페이지 json 을 가져와요
 # (이 Mac 의 구글 드라이브 폴더, 새벽 3:07 sync 빌드 때 → 새 파일은 run.sh 가 커밋·배포). 다른 곳에서 빌드하면 폴더가 없어서 건너뜀
 import glob as _glob
-for _src in _glob.glob(os.path.expanduser('~/Library/CloudStorage/GoogleDrive-*/내 드라이브/깃허브 홈페이지 자료실/기타자료/문법 워크북/_페이지/*.json')):
+_WBD = [os.path.expanduser(f'~/Library/CloudStorage/GoogleDrive-*/내 드라이브/깃허브 홈페이지 자료실/기타자료/{x}/_페이지') for x in ('문법 워크북', '어휘 워크북')]  # 어휘 워크북 폴더 따로 (2026-11-30)
+for _src in [f for d in _WBD for f in _glob.glob(d + '/*.json')]:
     try:
         _raw = open(_src, 'rb').read(); _w = json.loads(_raw.decode('utf-8'))
         _dst = os.path.join(_wd, _re.sub(r'[^a-z0-9-]', '', _w['slug']) + '.json')
@@ -1504,7 +1505,7 @@ for _src in _glob.glob(os.path.expanduser('~/Library/CloudStorage/GoogleDrive-*/
             os.makedirs(_wd, exist_ok=True); open(_dst, 'wb').write(_raw)
     except Exception as _ex:
         print('워크북 json 건너뜀', os.path.basename(_src), _ex)
-for _src in _glob.glob(os.path.expanduser('~/Library/CloudStorage/GoogleDrive-*/내 드라이브/깃허브 홈페이지 자료실/기타자료/문법 워크북/_페이지/*-p[12].webp')):
+for _src in [f for d in _WBD for f in _glob.glob(d + '/*-p[12].webp')]:
     _dst = os.path.join(_wd, 'img', os.path.basename(_src))  # 미리보기 그림 (1·2쪽)
     if not os.path.exists(_dst):
         os.makedirs(os.path.dirname(_dst), exist_ok=True); shutil.copyfile(_src, _dst)
