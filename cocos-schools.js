@@ -5,6 +5,17 @@
    없는 학교 줄은 새로 만들고, 줄마다 [학교정보 N] 칩 → 누르면 그 줄 아래에 글 목록이 펼쳐짐. 목록이 없으면 따로 상자로 그려요.
    학교를 더하려면 아래 SCHOOLS 에 한 줄 추가 → main 에 합치고 deploy.sh (원장님이 다시 붙여 넣을 필요 없음). */
 (function () {
+  // 홈페이지 전체 글꼴을 프리텐다드로 (2026-12-01 원장님: 리카수니 블로그와 같은 방식). 테마 CSS 는 'Pretendard' 를 쓰도록 적혀 있지만
+  // 글꼴 파일을 불러오지 않아서 기기에 따라 다른 글꼴(맑은 고딕·Noto Sans)로 보였어요 → 여기서 웹폰트를 불러오고 본문·글 제목까지 한 번에 입혀요.
+  // 이 스크립트는 모든 화면에서 불리므로 가젯을 다시 붙여 넣을 필요가 없어요. 아이콘 글꼴(icon 클래스·i)은 건드리지 않아요.
+  (function () {
+    if (document.getElementById('cocos-font')) return;
+    if (!document.querySelector('link[href*="pretendard"]')) { var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css'; document.head.appendChild(l); }
+    var PF = '"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif';
+    var st = document.createElement('style'); st.id = 'cocos-font';
+    st.textContent = 'html body,body h1,body h2,body h3,body h4,body h5,body p,body li,body a,body button,body input,body textarea,body select,body label,body td,body th,body blockquote,body strong,body b,body em,body small,body div:not([class*="icon"]),body span:not([class*="icon"]){font-family:' + PF + '!important}body{letter-spacing:-.01em}';
+    document.head.appendChild(st);
+  })();
   var box = document.getElementById('cocos-schools');
   if (!box) return;
   var path = location.pathname;
