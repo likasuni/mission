@@ -52,6 +52,22 @@
   function recent() {
     var box = document.getElementById('push-news');
     if (!box) return;
+    // 가장 새 공지 1개만 먼저 보이고, '이전 공지 보기'와 첫 화면 띠의 '공지사항' 버튼([data-pn-open])이 전체를 펼쳐요 (2026-12-01)
+    var SHOW = 1, total = 0;
+    function lab() { return box.classList.contains('open') ? '접기 ▴' : '이전 공지 ' + (total - SHOW) + '개 보기 ▾'; }
+    function more(n) {
+      total = n;
+      var cnt = document.querySelector('[data-pn-count]'); if (cnt && n) cnt.textContent = '최근 ' + n + '개';
+      var old = box.querySelector('.pn-more'); if (old) old.remove();
+      if (n <= SHOW) return;
+      var b = document.createElement('button');
+      b.type = 'button'; b.className = 'pn-more'; b.textContent = lab();
+      b.onclick = function () { box.classList.toggle('open'); b.textContent = lab(); };
+      box.appendChild(b);
+    }
+    [].forEach.call(document.querySelectorAll('[data-pn-open]'), function (x) {
+      x.addEventListener('click', function () { box.classList.add('open'); var b = box.querySelector('.pn-more'); if (b) b.textContent = lab(); });
+    });
     fetch(FN, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{"action":"recent"}' })
       .then(function (r) { return r.json(); }).then(function (j) {
         var it = (j && j.items) || [];
@@ -69,20 +85,8 @@
         rows.sort(function (a, b) { return a.t < b.t ? 1 : a.t > b.t ? -1 : 0; });
         rows = rows.slice(0, 10);
         ul.innerHTML = rows.map(function (r) { return r.h; }).join('');
-        var old = box.querySelector('.pn-more');
-        if (old) old.remove();
-        var SHOW = 1; // 2026-12-01: 가장 새 공지 1개만 먼저 (첫 화면 띠의 '공지사항' 버튼이 전체를 펼쳐 줌)
-        var cnt = document.querySelector('[data-pn-count]'); if (cnt) cnt.textContent = '최근 ' + rows.length + '개';
-        if (rows.length > SHOW) {
-          var b = document.createElement('button');
-          b.type = 'button'; b.className = 'pn-more';
-          var lab = function () { return '이전 공지 ' + (rows.length - SHOW) + '개 보기 ▾'; };
-          b.textContent = lab();
-          b.onclick = function () { var o = box.classList.toggle('open'); b.textContent = o ? '접기 ▴' : lab(); };
-          box.appendChild(b);
-          [].forEach.call(document.querySelectorAll('[data-pn-open]'), function (x) { x.addEventListener('click', function () { if (!box.classList.contains('open')) b.click(); }); });
-        }
+        more(rows.length);
         box.hidden = false;
-      }).catch(function () {});
+      }).catch(function () { more(box.querySelectorAll('li[data-t]').length); }); // 알림 목록을 못 불러와도 공지(빌드 때 그린 것)는 펼칠 수 있게
   }
 })();
