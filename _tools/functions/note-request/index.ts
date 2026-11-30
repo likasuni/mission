@@ -5,7 +5,7 @@ import { createClient } from 'npm:@supabase/supabase-js@2';
 
 const LINK_HOURS = 24;
 const LIMIT: Record<string, number> = { moe: 1, book: 1, wb: 2 }; // 하루에 받을 수 있는 개수 (lib.js NOTE_LIMIT·WB_LIMIT 와 같게)
-const LIMIT_MSG: Record<string, string> = { moe: '모의고사 분석노트는 하루 1개', book: '부교재 분석노트는 하루 1개', wb: '워크북은 문법·어휘 합쳐서 하루 2개' };
+const LIMIT_MSG: Record<string, string> = { moe: '모의고사 분석노트는 하루 1개', book: '부교재 분석노트는 하루 1개', wb: '워크북은 하루 2개' }; // 워크북은 문법 2개 · 어휘 2개를 따로 셈 (2026-11-30 원장님)
 // 문법 워크북 (2026-11-29 원장님): 드라이브 비공개 '기타자료/문법 워크북' 폴더의 '<이름>_워크북.pdf' 를 찾아 24시간 링크로 카톡 발송
 // 자료실 페이지 /workbook/<slug>/ 의 data-wb 값 = 파일 이름에서 '_워크북.pdf' 를 뺀 부분 (build.py _tools/workbooks/*.json 의 stem)
 const WB_FOLDER = '문법 워크북';
@@ -164,8 +164,9 @@ async function workbook(req: Request, db: any, user: any, name: string, b: any) 
   // 어휘 워크북(2026-11-30~): 파일 이름이 '어휘_' 로 시작 → 카톡·기록 이름도 '어휘 워크북 …' (같은 폴더·같은 하루 한도)
   const label = stem.startsWith('어휘_') ? `어휘 워크북 ${stem.slice(3).replace(/_/g, ' ')}` : `문법 워크북 ${stem.replace(/_/g, ' ')}`;
   const { data: got } = await db.from('note_orders').select('label').eq('user_id', user.id).eq('kind', 'wb').eq('status', 'sent').gte('created_at', dayStartIso());
-  const labels = new Set((got || []).map((r: any) => r.label));
-  if (!labels.has(label) && labels.size >= LIMIT.wb) return reply(req, 429, { error: `${LIMIT_MSG.wb}까지 받을 수 있어요. 내일 다시 받아 주세요.` });
+  const kindName = stem.startsWith('어휘_') ? '어휘 워크북' : '문법 워크북'; // 문법·어휘 따로 하루 2개씩 (2026-11-30 원장님)
+  const labels = new Set((got || []).map((r: any) => r.label).filter((l: string) => String(l).startsWith(kindName)));
+  if (!labels.has(label) && labels.size >= LIMIT.wb) return reply(req, 429, { error: `${kindName}은 하루 ${LIMIT.wb}개까지 받을 수 있어요 (문법·어휘 따로 ${LIMIT.wb}개씩). 내일 다시 받아 주세요.` });
   const { data: g } = await db.from('private_config').select('k,v').in('k', ['gas_url', 'gas_key']);
   const url = g?.find((x: any) => x.k === 'gas_url')?.v, key = g?.find((x: any) => x.k === 'gas_key')?.v;
   if (!url || !key) return reply(req, 503, { error: '자료 연결 준비 중이에요. 잠시 후 다시 시도해 주세요.' });

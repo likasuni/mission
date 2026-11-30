@@ -1100,7 +1100,7 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' 2단 (2026-11-30 원장님)
            '.wbh-c h3 small{color:var(--muted);font-size:.78rem;font-weight:600}.wbh-f{display:flex;gap:6px;margin:6px 0 2px}.wbh-f input{flex:1;min-width:0;font-size:.95rem;padding:9px 12px;border:1.5px solid #c9d6f5;border-radius:10px}'
            '@media(max-width:760px){.wbh-cols{grid-template-columns:1fr}.wbh-c+.wbh-c{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}}</style>')
     return (f'<section class="card mm-home" id="workbooks"><style>{MEMO_CSS}</style>{css}<h2 style="margin:0 0 2px;font-size:1.05rem">📚 워크북 PDF 받기 '
-            '<small class="muted" style="font-size:.8rem;font-weight:600">정리 + 연습문제 20문항 + 정답 해설 · 카카오 로그인 후 하루 2개 카톡</small></h2>'
+            '<small class="muted" style="font-size:.8rem;font-weight:600">정리 + 연습문제 20문항 + 정답 해설 · 카카오 로그인 후 문법 2개 · 어휘 2개 매일 카톡</small></h2>'
             '<div class="wbh-cols">' + col('📗 문법 워크북', g, '/workbook/', '문법 검색 (예: used to, 관계대명사)', '문법 워크북')
             + col('📘 어휘 워크북', v, '/vocab/', '단어 검색 (예: adapt, lie)', '어휘 워크북') + '</div></section>')
 memo_home = _wb_home()
@@ -1601,7 +1601,7 @@ WB_JS = '''<script>(function(){var q=document.getElementById('wb-q'),items=[].sl
 function run(){var v=q.value.trim().toLowerCase().replace(/\s+/g,' '),n=0;items.forEach(function(li){var ok=!v||v.split(' ').every(function(w){return li.dataset.s.indexOf(w)>-1});li.style.display=ok?'':'none';if(ok)n++});em.style.display=n?'none':'block';cs.forEach(function(b){b.classList.toggle('on',b.dataset.t.toLowerCase()===v)})}
 q.addEventListener('input',run);cs.forEach(function(b){b.onclick=function(){q.value=q.value.trim().toLowerCase()===b.dataset.t.toLowerCase()?'':b.dataset.t;run()}});
 var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;run()}})();</script>'''
-_WB_HERO = '페이지에서 정리와 문제 일부를 보고, PDF는 카카오 로그인 후 <b>하루 2개</b>까지 카톡으로 받아요 (문법·어휘 합쳐서).'
+_WB_HERO = '페이지에서 정리와 문제 일부를 보고, PDF는 카카오 로그인 후 카톡으로 받아요 (<b>문법 하루 2개 · 어휘 하루 2개</b>).'
 page('/workbook/', '문법 워크북 PDF – 중·고등 영어 어법 개념 정리·연습문제·정답 해설 | 리카수니 자료실',
      '리카수니 원장이 수업에서 쓰는 중·고등 영어 문법 워크북 PDF. 사역동사·지각동사 등 헷갈리는 어법을 개념 정리와 연습문제 20문항, 정답·해설로 정리했어요. 카카오 로그인 후 하루 2개 카톡으로 받아요.',
      f'<style>{MEMO_CSS}{WB_CSS}</style><section class="hero"><h1>문법 워크북</h1><p>수업에서 바로 쓰는 중·고등 영어 문법 워크북이에요. 개념 정리 → 연습문제 → 정답·해설 순서로 A4에 정리했어요. ' + _WB_HERO

@@ -689,7 +689,7 @@ async function wbRequest(user) {
   const stem = card.dataset.wb, title = card.dataset.title || '문법';
   const isKakao = user && ((user.app_metadata?.providers || [user.app_metadata?.provider]).includes('kakao'));
   const head = `<h2>📗 ${esc(title)} 워크북 PDF 받기</h2>
-    <p class="muted">카카오로 로그인하면 워크북 PDF(A4)를 <b>카카오톡 '나와의 채팅'</b>으로 보내 드려요. 워크북은 문법·어휘 합쳐서 <b>하루 ${WB_LIMIT}개</b>까지 받을 수 있어요 (분석노트 한도와 따로).</p>`;
+    <p class="muted">카카오로 로그인하면 워크북 PDF(A4)를 <b>카카오톡 '나와의 채팅'</b>으로 보내 드려요. 워크북은 <b>문법 하루 ${WB_LIMIT}개 · 어휘 하루 ${WB_LIMIT}개</b>(따로 세요)까지 받을 수 있어요 (분석노트 한도와 따로).</p>`;
   if (!isKakao) { card.innerHTML = head + `<p class="muted">카카오로 로그인한 회원만 받을 수 있어요.</p>${loginButtons()}`; return; }
   card.innerHTML = head + `<p class="mt"><button type="button" class="btn btn-gold" id="wb-go">카톡으로 워크북 받기</button></p><div id="wb-out"></div>`;
   const go = document.getElementById('wb-go'), out = document.getElementById('wb-out');
@@ -728,7 +728,7 @@ async function wbRequest(user) {
     if (r.error) { out.innerHTML = `<p style="color:var(--danger)">${esc(r.error)}</p>`; return; }
     try { gtag('event', 'wb_get', { wb: stem }); } catch (e) { /* 무시 */ }
     out.innerHTML = `<div class="info-box"><b>${esc(r.label)}</b> — ${r.kakao ? '카카오톡 <b>\'나와의 채팅\'</b>으로 보냈어요!' : '준비됐어요. (카톡 발송이 안 돼서 아래 버튼으로 바로 열어 주세요)'}
-      <br><span class="meta">링크는 ${fmtDate(r.expires_at)}까지(24시간) 열려요. 오늘 더 받을 수 있는 워크북: ${r.left ? r.left.wb : 0}개</span>
+      <br><span class="meta">링크는 ${fmtDate(r.expires_at)}까지(24시간) 열려요. 오늘 더 받을 수 있는 ${/어휘 워크북/.test(r.label || '') ? '어휘' : '문법'} 워크북: ${r.left ? r.left.wb : 0}개</span>
       <p class="mt"><a class="btn btn-gold btn-sm" href="${esc(r.link)}" target="_blank" rel="noopener">지금 열기</a> <a class="btn btn-line btn-sm" href="/workbook/">다른 워크북 보기</a></p></div>` + pushAsk('새 워크북이 올라오면 알려 드릴까요?');
   }
   go.onclick = () => send(false);
