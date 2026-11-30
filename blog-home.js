@@ -10,6 +10,14 @@
   root.setAttribute('data-on', '1');
   if (!document.querySelector('link[href*="pretendard"]')) { var l = document.createElement('link'); l.rel = 'stylesheet'; l.href = 'https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css'; document.head.appendChild(l); }
   var st = document.createElement('style'); st.textContent = CSS; document.head.appendChild(st);
+  // 블로그 전체 글꼴을 프리텐다드로 (2026-12-01 원장님: 메뉴·본문 글꼴을 깔끔한 고딕으로 통일). 이 스크립트는 모든 화면에서 불리므로 여기서 한 번에 입혀요.
+  // 아이콘 글꼴(i·svg·icon 클래스)은 건드리지 않아요. 메뉴는 굵기를 가볍게(500), 간격을 넓게.
+  var PF = '"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif';
+  var gf = document.createElement('style');
+  gf.textContent = 'html body,body h1,body h2,body h3,body h4,body h5,body p,body li,body a,body button,body input,body textarea,body select,body label,body td,body th,body blockquote,body div:not([class*="icon"]),body span:not([class*="icon"]){font-family:' + PF + '!important}'
+    + 'body{letter-spacing:-.01em}'
+    + '.cgm-item .cgm-direct{font-weight:500!important;font-size:17px!important;padding-left:20px!important;padding-right:20px!important;letter-spacing:-.01em!important}';
+  document.head.appendChild(gf);
   var p = location.pathname;
   // 게시글·페이지 화면에서는 버튼 두 개만
   if (/^\/\d{4}\/\d{1,2}\/[^\/]+\.html$/.test(p) || /^\/p\/[^\/]+\.html$/.test(p)) {
