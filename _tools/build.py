@@ -256,8 +256,10 @@ def bysubj(rs):
 # 메뉴 (2026-11-01 원장님 확정, 2026-11-14 쇼핑 → 신간 소개): 홈 · 모의고사▾ · 부교재 · 자료 요청 · 신간 소개 · 코코스학원
 # 쿠팡 링크는 신간 소개(교재 소식) 글 안에만 (2026-11-14 원장님: 회차·해설·기출 페이지 쿠팡 상자, /shop/, /books/kit/ 뺌)
 # '모의고사'는 누르면 아래 줄(nav-sub)이 펼쳐짐 — 묶음 페이지(PDF 자료받기·전자책·기출시험지)에선 처음부터 펼쳐져 탭 줄 역할
-NAV = [('/', '홈'), ('moe', '모의고사'), ('/books/', '부교재'), ('/workbook/', '문법 워크북'), ('/vocab/', '어휘 워크북'), ('/notes/', '자료 요청'), ('/books/news/', '신간 소개'), ('https://www.cocosedu.co.kr/', '코코스학원')]  # 코코스학원 = 학원 홈페이지로 바로 (2026-11-23 원장님, 블로그 메뉴와 같게). 내신 분석·학원 소식(/naesin/)은 첫 화면 띠·바닥 안내로
+# '자료 요청'은 머리글 파란 버튼(hdr-cta)과 겹쳐 메뉴에서 뺌, 휴대폰에선 '홈'도 숨김(로고가 홈) → 메뉴가 한 줄에 다 보임 (2026-11-30)
+NAV = [('/', '홈'), ('moe', '모의고사'), ('/books/', '부교재'), ('wb', '워크북'), ('/books/news/', '신간 소개'), ('https://www.cocosedu.co.kr/', '코코스학원')]  # 코코스학원 = 학원 홈페이지로 바로 (2026-11-23 원장님, 블로그 메뉴와 같게). 내신 분석·학원 소식(/naesin/)은 첫 화면 띠·바닥 안내로
 LIM_NOTE = '<p class="lim-note"><b>📌 하루 최대 2개</b><span class="lim-pair"><span class="lim-k">모의고사 1개</span>+<span class="lim-k">부교재 1개</span></span><small>각각 1개씩만 돼요. 모의고사 2개, 부교재 2개는 안 돼요. (요청·받기 모두, 한국 시간 자정에 다시 채워져요)</small></p>'  # 2026-11-27 원장님, lib.js LIM_NOTE 와 같게
+WB_NAV = [('/workbook/', '📗 문법 워크북'), ('/vocab/', '📘 어휘 워크북')]  # '워크북▾' 한 메뉴로 묶음 (2026-11-30 원장님: 메뉴 줄이기) — 워크북 페이지들에선 아래 줄이 탭 역할
 MOE_NAV = [('/english/', '영어 PDF 자료받기'), ('/posts/', '📘 분석노트 전자책'), ('/exams/', '전과목 기출시험지')]  # /posts/ = 전자책 + 문항별 해설 (옛 '수업자료')
 
 MANUAL_ADS = False  # 전체 페이지 직접 광고 끄기 (원장님 요청 2026-11-05). 다시 켜려면 True
@@ -339,10 +341,13 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
     act = '/exams/' if (active.startswith('/moe/') or active == '/suneung/') else ('/english/' if active == '/variants/' else ('/naesin/' if active == '/news/' else active))  # 학년별·수능 페이지는 '기출문제' 메뉴에 불이 들어옴
     g_on = act in [u for u, _ in MOE_NAV]
     # 모의고사: 누르면 모의고사 첫 페이지(/english/)로 이동 — 하위 줄은 모의고사 페이지들에서만 펼쳐짐 (2026-11-23 원장님: 다른 메뉴 위에서 하위 줄만 열려 헷갈림)
-    nav = ''.join((f'<a href="/english/" class="nav-g{" on" if g_on else ""}">{n}<i class="cr">▾</i></a>')
-                  if u == 'moe' else f'<a href="{u}" class="{"on " if u == act else ""}">{n}</a>' for u, n in NAV)
-    nav_sub = (f'<div class="nav-sub" id="nav-sub"{"" if g_on else " hidden"}><div class="nav-sub-in">'
-               + ''.join(f'<a href="{u}"{" class=on" if u == act else ""}>{n}</a>' for u, n in MOE_NAV) + '</div></div>')
+    w_on = act in [u for u, _ in WB_NAV]
+    grp = {'moe': ('/english/', g_on), 'wb': ('/workbook/', w_on)}
+    nav = ''.join((f'<a href="{grp[u][0]}" class="nav-g{" on" if grp[u][1] else ""}">{n}<i class="cr">▾</i></a>')
+                  if u in grp else f'<a href="{u}" class="{"on " if u == act else ""}">{n}</a>' for u, n in NAV)
+    sub = MOE_NAV if g_on else WB_NAV if w_on else MOE_NAV
+    nav_sub = (f'<div class="nav-sub" id="nav-sub"{"" if (g_on or w_on) else " hidden"}><div class="nav-sub-in"{" style=\"justify-content:flex-start\"" if w_on else ""}>'
+               + ''.join(f'<a href="{u}"{" class=on" if u == act else ""}>{n}</a>' for u, n in sub) + '</div></div>')
     cm = ''
     if comments:
         cm = f'<section class="card" id="comments" data-page-key="{e(comments[0])}" data-page-title="{e(comments[1])}"><h2>댓글</h2><p class="muted">댓글 불러오는 중...</p></section>'
