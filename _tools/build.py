@@ -1167,6 +1167,17 @@ body = f'''<section class="hero"><h1>리카수니 영어 자료실</h1>
 <p class="muted" style="margin:-4px 0 10px">전과목 문제지·정답·해설 PDF · {len(sessions)}개 회차</p>''' + tiles
 body = body.replace('<!--WBHOME-->', memo_home, 1).replace('<!--NSBAN-->', f'''<a class="ns-banner" href="/naesin/"><b>🔒 학교별 영어 내신 분석 <small>코코스 학원생 전용</small></b><span>{" · ".join(x["short"] for x in NAESIN)}</span><em>학교 목록 보기 →</em></a>''')  # 내신 띠: 자료 요청 상자 바로 아래 (2026-11-15)
 
+# 블로그(likasuni.com) 첫 화면 위젯 blog-home.js (2026-11-30 원장님: 블로그도 자료실과 같은 구성) — 최근 회차·워크북 목록을 넣어 날마다 새로 만듦
+def _blog_home():
+    ws = [json.load(open(f, encoding='utf-8')) for f in _glob.glob(os.path.join(ROOT, '_tools', 'workbooks', '*.json'))]
+    ws = sorted([w for w in ws if w['date'] <= TODAY], key=lambda w: (w['date'], w.get('no', 0)), reverse=True)
+    wl = lambda vocab: [[f'/workbook/{w["slug"]}/', w['name']] for w in ws if (w.get('cat') == 'vocab') == vocab][:3]
+    d = {'moe': [[subj_url(k, '영어'), s_name(k)] for k in sorted(en_sess, key=lambda k: (-s_year(k), -k[3], k[1]))[:6]], 'g': wl(False), 'v': wl(True)}
+    t = open(os.path.join(ROOT, '_tools', 'blog', 'home.tpl.js'), encoding='utf-8').read()
+    i, j = t.index('/*DATA*/'), t.index('/*END*/')
+    open(os.path.join(ROOT, 'blog-home.js'), 'w', encoding='utf-8').write(t[:i] + json.dumps(d, ensure_ascii=False) + t[j + 7:])
+_blog_home()
+
 # ---------- 영어 모의고사 허브 ----------
 # 2026-11-27 원장님: 숫자 표(분석노트·변형문제·단어 개수)는 오해가 생겨서 빼고, 회차만 누르기 쉽게 연도별 버튼으로.
 # 문항 해설이 공개된 회차엔 작은 '해설' 표시 (해설 페이지로 가는 길)
