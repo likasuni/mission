@@ -1631,8 +1631,8 @@ var p=new URLSearchParams(location.search).get('q');if(p){q.value=p;run()}})();<
 def WB_ASK(cat):  # 워크북 만들어 주세요 요청 (2026-11-30 원장님): 회원이 원하는 문법·단어 → 하루 2번 제작 → 완성되면 카톡 (lib.js wbAsk, note-request kind 'wbreq')
     g = cat == 'grammar'
     return (f'<section class="card wb-ask" id="wb-ask" data-cat="{cat}"><h2>✍️ 원하는 {"문법" if g else "단어"} 워크북 요청하기</h2>'
-            f'<p class="muted">찾는 워크북이 없으면 {"문법 이름" if g else "헷갈리는 단어"}을 적어 주세요. 원장님이 워크북을 만들어 올리고, 완성되면 <b>카카오톡으로 보내 드려요</b>. '
-            f'(보통 하루 안, 카카오 로그인 · {"문법" if g else "어휘"} 요청 하루 1개)</p><p class="muted">불러오는 중...</p></section>')
+            f'<p class="muted">찾는 워크북이 없으면 {"문법 이름" if g else "헷갈리는 단어"}을 적어 주세요. 원장님이 확인한 뒤 워크북을 만들어 올리고, 완성되면 <b>카카오톡으로 보내 드려요</b>. '
+            f'(카카오 로그인 · {"문법" if g else "어휘"} 요청 하루 1개)</p><p class="muted">불러오는 중...</p></section>')
 _WB_HERO = '페이지에서 정리와 문제 일부를 보고, PDF는 카카오 로그인 후 카톡으로 받아요 (<b>문법 하루 2개 · 어휘 하루 2개</b>).'
 page('/workbook/', '문법 워크북 PDF – 중·고등 영어 어법 개념 정리·연습문제·정답 해설 | 리카수니 자료실',
      '리카수니 원장이 수업에서 쓰는 중·고등 영어 문법 워크북 PDF. 사역동사·지각동사 등 헷갈리는 어법을 개념 정리와 연습문제 20문항, 정답·해설로 정리했어요. 카카오 로그인 후 하루 2개 카톡으로 받아요.',
