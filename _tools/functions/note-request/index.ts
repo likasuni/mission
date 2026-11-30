@@ -180,7 +180,7 @@ async function workbook(req: Request, db: any, user: any, name: string, b: any) 
   let kakao = false, kakaoError = '';
   if (b.kakao_token) {
     const until = new Date(expires.getTime() + 9 * 3600e3).toISOString().slice(5, 16).replace('-', '/').replace('T', ' ');
-    const template = { object_type: 'text', text: `[리카수니 자료실]\n📗 ${label}\n\n링크는 ${until}까지(24시간) 열 수 있어요.`,
+    const template = { object_type: 'text', text: `[리카수니 자료실]\n📗 ${label}\n\n👉 ${link}\n링크는 ${until}까지(24시간) 열 수 있어요.`, // 주소를 글자로도 (버튼이 안 보이는 휴대폰, 2026-11-30)
       link: { web_url: link, mobile_web_url: link }, button_title: '워크북 받기' };
     const k = await fetch('https://kapi.kakao.com/v2/api/talk/memo/default/send', {
       method: 'POST',
@@ -339,7 +339,7 @@ Deno.serve(async (req) => {
     const until = new Date(expires.getTime() + 9 * 3600e3).toISOString().slice(5, 16).replace('-', '/').replace('T', ' ');
     const template = {
       object_type: 'text',
-      text: `[리카수니 자료실]\n${label}가 도착했어요 📘\n\n링크는 ${until}까지(24시간) 열 수 있어요.`,
+      text: `[리카수니 자료실]\n${label}가 도착했어요 📘\n\n👉 ${link}\n링크는 ${until}까지(24시간) 열 수 있어요.`,
       link: { web_url: link, mobile_web_url: link },
       button_title: '분석노트 받기',
     };

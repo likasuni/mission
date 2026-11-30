@@ -196,8 +196,9 @@ Deno.serve(async (req) => {
     const until = new Date(expires.getTime() + 9 * 3600e3).toISOString().slice(5, 16).replace('-', '/').replace('T', ' ');
     // 나머지 요청(준비된 것 + 아직 준비 중인 것)은 자동으로 안 보냄 → 로그인해서 받기 안내 (카톡 텍스트는 200자 이내)
     const others = list.length - 1, readyRest = readyAll.length - 1;
-    const text = `[리카수니 자료실]\n요청하신 ${w.label}가 준비돼서 보내드려요 📘\n링크는 ${until}까지(24시간) 열려요.` +
-      (others > 0 ? `\n\n함께 요청한 자료 ${others}개${readyRest > 0 ? `(지금 ${readyRest}개 준비됨)` : ''}는 자동으로 보내지 않아요. 자료실(data.likasuni.com)에 카카오로 로그인해서 받아 주세요.` : '');
+    // 주소를 글자로도 넣어요 (버튼이 안 보이는 휴대폰, 2026-11-30). 카톡 텍스트 200자 이내라 나머지 안내는 짧게
+    const text = (`[리카수니 자료실]\n요청하신 ${w.label}가 준비돼서 보내드려요 📘\n\n👉 ${link}\n링크는 ${until}까지(24시간) 열려요.` +
+      (others > 0 ? `\n\n함께 요청한 자료 ${others}개는 자료실에 카카오로 로그인해서 받아 주세요.` : '')).slice(0, 200);
     const k = await fetch('https://kapi.kakao.com/v2/api/talk/memo/default/send', {
       method: 'POST',
       headers: { Authorization: `Bearer ${access}`, 'Content-Type': 'application/x-www-form-urlencoded;charset=utf-8' },

@@ -98,6 +98,8 @@
 - **온라인 실장 주간 루틴** (예약 작업 `weekly-online-manager`, 매주 월 아침): 주간 보고만 해요 (교재 소식 초안은 2026-11-24부터 매일 작업 `daily-book-news` 로 옮김).
 - 교습비·주소는 학원 홈페이지(수강료 페이지)와 같게 써요 (교습비 표시 규정). 주소는 "경기 성남시 분당구 판교로 476 2층".
 
+- **카톡 메시지에 링크 주소를 글자로도** (2026-11-30): 휴대폰 카톡에서 '받기' 버튼이 안 보이는 경우가 있어서 note-request(워크북·분석노트)·note-deliver·etc-notify 메시지 본문에 `👉 https://data.likasuni.com/get/?t=…` 를 넣어요(카톡이 글자 주소를 링크로 바꿔 줌, 본문 200자 이내).
+
 ## 자료 완료 알림 (원장님이 "완료"라고 하면)
 
 두 가지를 바로 보내요. Supabase 프로젝트 `iiyhmskvdjgstoikonwu` 에서 `execute_sql` 로 실행해요 (이 환경은 supabase.co 직접 접속이 막혀 있어서 DB 의 `net.http_post` 로 불러요).

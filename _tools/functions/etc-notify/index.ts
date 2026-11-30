@@ -80,7 +80,7 @@ Deno.serve(async (req) => {
     } else { access = null; why = 'fail'; }
   }
   if (access) {
-    const text = `[리카수니 자료실]\n요청하신 ${label} 준비됐어요 📘` + (order ? `\n링크는 ${DAYS}일 동안 열려요.` : '') + (memo ? `\n\n${memo}` : '');
+    const text = `[리카수니 자료실]\n요청하신 ${label} 준비됐어요 📘` + (link.length < 110 ? `\n\n👉 ${link}` : '') + (order ? `\n링크는 ${DAYS}일 동안 열려요.` : '') + (memo ? `\n\n${memo}` : ''); // 주소를 글자로도 (2026-11-30)
     const k = await fetch('https://kapi.kakao.com/v2/api/talk/memo/default/send', {
       method: 'POST', headers: { Authorization: `Bearer ${access}`, 'Content-Type': 'application/x-www-form-urlencoded;charset=utf-8' },
       body: new URLSearchParams({ template_object: JSON.stringify({ object_type: 'text', text: text.slice(0, 200), link: { web_url: link, mobile_web_url: link }, button_title: '자료 받기' }) }),
