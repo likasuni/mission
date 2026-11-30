@@ -355,17 +355,21 @@ function noteLinks(kind, q, eb) {
 async function myNotes(user) { // 내 자료함: 준비된 것(받기 가능) · 만드는 중 · 받은 자료(최근 30일)
   const { data: { session } } = await sb.auth.getSession();
   if (!session) return null;
+  // 기다리는 요청부터 읽어요. 드라이브를 훑는 'check'(처음엔 30초 넘게 걸릴 수 있음)는 분석노트 요청이 있을 때만 불러요
+  // — 워크북 요청만 있는 회원의 내 자료함이 '불러오는 중'에서 멈춘 것처럼 보이던 문제 (2026-11-30)
+  const { data: waits } = await sb.from('note_orders').select('label,status,kind').eq('user_id', user.id).in('status', ['missing', 'resolved']);
   let r = {};
-  try {
-    const res = await fetch(`${SUPABASE_URL}/functions/v1/note-request`, {
-      method: 'POST',
-      headers: { 'Content-Type': 'application/json', apikey: SUPABASE_KEY, Authorization: `Bearer ${session.access_token}` },
-      body: JSON.stringify({ kind: 'check' })
-    });
-    r = await res.json();
-  } catch (e) { return null; }
+  if ((waits || []).some(w => w.kind === 'moe' || w.kind === 'book')) {
+    try {
+      const res = await fetch(`${SUPABASE_URL}/functions/v1/note-request`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', apikey: SUPABASE_KEY, Authorization: `Bearer ${session.access_token}` },
+        body: JSON.stringify({ kind: 'check' })
+      });
+      r = await res.json();
+    } catch (e) { return null; }
+  }
   const ready = r.ready || [];
-  const { data: waits } = await sb.from('note_orders').select('label,status').eq('user_id', user.id).in('status', ['missing', 'resolved']);
   const readySet = new Set(ready.map(x => x.label));
   const making = [...new Set((waits || []).filter(w => !readySet.has(w.label)).map(w => w.label))];
   const { data: sent } = await sb.from('note_orders').select('kind,label,query').eq('user_id', user.id).eq('status', 'sent')
