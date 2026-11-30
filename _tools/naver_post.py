@@ -53,7 +53,7 @@ def _vocab_split(t):
 
 def _vocab_table(items):
     td = 'padding:7px 10px;border:1px solid #dfe3ea;'
-    th = 'background:#f1f4fa;text-align:left;padding:8px 10px;'
+    th = 'background-color:#f1f4fa;text-align:left;padding:8px 10px;border:1px solid #dfe3ea;'
     rows = ''.join(f'<tr><td width="40%" style="width:40%;{td}"><b>{html.escape(a)}</b></td><td width="60%" style="width:60%;{td}">{html.escape(b)}</td></tr>'
                    for a, b in map(_vocab_split, items))
     return (f'<table width="100%" cellpadding="0" cellspacing="0" border="1" style="width:100%;border-collapse:collapse;border:1px solid #dfe3ea;'
@@ -75,6 +75,19 @@ def _line(t):
     if s.startswith('· '):
         return '· ' + re.sub(r'^([^:<]{1,14}): ', r'<b>\1:</b> ', _e(s[2:]))
     return _e(s)
+
+
+FONT = "'Malgun Gothic','맑은 고딕',sans-serif"
+
+
+def _naverize(h):
+    """네이버 붙여 넣기에서 표가 좌우로 꽉 차는 자료와 같은 꼴로 (2026-12-01 원장님 예시 html):
+    font 태그 → span, bgcolor·border 속성 빼기(색·테두리는 style), 칸마다 글꼴."""
+    h = re.sub(r'<font color="([^"]+)">', r'<span style="color:\1;">', h).replace('</font>', '</span>')
+    h = re.sub(r' bgcolor="[^"]*"', '', h)
+    h = re.sub(r'(<table[^>]*?) border="\d"', r'\1', h)
+    h = re.sub(r'<(td|th)([^>]*) style="', lambda m: f'<{m.group(1)}{m.group(2)} style="font-family:{FONT};', h)
+    return h
 
 
 def to_html(s):
@@ -145,13 +158,12 @@ def to_html(s):
         out.append(_box('<b>🏫 이매동 코코스학원 안내</b><br>' + '<br>'.join(_line(t) for t in tl), '#f7f8fb', '1px solid #dfe3ea', 12))
     out.append(f'<p style="font-size:15px;line-height:1.9;color:{BLUE};">{html.escape(tags)}</p>')  # 태그는 맨 아래 (2026-11-26)
     return thumb, f'''<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{html.escape(title)}</title></head><body style="margin:0;padding:16px;background:#ffffff;font-family:'Apple SD Gothic Neo','Malgun Gothic',sans-serif;color:#222;">
-<div style="max-width:760px;margin:0 auto;">
+<title>{html.escape(title)}</title></head><body style="font-family:{FONT};max-width:760px;margin:20px auto;padding:0 16px;background:#fff;color:#222;">
 <div style="background:#fff8e1;border:1px solid #f0c36d;padding:12px 14px;font-size:14px;margin-bottom:20px;line-height:1.7;">📋 <b>네이버 붙여 넣기:</b> 이 노란 상자 아래부터 끝까지 드래그 복사(⌘C) → 네이버 본문에 붙여 넣기(⌘V). 대표 사진({thumb})을 맨 위에 올려 '대표'로 지정.<br>
 제목: <b>{html.escape(title)}</b><br>태그 칸: {html.escape(tags)}</div>
 <p style="text-align:center;"><img src="{thumb}" alt="{html.escape(kw)}" style="max-width:100%;"></p>
-{chr(10).join(out)}
-</div></body></html>'''
+{_naverize(chr(10).join(out))}
+</body></html>'''
 
 
 def main():
