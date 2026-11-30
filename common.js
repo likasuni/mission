@@ -112,7 +112,8 @@ function renderAuth(user) {
   el.innerHTML = `
     ${pic ? `<img class="avatar" src="${esc(pic)}" alt="">` : ''}
     <span class="name">${esc(displayName(user))}</span>
-    <button class="btn btn-line btn-sm" onclick="logout()">로그아웃</button>`;
+    ${location.pathname.startsWith('/admin') ? '' : '<a class="btn btn-gold btn-sm my-btn" href="/my/" title="내 자료함" aria-label="내 자료함">📦<span class="t"> 내 자료함</span></a>'}
+    <button class="btn btn-line btn-sm" onclick="logout()">로그아웃</button>`;  // 내 자료함 (2026-11-30)
   adminLink(user, el);
 }
 

@@ -30,6 +30,7 @@ if (location.pathname.startsWith('/notes') && location.hash === '#etc-req') loca
   noteRequest(user);
   wbRequest(user);
   readyBanner(user);
+  myPage(user);
   recentComments();
   talkBoard(user);
   naesinMember(user);
@@ -388,11 +389,59 @@ async function readyBanner(user) {
   const short = l => esc(l.replace(' 영어 모의고사', '').replace(/ 분석노트$/, ''));
   const el = document.createElement('section');
   el.className = 'card my-notes';
-  el.innerHTML = `<h2>📦 내 자료함</h2>` +
+  el.innerHTML = `<h2>📦 내 자료함 <a href="/my/" style="font-size:.85rem;font-weight:700">전체 보기 →</a></h2>` +
     (m.ready.length ? `<p class="mn-ready"><b>준비됐어요 ${m.ready.length}개</b> · ${m.ready.slice(0, 3).map(x => short(x.label)).join(', ')}${m.ready.length > 3 ? ' 외' : ''}</p>
       <p><a class="btn btn-gold" href="/notes/#note-req">받으러 가기 →</a> <span class="meta">하루 모의고사 1개 · 부교재 1개씩 받아요</span></p>` : '') +
     (m.making.length ? `<p class="meta">원장님이 만드는 중 ${m.making.length}개 · ${m.making.slice(0, 3).map(short).join(', ')}${m.making.length > 3 ? ' 외' : ''}</p>` : '');
   hero.after(el);
+}
+
+/* ---------- 📦 내 자료함 페이지 /my/ (2026-11-30 원장님): 받을 수 있어요 · 만드는 중 · 받은 자료(분석노트·워크북·기타, 최근 30일) ----------
+   받기는 /notes/ 요청 칸의 이어서 받기(note-pending)를 그대로 써요. 워크북은 그 워크북 페이지의 받기 칸으로 (window.WB_MAP: stem → slug) */
+async function myPage(user) {
+  const box = document.getElementById('my-box');
+  if (!box) return;
+  if (!user) {
+    box.innerHTML = `<p>카카오로 로그인하면 내가 요청한 자료와 받은 자료를 한곳에서 볼 수 있어요.</p>${loginButtons(false)}`;
+    return;
+  }
+  const isKakao = (user.app_metadata?.providers || [user.app_metadata?.provider]).includes('kakao');
+  if (!isKakao) { box.innerHTML = '<p class="muted">자료 요청·받기는 카카오로 로그인한 회원만 쓸 수 있어요.</p>'; return; }
+  box.innerHTML = '<p class="muted">불러오는 중...</p>';
+  const m = await myNotes(user) || { ready: [], making: [] };
+  const since = new Date(Date.now() - 30 * 86400e3).toISOString();
+  const [{ data: waits }, { data: sent }] = await Promise.all([
+    sb.from('note_orders').select('label,created_at').eq('user_id', user.id).in('status', ['missing', 'resolved']).order('created_at', { ascending: true }),
+    sb.from('note_orders').select('kind,label,query,created_at').eq('user_id', user.id).eq('status', 'sent').gte('created_at', since).order('created_at', { ascending: false }).limit(60),
+  ]);
+  const eb = await ebList();
+  const day = t => { const d = new Date(t); return `${d.getMonth() + 1}.${d.getDate()}`; };
+  const short = l => esc(String(l).replace(' 영어 모의고사', '').replace(/ 분석노트$/, ' 분석노트'));
+  const askedAt = {}; (waits || []).forEach(w => { if (!askedAt[w.label]) askedAt[w.label] = w.created_at; });
+  const seen = new Set(), got = (sent || []).filter(o => !seen.has(o.label) && seen.add(o.label));
+  const WB = window.WB_MAP || {};
+  const again = o => {
+    if (o.kind === 'wb') { const w = WB[o.query && o.query.wb]; return w ? `<a class="btn btn-line btn-sm" href="/workbook/${w}/#wb-req">워크북 다시 받기</a>` : ''; }
+    if (o.kind === 'moe' || o.kind === 'book') return `<button type="button" class="btn btn-line btn-sm" data-get='${esc(JSON.stringify({ kind: o.kind, ...(o.query || {}), auto: undefined }))}'>다시 받기</button>`;
+    return '';
+  };
+  const icon = k => ({ moe: '📘', book: '📗', wb: '📒', etc: '📎' }[k] || '📄');
+  box.innerHTML =
+    `<section class="my-sec"><h2>✅ 받을 수 있어요 <small>${m.ready.length}개</small></h2>` +
+    (m.ready.length ? `<ul class="my-list">${m.ready.map(x => `<li><span>${icon(x.kind)} ${short(x.label)}</span><button type="button" class="btn btn-gold btn-sm" data-get='${esc(JSON.stringify({ kind: x.kind, ...x.query }))}'>카톡으로 받기</button></li>`).join('')}</ul>`
+      : '<p class="muted">지금 받을 자료가 없어요. 요청한 자료가 완성되면 여기에 나타나요.</p>') + '</section>' +
+    `<section class="my-sec"><h2>⏳ 원장님이 만드는 중 <small>${m.making.length}개</small></h2>` +
+    (m.making.length ? `<ul class="my-list">${m.making.map(l => `<li><span>${short(l)}</span><span class="meta">${askedAt[l] ? day(askedAt[l]) + ' 요청' : ''}</span></li>`).join('')}</ul><p class="meta">보통 1~2일 걸려요. 처음 요청한 1개는 완성되면 카톡으로 자동으로 보내 드려요.</p>`
+      : '<p class="muted">만드는 중인 자료가 없어요. <a href="/notes/#note-req">새 자료 요청하기 →</a></p>') + '</section>' +
+    `<section class="my-sec"><h2>📥 받은 자료 <small>최근 30일 · ${got.length}개</small></h2>` +
+    (got.length ? `<ul class="my-list">${got.map(o => `<li><span>${icon(o.kind)} ${short(o.label)} <span class="meta">${day(o.created_at)}</span></span><span class="my-go">${noteLinks(o.kind, o.query, eb)} ${again(o)}</span></li>`).join('')}</ul>
+      <p class="meta">카톡 링크는 24시간이 지나면 닫혀요. 다시 필요하면 [다시 받기]를 눌러요 (오늘 받을 수 있는 개수에 들어가요: 분석노트 모의고사 1개·부교재 1개, 워크북 문법 2개·어휘 2개).</p>`
+      : '<p class="muted">최근 30일 동안 받은 자료가 없어요.</p>') + '</section>' +
+    `<p class="mt"><a class="btn btn-navy btn-sm" href="/notes/#note-req">분석노트 요청하기</a> <a class="btn btn-line btn-sm" href="/workbook/">문법 워크북</a> <a class="btn btn-line btn-sm" href="/vocab/">어휘 워크북</a></p>`;
+  box.querySelectorAll('button[data-get]').forEach(b => b.onclick = () => {
+    try { sessionStorage.setItem('note-pending', b.dataset.get); } catch (e) { /* 무시 */ }
+    location.href = '/notes/#note-req';
+  });
 }
 
 /* ---------- 기타 자료 요청: /notes/ 자료 요청 칸의 [기타 자료] 탭 (#etc-req). 단어 시험지·변형문제·다른 교재 등.
@@ -610,7 +659,7 @@ async function noteRequest(user) {
       `</ul><p class="meta">하루에 모의고사 1개 · 부교재 1개까지 받을 수 있어요.${later ? ` 남은 ${later}개는 ${nextResetText()}.` : ''}</p>` +
       (later ? pushAsk('내일 잊지 않게, 새 자료 소식을 알림으로 받아 볼까요?') : '') + `</div>` : '') +
       (m.making.length ? `<div class="making-box"><b>원장님이 만드는 중 ${m.making.length}개</b><ul>${m.making.map(l => `<li>${esc(l)}</li>`).join('')}</ul>
-        <p class="meta">완성되면 이 칸 위 '준비됐어요'에 나타나요. (처음 요청한 1개는 카톡으로 자동 발송)</p>${later ? '' : pushAsk('완성되면 알림으로 바로 알려 드릴까요?')}</div>` : '');  // 받은 자료는 첫 화면 '내 자료함'에만 (요청 칸은 간단하게, 2026-11-04)
+        <p class="meta">완성되면 이 칸 위 '준비됐어요'와 <a href="/my/">📦 내 자료함</a>에 나타나요. (처음 요청한 1개는 카톡으로 자동 발송)</p>${later ? '' : pushAsk('완성되면 알림으로 바로 알려 드릴까요?')}</div>` : '');  // 받은 자료는 첫 화면 '내 자료함'에만 (요청 칸은 간단하게, 2026-11-04)
     slot.querySelectorAll('button[data-i]').forEach(btn => btn.onclick = () => {
       const x = list[+btn.dataset.i];
       if (!document.getElementById('nr-go')) { // 받은 직후 화면에서 누르면 요청 칸을 다시 열고 이어서 받기
@@ -674,7 +723,7 @@ async function noteRequest(user) {
       ${r.kakao ? '를 카카오톡 <b>\'나와의 채팅\'</b>으로 보냈어요!' : '가 준비됐어요. (카톡 발송이 안 돼서 아래 버튼으로 바로 열어 주세요)'}
       <br><span class="meta">링크는 ${fmtDate(r.expires_at)}까지(24시간) 열려요.</span>
       <p class="mt"><a class="btn btn-gold btn-sm" href="${esc(r.link)}" target="_blank" rel="noopener">지금 열기</a></p>
-      ${b.kind === 'moe' ? `<div class="next-box"><b>이어서 공부하기</b><p>${noteLinks('moe', b, await ebList())}</p><p class="meta">받은 자료는 첫 화면 <b>📦 내 자료함</b>에 남아요. 다음에 올 땐 다운로드 없이 전자책으로 바로 볼 수 있어요.</p></div>` : ''}
+      ${b.kind === 'moe' ? `<div class="next-box"><b>이어서 공부하기</b><p>${noteLinks('moe', b, await ebList())}</p><p class="meta">받은 자료는 <a href="/my/"><b>📦 내 자료함</b></a>에 남아요. 다음에 올 땐 다운로드 없이 전자책으로 바로 볼 수 있어요.</p></div>` : ''}
       ${r.left && (r.left.moe > 0 || r.left.book > 0) ? `<p class="meta mt">오늘 더 받을 수 있어요: 모의고사 ${r.left.moe}개 · 부교재 ${r.left.book}개 <a href="#" onclick="location.reload();return false"><b>다른 번호 받기 →</b></a></p>` : `<p class="meta mt">오늘 받을 수 있는 분석노트를 모두 받았어요. ${nextResetText()}.</p>`}</div>` + pushAsk('다음 분석노트가 올라오면 바로 알려 드릴까요?');
     showReady({ ...used, [b.kind]: (used[b.kind] || 0) + 1 });
   }

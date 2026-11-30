@@ -392,7 +392,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
 /* 로그인·댓글 기능은 필요할 때만 불러옴: 로그인했던 회원 / 댓글 영역 근처까지 스크롤 / 로그인 버튼 클릭 */
 (function () {{
   if (location.pathname.indexOf('/notes') === 0 && location.hash === '#etc-req') {{ location.replace('/#talk'); return; }}  /* 옛 기타 자료 요청 → 자료 문의 (2026-11-14) */
-  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=4', '/lib.js?v=58'];
+  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=5', '/lib.js?v=59'];
   function next(i) {{ if (i >= srcs.length) {{ if (after) after(); return; }} var s = document.createElement('script'); s.src = srcs[i]; s.onload = function () {{ next(i + 1); }}; document.body.appendChild(s); }}
   function go() {{ if (!done) {{ done = true; next(0); }} }}
   window.lazyLogin = function () {{ after = function () {{ showLogin(); }}; if (done) {{ if (window.showLogin) showLogin(); }} else go(); }};
@@ -400,7 +400,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
   addEventListener('load', function () {{ setTimeout(function () {{ if (window.adsbygoogle && window.adsbygoogle.loaded) return; document.querySelectorAll('.ad-slot').forEach(function (d) {{ d.style.display = 'none'; }}); }}, 8000); }});
   var had = false; try {{ had = !!localStorage.getItem('sb-iiyhmskvdjgstoikonwu-auth-token'); }} catch (e) {{}}
   if (had || location.hash.indexOf('access_token') > -1) {{ go(); return; }}
-  var els = ['note-req', 'wb-req', 'comments', 'recent-cmt', 'talk', 'ns-member'].map(function (id) {{ return document.getElementById(id); }}).filter(Boolean);
+  var els = ['note-req', 'wb-req', 'comments', 'recent-cmt', 'talk', 'ns-member', 'my-box'].map(function (id) {{ return document.getElementById(id); }}).filter(Boolean);
   if (els.length && 'IntersectionObserver' in window) {{
     var io = new IntersectionObserver(function (es) {{ if (es.some(function (x) {{ return x.isIntersecting; }})) {{ io.disconnect(); go(); }} }}, {{ rootMargin: '600px' }});
     els.forEach(function (el) {{ io.observe(el); }});
@@ -1621,6 +1621,16 @@ page('/vocab/', '어휘 워크북 PDF – 헷갈리는 영어 단어(혼동 어�
         if WB_V else '<div class="card"><p class="muted">곧 첫 어휘 워크북이 올라와요.</p></div>'),
      [('/', '홈'), ('/vocab/', '어휘 워크북')], '/vocab/')
 
+# ---------- 📦 내 자료함 /my/ (2026-11-30 원장님): 로그인한 학생이 요청·받은 자료를 한곳에서 (내용은 lib.js myPage 가 그림, 검색엔진 제외) ----------
+_WBMAP = json.dumps({w['stem']: w['slug'] for w in WBS}, ensure_ascii=False)
+page('/my/', '내 자료함 | 리카수니 자료실', '내가 요청한 분석노트·워크북과 받은 자료를 한곳에서 확인해요.',
+     '<style>.my-sec{margin:0 0 18px}.my-sec h2{font-size:1.05rem;margin:0 0 8px;color:var(--navy-d)}.my-sec h2 small{color:var(--muted);font-weight:600;font-size:.8rem}'
+     '.my-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}.my-list li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:10px 2px;border-bottom:1px solid var(--line)}'
+     '.my-list li>span:first-child{flex:1 1 220px;min-width:0;font-weight:600;color:var(--navy-d)}.my-go{display:flex;flex-wrap:wrap;gap:6px}</style>'
+     '<section class="hero"><h1>📦 내 자료함</h1><p>요청한 자료가 완성됐는지, 지금 만드는 중인지, 최근에 받은 자료가 무엇인지 한곳에서 볼 수 있어요. 받은 분석노트는 다운로드 없이 전자책으로 다시 볼 수 있어요.</p></section>'
+     f'<script>window.WB_MAP={_WBMAP};</script><div class="card" id="my-box"><p class="muted">불러오는 중...</p></div>',
+     [('/', '홈'), ('/my/', '내 자료함')], '/my/')
+
 # ---------- sitemap / robots ----------
 # 사이트맵: 구글이 새 사이트를 조금씩 읽으니 내용 많은 페이지만, 중요한 순서로 (얇은 영어 외 과목 페이지는 사이트엔 그대로 두고 사이트맵에서만 뺌)
 def _sm_rank(p):
@@ -1655,7 +1665,7 @@ open(os.path.join(ROOT, 'rss.xml'), 'w').write(
     + ''.join(f'<item><title>{_x(META[p][0])}</title><link>{SITE}{p}</link><guid isPermaLink="true">{SITE}{p}</guid>'
               f'<description>{_x(META[p][1])}</description><pubDate>{_rfc(PUB[p])}</pubDate></item>' for p in _ri)
     + '</channel></rss>')
-open(os.path.join(ROOT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nDisallow: /admin.html\nDisallow: /get/\nDisallow: /notes/pv/\nSitemap: {SITE}/sitemap.xml\n')
+open(os.path.join(ROOT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nDisallow: /admin.html\nDisallow: /get/\nDisallow: /notes/pv/\nDisallow: /my/\nSitemap: {SITE}/sitemap.xml\n')
 json.dump(EBOOK, open(os.path.join(ROOT, 'notes', 'view', 'list.json'), 'w'), sort_keys=True)  # [전자책 보기] 버튼용
 # 분석노트 미리보기 목록 (notes/pv/*.jpg → index.json, 첫 화면 '받을 수 있어요' 칸의 [미리보기] 버튼이 읽음)
 _pvd = os.path.join(ROOT, 'notes', 'pv'); os.makedirs(_pvd, exist_ok=True)

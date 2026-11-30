@@ -3,4 +3,5 @@ Allow: /
 Disallow: /admin.html
 Disallow: /get/
 Disallow: /notes/pv/
+Disallow: /my/
 Sitemap: https://data.likasuni.com/sitemap.xml
