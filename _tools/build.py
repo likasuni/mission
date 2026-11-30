@@ -1436,14 +1436,7 @@ def notices_html():
     _nf = os.path.join(ROOT, '_tools', 'notices.json')
     for n in (json.load(open(_nf, encoding='utf-8')) if os.path.exists(_nf) else []):
         if n['date'] <= TODAY: items.append(n)
-    _days = collections.defaultdict(list)
-    for f in sorted(_glob.glob(os.path.join(ROOT, '_tools', 'workbooks', '*.json'))):
-        w = json.load(open(f, encoding='utf-8'))
-        if '2026-11-29' < w['date'] <= TODAY: _days[w['date']].append(w)
-    for d, ws in _days.items():
-        ws.sort(key=lambda w: w.get('no', 999))
-        items.append({'date': d, 'title': f'📗 워크북 {len(ws)}개 추가', 'body': ' · '.join(w['name'] for w in ws),
-                      'url': f'/workbook/{ws[0]["slug"]}/' if len(ws) == 1 else '/workbook/'})
+    # 자동 '워크북 N개 추가' 공지는 뺐어요 (2026-11-30 원장님: 공지는 원장님이 원하는 내용만, _tools/notices.json 에서만)
     items.sort(key=lambda n: n['date'], reverse=True)
     li = ''.join(f'<li data-t="{n["date"]}"><a href="{e(n.get("url", "/"))}"><span class="pn-d">{int(n["date"][5:7])}/{int(n["date"][8:10])}</span>'
                  f'<b>{e(n["title"])}</b><span class="pn-b">{e(n.get("body", ""))}</span></a></li>' for n in items[:10])
