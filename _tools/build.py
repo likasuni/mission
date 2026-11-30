@@ -1134,13 +1134,11 @@ body = f'''<section class="hero"><h1>리카수니 영어 자료실</h1>
 <a class="svc-c c2" href="/variants/"><b>변형문제</b><span>문항별 변형문제 PDF 전체 공개</span><em>{len(var_sess)}개 회차 · {var_files}개 문항</em></a>
 <a class="svc-c c5" href="/english/#words"><b>영어 단어 총정리</b><span>회차별 18~45번 핵심 어휘 정리</span><em>{len(word_sess)}개 회차</em></a>
 <a class="svc-c c4" href="/books/"><b>부교재 자료</b><span>수능특강 라이트·올림포스 등 분석노트·단어</span><em>{{NBOOKS}}권</em></a>
-<a class="svc-c c1" href="/workbook/"><b>문법 워크북</b><span>중·고등 어법 개념 정리 + 연습문제 20문항 PDF, 하루 2개 카톡</span><em>{{NWB}}개 문법</em></a>
 </div>
 <section class="rq-box"><div class="rq-box-h"><b>자료 요청</b><span>필요한 자료를 고르면 카카오톡으로 받아요</span></div>
 {LIM_NOTE}
 <div class="rq-box-btns"><a class="rqb r1" href="/notes/"><b>모의고사 분석노트</b><small>18~45번 · 하루 1개 무료</small></a>
 <a class="rqb r2" href="/notes/?book=%EC%88%98%EB%8A%A5%ED%8A%B9%EA%B0%95%20%EB%9D%BC%EC%9D%B4%ED%8A%B8"><b>부교재 분석노트</b><small>수능특강 라이트·올림포스 등 · 하루 1개</small></a>
-<a class="rqb r4" href="/workbook/"><b>문법 워크북</b><small>중·고등 어법 개념+연습문제 PDF · 하루 2개</small></a>
 <a class="rqb r3" href="/#talk"><b>신간교재 요청</b><small>신간 교재·목록에 없는 자료 문의</small></a></div>
 <p class="rq-box-ft">자료는 카톡 <b>'나와의 채팅'</b>으로 와요. · <a href="https://contents.premium.naver.com/likasuni/cocos/category" rel="noopener">부교재 강 단위 구매</a> · <a href="https://drive.google.com/open?id=105f20gSuhZvR44gCK6oW5mxn2-ZFG12J" target="_blank" rel="noopener">분석노트 샘플 보기</a></p></section>
 <section id="recent-cmt"><div class="rc-head"><span class="rc-live"><i></i>실시간</span><b class="rc-title">자료 요청 · 신간교재 요청</b></div>

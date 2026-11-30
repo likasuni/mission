@@ -319,8 +319,8 @@ select { border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px; 
 /* 홈: 한눈에 보는 이용 메뉴 */
 .grid4 + .card { margin-top: 14px; }
 .sec-h { font-size: 1.1rem; margin: 22px 0 10px; color: var(--navy-d); }
-.svc { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; } /* 문법 워크북 카드 추가로 5칸 (2026-11-29) */
-@media (max-width: 1040px) and (min-width: 861px) { .svc { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.svc { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; } /* 4칸 (2026-11-30: 문법 워크북 카드는 빼고 아래 워크북 2단 칸으로) */
+@media (max-width: 1040px) and (min-width: 861px) { .svc { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .svc-c em { white-space: nowrap; max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
 .svc-c { display: flex; flex-direction: column; gap: 4px; padding: 18px 16px; border-radius: 14px; text-decoration: none; color: #fff; min-height: 168px; }
 .svc-c i { font-style: normal; font-size: 1.6rem; line-height: 1; }
@@ -677,7 +677,7 @@ a.nb:hover { filter: brightness(1.12); }
 .rq-box-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-bottom: 12px; }
 .rq-box-h b { font-size: 1.25rem; font-weight: 800; color: var(--navy); }
 .rq-box-h span { font-size: .92rem; color: var(--muted); }
-.rq-box-btns { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; } /* 문법 워크북 카드 추가로 4칸 (2026-11-29) */
+.rq-box-btns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; } /* 3칸 (2026-11-30: 문법 워크북은 아래 워크북 2단 칸으로) */
 .rqb { display: flex; flex-direction: column; justify-content: center; gap: 4px; min-width: 0; min-height: 84px; padding: 14px 16px; border-radius: 12px; text-decoration: none; }
 .rqb b { font-size: 1.06rem; font-weight: 800; line-height: 1.3; word-break: keep-all; }
 .rqb small { font-size: .85rem; line-height: 1.4; word-break: keep-all; opacity: .9; }
@@ -688,7 +688,7 @@ a.nb:hover { filter: brightness(1.12); }
 .rqb.r4 { background: #e8f5ee; color: #14532d; border: 1px solid #a7d7bb; }
 .rq-box-ft { margin: 12px 0 0; font-size: .86rem; color: var(--muted); }
 .rq-box-ft a { color: var(--navy); font-weight: 700; }
-@media (max-width: 960px) and (min-width: 761px) { .rq-box-btns { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 960px) and (min-width: 761px) { .rq-box-btns { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (max-width: 760px) { .rq-box { padding: 16px 14px; } .rq-box-btns { grid-template-columns: minmax(0, 1fr); gap: 8px; } .rqb { min-height: 64px; } }
 
 
