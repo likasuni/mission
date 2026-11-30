@@ -391,7 +391,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
 <a href="/privacy.html">개인정보처리방침</a> <a href="/admin.html" rel="nofollow">관리자</a>
 <div class="biz">기출문제 저작권은 한국교육과정평가원·각 시도교육청에 있으며, 학습 목적으로 공개 자료를 정리해 제공합니다.<br>상호: 리카수니</div>
 </footer>
-<script src="/push.js?v=6" defer></script>
+<script src="/push.js?v=7" defer></script>
 {VISIT_JS}
 <script>
 /* 로그인·댓글 기능은 필요할 때만 불러옴: 로그인했던 회원 / 댓글 영역 근처까지 스크롤 / 로그인 버튼 클릭 */
@@ -1143,22 +1143,42 @@ note_files = sum(len(NOTES[k]) for k in en_sess)
 word_sess = [k for k in en_sess if k in WORDS]
 RQ_CSS = ('<style>.rq-in{margin:12px 0 0}.rq-in .rqb{min-height:60px;padding:10px 12px}'  # 자료 요청 버튼 3개를 요청 게시판 안으로 (2026-11-30 원장님: 겹치는 상자 합치기)
           '@media(max-width:760px){.rq-in.rq-box-btns{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.rq-in .rqb{min-height:56px;padding:8px 6px;text-align:center}.rq-in .rqb b{font-size:.86rem}.rq-in .rqb small{display:none}}</style>')
-body = f'''<section class="hero"><h1>리카수니 영어 자료실</h1>
-<p>고1·고2·고3 영어 모의고사를 회차별로 정리했어요. 리카수니 원장이 직접 만든 <b>분석노트·변형문제·단어</b>를 무료로 받아 가세요.</p></section>
-<div class="push-wrap"><button class="push-btn push-bar" type="button"><span class="pi">🔔</span><span class="pt">새 자료 알림 받기</span><small>새 분석노트·해설이 올라오면 휴대폰으로 바로 알려 드려요</small></button>
-<style>.push-help summary{{position:static;display:inline-block}}.push-help:not([open]){{border:0;background:none;padding:0;margin-top:6px}}.push-help[open] summary{{margin-bottom:8px}}</style>
+# 첫 화면 큰 띠 (2026-12-01 원장님: 블로그 첫 화면처럼 코코스 로고 색 띠를 화면 양 끝까지 + 오른쪽에 바로 가기 버튼 3개: 내 자료함 · 알림 받기 · 공지사항)
+HB_CSS = ('<style>body{overflow-x:hidden;overflow-x:clip}'
+          '.hband{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;align-items:center;margin:-20px 0 14px;padding:34px 0}'
+          '.hband::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:linear-gradient(105deg,#0074b5 0%,#0086cb 48%,#01a0e9 100%)}'
+          '.hband>*{position:relative}'
+          '.hb-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.hb-chips span{padding:6px 13px;border-radius:999px;background:#ffe103;color:#10243f;font-size:.86rem;font-weight:700}'
+          '.hb-chips span+span{background:rgba(255,255,255,.18);color:#fff;font-weight:600}'
+          '.hband h1{margin:0;color:#fff;font-size:2.7rem;font-weight:700;line-height:1.22;letter-spacing:-.03em}'
+          '.hb-lead{margin:12px 0 0;color:#fff;font-size:1.12rem;font-weight:500;line-height:1.6}.hb-lead b{color:#ffe103}'
+          '.hb-btns{display:flex;flex-direction:column;gap:10px}'
+          '.hb-b{display:flex;flex-direction:column;justify-content:center;gap:1px;min-height:56px;padding:8px 18px;border-radius:10px;border:1px solid rgba(255,255,255,.7);background:rgba(255,255,255,.14);color:#fff;font:inherit;font-size:1rem;font-weight:700;text-align:left;text-decoration:none;cursor:pointer;transition:background .18s}'
+          '.hb-b:hover{background:rgba(255,255,255,.26)}.hb-b small{font-size:.78rem;font-weight:500;opacity:.92}'
+          '.hb-b.p{background:#ffe103;border-color:#ffe103;color:#10243f}.hb-b.p:hover{background:#fff06a}'
+          '.hb-b.on{background:rgba(255,255,255,.3)}'
+          '.push-help summary{position:static;display:inline-block}.push-help:not([open]){border:0;background:none;padding:0;margin:0 0 14px}.push-help[open]{margin:0 0 14px}.push-help[open] summary{margin-bottom:8px}'
+          '@media(max-width:760px){.hband{grid-template-columns:minmax(0,1fr);gap:16px;padding:22px 0}.hband h1{font-size:1.75rem}.hb-lead{font-size:.98rem}.hb-lead br{display:none}.hb-chips{margin-bottom:10px}.hb-chips span+span{display:none}'
+          '.hb-btns{flex-direction:row;gap:6px}.hb-b{flex:1 1 0;min-width:0;min-height:50px;padding:6px 4px;align-items:center;text-align:center;font-size:.84rem}.hb-b small{display:none}}'
+          '@media(prefers-reduced-motion:reduce){.hb-b{transition:none}}</style>')
+body = f'''{HB_CSS}<section class="hband"><div class="hb-t"><p class="hb-chips"><span>리카수니 영어</span><span>이매동 코코스학원 원장이 직접 만든 자료</span></p>
+<h1>리카수니 영어 자료실</h1>
+<p class="hb-lead">고1·고2·고3 영어 모의고사를 회차별로 정리했어요.<br> 원장이 직접 만든 <b>분석노트·변형문제·단어</b>를 무료로 받아 가세요.</p></div>
+<div class="hb-btns"><a class="hb-b p" href="/my/"><span>📦 내 자료함</span><small>요청한 자료 · 받은 자료</small></a>
+<button class="push-btn hb-b" type="button"><span>🔔 <span class="pt">새 자료 알림 받기</span></span><small>새 해설·분석노트 소식</small></button>
+<a class="hb-b" href="#push-news" data-pn-open><span>📢 공지사항</span><small data-pn-count>새 소식 보기</small></a></div></section>
 <details class="push-help"><summary>알림 켜는 법</summary><ol>
-<li><b>켜기</b>: 위 칸을 누르고 알림 <b>'허용'</b>을 눌러 주세요. 휴대폰·PC 크롬, 삼성 인터넷, 엣지에서 바로 돼요.</li>
-<li><b>아이폰·아이패드</b>: 사파리 아래 공유 버튼 → <b>'홈 화면에 추가'</b> → 홈 화면의 '리카수니' 아이콘으로 열고 칸을 눌러 주세요 (iOS 16.4 이상).</li>
+<li><b>켜기</b>: 위 '새 자료 알림 받기'를 누르고 알림 <b>'허용'</b>을 눌러 주세요. 휴대폰·PC 크롬, 삼성 인터넷, 엣지에서 바로 돼요.</li>
+<li><b>아이폰·아이패드</b>: 사파리 아래 공유 버튼 → <b>'홈 화면에 추가'</b> → 홈 화면의 '리카수니' 아이콘으로 열고 버튼을 눌러 주세요 (iOS 16.4 이상).</li>
 <li><b>언제 오나요</b>: 새 분석노트·해설이 올라오면 알려 드려요. 하루 1~2번 정도만 보내요.</li>
-<li><b>끄기</b>: '알림 켜짐' 칸을 다시 누르면 꺼져요.</li>
+<li><b>끄기</b>: '알림 켜짐' 버튼을 다시 누르면 꺼져요.</li>
 <li><b>알림이 안 오면</b>: 휴대폰·브라우저 설정에서 data.likasuni.com 알림이 '허용'인지 확인해 주세요.</li>
-</ol>''' + ad() + f'''</details></div>
+</ol></details>
 {{NOTICES}}
 <h2 class="sec-h">영어 모의고사 핵심 자료</h2>
 <div class="svc">
-<a class="svc-c c3" href="/english/"><b>문항별 분석노트</b><span>18~20·25~29·41~45번 바로 보기, 21~24·30~40번은 카톡 요청</span><em>{note_files}개 문항</em></a>
-<a class="svc-c c2" href="/variants/"><b>변형문제</b><span>문항별 변형문제 PDF 전체 공개</span><em>{len(var_sess)}개 회차 · {var_files}개 문항</em></a>
+<a class="svc-c c3" href="/english/"><b>문항별 분석노트</b><span>번호별 분석노트 PDF · 없는 번호는 카톡으로 요청</span><em>{note_files}개 문항</em></a>
+<a class="svc-c c2" href="/variants/"><b>변형문제</b><span>문항별 변형문제 PDF 전체 공개</span><em>{len(var_sess)}개 회차</em></a>
 <a class="svc-c c5" href="/english/#words"><b>영어 단어 총정리</b><span>회차별 18~45번 핵심 어휘 정리</span><em>{len(word_sess)}개 회차</em></a>
 <a class="svc-c c4" href="/books/"><b>부교재 자료</b><span>수능특강 라이트·올림포스 등 분석노트·단어</span><em>{{NBOOKS}}권</em></a>
 </div>
