@@ -452,7 +452,16 @@ async function tabNotes() {
   const rtag = uid => roleOf.has(uid) ? ` <span style="font-size:.78rem;font-weight:700;color:${roleOf.get(uid) === 'teacher' ? '#b45309' : roleOf.get(uid) === 'parent' ? '#2f855a' : '#1e3a8a'}">[${ROLE[roleOf.get(uid)]}]</span>` : '';
   const rcnt = k => (mr || []).filter(r => r.role === k).length;
   if (error) return $('#panel').innerHTML = `<p class="muted">오류: ${esc(error.message)}</p>`;
-  const missing = data.filter(o => o.status === 'missing');
+  // 회원 요청 워크북 (2026-11-30 원장님): 바로 만들지 않고, 여기서 승인한 것만 예약 작업이 만들어요. 승인하지 않을 요청은 삭제
+  const isWbReq = o => o.status === 'missing' && o.query && o.query.req;
+  const wbWait = data.filter(o => isWbReq(o) && !o.query.ok), wbOk = data.filter(o => isWbReq(o) && o.query.ok);
+  window._wbq = Object.fromEntries(data.filter(isWbReq).map(o => [o.id, o.query]));
+  const wbRow = (o, ok) => `
+    <div class="nc-item"><div class="nc-main"><strong>${o.query.cat === 'vocab' ? '📘 어휘' : '📗 문법'} · ${esc(o.query.topic || o.label)}</strong>
+      <span class="meta">${esc(o.author_name || '회원')}${rtag(o.user_id)} · ${fmtDate(o.created_at)}${KAKAO_ISSUE[o.kakao_issue] ? ` · <b style="color:#c2410c">${KAKAO_ISSUE[o.kakao_issue]}</b>` : ''}</span></div>
+      ${ok ? '<span class="nc-cnt" style="color:#2f855a">승인함</span>' : `<button class="btn btn-navy btn-sm" onclick="wbApprove(${o.id})">승인</button>`}
+      <button class="btn btn-line btn-sm" onclick="wbDelete(${o.id})">삭제</button></div>`;
+  const missing = data.filter(o => o.status === 'missing' && !isWbReq(o));
   const waiting = data.filter(o => o.status === 'resolved');
   const sent = data.filter(o => o.status === 'sent');
   // 같은 자료는 한 줄로 묶어 요청한 학생 이름을 함께 (오래된 요청 순)
@@ -539,6 +548,11 @@ async function tabNotes() {
     <div class="card"><b>👥 요청하는 분들</b> <span class="meta">첫 요청 때 한 번 고름 · 2026-11-15부터</span>
       <p style="margin:6px 0 0">학생 <b>${rcnt('student')}명</b> · 선생님·강사 <b>${rcnt('teacher')}명</b> · 학부모 <b>${rcnt('parent')}명</b> <span class="meta">(모두 ${(mr || []).length}명)</span></p>
       <p class="meta" style="margin:4px 0 0">이름 옆 [학생]·[선생님·강사]·[학부모] 표시는 아래 '전송 기록 보기'에서 볼 수 있어요.</p></div>
+    ${wbWait.length + wbOk.length ? `<section class="nc-col" style="margin-top:14px;border-top:4px solid #1e3a8a">
+        <h2>✍️ 워크북 요청 <span class="meta">승인한 것만 만들어요 (매일 10:20·19:20 자동 제작 → 카톡 발송)</span></h2>
+        ${wbWait.map(o => wbRow(o, false)).join('') || '<p class="nc-empty">승인 기다리는 요청이 없어요.</p>'}
+        ${wbOk.length ? `<p class="meta" style="margin:10px 0 0"><b>승인함 · 만드는 중 ${wbOk.length}개</b></p>` + wbOk.map(o => wbRow(o, true)).join('') : ''}
+      </section>` : ''}
     <div class="nc-cols">
       <section class="nc-col todo">
         <h2>🛠️ 만들어야 할 자료 ${gm.length}개</h2>
@@ -557,6 +571,21 @@ async function tabNotes() {
       <h2 class="mt">보낸 자료 ${sent.length}건</h2>
       ${sent.map(row).join('') || '<div class="card"><p class="muted">아직 없어요.</p></div>'}
     </details>`;
+}
+
+// 워크북 요청 승인·삭제 (승인 = query.ok, 예약 작업 workbook-requests 가 승인된 것만 만듦)
+async function wbApprove(id) {
+  const { error } = await sb.from('note_orders').update({ query: { ...(window._wbq[id] || {}), ok: true } }).eq('id', id);
+  if (error) return toast('오류: ' + error.message);
+  toast('승인했어요. 다음 자동 제작 때(10:20·19:20) 만들어서 카톡으로 보내요.');
+  showTab('notes');
+}
+async function wbDelete(id) {
+  if (!confirm('이 워크북 요청을 삭제할까요? 요청한 회원의 내 자료함에서도 사라져요.')) return;
+  const { error } = await sb.from('note_orders').delete().eq('id', id);
+  if (error) return toast('오류: ' + error.message);
+  toast('삭제했어요.');
+  showTab('notes');
 }
 
 async function resolveNote(ids) {

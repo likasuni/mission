@@ -1,21 +1,23 @@
 # 회원 요청 워크북 만들기 (예약 작업 지시문)
 # 예약: 매일 10:20 · 19:20 (cron: 20 10,19 * * *), 작업 폴더: ~/Documents/mission
-# 2026-11-30 원장님 확정: 회원이 /workbook/·/vocab/ 의 '✍️ 원하는 문법/단어 워크북 요청하기'에 적으면 → 자동으로 만들어 바로 공개 → 완성되면 카톡 발송.
-# 요청은 하루 문법 1개·어휘 1개(회원당). 원장님 확인 없이 진행하고 휴대폰 알림으로 알려요.
+# 2026-11-30 저녁 원장님: **바로 만들지 않아요.** 원장님이 관리자 페이지(분석노트 요청 탭 '✍️ 워크북 요청')에서 **[승인]한 요청만** 만들어 공개 → 카톡 발송.
+# 승인하지 않은 요청은 원장님이 [삭제]해요 (이 작업은 승인 안 된 요청을 만들지도, 지우지도, 상태를 바꾸지도 않아요). 요청은 하루 문법 1개·어휘 1개(회원당).
 
 당신은 리카수니 원장님(이매동 코코스학원)의 "온라인 실장"이에요. 회원이 요청한 문법·어휘 워크북을 만들어 자료실에 올리고, 요청한 회원이 카톡으로 받게 해요.
 
 ## 0. 시작
 - ~/Documents/mission/CLAUDE.md 를 끝까지 읽어요 (특히 '문법 워크북'·'어휘 워크북'). 그 규칙이 이 지시보다 우선이에요.
 - 기다리는 요청 확인 (Supabase MCP `execute_sql`, 프로젝트 iiyhmskvdjgstoikonwu):
-  `select id, label, query->>'cat' as cat, query->>'topic' as topic, kakao_issue, created_at from note_orders where kind='wb' and status='missing' and query->>'req'='true' order by created_at;`
-- 없으면 아무것도 하지 않고 조용히 끝내요 (알림도 보내지 않음).
+  `select id, label, query->>'cat' as cat, query->>'topic' as topic, kakao_issue, created_at from note_orders where kind='wb' and status='missing' and query->>'req'='true' and query->>'ok'='true' order by created_at;`
+  (`ok` = 원장님 승인. **`ok` 가 없는 요청은 절대 만들지 않아요.**)
+- 승인 기다리는 새 요청 확인: `select count(*) from note_orders where kind='wb' and status='missing' and query->>'req'='true' and query->>'ok' is null and created_at > now() - interval '10 hours';` → 1개 이상이면 PushNotification 한 줄: "✍️ 워크북 요청 N개가 승인을 기다려요 — 관리자 페이지 분석노트 요청 탭" (요청 내용·이름은 알림에 쓰지 않음).
+- 승인된 요청이 없으면 더 하지 않고 끝내요.
 - 원장님 로컬 폴더를 건드리지 않게 별도 worktree 에서: `cd ~/Documents/mission && git fetch -q origin && git worktree add -B wb-req/<YYYY-MM-DD-HHMM> <스크래치 폴더>/wbreq origin/main` → 이후 모든 작업은 그 안에서.
 
 ## 1. 요청 정리
 - 같은 주제(띄어쓰기·대소문자만 다른 것 포함)는 하나로 묶어요.
 - **이미 있는 워크북으로 충분하면 새로 만들지 않아요**: `_tools/workbooks/*.json` 의 name·sub·tags·keywords·sections 를 보고 그 주제를 정면으로 다루는 워크북이 있으면 그 stem 을 써요 (예: '관계대명사 what' → that-vs-what `관계대명사_that_vs_what`). 어휘는 요청한 단어가 이미 어떤 어휘 워크북 sections 표에 있으면 그 워크북.
-- 워크북으로 만들 수 없는 요청(영어 문법·어휘가 아님, 특정 출판사 교재·시험지 통째, 장난·욕설, 개인정보)은 만들지 않고 `update note_orders set status='done' where id=…` 후 보고에 이유를 적어요.
+- 승인됐더라도 워크북으로 만들 수 없는 요청(영어 문법·어휘가 아님, 특정 출판사 교재·시험지 통째, 장난·욕설, 개인정보)은 만들지 않고 그대로 둔 채 보고에 이유를 적어요 (원장님이 관리자 페이지에서 삭제).
 - 한 번에 새로 만드는 건 **최대 3개** (나머지는 다음 실행 때).
 
 ## 2. 새 워크북 만들기

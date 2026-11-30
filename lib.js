@@ -436,7 +436,7 @@ async function myPage(user) {
     (m.ready.length ? `<ul class="my-list">${m.ready.map(x => `<li><span>${icon(x.kind)} ${short(x.label)}</span>${x.href ? `<a class="btn btn-gold btn-sm" href="${x.href}">워크북 받기</a>` : `<button type="button" class="btn btn-gold btn-sm" data-get='${esc(JSON.stringify({ kind: x.kind, ...x.query }))}'>카톡으로 받기</button>`}</li>`).join('')}</ul>`
       : '<p class="muted">지금 받을 자료가 없어요. 요청한 자료가 완성되면 여기에 나타나요.</p>') + '</section>' +
     `<section class="my-sec"><h2>⏳ 원장님이 만드는 중 <small>${m.making.length}개</small></h2>` +
-    (m.making.length ? `<ul class="my-list">${m.making.map(l => `<li><span>${short(l)}</span><span class="meta">${askedAt[l] ? day(askedAt[l]) + ' 요청' : ''}</span></li>`).join('')}</ul><p class="meta">보통 1~2일 걸려요. 처음 요청한 1개는 완성되면 카톡으로 자동으로 보내 드려요.</p>`
+    (m.making.length ? `<ul class="my-list">${m.making.map(l => `<li><span>${short(l)}</span><span class="meta">${askedAt[l] ? day(askedAt[l]) + ' 요청' : ''}${/워크북 요청:/.test(l) ? ' · 원장님 확인 후 제작' : ''}</span></li>`).join('')}</ul><p class="meta">보통 1~2일 걸려요. 워크북 요청은 원장님이 확인한 것만 만들어요. 처음 요청한 1개는 완성되면 카톡으로 자동으로 보내 드려요.</p>`
       : '<p class="muted">만드는 중인 자료가 없어요. <a href="/notes/#note-req">새 자료 요청하기 →</a></p>') + '</section>' +
     `<section class="my-sec"><h2>📥 받은 자료 <small>최근 30일 · ${got.length}개</small></h2>` +
     (got.length ? `<ul class="my-list">${got.map(o => `<li><span>${icon(o.kind)} ${o.kind === 'wb' && WB[o.query && o.query.wb] && WB[o.query.wb].n ? esc((/^어휘_/.test(o.query.wb) ? '어휘 워크북 · ' : '문법 워크북 · ') + WB[o.query.wb].n) : short(o.label)} <span class="meta">${day(o.created_at)}</span></span><span class="my-go">${noteLinks(o.kind, o.query, eb)} ${again(o)}</span></li>`).join('')}</ul>
@@ -798,7 +798,7 @@ async function wbAsk(user) {
   let g = card.dataset.cat !== 'vocab', what = g ? '문법' : '단어';
   const cats = () => home ? `<div class="wa-cats"><button type="button" data-c="grammar" class="${g ? 'on' : ''}">📗 문법</button><button type="button" data-c="vocab" class="${g ? '' : 'on'}">📘 어휘(단어)</button></div>` : '';
   const head = () => `<h2>✍️ 원하는 ${home ? '' : what + ' '}워크북 요청하기</h2>
-    <p class="muted">찾는 워크북이 없으면 ${home ? '문법 이름이나 헷갈리는 단어' : g ? '문법 이름' : '헷갈리는 단어'}를 적어 주세요. 원장님이 워크북(정리 + 연습문제 20문항 + 정답·해설)을 만들어 자료실에 올리고, 완성되면 <b>카카오톡 '나와의 채팅'으로 보내 드려요</b>. 보통 하루 안에 와요. (${home ? '요청은 하루 문법 1개 · 어휘 1개' : (g ? '문법' : '어휘') + ' 요청은 하루 1개'})</p>` + cats();
+    <p class="muted">찾는 워크북이 없으면 ${home ? '문법 이름이나 헷갈리는 단어' : g ? '문법 이름' : '헷갈리는 단어'}를 적어 주세요. 원장님이 요청을 확인한 뒤 워크북(정리 + 연습문제 20문항 + 정답·해설)을 만들어 자료실에 올리고, 완성되면 <b>카카오톡 '나와의 채팅'으로 보내 드려요</b>. 요청에 따라 만들지 않을 수도 있어요. (${home ? '요청은 하루 문법 1개 · 어휘 1개' : (g ? '문법' : '어휘') + ' 요청은 하루 1개'})</p>` + cats();
   document.querySelectorAll('a[data-askcat]').forEach(a => a.addEventListener('click', () => setCat(a.dataset.askcat)));
   function setCat(c) {
     if (!home) return;
@@ -851,7 +851,7 @@ async function wbAsk(user) {
     go.disabled = false; go.textContent = '만들어 주세요';
     if (r.error) { out.innerHTML = `<p style="color:var(--danger)">${esc(r.error)}</p>`; return; }
     try { gtag('event', 'wb_ask', { cat: card.dataset.cat }); } catch (e) { /* 무시 */ }
-    out.innerHTML = `<div class="info-box"><b>✅ ${esc(topic)}</b> — ${r.dup ? '이미 요청해 둔 워크북이에요. 완성되면 카톡으로 보내 드려요.' : '요청 접수됐어요! 완성되면 카카오톡으로 보내 드려요.'}
+    out.innerHTML = `<div class="info-box"><b>✅ ${esc(topic)}</b> — ${r.dup ? '이미 요청해 둔 워크북이에요. 완성되면 카톡으로 보내 드려요.' : '요청 접수됐어요! 원장님이 확인한 뒤 만들어서 카카오톡으로 보내 드려요.'}
       <br><span class="meta">진행 상황은 <a href="/my/">📦 내 자료함</a>에서 볼 수 있어요.</span></div>` + (r.talk === false ? talkWarn(true) : pushAsk('워크북이 완성되면 알림으로도 받아 볼까요?'));
     inp.value = ''; delete inp.dataset.typed;
   }
