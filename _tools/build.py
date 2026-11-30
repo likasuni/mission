@@ -1159,7 +1159,7 @@ body = f'''<section class="hero"><h1>리카수니 영어 자료실</h1>
 <p><a href="/english/">영어 모의고사 전체 회차 보기 →</a></p></div>''' + f'''
 <h2 class="sec-h">전과목 기출문제</h2>
 <p class="muted">국어·수학·사회·과학·한국사까지 전과목 문제지·정답·해설 PDF도 함께 제공해요. 총 {len(sessions)}개 회차, {len(R):,}개 파일.</p>''' + tiles
-body = body.replace('<section id="recent-cmt">', memo_home + '<section id="recent-cmt">', 1).replace('<!--NSBAN-->', f'''<a class="ns-banner" href="/naesin/"><b>🔒 학교별 영어 내신 분석 <small>코코스 학원생 전용</small></b><span>{" · ".join(x["short"] for x in NAESIN)}</span><em>학교 목록 보기 →</em></a>''')  # 내신 띠: 자료 요청 상자 바로 아래 (2026-11-15)
+body = body.replace('<!--NSBAN-->', memo_home + '<!--NSBAN-->', 1).replace('<!--NSBAN-->', f'''<a class="ns-banner" href="/naesin/"><b>🔒 학교별 영어 내신 분석 <small>코코스 학원생 전용</small></b><span>{" · ".join(x["short"] for x in NAESIN)}</span><em>학교 목록 보기 →</em></a>''')  # 내신 띠: 자료 요청 상자 바로 아래 (2026-11-15)
 
 # ---------- 영어 모의고사 허브 ----------
 # 2026-11-27 원장님: 숫자 표(분석노트·변형문제·단어 개수)는 오해가 생겨서 빼고, 회차만 누르기 쉽게 연도별 버튼으로.
