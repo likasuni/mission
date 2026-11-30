@@ -194,7 +194,7 @@ footer a { color: var(--muted); margin: 0 6px; }
 .nav-sub-in a { padding: 6px 12px; border-radius: 99px; background: #fff; border: 1px solid #d6def0; font-size: .85rem; font-weight: 700; color: var(--navy); text-decoration: none; white-space: nowrap; }
 .nav-sub-in a.on { background: var(--navy); border-color: var(--navy); color: #fff; }
 @media (max-width: 480px) {
-  .nav-in { gap: 0; justify-content: space-between; padding: 0 8px; } .nav-in a, .nav-in .nav-g { padding: 11px 7px; font-size: .88rem; }
+  .nav-in { gap: 0; justify-content: space-between; padding: 0 8px; } .nav-in a, .nav-in .nav-g { padding: 11px 7px; font-size: .88rem; } .nav-in a[href="/"] { display: none; }
   .nav-sub-in { gap: 4px; padding: 7px 8px; justify-content: space-between; } .nav-sub-in a { padding: 5px 8px; font-size: .78rem; }
 }
 
