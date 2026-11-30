@@ -861,3 +861,6 @@ textarea:focus, input:focus { outline-color: var(--navy); }
 .pn2 a.nx { text-align: right; background: var(--navy); border-color: var(--navy); color: #fff; }
 .pn2 a.nx small { color: rgba(255,255,255,.8); }
 .pn2 a:hover { filter: brightness(1.06); }
+
+/* 공지사항: 휴대폰에선 내용을 한 줄로 줄여 첫 화면을 덜 차지하게 (2026-11-30) */
+@media (max-width: 640px) { #push-news a { padding: 7px 0; } #push-news .pn-b { flex: 1 1 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } }
