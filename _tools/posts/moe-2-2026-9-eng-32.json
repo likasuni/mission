@@ -1,0 +1,45 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 32,
+  "type": "빈칸 추론",
+  "points": 3,
+  "answer": 1,
+  "topic": "사람들은 다른 사람들과 공유되는 의미를 선호한다 (캠퍼스 호텔에 배정된 신입생의 불확실함)",
+  "date": "2026-12-01",
+  "keywords": ["2026년 9월 고2 모의고사 영어 32번", "2026 9월 고2 영어 32번 해설", "고2 9월 모의고사 32번 정답", "2026 고2 9모 영어 32번", "고2 모의고사 빈칸 추론", "cognitive motivations shared social understanding 지문", "are shared with other people"],
+  "lead": "2026년 9월 고2 모의고사 영어 32번은 사람들이 환경을 이해하려는 인지적 동기를 다룬 글의 빈칸 추론(3점) 문항이에요. 개인 욕실과 TV가 있는 캠퍼스 호텔에 살아도 학생들이 힘든 이유는 시설이 아니라 안정된 집단과 '공유된 사회적 이해'가 없기 때문이에요. 그래서 사람들이 선호하는 의미는 '다른 사람들과 공유되는' 것, 정답은 ①이에요.",
+  "flow": [
+    ["주장", "인지적 동기 중 가장 근본적인 것은 불확실한 상황에서 무슨 일이 일어날지 예측하려고 환경을 이해하게 하는 동기다. 무엇보다 사람들은 ( ) 의미를 만들기를 선호한다."],
+    ["예시: 기숙사 부족", "어떤 해에 대학의 예상보다 많은 사람이 입학 제안을 받아들이면, 꽤 많은 학생이 기숙사 휴게실이나 캠퍼스 호텔에서 살게 된다. 휴게실이 문제인 건 이해하기 쉽다(옷장이 없다)."],
+    ["의문", "그런데 캠퍼스 호텔 방은 뭐가 문제일까? 호텔에 사는 학생은 개인 욕실, 자기 TV, 더 큰 방을 쓴다."],
+    ["답", "호텔 생활이 문제인 이유는 그해 이웃이 될 사람들과 안정된 집단을 이루지 못해서다. 자신의 사회적 자리를 찾기 전까지 불확실함 속에서 기다려야 하고, 그 불확실함 자체가 문제다. 안정된 집단의 구성원일 때 생기는 공유된 사회적 이해가 없다."]
+  ],
+  "evidence": [
+    {"en": "Of the cognitive motivations, the most fundamental one encourages people to understand their environment to predict what is going to happen in case of uncertainties.", "ko": "인지적 동기 중에서 가장 근본적인 것은, 불확실한 경우에 무슨 일이 일어날지 예측하기 위해 사람들이 자신의 환경을 이해하도록 한다.", "note": "근거 1. 글의 중심 낱말은 '불확실함'이에요. 빈칸은 이 불확실함을 줄여 주는 의미가 어떤 것인지 묻고 있어요."},
+    {"en": "In fact, living in those hotels is problematic because the student residents are not a part of a stable group with people who will be their neighbors for the year;", "ko": "사실 그 호텔에서 사는 것은 문제가 되는데, 학생 거주자들이 그해 이웃이 될 사람들과 안정된 집단의 일부가 아니기 때문이다.", "note": "근거 2. 호텔의 문제는 시설이 아니라 '함께할 집단이 없다'는 점이에요."},
+    {"en": "The uncertainty itself is the problem. People lack a shared social understanding, normally developed from membership in a stable group.", "ko": "불확실함 자체가 문제다. 사람들은 보통 안정된 집단의 구성원 자격에서 생기는 공유된 사회적 이해가 부족하다.", "note": "최종 근거. a shared social understanding(공유된 사회적 이해)을 빈칸 자리에 맞게 바꿔 쓴 말이 are shared with other people이에요."}
+  ],
+  "choices": [
+    {"en": "① are shared with other people", "ko": "다른 사람들과 공유되는", "why": "정답. 마지막 문장의 a shared social understanding과 같은 말이에요. 사람들은 집단 안에서 함께 나누는 의미를 원해요."},
+    {"en": "② distinguish them from the majority", "ko": "그들을 다수와 구별하는", "why": "글과 반대. 학생들은 남과 달라지고 싶은 게 아니라 안정된 집단에 속하지 못해 힘들어해요."},
+    {"en": "③ reflect personal comfort and luxury", "ko": "개인의 편안함과 사치를 반영하는", "why": "호텔은 개인 욕실·TV·큰 방으로 더 편안한데도 문제라고 했어요. 편안함은 답이 아니에요."},
+    {"en": "④ can be proven through logical experiments", "ko": "논리적 실험으로 증명될 수 있는", "why": "실험이나 증명 이야기는 나오지 않아요. cognitive(인지적)만 보고 고르면 안 돼요."},
+    {"en": "⑤ remain flexible in rapidly changing environments", "ko": "빠르게 변하는 환경에서 유연하게 유지되는", "why": "글은 유연함이 아니라 '안정된(stable)' 집단을 강조해요. environment만 보고 고르면 안 돼요."}
+  ],
+  "grammar": [
+    {"t": "encourage + 목적어 + to부정사 / in case of + 명사", "ex": "the most fundamental one encourages people to understand their environment to predict what is going to happen in case of uncertainties.", "d": "encourage A to V = A가 ~하도록 하다. one = cognitive motivation. in case of 뒤에는 명사, in case 뒤에는 절이 와요."},
+    {"t": "end up + -ing", "ex": "quite a few students end up living in dorm lounges or campus hotels.", "d": "'결국 ~하게 되다'. end up to live 는 틀려요."},
+    {"t": "가주어 it + 간접의문문", "ex": "It is easy to understand why living in the lounge is problematic.", "d": "It = to understand ~. why + 주어(living in the lounge) + 동사(is) 순서예요. 동명사 주어는 단수 취급."},
+    {"t": "재귀대명사 강조 용법", "ex": "The uncertainty itself is the problem.", "d": "itself 는 주어를 강조해요('불확실함 그 자체'). 빼도 문장이 성립해요."},
+    {"t": "타동사 lack / 과거분사 후치 수식", "ex": "People lack a shared social understanding, normally developed from membership in a stable group.", "d": "lack 은 타동사라 전치사 없이 목적어를 받아요(lack of X, 명사일 땐 a lack of). developed 는 understanding 을 뒤에서 꾸미는 과거분사예요."}
+  ],
+  "vocab": [["cognitive", "인지적인"], ["motivation", "동기"], ["fundamental", "근본적인"], ["predict", "예측하다"], ["uncertainty", "불확실성"], ["in case of", "~의 경우에"], ["admission", "입학"], ["end up -ing", "결국 ~하게 되다"], ["dorm lounge", "기숙사 휴게실"], ["problematic", "문제가 되는"], ["for one thing", "우선 한 가지는"], ["after all", "어쨌든"], ["resident", "거주자"], ["stable", "안정된"], ["niche", "적소, 알맞은 자리"], ["lack", "~이 부족하다"], ["membership", "구성원 자격"], ["distinguish", "구별하다"]],
+  "summary": {"en": "People prefer meanings shared with others, so students in comfortable hotels still suffer because they lack a stable group and shared understanding.", "ko": "사람들은 다른 사람들과 공유되는 의미를 선호하므로, 편안한 호텔의 학생들도 안정된 집단과 공유된 이해가 없어 힘들어한다."},
+  "writing": {"en": "People lack a shared social understanding, normally developed from membership in a stable group.", "ko": "사람들은 보통 안정된 집단의 구성원 자격에서 생기는 공유된 사회적 이해가 부족하다."},
+  "tip": "빈칸이 글 앞쪽에 있으면 예시의 결론(마지막 두세 문장)에서 답을 찾으세요. 이 글은 '호텔이 더 편한데 왜 문제지?'라는 물음에 대한 답(안정된 집단이 없음 → 공유된 이해가 없음)이 곧 빈칸이에요. shared 라는 낱말이 선택지 ①에 그대로 다시 나와요.",
+  "faq": [
+    ["2026년 9월 고2 모의고사 영어 32번 정답은?", "① are shared with other people이에요. 편안한 캠퍼스 호텔에 살아도 안정된 집단과 공유된 사회적 이해가 없어 힘들다는 예시에서, 사람들은 다른 사람들과 공유되는 의미를 선호한다는 것을 알 수 있어요."],
+    ["2026 9월 고2 32번은 어떤 유형인가요?", "빈칸 추론(3점)이에요. 불확실함을 줄이려는 인지적 동기를 대학 기숙사 배정 예시로 설명하는 지문이에요."],
+    ["lack of a shared understanding 이라고 쓰면 안 되나요?", "동사로 쓸 때는 안 돼요. lack 은 타동사라 People lack a shared social understanding 처럼 바로 목적어가 와요. 명사로 쓸 때만 a lack of ~ 예요."]
+  ]
+}
