@@ -14,6 +14,12 @@
   var css = document.createElement('style'); css.textContent = CSS; document.head.appendChild(css);
   root.setAttribute('style', ROOTSTYLE);
   root.innerHTML = INNER;
+  // 글·페이지 화면에서는 게시판을 본문 아래로 옮김 (2026-12-01 원장님: 글을 열면 게시판이 본문보다 위라 제목이 한 화면 넘게 밀려 있었음).
+  // 첫 화면·목록에서는 지금 자리 그대로. 본문 가젯(Blog1)을 못 찾으면 옮기지 않아요.
+  if (/^\/\d{4}\/\d{1,2}\/[^\/]+\.html$/.test(location.pathname) || /^\/p\/[^\/]+\.html$/.test(location.pathname)) {
+    var wrap = root.closest ? (root.closest('.widget') || root) : root, blog = document.getElementById('Blog1');
+    if (blog && blog.parentNode && !blog.contains(wrap)) { try { blog.parentNode.insertBefore(wrap, blog.nextSibling); } catch (e) { /* 그대로 둠 */ } }
+  }
   // 옛 홈 위젯(요청 상자가 든 v5)이 아직 붙어 있으면 버튼이 두 번 나오지 않게 숨김
   if (document.querySelector('#lk .req')) { var rb0 = root.querySelector('.lks-rbs'); if (rb0) rb0.style.display = 'none'; }
   // 가젯 제목 숨기기 (:has 를 모르는 옛 브라우저용)
