@@ -421,7 +421,7 @@ async function myPage(user) {
   const seen = new Set(), got = (sent || []).filter(o => !seen.has(o.label) && seen.add(o.label));
   const WB = window.WB_MAP || {};
   const again = o => {
-    if (o.kind === 'wb') { const w = WB[o.query && o.query.wb]; return w ? `<a class="btn btn-line btn-sm" href="/workbook/${w}/#wb-req">워크북 다시 받기</a>` : ''; }
+    if (o.kind === 'wb') { const w = WB[o.query && o.query.wb]; return w ? `<a class="btn btn-line btn-sm" href="/workbook/${w.s || w}/#wb-req">워크북 다시 받기</a>` : ''; }
     if (o.kind === 'moe' || o.kind === 'book') return `<button type="button" class="btn btn-line btn-sm" data-get='${esc(JSON.stringify({ kind: o.kind, ...(o.query || {}), auto: undefined }))}'>다시 받기</button>`;
     return '';
   };
@@ -434,7 +434,7 @@ async function myPage(user) {
     (m.making.length ? `<ul class="my-list">${m.making.map(l => `<li><span>${short(l)}</span><span class="meta">${askedAt[l] ? day(askedAt[l]) + ' 요청' : ''}</span></li>`).join('')}</ul><p class="meta">보통 1~2일 걸려요. 처음 요청한 1개는 완성되면 카톡으로 자동으로 보내 드려요.</p>`
       : '<p class="muted">만드는 중인 자료가 없어요. <a href="/notes/#note-req">새 자료 요청하기 →</a></p>') + '</section>' +
     `<section class="my-sec"><h2>📥 받은 자료 <small>최근 30일 · ${got.length}개</small></h2>` +
-    (got.length ? `<ul class="my-list">${got.map(o => `<li><span>${icon(o.kind)} ${short(o.label)} <span class="meta">${day(o.created_at)}</span></span><span class="my-go">${noteLinks(o.kind, o.query, eb)} ${again(o)}</span></li>`).join('')}</ul>
+    (got.length ? `<ul class="my-list">${got.map(o => `<li><span>${icon(o.kind)} ${o.kind === 'wb' && WB[o.query && o.query.wb] && WB[o.query.wb].n ? esc((/^어휘_/.test(o.query.wb) ? '어휘 워크북 · ' : '문법 워크북 · ') + WB[o.query.wb].n) : short(o.label)} <span class="meta">${day(o.created_at)}</span></span><span class="my-go">${noteLinks(o.kind, o.query, eb)} ${again(o)}</span></li>`).join('')}</ul>
       <p class="meta">카톡 링크는 24시간이 지나면 닫혀요. 다시 필요하면 [다시 받기]를 눌러요 (오늘 받을 수 있는 개수에 들어가요: 분석노트 모의고사 1개·부교재 1개, 워크북 문법 2개·어휘 2개).</p>`
       : '<p class="muted">최근 30일 동안 받은 자료가 없어요.</p>') + '</section>' +
     `<p class="mt"><a class="btn btn-navy btn-sm" href="/notes/#note-req">분석노트 요청하기</a> <a class="btn btn-line btn-sm" href="/workbook/">문법 워크북</a> <a class="btn btn-line btn-sm" href="/vocab/">어휘 워크북</a></p>`;
