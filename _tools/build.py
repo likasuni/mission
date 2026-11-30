@@ -1091,10 +1091,10 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' 2단 (2026-11-30 원장님)
     ws.sort(key=lambda w: (w['date'], w.get('no', 0)), reverse=True)
     def col(title, lst, act, ph, more):
         li = ''.join(f'<li><a href="/workbook/{w["slug"]}/" style="padding:7px 0"><small>{w["date"][5:].replace("-", ".")} · {e(w.get("pack_short", ""))}</small> '
-                     f'<b style="font-size:.95rem">{e(w["name"])}</b></a></li>' for w in lst[:4])
+                     f'<b style="font-size:.95rem">{e(w["name"])}</b></a></li>' for w in lst[:3])
         return (f'<div class="wbh-c"><h3>{title} <small>{len(lst)}종</small></h3>'
                 f'<form action="{act}" method="get" class="wbh-f"><input name="q" type="search" placeholder="{ph}" aria-label="{e(more)} 검색"><button class="btn btn-navy btn-sm" type="submit">검색</button></form>'
-                f'<ul class="mm-list">{li}</ul><p style="margin:6px 0 0"><a href="{act}">{more} 전체 보기 →</a> · <a href="#wb-ask" data-askcat="{"grammar" if "문법" in more else "vocab"}">✍️ 없는 {"문법" if "문법" in more else "단어"} 요청</a></p></div>')
+                f'<ul class="mm-list">{li}</ul><p style="margin:6px 0 0"><a href="{act}">{more} 전체 보기 →</a></p></div>')
     g = [w for w in ws if w.get('cat') != 'vocab']; v = [w for w in ws if w.get('cat') == 'vocab']
     css = ('<style>.wbh-cols{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px}.wbh-c{min-width:0}.wbh-c h3{margin:6px 0 2px;font-size:1rem;color:var(--navy-d)}'
            '.wbh-c h3 small{color:var(--muted);font-size:.78rem;font-weight:600}.wbh-f{display:flex;gap:6px;margin:6px 0 2px}.wbh-f input{flex:1;min-width:0;font-size:.95rem;padding:9px 12px;border:1.5px solid #c9d6f5;border-radius:10px}'
@@ -1125,13 +1125,14 @@ word_sess = [k for k in en_sess if k in WORDS]
 body = f'''<section class="hero"><h1>리카수니 영어 자료실</h1>
 <p>고1·고2·고3 영어 모의고사를 회차별로 정리했어요. 리카수니 원장이 직접 만든 <b>분석노트·변형문제·단어</b>를 무료로 받아 가세요.</p></section>
 <div class="push-wrap"><button class="push-btn push-bar" type="button"><span class="pi">🔔</span><span class="pt">새 자료 알림 받기</span><small>새 분석노트·해설이 올라오면 휴대폰으로 바로 알려 드려요</small></button>
-<div class="push-help"><ol>
+<style>.push-help summary{{position:static;display:inline-block}}.push-help:not([open]){{border:0;background:none;padding:0;margin-top:6px}}.push-help[open] summary{{margin-bottom:8px}}</style>
+<details class="push-help"><summary>알림 켜는 법</summary><ol>
 <li><b>켜기</b>: 위 칸을 누르고 알림 <b>'허용'</b>을 눌러 주세요. 휴대폰·PC 크롬, 삼성 인터넷, 엣지에서 바로 돼요.</li>
 <li><b>아이폰·아이패드</b>: 사파리 아래 공유 버튼 → <b>'홈 화면에 추가'</b> → 홈 화면의 '리카수니' 아이콘으로 열고 칸을 눌러 주세요 (iOS 16.4 이상).</li>
 <li><b>언제 오나요</b>: 새 분석노트·해설이 올라오면 알려 드려요. 하루 1~2번 정도만 보내요.</li>
 <li><b>끄기</b>: '알림 켜짐' 칸을 다시 누르면 꺼져요.</li>
 <li><b>알림이 안 오면</b>: 휴대폰·브라우저 설정에서 data.likasuni.com 알림이 '허용'인지 확인해 주세요.</li>
-</ol>''' + ad() + f'''</div></div>
+</ol>''' + ad() + f'''</details></div>
 {{NOTICES}}
 <h2 class="sec-h">영어 모의고사 핵심 자료</h2>
 <div class="svc">
@@ -1140,6 +1141,11 @@ body = f'''<section class="hero"><h1>리카수니 영어 자료실</h1>
 <a class="svc-c c5" href="/english/#words"><b>영어 단어 총정리</b><span>회차별 18~45번 핵심 어휘 정리</span><em>{len(word_sess)}개 회차</em></a>
 <a class="svc-c c4" href="/books/"><b>부교재 자료</b><span>수능특강 라이트·올림포스 등 분석노트·단어</span><em>{{NBOOKS}}권</em></a>
 </div>
+<h2 class="sec-h">최근 영어 모의고사</h2>
+<div class="card"><div class="chips chip-grid">''' + ''.join(
+    f'<a class="chip" href="{subj_url(k, "영어")}">{e(s_name(k))}</a>' for k in sorted(en_sess, key=lambda k: (-s_year(k), -k[3], k[1]))[:6]) + '''</div>
+<p><a href="/english/">영어 모의고사 전체 회차 보기 →</a></p></div>''' + f'''
+<!--WBHOME-->
 <section class="rq-box"><div class="rq-box-h"><b>자료 요청</b><span>필요한 자료를 고르면 카카오톡으로 받아요</span></div>
 {LIM_NOTE}
 <div class="rq-box-btns"><a class="rqb r1" href="/notes/"><b>모의고사 분석노트</b><small>18~45번 · 하루 1개 무료</small></a>
@@ -1152,14 +1158,10 @@ body = f'''<section class="hero"><h1>리카수니 영어 자료실</h1>
 ''' + ad(True).replace('class="ad-slot"', 'class="ad-slot rc-ad"') + '''
 <div id="talk" class="tk-in"><div class="tk-h"><b>신간교재 요청</b><span>"이 신간 교재 자료도 받을 수 있나요?" 원장님께 물어보세요 · 목록에 없는 자료 문의도 여기에</span><a class="tk-books" href="/books/news/">📘 신간교재 보러가기 →</a></div>
 <div class="tk-form"></div><div class="tk-list"><p class="muted">불러오는 중...</p></div></div></div></section>
-<!--NSBAN-->
-<h2 class="sec-h">최근 영어 모의고사</h2>
-<div class="card"><div class="chips chip-grid">''' + ''.join(
-    f'<a class="chip" href="{subj_url(k, "영어")}">{e(s_name(k))}</a>' for k in sorted(en_sess, key=lambda k: (-s_year(k), -k[3], k[1]))[:9]) + '''</div>
-<p><a href="/english/">영어 모의고사 전체 회차 보기 →</a></p></div>''' + f'''
+<!--NSBAN-->''' + f'''
 <h2 class="sec-h">전과목 기출문제</h2>
 <p class="muted">국어·수학·사회·과학·한국사까지 전과목 문제지·정답·해설 PDF도 함께 제공해요. 총 {len(sessions)}개 회차, {len(R):,}개 파일.</p>''' + tiles
-body = body.replace('<!--NSBAN-->', memo_home + '<!--NSBAN-->', 1).replace('<!--NSBAN-->', f'''<a class="ns-banner" href="/naesin/"><b>🔒 학교별 영어 내신 분석 <small>코코스 학원생 전용</small></b><span>{" · ".join(x["short"] for x in NAESIN)}</span><em>학교 목록 보기 →</em></a>''')  # 내신 띠: 자료 요청 상자 바로 아래 (2026-11-15)
+body = body.replace('<!--WBHOME-->', memo_home, 1).replace('<!--NSBAN-->', f'''<a class="ns-banner" href="/naesin/"><b>🔒 학교별 영어 내신 분석 <small>코코스 학원생 전용</small></b><span>{" · ".join(x["short"] for x in NAESIN)}</span><em>학교 목록 보기 →</em></a>''')  # 내신 띠: 자료 요청 상자 바로 아래 (2026-11-15)
 
 # ---------- 영어 모의고사 허브 ----------
 # 2026-11-27 원장님: 숫자 표(분석노트·변형문제·단어 개수)는 오해가 생겨서 빼고, 회차만 누르기 쉽게 연도별 버튼으로.
