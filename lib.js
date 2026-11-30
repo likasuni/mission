@@ -794,18 +794,29 @@ async function wbRequest(user) {
 async function wbAsk(user) {
   const card = document.getElementById('wb-ask');
   if (!card) return;
-  const g = card.dataset.cat !== 'vocab', what = g ? '문법' : '단어';
-  const head = `<h2>✍️ 원하는 ${what} 워크북 요청하기</h2>
-    <p class="muted">찾는 워크북이 없으면 ${g ? '문법 이름' : '헷갈리는 단어'}을 적어 주세요. 원장님이 워크북(정리 + 연습문제 20문항 + 정답·해설)을 만들어 자료실에 올리고, 완성되면 <b>카카오톡 '나와의 채팅'으로 보내 드려요</b>. 보통 하루 안에 와요. (${g ? '문법' : '어휘'} 요청은 하루 1개)</p>`;
+  const home = !!card.dataset.home; // 첫 화면: [문법][어휘] 골라서 요청
+  let g = card.dataset.cat !== 'vocab', what = g ? '문법' : '단어';
+  const cats = () => home ? `<div class="wa-cats"><button type="button" data-c="grammar" class="${g ? 'on' : ''}">📗 문법</button><button type="button" data-c="vocab" class="${g ? '' : 'on'}">📘 어휘(단어)</button></div>` : '';
+  const head = () => `<h2>✍️ 원하는 ${home ? '' : what + ' '}워크북 요청하기</h2>
+    <p class="muted">찾는 워크북이 없으면 ${home ? '문법 이름이나 헷갈리는 단어' : g ? '문법 이름' : '헷갈리는 단어'}를 적어 주세요. 원장님이 워크북(정리 + 연습문제 20문항 + 정답·해설)을 만들어 자료실에 올리고, 완성되면 <b>카카오톡 '나와의 채팅'으로 보내 드려요</b>. 보통 하루 안에 와요. (${home ? '요청은 하루 문법 1개 · 어휘 1개' : (g ? '문법' : '어휘') + ' 요청은 하루 1개'})</p>` + cats();
+  document.querySelectorAll('a[data-askcat]').forEach(a => a.addEventListener('click', () => setCat(a.dataset.askcat)));
+  function setCat(c) {
+    if (!home) return;
+    card.dataset.cat = c; g = c !== 'vocab'; what = g ? '문법' : '단어';
+    card.querySelectorAll('.wa-cats button').forEach(b => b.classList.toggle('on', b.dataset.c === c));
+    const i = document.getElementById('wa-topic'); if (i) i.placeholder = g ? '예: 관계대명사 what, 가정법 과거, 분사구문' : '예: compose / comprise, economic / economical';
+  }
+  const bindCats = () => card.querySelectorAll('.wa-cats button').forEach(b => b.onclick = () => setCat(b.dataset.c));
   const isKakao = user && ((user.app_metadata?.providers || [user.app_metadata?.provider]).includes('kakao'));
-  if (!isKakao) { card.innerHTML = head + `<p class="muted">카카오로 로그인한 회원만 요청할 수 있어요.</p>${loginButtons()}`; return; }
-  card.innerHTML = head + `<div class="row"><input id="wa-topic" maxlength="40" placeholder="${g ? '예: 관계대명사 what, 가정법 과거, 분사구문' : '예: compose / comprise, economic / economical'}">
+  if (!isKakao) { card.innerHTML = head() + `<p class="muted">카카오로 로그인한 회원만 요청할 수 있어요.</p>${loginButtons()}`; bindCats(); return; }
+  card.innerHTML = head() + `<div class="row"><input id="wa-topic" maxlength="40" placeholder="${g ? '예: 관계대명사 what, 가정법 과거, 분사구문' : '예: compose / comprise, economic / economical'}">
     <button type="button" class="btn btn-navy" id="wa-go">만들어 주세요</button></div><div id="wa-out"></div>`;
+  bindCats();
   const inp = document.getElementById('wa-topic'), go = document.getElementById('wa-go'), out = document.getElementById('wa-out');
   const q = document.getElementById('wb-q'); // 검색해도 없을 때 그 말을 그대로 옮겨 줌
   if (q) q.addEventListener('input', () => { if (!inp.dataset.typed) inp.value = q.value.trim(); });
   inp.addEventListener('input', () => { inp.dataset.typed = '1'; });
-  try { const p = sessionStorage.getItem('wa-pending'); if (p) { const o = JSON.parse(p); if (o.cat === card.dataset.cat) { sessionStorage.removeItem('wa-pending'); inp.value = o.topic; setTimeout(() => send(true), 0); } } } catch (e) { /* 무시 */ }
+  try { const p = sessionStorage.getItem('wa-pending'); if (p) { const o = JSON.parse(p); if (home) setCat(o.cat); if (o.cat === card.dataset.cat) { sessionStorage.removeItem('wa-pending'); inp.value = o.topic; setTimeout(() => send(true), 0); } } } catch (e) { /* 무시 */ }
   async function send(retried) {
     const topic = inp.value.trim().replace(/\s+/g, ' ');
     if (topic.length < 2) { toast(`원하는 ${what}을 2글자 이상 적어 주세요.`); return inp.focus(); }

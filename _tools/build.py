@@ -392,7 +392,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
 /* 로그인·댓글 기능은 필요할 때만 불러옴: 로그인했던 회원 / 댓글 영역 근처까지 스크롤 / 로그인 버튼 클릭 */
 (function () {{
   if (location.pathname.indexOf('/notes') === 0 && location.hash === '#etc-req') {{ location.replace('/#talk'); return; }}  /* 옛 기타 자료 요청 → 자료 문의 (2026-11-14) */
-  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=5', '/lib.js?v=61'];
+  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=5', '/lib.js?v=62'];
   function next(i) {{ if (i >= srcs.length) {{ if (after) after(); return; }} var s = document.createElement('script'); s.src = srcs[i]; s.onload = function () {{ next(i + 1); }}; document.body.appendChild(s); }}
   function go() {{ if (!done) {{ done = true; next(0); }} }}
   window.lazyLogin = function () {{ after = function () {{ showLogin(); }}; if (done) {{ if (window.showLogin) showLogin(); }} else go(); }};
@@ -1094,15 +1094,20 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' 2단 (2026-11-30 원장님)
                      f'<b style="font-size:.95rem">{e(w["name"])}</b></a></li>' for w in lst[:4])
         return (f'<div class="wbh-c"><h3>{title} <small>{len(lst)}종</small></h3>'
                 f'<form action="{act}" method="get" class="wbh-f"><input name="q" type="search" placeholder="{ph}" aria-label="{e(more)} 검색"><button class="btn btn-navy btn-sm" type="submit">검색</button></form>'
-                f'<ul class="mm-list">{li}</ul><p style="margin:6px 0 0"><a href="{act}">{more} 전체 보기 →</a> · <a href="{act}#wb-ask">✍️ 없는 {"문법" if "문법" in more else "단어"} 요청</a></p></div>')
+                f'<ul class="mm-list">{li}</ul><p style="margin:6px 0 0"><a href="{act}">{more} 전체 보기 →</a> · <a href="#wb-ask" data-askcat="{"grammar" if "문법" in more else "vocab"}">✍️ 없는 {"문법" if "문법" in more else "단어"} 요청</a></p></div>')
     g = [w for w in ws if w.get('cat') != 'vocab']; v = [w for w in ws if w.get('cat') == 'vocab']
     css = ('<style>.wbh-cols{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px}.wbh-c{min-width:0}.wbh-c h3{margin:6px 0 2px;font-size:1rem;color:var(--navy-d)}'
            '.wbh-c h3 small{color:var(--muted);font-size:.78rem;font-weight:600}.wbh-f{display:flex;gap:6px;margin:6px 0 2px}.wbh-f input{flex:1;min-width:0;font-size:.95rem;padding:9px 12px;border:1.5px solid #c9d6f5;border-radius:10px}'
-           '@media(max-width:760px){.wbh-cols{grid-template-columns:1fr}.wbh-c+.wbh-c{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}}</style>')
+           '@media(max-width:760px){.wbh-cols{grid-template-columns:1fr}.wbh-c+.wbh-c{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}}'
+           '.wb-ask-home{margin-top:18px;padding:16px 18px;border:2px dashed #c9d6f5;border-radius:14px}.wb-ask-home h2{margin:0 0 4px;font-size:1.05rem}'
+           '.wb-ask-home .row{display:flex;gap:8px;flex-wrap:wrap}.wb-ask-home input{flex:1 1 220px;min-width:0;font-size:1rem;padding:11px 14px;border:1.5px solid #c9d6f5;border-radius:10px}'
+           '.wa-cats{display:flex;gap:6px;margin:6px 0 10px}.wa-cats button{border:1.5px solid #c9d6f5;background:#fff;border-radius:999px;padding:6px 14px;font-weight:700;cursor:pointer;color:var(--navy-d)}.wa-cats button.on{background:var(--navy);border-color:var(--navy);color:#fff}</style>')
     return (f'<section class="card mm-home" id="workbooks"><style>{MEMO_CSS}</style>{css}<h2 style="margin:0 0 2px;font-size:1.05rem">📚 워크북 PDF 받기 '
             '<small class="muted" style="font-size:.8rem;font-weight:600">정리 + 연습문제 20문항 + 정답 해설 · 카카오 로그인 후 문법 2개 · 어휘 2개 매일 카톡</small></h2>'
             '<div class="wbh-cols">' + col('📗 문법 워크북', g, '/workbook/', '문법 검색 (예: used to, 관계대명사)', '문법 워크북')
-            + col('📘 어휘 워크북', v, '/vocab/', '단어 검색 (예: adapt, lie)', '어휘 워크북') + '</div></section>')
+            + col('📘 어휘 워크북', v, '/vocab/', '단어 검색 (예: adapt, lie)', '어휘 워크북') + '</div>'
+            # 원하는 워크북 요청 칸 (2026-11-30 원장님: 첫 화면에도) — [문법][어휘] 골라서 요청, lib.js wbAsk
+            '<div class="wb-ask wb-ask-home" id="wb-ask" data-cat="grammar" data-home="1"><h2>✍️ 원하는 워크북 요청하기</h2><p class="muted">불러오는 중...</p></div></section>')
 memo_home = _wb_home()
 
 var_files = sum(len(dict(VAR[k])) for k in var_sess)
@@ -1483,7 +1488,7 @@ WB_CSS = _re.sub(r'\s+', ' ', """
 .wb-list .go{flex:none;font-size:.8rem;font-weight:700;color:#14532d;background:#e8f5ee;border-radius:8px;padding:4px 9px}
 @media(max-width:640px){.wb-list .tg{display:none}}
 .wb-empty{display:none;padding:16px 4px;color:var(--muted)}
-.wb-ask{margin-top:16px;border:2px dashed #c9d6f5}.wb-ask h2{margin-top:0}.wb-ask .row{display:flex;gap:8px;flex-wrap:wrap}.wb-ask input{flex:1 1 220px;min-width:0;font-size:1rem;padding:11px 14px;border:1.5px solid #c9d6f5;border-radius:10px}
+.wb-ask{margin-top:16px;border:2px dashed #c9d6f5}.wb-ask-home{padding:16px 18px;border-radius:14px}.wb-ask-home h2{font-size:1.05rem}.wa-cats{display:flex;gap:6px;margin:4px 0 10px}.wa-cats button{border:1.5px solid #c9d6f5;background:#fff;border-radius:999px;padding:6px 14px;font-weight:700;cursor:pointer;color:var(--navy-d)}.wa-cats button.on{background:var(--navy);border-color:var(--navy);color:#fff}.wb-ask h2{margin-top:0}.wb-ask .row{display:flex;gap:8px;flex-wrap:wrap}.wb-ask input{flex:1 1 220px;min-width:0;font-size:1rem;padding:11px 14px;border:1.5px solid #c9d6f5;border-radius:10px}
 .wb-cols{display:grid;grid-template-columns:1.35fr 1fr;gap:8px 28px;align-items:start}
 .wb-col{min-width:0}.wb-col h2{display:flex;align-items:baseline;gap:8px;font-size:1.05rem;margin:4px 0 8px;color:var(--navy-d)}.wb-col h2 small{color:var(--muted);font-weight:600;font-size:.8rem}
 .wb-col .wb-list .tg i+i{display:none}
