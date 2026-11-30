@@ -1127,6 +1127,8 @@ recent = '<div class="card"><h2>최근 회차</h2><div class="chips">' + ''.join
 en_sess = sorted([k for k in sessions if k[0] == 'moe' and '영어' in {r['subject'] for r in sessions[k]}], key=lambda k: (k[1], -s_year(k), -k[3]))
 note_files = sum(len(NOTES[k]) for k in en_sess)
 word_sess = [k for k in en_sess if k in WORDS]
+RQ_CSS = ('<style>.rq-in{margin:12px 0 0}.rq-in .rqb{min-height:60px;padding:10px 12px}'  # 자료 요청 버튼 3개를 요청 게시판 안으로 (2026-11-30 원장님: 겹치는 상자 합치기)
+          '@media(max-width:760px){.rq-in.rq-box-btns{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.rq-in .rqb{min-height:56px;padding:8px 6px;text-align:center}.rq-in .rqb b{font-size:.86rem}.rq-in .rqb small{display:none}}</style>')
 body = f'''<section class="hero"><h1>리카수니 영어 자료실</h1>
 <p>고1·고2·고3 영어 모의고사를 회차별로 정리했어요. 리카수니 원장이 직접 만든 <b>분석노트·변형문제·단어</b>를 무료로 받아 가세요.</p></section>
 <div class="push-wrap"><button class="push-btn push-bar" type="button"><span class="pi">🔔</span><span class="pt">새 자료 알림 받기</span><small>새 분석노트·해설이 올라오면 휴대폰으로 바로 알려 드려요</small></button>
@@ -1151,21 +1153,18 @@ body = f'''<section class="hero"><h1>리카수니 영어 자료실</h1>
     f'<a class="chip" href="{subj_url(k, "영어")}">{e(s_name(k))}</a>' for k in sorted(en_sess, key=lambda k: (-s_year(k), -k[3], k[1]))[:6]) + '''</div>
 <p><a href="/english/">영어 모의고사 전체 회차 보기 →</a></p></div>''' + f'''
 <!--WBHOME-->
-<section class="rq-box"><div class="rq-box-h"><b>자료 요청</b><span>필요한 자료를 고르면 카카오톡으로 받아요</span></div>
-{LIM_NOTE}
-<div class="rq-box-btns"><a class="rqb r1" href="/notes/"><b>모의고사 분석노트</b><small>18~45번 · 하루 1개 무료</small></a>
-<a class="rqb r2" href="/notes/?book=%EC%88%98%EB%8A%A5%ED%8A%B9%EA%B0%95%20%EB%9D%BC%EC%9D%B4%ED%8A%B8"><b>부교재 분석노트</b><small>수능특강 라이트·올림포스 등 · 하루 1개</small></a>
-<a class="rqb r3" href="/#talk"><b>신간교재 요청</b><small>신간 교재·목록에 없는 자료 문의</small></a></div>
-<p class="rq-box-ft">자료는 카톡 <b>'나와의 채팅'</b>으로 와요. · <a href="https://contents.premium.naver.com/likasuni/cocos/category" rel="noopener">부교재 강 단위 구매</a> · <a href="https://drive.google.com/open?id=105f20gSuhZvR44gCK6oW5mxn2-ZFG12J" target="_blank" rel="noopener">분석노트 샘플 보기</a></p></section>
-<section id="recent-cmt"><div class="rc-head"><span class="rc-live"><i></i>실시간</span><b class="rc-title">자료 요청 · 신간교재 요청</b></div>
-<div class="rc-body"><p class="rc-tip">없는 분석노트도 <b>카카오로 로그인</b>한 뒤 <b>요청</b>하면 원장님이 만들어 <b>카톡으로</b> 보내 드려요. 로그인할 때 <b>카톡 메시지 받기</b>에 동의해 주셔야 받을 수 있어요. 신간 교재나 목록에 없는 교재·단어 시험지·변형문제는 아래 <a href="#talk"><b>신간교재 요청</b></a>에 남겨 주세요.<button type="button" class="rc-login" onclick="showLogin()">💬 카카오로 로그인</button></p>
+<section id="recent-cmt">{RQ_CSS}<div class="rc-head"><span class="rc-live"><i></i>실시간</span><b class="rc-title">자료 요청 · 신간교재 요청</b></div>
+<div class="rc-body"><div class="rq-box-btns rq-in"><a class="rqb r1" href="/notes/"><b>모의고사 분석노트</b><small>18~45번 요청</small></a>
+<a class="rqb r2" href="/notes/?book=%EC%88%98%EB%8A%A5%ED%8A%B9%EA%B0%95%20%EB%9D%BC%EC%9D%B4%ED%8A%B8"><b>부교재 분석노트</b><small>수능특강 라이트·올림포스 등</small></a>
+<a class="rqb r3" href="#talk"><b>신간교재 요청</b><small>목록에 없는 자료 문의</small></a></div>
+<p class="rc-tip"><b>📌 하루 모의고사 1개 + 부교재 1개</b> 무료 (각각 1개씩, 자정에 다시 채워져요). <b>카카오로 로그인</b>해서 요청하면 카톡 <b>'나와의 채팅'</b>으로 보내 드려요 — 로그인할 때 <b>카톡 메시지 받기</b>에 동의해 주세요.<button type="button" class="rc-login" onclick="showLogin()">💬 카카오로 로그인</button><br><a href="https://contents.premium.naver.com/likasuni/cocos/category" rel="noopener">부교재 강 단위 구매</a> · <a href="https://drive.google.com/open?id=105f20gSuhZvR44gCK6oW5mxn2-ZFG12J" target="_blank" rel="noopener">분석노트 샘플 보기</a></p>
 <div class="rc-list"><p class="muted">불러오는 중...</p></div>
 ''' + ad(True).replace('class="ad-slot"', 'class="ad-slot rc-ad"') + '''
-<div id="talk" class="tk-in"><div class="tk-h"><b>신간교재 요청</b><span>"이 신간 교재 자료도 받을 수 있나요?" 원장님께 물어보세요 · 목록에 없는 자료 문의도 여기에</span><a class="tk-books" href="/books/news/">📘 신간교재 보러가기 →</a></div>
+<div id="talk" class="tk-in"><div class="tk-h"><b>신간교재 요청</b><span>"이 신간 교재 자료도 받을 수 있나요?" 원장님께 물어보세요 · 목록에 없는 자료 문의도 여기에</span></div>
 <div class="tk-form"></div><div class="tk-list"><p class="muted">불러오는 중...</p></div></div></div></section>
 <!--NSBAN-->''' + f'''
 <h2 class="sec-h">전과목 기출문제</h2>
-<p class="muted">국어·수학·사회·과학·한국사까지 전과목 문제지·정답·해설 PDF도 함께 제공해요. 총 {len(sessions)}개 회차, {len(R):,}개 파일.</p>''' + tiles
+<p class="muted" style="margin:-4px 0 10px">전과목 문제지·정답·해설 PDF · {len(sessions)}개 회차</p>''' + tiles
 body = body.replace('<!--WBHOME-->', memo_home, 1).replace('<!--NSBAN-->', f'''<a class="ns-banner" href="/naesin/"><b>🔒 학교별 영어 내신 분석 <small>코코스 학원생 전용</small></b><span>{" · ".join(x["short"] for x in NAESIN)}</span><em>학교 목록 보기 →</em></a>''')  # 내신 띠: 자료 요청 상자 바로 아래 (2026-11-15)
 
 # ---------- 영어 모의고사 허브 ----------
