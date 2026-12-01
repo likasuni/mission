@@ -260,7 +260,8 @@ def bysubj(rs):
 NAV = [('/', '홈'), ('moe', '모의고사'), ('/books/', '부교재'), ('wb', '워크북'), ('/books/news/', '신간 소개'), ('https://www.cocosedu.co.kr/', '코코스학원')]  # 코코스학원 = 학원 홈페이지로 바로 (2026-11-23 원장님, 블로그 메뉴와 같게). 내신 분석·학원 소식(/naesin/)은 첫 화면 띠·바닥 안내로
 LIM_NOTE = '<p class="lim-note"><b>📌 하루 최대 2개</b><span class="lim-pair"><span class="lim-k">모의고사 1개</span>+<span class="lim-k">부교재 1개</span></span><small>각각 1개씩만 돼요. 모의고사 2개, 부교재 2개는 안 돼요. (요청·받기 모두, 한국 시간 자정에 다시 채워져요)</small></p>'  # 2026-11-27 원장님, lib.js LIM_NOTE 와 같게
 WB_NAV = [('/workbook/', '📗 문법 워크북'), ('/vocab/', '📘 어휘 워크북')]  # '워크북▾' 한 메뉴로 묶음 (2026-11-30 원장님: 메뉴 줄이기) — 워크북 페이지들에선 아래 줄이 탭 역할
-MOE_NAV = [('/english/', '영어 PDF 자료받기'), ('/posts/', '📘 분석노트 전자책'), ('/exams/', '전과목 기출시험지')]  # /posts/ = 전자책 + 문항별 해설 (옛 '수업자료')
+MOE_NAV = [('/english/', '자료받기'), ('/variants/', '변형문제'), ('/words/', '단어'), ('/posts/', '📘 전자책'), ('/exams/', '전과목 기출')]  # 2026-12-01 원장님: 변형문제·단어를 아래 줄에 넣고 이름을 짧게(휴대폰 한 줄). 페이지 제목은 그대로
+#  # /posts/ = 전자책 + 문항별 해설 (옛 '수업자료')
 
 MANUAL_ADS = False  # 전체 페이지 직접 광고 끄기 (원장님 요청 2026-11-05). 다시 켜려면 True
 # 많이 보는 자리만 직접 광고, 모두 상자 안 맨 아래 (2026-11-05 원장님 확정): 해설(정답 근거 상자 · 핵심 어휘 상자), 전자책 1쪽 상자, 영어 회차 요청 상자. 자동광고는 애드센스에서 줄이기
@@ -338,7 +339,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
     ld = list(extra_ld) + ([{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         {"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + u} for i, (u, n) in enumerate(crumbs)]}] if crumbs else [])
     crumb_html = ('<nav class="crumb">' + ' › '.join(f'<a href="{u}">{e(n)}</a>' for u, n in crumbs) + '</nav>') if crumbs else ''
-    act = '/exams/' if (active.startswith('/moe/') or active == '/suneung/') else ('/english/' if active == '/variants/' else ('/naesin/' if active == '/news/' else active))  # 학년별·수능 페이지는 '기출문제' 메뉴에 불이 들어옴
+    act = '/exams/' if (active.startswith('/moe/') or active == '/suneung/') else ('/naesin/' if active == '/news/' else active)  # 학년별·수능 페이지는 '기출문제' 메뉴에 불이 들어옴
     g_on = act in [u for u, _ in MOE_NAV]
     # 모의고사: 누르면 모의고사 첫 페이지(/english/)로 이동 — 하위 줄은 모의고사 페이지들에서만 펼쳐짐 (2026-11-23 원장님: 다른 메뉴 위에서 하위 줄만 열려 헷갈림)
     w_on = act in [u for u, _ in WB_NAV]
@@ -1178,17 +1179,10 @@ body = f'''{HB_CSS}<section class="hband"><div class="hb-t"><p class="hb-chips">
 <li><b>끄기</b>: '알림 켜짐' 버튼을 다시 누르면 꺼져요.</li>
 <li><b>알림이 안 오면</b>: 휴대폰·브라우저 설정에서 data.likasuni.com 알림이 '허용'인지 확인해 주세요.</li>
 </ol></details>
-<h2 class="sec-h">영어 모의고사 핵심 자료</h2>
-<div class="svc">
-<a class="svc-c c3" href="/english/"><b>문항별 분석노트</b><span>번호별 분석노트 PDF · 없는 번호는 카톡으로 요청</span><em>{note_files}개 문항</em></a>
-<a class="svc-c c2" href="/variants/"><b>변형문제</b><span>문항별 변형문제 PDF 전체 공개</span><em>{len(var_sess)}개 회차</em></a>
-<a class="svc-c c5" href="/english/#words"><b>영어 단어 총정리</b><span>회차별 18~45번 핵심 어휘 정리</span><em>{len(word_sess)}개 회차</em></a>
-<a class="svc-c c4" href="/books/"><b>부교재 자료</b><span>수능특강 라이트·올림포스 등 분석노트·단어</span><em>{{NBOOKS}}권</em></a>
-</div>
 <h2 class="sec-h">최근 영어 모의고사</h2>
 <div class="card"><div class="chips chip-grid">''' + ''.join(
     f'<a class="chip" href="{subj_url(k, "영어")}">{e(s_name(k))}</a>' for k in sorted(en_sess, key=lambda k: (-s_year(k), -k[3], k[1]))[:6]) + '''</div>
-<p><a href="/english/">영어 모의고사 전체 회차 보기 →</a> · <a href="/exams/">전과목 기출문제(국어·수학·탐구) 보기 →</a></p></div>''' + f'''
+<p class="hm-links"><a href="/english/"><b>분석노트</b> ''' + f'{note_files}개' + '''</a><a href="/variants/"><b>변형문제</b> ''' + f'{len(var_sess)}회차' + '''</a><a href="/words/"><b>단어</b> ''' + f'{len(word_sess)}회차' + '''</a><a href="/books/"><b>부교재</b> {NBOOKS}권</a><a href="/exams/"><b>전과목 기출</b> 국어·수학·탐구</a></p></div>''' + f'''
 <!--WBHOME-->
 <section id="recent-cmt">{RQ_CSS}<div class="rc-head"><span class="rc-live"><i></i>실시간</span><b class="rc-title">자료 요청 · 신간교재 요청</b></div>
 <div class="rc-body"><div class="rq-box-btns rq-in"><a class="rqb r1" href="/notes/"><b>모의고사 분석노트</b><small>18~45번 요청</small></a>
@@ -1293,6 +1287,27 @@ vbody = ('''<h1 class="page-h1">모의고사 영어 변형문제 (무료)</h1>
 page('/variants/', '고1·고2 모의고사 영어 변형문제 PDF 무료 | 리카수니 자료실',
      '전국연합학력평가 고1·고2 영어 문항별 변형문제 PDF 무료 다운로드. 리카수니 원장 직접 제작.', vbody,
      [('/', '홈'), ('/variants/', '변형문제')], '/variants/')
+
+# ---------- 단어 모음 (2026-12-01 원장님: 첫 화면 '영어 단어 총정리' 카드가 갈 곳이 없었음 → 변형문제 모음과 같은 틀) ----------
+def word_block(g):
+    ks = [k for k in word_sess if k[1] == g]
+    if not ks: return ''
+    out = f'<div class="card"><h2>고{g} 영어 단어 총정리</h2>'
+    for y in sorted({s_year(k) for k in ks}, reverse=True):
+        out += f'<p class="grp">{y}년</p><div class="chips">' + ''.join(
+            f'<a class="chip" href="{subj_url(k, "영어")}#words">{k[3]}월</a>'
+            for k in sorted([x for x in ks if s_year(x) == y], key=lambda x: x[3])) + '</div>'
+    return out + '</div>'
+wbody = (f'''<h1 class="page-h1">모의고사 영어 단어 총정리 PDF (무료)</h1>
+<p class="lead">리카수니 원장이 전국연합학력평가 영어 18번부터 45번까지 지문의 핵심 어휘를 회차별로 정리한 단어 PDF예요. 단어 자료가 있는 {len(word_sess)}개 회차만 모았어요.</p>'''
+         + word_block(1) + word_block(2) + word_block(3) + '''<div class="card"><h2>이용 방법</h2><ul class="sum">
+<li>회차를 누르면 해당 회차 영어 페이지의 '영어 단어 총정리' 칸으로 이동해요.</li>
+<li>그 칸에서 단어 PDF를 바로 열고 내려받을 수 있어요.</li>
+<li>같은 페이지에서 문항별 분석노트·변형문제·원본 기출문제도 함께 이용할 수 있어요.</li>
+</ul></div>''' + ad())
+page('/words/', '고1·고2·고3 모의고사 영어 단어 총정리 PDF 무료 | 리카수니 자료실',
+     '전국연합학력평가 고1·고2·고3 영어 모의고사 회차별 단어 총정리 PDF 무료 다운로드. 18~45번 핵심 어휘, 리카수니 원장 직접 제작.', wbody,
+     [('/', '홈'), ('/words/', '영어 단어')], '/words/')
 
 # 자료 요청: 광고는 요청 네모칸 안 맨 아래에만 (따로 떨어진 광고는 뺌, 2026-11-04 원장님 확정). lib.js 가 #note-req 안만 다시 그려서 광고는 그대로 남음
 nbody = '''<h1 class="page-h1">자료 요청 <small>분석노트 · 단어 시험지 · 변형문제</small></h1>
@@ -1701,7 +1716,7 @@ def _sm_rank(p):
     q = p.strip('/').split('/')
     if p == '/': return 0
     if q[0] == 'naesin': return 1
-    if p in ('/english/', '/posts/', '/books/', '/variants/', '/exams/', '/notes/', '/memo/', '/news/', '/workbook/', '/vocab/'): return 2
+    if p in ('/english/', '/posts/', '/books/', '/variants/', '/words/', '/exams/', '/notes/', '/memo/', '/news/', '/workbook/', '/vocab/'): return 2
     if q[0] == 'workbook': return 3  # 문법 워크북
     if q[0] == 'news': return 3  # 학원 소식
     if p == '/books/news/': return 2  # 신간 소개 목록
