@@ -1,0 +1,43 @@
+[
+  {
+    "key": "basic",
+    "name": "용~한마리 영어듣기 Basic",
+    "query": "EBS 수능개념 김용지의 용한마리 영어듣기 Basic 2027",
+    "must": [
+      "한마리",
+      "듣기",
+      "Basic"
+    ],
+    "not": [
+      "2026",
+      "2025",
+      "독해",
+      "세트"
+    ],
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0931331&pageKey=9844652447&itemId=29489211924&vendorItemId=96397093306&traceid=V0-153-4d0fbaaa9b9ee59c&requestid=20261202080223566326323475&token=31850C%7CGM&pt=0&slot=1",
+    "product": "2027 EBS 수능개념 김용지의 용한마리 영어듣기 Basic (2028 수능대비)",
+    "image": "https://ads-partners.coupang.com/image1/aNe5CWJJZkej6O-QaKNDkpFJWnjexrX1492J5_TNvhtO5Is1ijNVrJ0YbURGuIHNmfGp9UjcXRHLs9WfMdn2weGsL7FIAqtqernUPxbXVhbqwusdfA7mqwe5ifS02GvOUZiYBLUEbv7e68knIwXasqRINGhpy3gkOTP-PWklXsFj2YAUgI-w3X35jwb8_nz4JMEgkaSFHTvulHD9DDSyuVF90sC13fwmMlZpJiKF_xlfeJhOaSd1q_nM49dX8o9bTVarLT_gY6cl5LFH2f5OV5Rul4wr8Uk5gInB0eROWdIF3fGEnGNM9s854_nmAyPaGKcKZV1TekPlpPfT5zJBqF8yjkjb33ZsSlIVHJxHz0Hs2_rHv4ezd_fW1Fhpv23qK1b5lV9AQWvfqmXrE8wM6_kgnI-uwHanVkteyaprvPwvPgYC5luBewxQ_StQSO8v12TupR5lmPhCUQc6EC22WeV5PAUIhQQ3GsN41l-tmFQmr9H8pEbVH7xJiUmtZaZQc0PesBFods4WOiwRBqd26Ekt7TZkAnJBRYDwJAce2w==",
+    "checked": "2026-12-02"
+  },
+  {
+    "key": "main",
+    "name": "용~한마리 영어듣기",
+    "query": "EBS 강의노트 수능개념 김용지의 용한마리 영어듣기 2027 2028 수능대비",
+    "must": [
+      "한마리",
+      "듣기"
+    ],
+    "not": [
+      "Basic",
+      "베이직",
+      "2026",
+      "2025",
+      "독해",
+      "세트"
+    ],
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0931331&pageKey=9842027427&itemId=29481105016&vendorItemId=96397100605&traceid=V0-153-17a00ba23adb88cc&requestid=20261202080226769272943710&token=31850C%7CGM&pt=0&slot=1",
+    "product": "EBS 수능개념 김용지의 용한마리 영어듣기 (2028수능대비)",
+    "image": "https://ads-partners.coupang.com/image1/FQ96QvYJi2fLeTo_FcqTLFCpekU1LwEf31ep3Xf0SetbRGZ1nt_kEHJWuHByqeph-n8yTLZd6zn1sFOOWTrQs9r_c8gm0zR09TA9sPIn7wGyz7dmgrJaLdOxU63SFEtnhiFVHu9u2_so7Jsrfh64kvCb88AtGvJjpnKSTxjOJxEpfjzkoDG2DNGqfujCb1ynYg95achKJyfbbBbggGKCCu4qvZRHJAgidd_VW8OZWRwKuvykIGoV8afHuW1QLSaKAM4IF7Kz-slz79oYq6Zm5w_nmdsAE-Alx-F_1RtvaYxD6_DgHSGNNIemDAbNvJ59z4IXHsWzbUc8m_OCZvL3LnRtc8xb8szYR3E22WbHRrQgpowGk_pFbsWarhACXe7eFf60G4FV8xf2NnEhFNn5EbjXHrcw7wsqT_92q-Fs2klb1eftjOhUmKEjcd05rsueE6n14a5BYXpawLq_E2My4kC3k1HZPuIGhz50ULiJUCkZosZItcXHRTWfdKzkh9aPSi2atSCuZN8MfRdlrTslb6DFcrhZalwo91rJh6j8l-Re",
+    "checked": "2026-12-02"
+  }
+]

@@ -1,0 +1,181 @@
+{
+  "no": 19,
+  "slug": "with-noun-participle",
+  "stem": "with_명사_분사_부대상황",
+  "date": "2026-12-03",
+  "name": "with + 명사 + 분사",
+  "level": "중·고등 어법",
+  "tags": [
+    "분사",
+    "부대상황",
+    "with"
+  ],
+  "title": "with + 명사 + 분사 부대상황 워크북 PDF – -ing vs p.p. 구별, with + 형용사·전치사구, 연습문제 20문항",
+  "h1": "with + 명사 + 분사 부대상황 워크북 PDF – -ing vs p.p. 구별과 연습문제 20문항",
+  "sub": "명사가 직접 하면 -ing, 명사가 당하면 p.p. — '~한 채로, ~하면서'의 부대상황 with",
+  "desc": "with + 명사 + 현재분사(명사가 ~하는 채로)와 with + 명사 + 과거분사(명사가 ~된 채로)의 차이, with + 명사 + 형용사·부사·전치사구, with his arms folded·with her legs crossed 같은 자주 나오는 표현, and/as 절로 바꿔 쓰기까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "with 명사 분사",
+    "부대상황 with",
+    "with 분사구문",
+    "with eyes closed",
+    "부대상황 문제 pdf",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · with로 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "<b>with + 명사 + 분사</b>는 '~한 채로, ~하면서'라는 뜻이에요. 명사가 <b>직접 하면 -ing</b>, 명사가 <b>당하면 p.p.</b>를 써요. 분사 대신 형용사·부사·전치사구도 올 수 있어요.",
+  "sections": [
+    {
+      "h": "① with + 명사 + -ing와 p.p.는 어떻게 다른가요?",
+      "body": "명사와 분사 사이에 '주어-동사' 관계가 있어요. 명사가 그 동작을 하면 -ing, 받으면 p.p.예요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "with + 명사 + -ing",
+          "명사가 ~하는 채로",
+          {
+            "en": "She sat on the sofa <b class=\"k\">with her cat sleeping</b> beside her.",
+            "ko": "그녀는 고양이가 옆에서 자는 채로 소파에 앉아 있었다."
+          }
+        ],
+        [
+          "with + 명사 + p.p.",
+          "명사가 ~된 채로",
+          {
+            "en": "He listened to the music <b class=\"k\">with his eyes closed</b>.",
+            "ko": "그는 눈을 감은 채로 음악을 들었다."
+          }
+        ],
+        [
+          "with + 명사 + 형용사",
+          "명사가 ~한 상태로",
+          {
+            "en": "Don't talk <b class=\"k\">with your mouth full</b>.",
+            "ko": "입에 음식이 가득한 채로 말하지 마라."
+          }
+        ],
+        [
+          "with + 명사 + 전치사구",
+          "명사가 ~에 있는 채로",
+          {
+            "en": "He stood <b class=\"k\">with his hands in his pockets</b>.",
+            "ko": "그는 주머니에 손을 넣은 채로 서 있었다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 자주 나오는 표현 구별하기",
+      "body": "몸의 일부(arms, legs, eyes)는 스스로 접거나 꼬는 게 아니라 '접힌·꼬인' 상태라서 p.p.를 써요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "with + arms folded / legs crossed",
+          "신체 부위는 p.p.",
+          {
+            "en": "Mina waited <b class=\"k\">with her arms folded</b>.",
+            "ko": "미나는 팔짱을 낀 채로 기다렸다."
+          }
+        ],
+        [
+          "with + engine running / tears running",
+          "스스로 움직이면 -ing",
+          {
+            "en": "The taxi waited <b class=\"k\">with its engine running</b>.",
+            "ko": "택시는 시동이 켜진 채로 기다렸다."
+          }
+        ],
+        [
+          "with + the TV on / the door open",
+          "부사·형용사 상태",
+          {
+            "en": "He fell asleep <b class=\"k\">with the TV on</b>.",
+            "ko": "그는 TV를 켜 둔 채로 잠들었다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 절로 바꿔 쓰기",
+      "body": "with 부대상황은 and나 as가 이끄는 절로 풀어 쓸 수 있어요. 이때 be동사가 다시 살아나요.",
+      "head": [
+        "with 구문",
+        "같은 뜻의 절",
+        "예문"
+      ],
+      "rows": [
+        [
+          "with + 명사 + -ing",
+          "and + 명사 + be + -ing",
+          {
+            "en": "She came home <b class=\"k\">with tears running</b> down her face.",
+            "ko": "= She came home, and tears were running down her face."
+          }
+        ],
+        [
+          "with + 명사 + p.p.",
+          "and + 명사 + be + p.p.",
+          {
+            "en": "He sat <b class=\"k\">with his legs crossed</b>.",
+            "ko": "= He sat, and his legs were crossed."
+          }
+        ],
+        [
+          "With + 명사 + -ing, (문장 앞)",
+          "As + 주어 + 동사",
+          {
+            "en": "<b class=\"k\">With night coming on</b>, we hurried home.",
+            "ko": "= As night was coming on, we hurried home."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "She stood there with her arms (folding / folded).",
+      "a": "<b>folded</b> — 팔은 '접힌' 상태(수동)"
+    },
+    {
+      "q": "The boy ran to me with his dog (following / followed) him.",
+      "a": "<b>following</b> — 개가 직접 따라옴(능동)"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: With his leg breaking, he couldn't play.",
+      "a": "<b>breaking → broken</b> — 다리는 '부러진' 상태"
+    },
+    {
+      "q": "Don't speak with your mouth (full / fully).",
+      "a": "<b>full</b> — with + 명사 + 형용사"
+    }
+  ],
+  "tip": "<b>with 뒤의 명사를 주어로 놓고 읽어 보는 것</b>이 핵심이에요. 'his eyes close? 눈이 스스로? → 감긴 상태 → closed'. 신체 부위는 거의 항상 p.p.예요.",
+  "faq": [
+    {
+      "q": "with + 명사 + 분사는 무슨 뜻인가요?",
+      "a": "'~한 채로, ~하면서'라는 뜻으로 주된 동작과 동시에 일어나는 상황(부대상황)을 나타내요. 예: He listened with his eyes closed.(눈을 감은 채로 들었다)"
+    },
+    {
+      "q": "-ing와 p.p.는 어떻게 고르나요?",
+      "a": "with 뒤 명사가 그 동작을 직접 하면 -ing(with the engine running), 동작을 받으면 p.p.(with his arms folded)예요. 명사를 주어로 놓고 해석해 보면 쉽게 구별돼요."
+    },
+    {
+      "q": "with + 명사 + 분사 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}
