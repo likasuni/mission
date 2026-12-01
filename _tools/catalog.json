@@ -3342,6 +3342,18 @@
 "month": 6,
 "subject": "독일어",
 "group": "제2외국어·한문",
+"kind": "문제",
+"id": "15FEIHB-g-7jQjLnl_22RqRwXRmgjckF_",
+"size": 399475,
+"title": "2016학년도 고3 6월 모의평가 - 독일어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 6,
+"subject": "독일어",
+"group": "제2외국어·한문",
 "kind": "해설",
 "id": "1iAI1vqUnoL1nqw_y2W_UF48Rcu_iHCck",
 "size": 133084,
@@ -3690,6 +3702,18 @@
 "month": 6,
 "subject": "스페인어",
 "group": "제2외국어·한문",
+"kind": "문제",
+"id": "1v9roXMHs7nUtV-em2-gSM6bWaW-Bp4b3",
+"size": 822103,
+"title": "2016학년도 고3 6월 모의평가 - 스페인어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 6,
+"subject": "스페인어",
+"group": "제2외국어·한문",
 "kind": "해설",
 "id": "1LwCuv5mHb92JTu7BXW8oXvvKLuxsx4_i",
 "size": 131064,
@@ -3898,6 +3922,18 @@
 "id": "1jKwRvraaziQDpGqGjRqnGe1F3F-ucxpt",
 "size": 337517,
 "title": "2016학년도 고3 6월 모의평가 직업탐구 - 농생명산업 정답 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 6,
+"subject": "프랑스어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1j5D7gvOqHsKSg2f5QC4bd3VwzJaCYaa6",
+"size": 1201203,
+"title": "2016학년도 고3 6월 모의평가 - 프랑스어 문제.pdf"
 },
 {
 "exam": "moe",
@@ -6532,6 +6568,18 @@
 "year": 2017,
 "grade": 2,
 "month": 3,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1QpyYlyO8m6nnfPQTami3iONi6u8kW1lv",
+"size": 131286,
+"title": "2017년 3월 고2 모의고사 생활과윤리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 3,
 "subject": "세계사",
 "group": "사회탐구",
 "kind": "문제",
@@ -7626,6 +7674,18 @@
 "month": 11,
 "subject": "생활과윤리",
 "group": "사회탐구",
+"kind": "문제",
+"id": "1KoULS7aDt7qn0CPhHZiXlgknviuqqv9c",
+"size": 683449,
+"title": "2017년 11월 고2 모의고사 생활과윤리 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 11,
+"subject": "생활과윤리",
+"group": "사회탐구",
 "kind": "해설",
 "id": "1yANDLEgm28t9sg9-QZRbIeqoLv9V3M-p",
 "size": 154551,
@@ -7654,6 +7714,18 @@
 "id": "1945C0z74hDnypImzUM_SPzyf-H71x9E3",
 "size": 170186,
 "title": "2017년 11월 고2 모의고사 사회탐구_ 세계사 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 11,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "문제",
+"id": "1CM_lufS9Po-XHtn52M7HXde5pA5-gXHD",
+"size": 1367368,
+"title": "2017년 11월 고2 모의고사 세계지리 문제.pdf"
 },
 {
 "exam": "moe",
@@ -23752,6 +23824,18 @@
 "year": 2020,
 "grade": 2,
 "month": 11,
+"subject": "경제",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1s4_Afs8txqT6eGGp4UuWsDUr4WlQY8sk",
+"size": 124564,
+"title": "2020년 11월 고2 모의고사 경제 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2020,
+"grade": 2,
+"month": 11,
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
@@ -23800,6 +23884,18 @@
 "year": 2020,
 "grade": 2,
 "month": 11,
+"subject": "동아시아사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "17-1ZzOiUU-kqYtMLZE6S1yFA3kIBJJcc",
+"size": 168748,
+"title": "2020년 11월 고2 모의고사 동아시아사 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2020,
+"grade": 2,
+"month": 11,
 "subject": "물리학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -23830,6 +23926,18 @@
 "id": "18g1NHFcs7N6dnOK1OACe5MHSsU6-1hXc",
 "size": 407312,
 "title": "2020년-11월-고2-모의고사-사회문화-문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2020,
+"grade": 2,
+"month": 11,
+"subject": "사회문화",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1OodjY1dgezhqCbP2LTZv4W3MXC2Qb-7m",
+"size": 129760,
+"title": "2020년 11월 고2 모의고사 사회문화 해설.pdf"
 },
 {
 "exam": "moe",
@@ -23872,6 +23980,18 @@
 "year": 2020,
 "grade": 2,
 "month": 11,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "18_dWlMeHHbwshBfRB9QVkFWckuqoReuN",
+"size": 154017,
+"title": "2020년 11월 고2 모의고사 생활과윤리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2020,
+"grade": 2,
+"month": 11,
 "subject": "세계사",
 "group": "사회탐구",
 "kind": "문제",
@@ -23884,12 +24004,36 @@
 "year": 2020,
 "grade": 2,
 "month": 11,
+"subject": "세계사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1l3lf4rjp_G02z8xmXEcB8yZ-ZrsR413B",
+"size": 172578,
+"title": "2020년 11월 고2 모의고사 세계사 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2020,
+"grade": 2,
+"month": 11,
 "subject": "세계지리",
 "group": "사회탐구",
 "kind": "문제",
 "id": "1UE2qLq7SwIPk_7VQRWONq8KVFCyjyKmy",
 "size": 1414941,
 "title": "2020년-11월-고2-모의고사-세계지리-문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2020,
+"grade": 2,
+"month": 11,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1yjlDVpxFJxqB3rYvDgXZKZ8CcfBtwHhl",
+"size": 150062,
+"title": "2020년 11월 고2 모의고사 세계지리 해설.pdf"
 },
 {
 "exam": "moe",
@@ -23968,12 +24112,36 @@
 "year": 2020,
 "grade": 2,
 "month": 11,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1ZrGcyM5Y3Tk05DM2a5C4RZe5pzZhPfvv",
+"size": 179748,
+"title": "2020년 11월 고2 모의고사 윤리와사상 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2020,
+"grade": 2,
+"month": 11,
 "subject": "정치와법",
 "group": "사회탐구",
 "kind": "문제",
 "id": "1A4vfnFfyASh53RmVvXDcJYdtZgVlxDxp",
 "size": 449836,
 "title": "2020년-11월-고2-모의고사-정치와법-문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2020,
+"grade": 2,
+"month": 11,
+"subject": "정치와법",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1D11MDowEolEIN5JVgyi-07xHyjtv9hQU",
+"size": 125108,
+"title": "2020년 11월 고2 모의고사 정치와법 해설.pdf"
 },
 {
 "exam": "moe",
@@ -24034,6 +24202,18 @@
 "id": "1Jr5jpnS1Bwu4SeLyfKPc5G4nxrtlhvYv",
 "size": 1154443,
 "title": "2020년-11월-고2-모의고사-한국지리-문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2020,
+"grade": 2,
+"month": 11,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1rVCmZP5armW3WMpveNXRekaG6XU2mGGT",
+"size": 150778,
+"title": "2020년 11월 고2 모의고사 한국지리 해설.pdf"
 },
 {
 "exam": "moe",
@@ -28192,6 +28372,18 @@
 "year": 2021,
 "grade": 2,
 "month": 3,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1oi7kdzFs52riBJsK3yhOHeaM33E0doCY",
+"size": 129616,
+"title": "2021년 3월 고2 모의고사 한국지리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2021,
+"grade": 2,
+"month": 3,
 "subject": "화학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -28222,6 +28414,18 @@
 "id": "1FzPIcpCVAN3_yO78wIywzbTiB7959HAP",
 "size": 1186420,
 "title": "2021학년도-6월-고2-모의고사-경제-문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2021,
+"grade": 2,
+"month": 6,
+"subject": "경제",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1TZ_EdQ2DRBxg8lqaTA6y0p2SSfAK6Sh-",
+"size": 141339,
+"title": "2021년 6월 고2 모의고사 경제 해설.pdf"
 },
 {
 "exam": "moe",
@@ -28264,12 +28468,60 @@
 "year": 2021,
 "grade": 2,
 "month": 6,
+"subject": "동아시아사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1AGKTlPvuIrbl8TpBTiWCdNcYZNddSN-Z",
+"size": 178016,
+"title": "2021년 6월 고2 모의고사 동아시아사 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2021,
+"grade": 2,
+"month": 6,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1QVHaMgMOv6PNGsowXrmc5hYSaVCqh36J",
+"size": 951995,
+"title": "2021년 6월 고2 모의고사 물리학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2021,
+"grade": 2,
+"month": 6,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1nXif7g_8hRzLYqp1UAEUTmPCYgmX3vqS",
+"size": 122908,
+"title": "2021년 6월 고2 모의고사 물리학1 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2021,
+"grade": 2,
+"month": 6,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
 "id": "1YOuqcwqxZ6ylKI13RZogOfdUUmIr7hNh",
 "size": 500420,
 "title": "2021학년도-6월-고2-모의고사-사회문화-문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2021,
+"grade": 2,
+"month": 6,
+"subject": "사회문화",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1qAPvkxjYW0hNR5Dnwt9mKx1EWah7Gz5z",
+"size": 150304,
+"title": "2021년 6월 고2 모의고사 사회문화 해설.pdf"
 },
 {
 "exam": "moe",
@@ -28288,12 +28540,36 @@
 "year": 2021,
 "grade": 2,
 "month": 6,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1Iuoi1oJcz53tk_tp37NZjcTe8Uk01EKo",
+"size": 137676,
+"title": "2021년 6월 고2 모의고사 생명과학1 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2021,
+"grade": 2,
+"month": 6,
 "subject": "생활과윤리",
 "group": "사회탐구",
 "kind": "문제",
 "id": "1ul0-6HTNuWPHnR-4na06MhK-jaJ9pPtV",
 "size": 595247,
 "title": "2021학년도-6월-고2-모의고사-생활과-윤리-문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2021,
+"grade": 2,
+"month": 6,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1nH1eM6m__75WmEmPmMIoHlQd76WxF_6z",
+"size": 154209,
+"title": "2021년 6월 고2 모의고사 생활과윤리 해설.pdf"
 },
 {
 "exam": "moe",
@@ -28312,12 +28588,36 @@
 "year": 2021,
 "grade": 2,
 "month": 6,
+"subject": "세계사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1WAxejwZUx4Q02kWLe3Uk-PGVK6Tr3UGI",
+"size": 182672,
+"title": "2021년 6월 고2 모의고사 세계사 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2021,
+"grade": 2,
+"month": 6,
 "subject": "세계지리",
 "group": "사회탐구",
 "kind": "문제",
 "id": "1S4UsimKG0N6c2j8_ohyAmfK6YnMsqvXF",
 "size": 1805862,
 "title": "2021학년도-6월-고2-모의고사-세계지리-문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2021,
+"grade": 2,
+"month": 6,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1eCYT04zwfFEy1yuZEoKgMj6JXmZcuU5f",
+"size": 180428,
+"title": "2021년 6월 고2 모의고사 세계지리 해설.pdf"
 },
 {
 "exam": "moe",
@@ -28396,6 +28696,18 @@
 "year": 2021,
 "grade": 2,
 "month": 6,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1rWH19_z60ai5IuG2C72tuDlHlTooK5pc",
+"size": 202969,
+"title": "2021년 6월 고2 모의고사 윤리와사상 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2021,
+"grade": 2,
+"month": 6,
 "subject": "정치와법",
 "group": "사회탐구",
 "kind": "문제",
@@ -28408,12 +28720,36 @@
 "year": 2021,
 "grade": 2,
 "month": 6,
+"subject": "정치와법",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1D_-JSxj8wsXDW5ru1gmKLZS8t92OSjyV",
+"size": 130388,
+"title": "2021년 6월 고2 모의고사 정치와법 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2021,
+"grade": 2,
+"month": 6,
 "subject": "지구과학1",
 "group": "과학탐구",
 "kind": "문제",
 "id": "1yyedUpYSoXTVI9fROElSMm3C8zPR-Q6D",
 "size": 2079171,
 "title": "2021학년도-6월-고2-모의고사-지구과학1-문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2021,
+"grade": 2,
+"month": 6,
+"subject": "지구과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1ZkdffdFN-Fg8oRUrX0DNnOM87VHmaMEk",
+"size": 171075,
+"title": "2021년 6월 고2 모의고사 지구과학1 해설.pdf"
 },
 {
 "exam": "moe",
@@ -28468,12 +28804,36 @@
 "year": 2021,
 "grade": 2,
 "month": 6,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1gLvUHrDM_v1RTeudjeUgaDbsIm_2awtQ",
+"size": 169340,
+"title": "2021년 6월 고2 모의고사 한국지리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2021,
+"grade": 2,
+"month": 6,
 "subject": "화학1",
 "group": "과학탐구",
 "kind": "문제",
 "id": "12DDtmdMqmefd5NyiW4v1j0jdqOgF7aJf",
 "size": 509823,
 "title": "2021학년도-6월-고2-모의고사-화학1-문제-1.pdf"
+},
+{
+"exam": "moe",
+"year": 2021,
+"grade": 2,
+"month": 6,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1ZTvhdVlxduJq6Rt2ztPdGLMPQCuCAmKn",
+"size": 137967,
+"title": "2021년 6월 고2 모의고사 화학1 해설.pdf"
 },
 {
 "exam": "moe",
@@ -35332,6 +35692,18 @@
 "year": 2022,
 "grade": 3,
 "month": 4,
+"subject": "영어",
+"group": "영어",
+"kind": "해설",
+"id": "1H8yksHT4fnXO5LQqwDl3z8yu8VL98-SO",
+"size": 337168,
+"title": "2022년 4월 고3 모의고사 영어 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 4,
 "subject": "윤리와사상",
 "group": "사회탐구",
 "kind": "문제",
@@ -40786,6 +41158,18 @@
 "id": "1tyhmQ_tn3d2KTIYhR4_5bKzsJyq6zsHq",
 "size": 45604,
 "title": "2023학년도-6월-모의평가-영어-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2023,
+"grade": 3,
+"month": 6,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "문제",
+"id": "1co8ZD_pcRYdtpPdfiG92dMUYjBNIb9T0",
+"size": 1024595,
+"title": "2023학년도 6월 모의평가 윤리와사상 문제.pdf"
 },
 {
 "exam": "moe",
@@ -46938,6 +47322,18 @@
 "month": 9,
 "subject": "생명과학2",
 "group": "과학탐구",
+"kind": "문제",
+"id": "1u8TmhacN3Mrb3uy7YGVhdUk1JL7fE0y3",
+"size": 809685,
+"title": "2024학년도 9월 모의평가 생명과학2 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 9,
+"subject": "생명과학2",
+"group": "과학탐구",
 "kind": "해설",
 "id": "1FYnD5wN6FsJbOYxHSiaEnhHTIH1DcdSR",
 "size": 309818,
@@ -47956,6 +48352,18 @@
 "year": 2025,
 "grade": 1,
 "month": 6,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1BsytSEDnF4REJH1a43xHenQpXSYa1RaO",
+"size": 329647,
+"title": "2025년 6월 고1 모의고사 국어 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 1,
+"month": 6,
 "subject": "수학",
 "group": "수학",
 "kind": "문제",
@@ -47974,6 +48382,18 @@
 "id": "1QhHxT3ArP58ZfOVEO5VcEWR62LMMVFzx",
 "size": 102141,
 "title": "2025년 6월 고1 모의고사 수학 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 1,
+"month": 6,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "1HFX0G9P5UZBQIDLVvi2dahFjAkkPZ6jq",
+"size": 698213,
+"title": "2025년 6월 고1 모의고사 수학 해설.pdf"
 },
 {
 "exam": "moe",
@@ -48016,6 +48436,18 @@
 "year": 2025,
 "grade": 1,
 "month": 6,
+"subject": "영어",
+"group": "영어",
+"kind": "해설",
+"id": "1Nq-NTteHRXfOWneByo5HZ6QKs2PXykWh",
+"size": 331080,
+"title": "2025년 6월 고1 모의고사 영어 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 1,
+"month": 6,
 "subject": "통합과학",
 "group": "과학",
 "kind": "문제",
@@ -48034,6 +48466,18 @@
 "id": "18tfm2beRGa9pAKyoRz31bRfJAqTzkLq9",
 "size": 97287,
 "title": "2025년 6월 고1 모의고사 통합과학 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 1,
+"month": 6,
+"subject": "통합과학",
+"group": "과학",
+"kind": "해설",
+"id": "1g7H4eZx0MV3m4VGrqpDnStED9i56JgeS",
+"size": 152291,
+"title": "2025년 6월 고1 모의고사 통합과학 해설.pdf"
 },
 {
 "exam": "moe",
@@ -48064,6 +48508,18 @@
 "year": 2025,
 "grade": 1,
 "month": 6,
+"subject": "통합사회",
+"group": "사회",
+"kind": "해설",
+"id": "1te18Z927ObVLCp4kELVl8vjwBDSHdcPd",
+"size": 215066,
+"title": "2025년 6월 고1 모의고사 통합사회 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 1,
+"month": 6,
 "subject": "한국사",
 "group": "한국사",
 "kind": "문제",
@@ -48082,6 +48538,18 @@
 "id": "1TIeEwD2K8M-01ehB_skmazj9QeBZMCJz",
 "size": 85766,
 "title": "2025년 6월 고1 모의고사 한국사 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 1,
+"month": 6,
+"subject": "한국사",
+"group": "한국사",
+"kind": "해설",
+"id": "1H3sTajwaASQUqF9DosVrQRdqNIbzwY5J",
+"size": 171015,
+"title": "2025년 6월 고1 모의고사 한국사 해설.pdf"
 },
 {
 "exam": "moe",
@@ -48820,6 +49288,18 @@
 "year": 2025,
 "grade": 2,
 "month": 6,
+"subject": "경제",
+"group": "사회탐구",
+"kind": "해설",
+"id": "10pG6MyP87PIaKrQX-Vx5M-yJXE68WqQH",
+"size": 143066,
+"title": "2025년 6월 고2 모의고사 경제 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 2,
+"month": 6,
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
@@ -48844,12 +49324,36 @@
 "year": 2025,
 "grade": 2,
 "month": 6,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1usOkFoZE7O-814aeV2baysF-BNxEW49v",
+"size": 305912,
+"title": "2025년 6월 고2 모의고사 국어 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 2,
+"month": 6,
 "subject": "동아시아사",
 "group": "사회탐구",
 "kind": "문제",
 "id": "1RZDuwHBCQF8QpwqBhq4ZV3dP4s9OXDQq",
 "size": 8124019,
 "title": "2025년 6월 고2 모의고사 동아시아사 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 2,
+"month": 6,
+"subject": "동아시아사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1W-FooySz8divWaIKQk2Ihe6GlX-9s_Pt",
+"size": 187691,
+"title": "2025년 6월 고2 모의고사 동아시아사 해설.pdf"
 },
 {
 "exam": "moe",
@@ -48868,12 +49372,36 @@
 "year": 2025,
 "grade": 2,
 "month": 6,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1Zx7rN9rbdW7xO_d7u-8EG7G-gFIIc5xB",
+"size": 141745,
+"title": "2025년 6월 고2 모의고사 물리학1 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 2,
+"month": 6,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
 "id": "1kMbq0EcjyHUDruPsVA8qUi8zoshSOgoa",
 "size": 1070732,
 "title": "2025년 6월 고2 모의고사 사회 문화 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 2,
+"month": 6,
+"subject": "사회문화",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1PIhuaQMlfObdTRBcv8lW8ynLIReCH4QD",
+"size": 147591,
+"title": "2025년 6월 고2 모의고사 사회문화 해설.pdf"
 },
 {
 "exam": "moe",
@@ -48892,12 +49420,36 @@
 "year": 2025,
 "grade": 2,
 "month": 6,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "144_XZtpOiFjoRnbRO9HsvZEXtRNeitzP",
+"size": 141951,
+"title": "2025년 6월 고2 모의고사 생명과학1 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 2,
+"month": 6,
 "subject": "생활과윤리",
 "group": "사회탐구",
 "kind": "문제",
 "id": "1-yEwGkhIbCvjN6Fd6F4D2lkJEgg_D21v",
 "size": 1660347,
 "title": "2025년 6월 고2 모의고사 생활과 윤리 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 2,
+"month": 6,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1voRzt8RrcUiNQFmfLbk893G53HztSKsN",
+"size": 161393,
+"title": "2025년 6월 고2 모의고사 생활과윤리 해설.pdf"
 },
 {
 "exam": "moe",
@@ -48916,12 +49468,36 @@
 "year": 2025,
 "grade": 2,
 "month": 6,
+"subject": "세계사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1JpKFEi0q8ELYSLZV-Lz_SrUV_fFDVj0I",
+"size": 171804,
+"title": "2025년 6월 고2 모의고사 세계사 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 2,
+"month": 6,
 "subject": "세계지리",
 "group": "사회탐구",
 "kind": "문제",
 "id": "10G5eX4VAzrX5EuMtnHER2sx9P6ve9oHu",
 "size": 17921868,
 "title": "2025년 6월 고2 모의고사 세계지리 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 2,
+"month": 6,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1XThpfNVCzHi38HUxFONsMEhu302KlCMz",
+"size": 170264,
+"title": "2025년 6월 고2 모의고사 세계지리 해설.pdf"
 },
 {
 "exam": "moe",
@@ -48946,6 +49522,18 @@
 "id": "1UKMNYve5tJZRf_oTheZs4A4P-SE3bP4T",
 "size": 110691,
 "title": "2025년 6월 고2 모의고사 수학 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 2,
+"month": 6,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "1iSo5IABS_rflxyqCKa_tksgZ1wLYldtr",
+"size": 1278836,
+"title": "2025년 6월 고2 모의고사 수학 해설.pdf"
 },
 {
 "exam": "moe",
@@ -48988,12 +49576,36 @@
 "year": 2025,
 "grade": 2,
 "month": 6,
+"subject": "영어",
+"group": "영어",
+"kind": "해설",
+"id": "1UA91gysDSYoTXDDbjo2ysLzVuTFWL883",
+"size": 352321,
+"title": "2025년 6월 고2 모의고사 영어 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 2,
+"month": 6,
 "subject": "윤리와사상",
 "group": "사회탐구",
 "kind": "문제",
 "id": "1R6Vfz4KPCF_HO4btkG4DhMcPX78Os1se",
 "size": 1718721,
 "title": "2025년 6월 고2 모의고사 윤리와 사상 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 2,
+"month": 6,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1H1yn8b5diBEYm5qda_6EzbbRGBWNqnEV",
+"size": 183169,
+"title": "2025년 6월 고2 모의고사 윤리와사상 해설.pdf"
 },
 {
 "exam": "moe",
@@ -49012,12 +49624,36 @@
 "year": 2025,
 "grade": 2,
 "month": 6,
+"subject": "정치와법",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1Fbd3QmtEPZCYTsS01tZb7XIYh1Dm6pTI",
+"size": 154517,
+"title": "2025년 6월 고2 모의고사 정치와법 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 2,
+"month": 6,
 "subject": "지구과학1",
 "group": "과학탐구",
 "kind": "문제",
 "id": "1dHHyrDST-KgNbCk9zhh7UXSFCFXX8j5M",
 "size": 4863789,
 "title": "2025년 6월 고2 모의고사 지구과학Ⅰ 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 2,
+"month": 6,
+"subject": "지구과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1gN8HFPLsaZnUjVeH9IvsuyDVLB1nawgT",
+"size": 160338,
+"title": "2025년 6월 고2 모의고사 지구과학1 해설.pdf"
 },
 {
 "exam": "moe",
@@ -49072,6 +49708,18 @@
 "year": 2025,
 "grade": 2,
 "month": 6,
+"subject": "한국사",
+"group": "한국사",
+"kind": "해설",
+"id": "1QEysw2M0mrTubAopqBS1Y7JgHFCDBYDU",
+"size": 173590,
+"title": "2025년 6월 고2 모의고사 한국사 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 2,
+"month": 6,
 "subject": "한국지리",
 "group": "사회탐구",
 "kind": "문제",
@@ -49084,12 +49732,36 @@
 "year": 2025,
 "grade": 2,
 "month": 6,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1Y_N6ZhXolch9IN_a7DuUbmbwWgcPMR_s",
+"size": 157877,
+"title": "2025년 6월 고2 모의고사 한국지리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 2,
+"month": 6,
 "subject": "화학1",
 "group": "과학탐구",
 "kind": "문제",
 "id": "1EJQ1gBmsXSkiYRVbq57beOLEfZUF5uZU",
 "size": 1868422,
 "title": "2025년 6월 고2 모의고사 화학Ⅰ 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 2,
+"month": 6,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1PQLOn63jgoo-cAtsBj9HOOzA-5Vzi8_Z",
+"size": 213250,
+"title": "2025년 6월 고2 모의고사 화학1 해설.pdf"
 },
 {
 "exam": "moe",
@@ -50446,6 +51118,18 @@
 "id": "1iQMAgW9H8PKESGvYDAsgtd9KU7YrrMTP",
 "size": 557852,
 "title": "2025년 5월 고3 모의고사 물리학2 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 5,
+"subject": "물리학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1da3yLh6ANYruCRcQV33KFR8oXHU3xMeH",
+"size": 134336,
+"title": "2025년 5월 고3 모의고사 물리학2 해설.pdf"
 },
 {
 "exam": "moe",
@@ -60366,6 +61050,16 @@
 {
 "exam": "sn",
 "year": 2021,
+"subject": "경제",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1-Jd-KXXsJU9yBcQ0loyciy3J5wD2nP7W",
+"size": 134581,
+"title": "2021학년도 대학수학능력시험 경제 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2021,
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
@@ -60396,12 +61090,32 @@
 {
 "exam": "sn",
 "year": 2021,
+"subject": "동아시아사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1SOIcde_4WMLUtI7UlhSN79SXDBXJe8HZ",
+"size": 173715,
+"title": "2021학년도 대학수학능력시험 동아시아사 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2021,
 "subject": "물리학1",
 "group": "과학탐구",
 "kind": "문제",
 "id": "1TamVOl5qFaSum-l8CjKfYXQ0gZHMXVDD",
 "size": 808090,
 "title": "2021학년도-대학수학능력시험-물리학I.pdf"
+},
+{
+"exam": "sn",
+"year": 2021,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1GFcFClKlMKhmLwV6eAxaEWeZzXjG9p0E",
+"size": 146275,
+"title": "2021학년도 대학수학능력시험 물리학1 해설.pdf"
 },
 {
 "exam": "sn",
@@ -60416,12 +61130,32 @@
 {
 "exam": "sn",
 "year": 2021,
+"subject": "물리학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1Bp9KJ38Gu4b9qFS2Jdu51JcjMmG_A8Ue",
+"size": 162053,
+"title": "2021학년도 대학수학능력시험 물리학2 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2021,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
 "id": "1rhTMrXrJNaXPRIlhiEUSl6bOh7QyHnra",
 "size": 937880,
 "title": "2021학년도-대학수학능력시험-사회문화.pdf"
+},
+{
+"exam": "sn",
+"year": 2021,
+"subject": "사회문화",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1sr08koXl_Wp4I38RwixbjDnWy9ng8upm",
+"size": 155031,
+"title": "2021학년도 대학수학능력시험 사회문화 해설.pdf"
 },
 {
 "exam": "sn",
@@ -60436,12 +61170,32 @@
 {
 "exam": "sn",
 "year": 2021,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1OAIFdfrWIw97jF2yZHI3yMTTEsIWX5zI",
+"size": 339651,
+"title": "2021학년도 대학수학능력시험 생명과학1 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2021,
 "subject": "생명과학2",
 "group": "과학탐구",
 "kind": "문제",
 "id": "1iLA3Q07pZw5wS5l_2t-cR5QCMOiU20ce",
 "size": 923356,
 "title": "2021학년도-대학수학능력시험-생명과학II.pdf"
+},
+{
+"exam": "sn",
+"year": 2021,
+"subject": "생명과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1QaSWiQZ0u9-NbbknZpImJsmQBgLKajIZ",
+"size": 282631,
+"title": "2021학년도 대학수학능력시험 생명과학2 해설.pdf"
 },
 {
 "exam": "sn",
@@ -60456,6 +61210,16 @@
 {
 "exam": "sn",
 "year": 2021,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "18sj047EmwGxbWffY24_9HY_nXdXd3b-u",
+"size": 143523,
+"title": "2021학년도 대학수학능력시험 생활과윤리 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2021,
 "subject": "세계사",
 "group": "사회탐구",
 "kind": "문제",
@@ -60466,12 +61230,32 @@
 {
 "exam": "sn",
 "year": 2021,
+"subject": "세계사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "11vaQQV2hg9327k6sFUWG_9v_5l4jfJ9U",
+"size": 170450,
+"title": "2021학년도 대학수학능력시험 세계사 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2021,
 "subject": "세계지리",
 "group": "사회탐구",
 "kind": "문제",
 "id": "1SiMMl8WOXVpH3KlriV0lXiQJqDD3g2HN",
 "size": 6808759,
 "title": "2021학년도-대학수학능력시험-세계지리.pdf"
+},
+{
+"exam": "sn",
+"year": 2021,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1nRG2o2P_XTk1h2Ozvzi2VTfUF1boNIud",
+"size": 164460,
+"title": "2021학년도 대학수학능력시험 세계지리 해설.pdf"
 },
 {
 "exam": "sn",
@@ -60556,12 +61340,32 @@
 {
 "exam": "sn",
 "year": 2021,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1rWHW6pUKjT5o3ia6LpcBqBM_WvBvqJbM",
+"size": 167458,
+"title": "2021학년도 대학수학능력시험 윤리와사상 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2021,
 "subject": "정치와법",
 "group": "사회탐구",
 "kind": "문제",
 "id": "1QvUeTNnqW9fSyMCVcio_2zTuRa6em4Y7",
 "size": 1117492,
 "title": "2021학년도-대학수학능력시험-정치와법.pdf"
+},
+{
+"exam": "sn",
+"year": 2021,
+"subject": "정치와법",
+"group": "사회탐구",
+"kind": "해설",
+"id": "10HsmxjQmTUUsk5Y0lDz-NQhI2QIzzibS",
+"size": 134180,
+"title": "2021학년도 대학수학능력시험 정치와법 해설.pdf"
 },
 {
 "exam": "sn",
@@ -60576,12 +61380,32 @@
 {
 "exam": "sn",
 "year": 2021,
+"subject": "지구과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1HhIrPKeMU_eP7CM_4ISA7fVdb7HrtvKD",
+"size": 157104,
+"title": "2021학년도 대학수학능력시험 지구과학1 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2021,
 "subject": "지구과학2",
 "group": "과학탐구",
 "kind": "문제",
 "id": "1IaZa1f7466QyPR5E7kkuixnN7JoNCRao",
 "size": 2640148,
 "title": "2021학년도-대학수학능력시험-지구과학II.pdf"
+},
+{
+"exam": "sn",
+"year": 2021,
+"subject": "지구과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "13c2HrYYGCI-0Sc-mLlTPRc4_jpBlBtjC",
+"size": 154183,
+"title": "2021학년도 대학수학능력시험 지구과학2 해설.pdf"
 },
 {
 "exam": "sn",
@@ -60616,6 +61440,16 @@
 {
 "exam": "sn",
 "year": 2021,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1v0pnWtmD8qcFqO75DHlmbkQMEh3dErb8",
+"size": 158443,
+"title": "2021학년도 대학수학능력시험 한국지리 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2021,
 "subject": "화학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -60626,12 +61460,32 @@
 {
 "exam": "sn",
 "year": 2021,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "137-Z6PK_MLrgVUJq-C4SChHUK5ZJaPXr",
+"size": 165392,
+"title": "2021학년도 대학수학능력시험 화학1 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2021,
 "subject": "화학2",
 "group": "과학탐구",
 "kind": "문제",
 "id": "16176Iy01hyW9wBTnW2rsdw3se1rREM9s",
 "size": 768702,
 "title": "2021학년도-대학수학능력시험-화학II.pdf"
+},
+{
+"exam": "sn",
+"year": 2021,
+"subject": "화학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1rAegR0WoLy_12eMLC-Xfm-vTlVwV9VhW",
+"size": 189517,
+"title": "2021학년도 대학수학능력시험 화학2 해설.pdf"
 },
 {
 "exam": "sn",
