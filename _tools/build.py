@@ -1119,6 +1119,7 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' 2단 (2026-11-30 원장님)
     g = [w for w in ws if w.get('cat') != 'vocab']; v = [w for w in ws if w.get('cat') == 'vocab']
     css = ('<style>.wbh-cols{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px}.wbh-c{min-width:0}.wbh-c h3{margin:6px 0 2px;font-size:1rem;color:var(--navy-d)}'
            '.wbh-i{margin:2px 0 4px;font-size:.88rem;line-height:1.5;color:var(--muted)}.wbh-c h3 small{color:var(--muted);font-size:.78rem;font-weight:600}.wbh-f{display:flex;gap:6px;margin:6px 0 2px}.wbh-f input{flex:1;min-width:0;font-size:.95rem;padding:9px 12px;border:1.5px solid #c9d6f5;border-radius:10px}'
+           '.wbh-c .mm-list a{display:flex;align-items:baseline;gap:10px}.wbh-c .mm-list small{flex:none;min-width:2.6em}.wbh-c .mm-list b{display:block;min-width:0;margin:0}'  # 날짜 옆에 제목 한 줄 (2026-12-01 원장님: 공간 절약)
            '@media(max-width:760px){.wbh-cols{grid-template-columns:1fr}.wbh-c+.wbh-c{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}}'
            '.wb-ask-home{margin-top:18px;padding:16px 18px;border:2px dashed #c9d6f5;border-radius:14px}.wb-ask-home h2{margin:0 0 4px;font-size:1.05rem}'
            '.wb-ask-home .row{display:flex;gap:8px;flex-wrap:wrap}.wb-ask-home input{flex:1 1 220px;min-width:0;font-size:1rem;padding:11px 14px;border:1.5px solid #c9d6f5;border-radius:10px}'
