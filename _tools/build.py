@@ -398,7 +398,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
 /* 로그인·댓글 기능은 필요할 때만 불러옴: 로그인했던 회원 / 댓글 영역 근처까지 스크롤 / 로그인 버튼 클릭 */
 (function () {{
   if (location.pathname.indexOf('/notes') === 0 && location.hash === '#etc-req') {{ location.replace('/#talk'); return; }}  /* 옛 기타 자료 요청 → 자료 문의 (2026-11-14) */
-  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=6', '/lib.js?v=65'];
+  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=6', '/lib.js?v=66'];
   function next(i) {{ if (i >= srcs.length) {{ if (after) after(); return; }} var s = document.createElement('script'); s.src = srcs[i]; s.onload = function () {{ next(i + 1); }}; document.body.appendChild(s); }}
   function go() {{ if (!done) {{ done = true; next(0); }} }}
   window.lazyLogin = function () {{ after = function () {{ showLogin(); }}; if (done) {{ if (window.showLogin) showLogin(); }} else go(); }};
@@ -1125,7 +1125,7 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' 2단 (2026-11-30 원장님)
            '.wb-ask-home .row{display:flex;gap:8px;flex-wrap:wrap}.wb-ask-home input{flex:1 1 220px;min-width:0;font-size:1rem;padding:11px 14px;border:1.5px solid #c9d6f5;border-radius:10px}'
            '.wa-cats{display:flex;gap:6px;margin:6px 0 10px}.wa-cats button{border:1.5px solid #c9d6f5;background:#fff;border-radius:999px;padding:6px 14px;font-weight:700;cursor:pointer;color:var(--navy-d)}.wa-cats button.on{background:var(--navy);border-color:var(--navy);color:#fff}</style>')
     return (f'<section class="card mm-home bx" id="workbooks"><style>{MEMO_CSS}</style>{css}<h2 class="bx-h">워크북 PDF '
-            '<small>하루 문법 2개 · 어휘 2개, 카톡으로 받기</small></h2>'
+            '<small>하루 문법 1개 · 어휘 1개, 카톡으로 받기</small></h2>'
             '<div class="bx-b"><div class="wbh-cols">' + col('문법 워크북', g, '/workbook/', '문법 검색 (예: used to, 관계대명사)', '문법 워크북',
                     'used to·would, make·let·have처럼 <b>헷갈리는 문법을 한 주제씩</b> 개념·연습문제로 정리했어요. 원하는 주제는 요청하면 만들어 드려요.')  # 문법 칸 소개 줄 (2026-12-01 원장님: 어휘 칸처럼)
             
@@ -1522,7 +1522,7 @@ page('/', '리카수니 자료실 | 모의고사·수능 기출문제 PDF, 영�
                 "alternateName": ["리카수니", "Likasuni"], "url": SITE + '/'}])
 
 # ---------- 문법 워크북 (_tools/workbooks/<slug>.json → /workbook/<slug>/, 2026-11-29 원장님) ----------
-# 네이버 문법 연재 글의 수업용 워크북. 페이지엔 개념 정리·문제 미리보기를 공개(검색·광고), PDF 는 카카오 회원 하루 2개 카톡 받기
+# 네이버 문법 연재 글의 수업용 워크북. 페이지엔 개념 정리·문제 미리보기를 공개(검색·광고), PDF 는 카카오 회원 하루 1개(문법·어휘·학원문법자료 각각, 2026-12-01~) 카톡 받기
 # (#wb-req → lib.js wbRequest → 함수 note-request kind 'wb'). PDF 는 드라이브 비공개 '기타자료/문법 워크북/<stem>_워크북.pdf' (어휘는 '기타자료/어휘 워크북/어휘_…_워크북.pdf')
 WB_CSS = _re.sub(r'\s+', ' ', """
 .wb-tbl{width:100%;border-collapse:collapse;margin:8px 0 6px;font-size:.93rem}
@@ -1673,9 +1673,9 @@ def WB_ASK(cat):  # 워크북 만들어 주세요 요청 (2026-11-30 원장님):
     return (f'<section class="card wb-ask" id="wb-ask" data-cat="{cat}"><h2>원하는 {"문법" if g else "단어"} 워크북 요청하기</h2>'
             f'<p class="muted">찾는 워크북이 없으면 {"문법 이름" if g else "헷갈리는 단어"}을 적어 주세요. 원장님이 확인한 뒤 워크북을 만들어 올리고, 완성되면 <b>카카오톡으로 보내 드려요</b>. '
             f'(카카오 로그인 · {"문법" if g else "어휘"} 요청 하루 1개)</p><p class="muted">불러오는 중...</p></section>')
-_WB_HERO = '페이지에서 정리와 문제 일부를 보고, PDF는 카카오 로그인 후 카톡으로 받아요 (<b>문법 하루 2개 · 어휘 하루 2개</b>).'
+_WB_HERO = '페이지에서 정리와 문제 일부를 보고, PDF는 카카오 로그인 후 카톡으로 받아요 (<b>하루 문법 1개 · 어휘 1개 · 학원문법자료 1개, 모두 3개</b>).'
 page('/workbook/', '문법 워크북 PDF – 중·고등 영어 어법 개념 정리·연습문제·정답 해설 | 리카수니 자료실',
-     '리카수니 원장이 수업에서 쓰는 중·고등 영어 문법 워크북 PDF. 사역동사·지각동사 등 헷갈리는 어법을 개념 정리와 연습문제 20문항, 정답·해설로 정리했어요. 카카오 로그인 후 하루 2개 카톡으로 받아요.',
+     '리카수니 원장이 수업에서 쓰는 중·고등 영어 문법 워크북 PDF. 사역동사·지각동사 등 헷갈리는 어법을 개념 정리와 연습문제 20문항, 정답·해설로 정리했어요. 카카오 로그인 후 하루 1개 카톡으로 받아요.',
      f'<style>{MEMO_CSS}{WB_CSS}</style><section class="hero"><h1>문법 워크북</h1><p>수업에서 바로 쓰는 중·고등 영어 문법 워크북이에요. 개념 정리 → 연습문제 → 정답·해설 순서로 A4에 정리했어요. ' + _WB_HERO
      + ' 헷갈리는 단어는 <a href="/vocab/"><b>어휘 워크북</b></a>에 있어요.</p></section>'
      + (f'<div class="card mm"><div class="wb-search"><input id="wb-q" type="search" placeholder="문법 검색 (예: used to, 사역동사, to부정사)" aria-label="문법 워크북 검색"></div>'
@@ -1722,7 +1722,7 @@ def ac_row(m):
 page('/academy/', '학원문법자료 PDF – 리카수니 원장이 학원 수업에서 쓰는 영어 문법 시험지·정답 | 리카수니 자료실',
      '이매동 코코스학원 리카수니 원장이 수업에서 실제로 쓰는 영어 문법 자료 PDF(시험지·정답). 중등 불규칙동사 테스트 등. 카카오 로그인 후 하루 1개 카톡으로 받아요.',
      f'<style>{MEMO_CSS}{WB_CSS}{AC_CSS}</style><section class="hero"><h1>학원문법자료</h1><p>리카수니 원장이 학원 수업에서 실제로 쓰는 문법 시험지와 정답이에요. '
-     '카카오로 로그인하면 PDF를 <b>카카오톡 \'나와의 채팅\'</b>으로 보내 드려요 (<b>하루 1개</b>, 워크북·분석노트 한도와 따로).</p></section>'
+     '카카오로 로그인하면 PDF를 <b>카카오톡 \'나와의 채팅\'</b>으로 보내 드려요 (<b>하루 1개</b>, 문법·어휘 워크북 각 1개와 따로 세서 워크북 메뉴는 모두 하루 3개).</p></section>'
      + ('<div class="card mm" id="ac-box"><div class="ac-lim"><b>하루 1개</b> · 자료 1개에 시험지와 정답이 함께 와요. 같은 자료는 그날 다시 받아도 세지 않아요. 한국 시간 자정에 다시 채워져요.</div>'
         + f'<p class="meta" style="margin:0 0 6px">전체 {len(ACAD)}개</p><ul class="ac-list">' + ''.join(ac_row(m) for m in ACAD) + '</ul>'
         + '<p class="muted" id="ac-login" style="margin:14px 0 0">불러오는 중...</p></div>'
@@ -1743,7 +1743,7 @@ page('/my/', '내 자료함 | 리카수니 자료실', '내가 요청한 분석�
      '<li><b>✅ 받을 수 있어요</b>: 요청한 분석노트가 완성되면 여기에 나타나요. <b>[카톡으로 받기]</b>를 누르면 카카오톡 \'나와의 채팅\'으로 와요.</li>'
      '<li><b>⏳ 원장님이 만드는 중</b>: 아직 만드는 자료와 요청한 날짜가 보여요. 보통 1~2일 걸리고, 처음 요청한 1개는 완성되면 카톡으로 자동으로 보내 드려요.</li>'
      '<li><b>받은 자료</b>: 최근 30일 동안 받은 분석노트·워크북이 모여 있어요. 모의고사 분석노트는 <b>[전자책 보기]</b>로 다운로드 없이 바로 다시 볼 수 있어요.</li>'
-     '<li><b>카톡 링크가 닫혔다면</b>: 카톡 링크는 24시간 동안만 열려요. 지난 자료는 <b>[다시 받기]</b>를 누르세요. (다시 받기도 그날 받는 개수에 들어가요: 분석노트 모의고사 1개·부교재 1개, 워크북 문법 2개·어휘 2개)</li>'
+     '<li><b>카톡 링크가 닫혔다면</b>: 카톡 링크는 24시간 동안만 열려요. 지난 자료는 <b>[다시 받기]</b>를 누르세요. (다시 받기도 그날 받는 개수에 들어가요: 분석노트 모의고사 1개·부교재 1개, 워크북 문법 1개·어휘 1개·학원문법자료 1개)</li>'
      '</ol><p class="meta">카톡이 안 온다면 카카오 로그인 때 <b>\'카카오톡 메시지 전송\'</b>에 동의했는지 확인해 주세요. 궁금한 점은 첫 화면 <a href="/#talk">신간교재 요청</a> 게시판에 남겨 주세요.</p></section>',
      [('/', '홈'), ('/my/', '내 자료함')], '/my/')
 

@@ -1,11 +1,11 @@
-// 분석노트 요청: 카카오 로그인 회원, 하루 모의고사 1개 · 부교재 1개 (한국 시간 기준) + 문법 워크북 하루 2개 (kind 'wb', 2026-11-29~) + 학원문법자료 하루 1개 (kind 'acad', 2026-12-01~)
+// 분석노트 요청: 카카오 로그인 회원, 하루 모의고사 1개 · 부교재 1개 (한국 시간 기준) + 워크북 문법 1개 · 어휘 1개 (kind 'wb') + 학원문법자료 1개 (kind 'acad') = 워크북 메뉴 하루 최대 3개 (2026-12-01 원장님)
 // 구글드라이브 분석노트 폴더에서 파일을 찾아 24시간짜리 링크를 만들고 카카오톡 '나에게 보내기'로 전송
 // 파일이 없으면 'missing'으로 기록 → 관리자 페이지에 알림
 import { createClient } from 'npm:@supabase/supabase-js@2';
 
 const LINK_HOURS = 24;
-const LIMIT: Record<string, number> = { moe: 1, book: 1, wb: 2, acad: 1 }; // 하루에 받을 수 있는 개수 (lib.js NOTE_LIMIT·WB_LIMIT 와 같게)
-const LIMIT_MSG: Record<string, string> = { moe: '모의고사 분석노트는 하루 1개', book: '부교재 분석노트는 하루 1개', wb: '워크북은 하루 2개', acad: '학원문법자료는 하루 1개' }; // 워크북은 문법 2개 · 어휘 2개를 따로 셈 (2026-11-30 원장님)
+const LIMIT: Record<string, number> = { moe: 1, book: 1, wb: 1, acad: 1 }; // 하루에 받을 수 있는 개수 (lib.js NOTE_LIMIT·WB_LIMIT 와 같게)
+const LIMIT_MSG: Record<string, string> = { moe: '모의고사 분석노트는 하루 1개', book: '부교재 분석노트는 하루 1개', wb: '워크북은 문법·어휘 각각 하루 1개', acad: '학원문법자료는 하루 1개' }; // 워크북은 문법 2개 · 어휘 2개를 따로 셈 (2026-11-30 원장님)
 // 문법 워크북 (2026-11-29 원장님): 드라이브 비공개 '기타자료/문법 워크북' 폴더의 '<이름>_워크북.pdf' 를 찾아 24시간 링크로 카톡 발송
 // 자료실 페이지 /workbook/<slug>/ 의 data-wb 값 = 파일 이름에서 '_워크북.pdf' 를 뺀 부분 (build.py _tools/workbooks/*.json 의 stem)
 const WB_FOLDER = '문법 워크북';
@@ -157,16 +157,17 @@ async function todayCounts(db: any, uid: string) {
   return c;
 }
 
-// 문법 워크북 받기: 하루 2개 (같은 워크북을 오늘 다시 받는 건 세지 않음). 파일이 없으면 기록 없이 안내만
+// 워크북 받기: 문법 하루 1개 · 어휘 하루 1개 (2026-12-01 원장님, 전엔 2개씩). 같은 워크북을 오늘 다시 받는 건 세지 않음. 파일이 없으면 기록 없이 안내만
+// 요청해서 만든 워크북의 자동 카톡(query.auto, note-deliver)은 세지 않음. DB 트리거 note_orders_wb_daily 도 같은 규칙으로 최종 확인
 async function workbook(req: Request, db: any, user: any, name: string, b: any) {
   const stem = String(b.wb || '').normalize('NFC').trim();
   if (!/^[\w가-힣.-]{2,80}$/.test(stem)) return reply(req, 400, { error: '워크북을 확인해 주세요.' });
   // 어휘 워크북(2026-11-30~): 파일 이름이 '어휘_' 로 시작 → 카톡·기록 이름도 '어휘 워크북 …' (같은 폴더·같은 하루 한도)
   const label = stem.startsWith('어휘_') ? `어휘 워크북 ${stem.slice(3).replace(/_/g, ' ')}` : `문법 워크북 ${stem.replace(/_/g, ' ')}`;
-  const { data: got } = await db.from('note_orders').select('label').eq('user_id', user.id).eq('kind', 'wb').eq('status', 'sent').gte('created_at', dayStartIso());
-  const kindName = stem.startsWith('어휘_') ? '어휘 워크북' : '문법 워크북'; // 문법·어휘 따로 하루 2개씩 (2026-11-30 원장님)
-  const labels = new Set((got || []).map((r: any) => r.label).filter((l: string) => String(l).startsWith(kindName)));
-  if (!labels.has(label) && labels.size >= LIMIT.wb) return reply(req, 429, { error: `${kindName}은 하루 ${LIMIT.wb}개까지 받을 수 있어요 (문법·어휘 따로 ${LIMIT.wb}개씩). 내일 다시 받아 주세요.` });
+  const { data: got } = await db.from('note_orders').select('label,query').eq('user_id', user.id).eq('kind', 'wb').eq('status', 'sent').gte('created_at', dayStartIso());
+  const kindName = stem.startsWith('어휘_') ? '어휘 워크북' : '문법 워크북'; // 문법·어휘 따로 하루 1개씩 (2026-12-01 원장님)
+  const labels = new Set((got || []).filter((r: any) => !r.query?.auto).map((r: any) => r.label).filter((l: string) => String(l).startsWith(kindName)));
+  if (!labels.has(label) && labels.size >= LIMIT.wb) return reply(req, 429, { error: `${kindName}은 하루 ${LIMIT.wb}개까지 받을 수 있어요 (문법·어휘·학원문법자료 각각 ${LIMIT.wb}개씩). 오늘 받은 워크북은 다시 받을 수 있어요.` });
   const { data: g } = await db.from('private_config').select('k,v').in('k', ['gas_url', 'gas_key']);
   const url = g?.find((x: any) => x.k === 'gas_url')?.v, key = g?.find((x: any) => x.k === 'gas_key')?.v;
   if (!url || !key) return reply(req, 503, { error: '자료 연결 준비 중이에요. 잠시 후 다시 시도해 주세요.' });
@@ -178,6 +179,16 @@ async function workbook(req: Request, db: any, user: any, name: string, b: any) 
   const token = Array.from(crypto.getRandomValues(new Uint8Array(16))).map((x) => x.toString(16).padStart(2, '0')).join('');
   const expires = new Date(Date.now() + LINK_HOURS * 3600e3);
   const link = `https://data.likasuni.com/get/?t=${token}`;
+  // 먼저 기록 (트리거가 하루 한도를 최종 확인) → 통과한 뒤에만 카톡 발송
+  const { error: insErr } = await db.from('note_orders').insert({
+    user_id: user.id, author_name: name, kind: 'wb', label, query: { wb: stem }, status: 'sent',
+    drive_id: f.id, file_name: [...(f.path || []), f.name].join('/'), link_token: token, expires_at: expires.toISOString(), kakao_sent: false,
+  });
+  if (insErr) {
+    if (String(insErr.message || '').includes('wb_daily_limit')) return reply(req, 429, { error: `${kindName}은 하루 ${LIMIT.wb}개까지 받을 수 있어요. 새 워크북은 내일 받아 주세요.` });
+    console.log('wb insert fail', insErr.message);
+    return reply(req, 500, { error: '요청 중 오류가 났어요. 잠시 후 다시 시도해 주세요.' });
+  }
   let kakao = false, kakaoError = '';
   if (b.kakao_token) {
     const until = new Date(expires.getTime() + 9 * 3600e3).toISOString().slice(5, 16).replace('-', '/').replace('T', ' ');
@@ -191,10 +202,7 @@ async function workbook(req: Request, db: any, user: any, name: string, b: any) 
     kakao = k.ok;
     if (!k.ok) { kakaoError = await k.text(); console.log('kakao send fail (wb)', k.status, kakaoError); }
   }
-  await db.from('note_orders').insert({
-    user_id: user.id, author_name: name, kind: 'wb', label, query: { wb: stem }, status: 'sent',
-    drive_id: f.id, file_name: [...(f.path || []), f.name].join('/'), link_token: token, expires_at: expires.toISOString(), kakao_sent: kakao,
-  });
+  if (kakao) await db.from('note_orders').update({ kakao_sent: true }).eq('link_token', token);
   // 요청해 둔 워크북(완성됨)을 직접 받으면 그 요청은 끝 (내 자료함 '받을 수 있어요'에서 빠짐)
   await db.from('note_orders').update({ status: 'done' }).eq('user_id', user.id).eq('kind', 'wb').in('status', ['missing', 'resolved']).eq('query->>wb', stem);
   const used = labels.has(label) ? labels.size : labels.size + 1;

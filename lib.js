@@ -446,7 +446,7 @@ async function myPage(user) {
       : '<p class="muted">만드는 중인 자료가 없어요. <a href="/notes/#note-req">새 자료 요청하기 →</a></p>') + '</section>' +
     `<section class="my-sec"><h2>받은 자료 <small>최근 30일 · ${got.length}개</small></h2>` +
     (got.length ? `<ul class="my-list">${got.map(o => `<li><span>${o.kind === 'wb' && WB[o.query && o.query.wb] && WB[o.query.wb].n ? esc((/^어휘_/.test(o.query.wb) ? '어휘 워크북 · ' : '문법 워크북 · ') + WB[o.query.wb].n) : short(o.label)} <span class="meta">${day(o.created_at)}</span></span><span class="my-go">${noteLinks(o.kind, o.query, eb)} ${again(o)}</span></li>`).join('')}</ul>
-      <p class="meta">카톡 링크는 24시간이 지나면 닫혀요. 다시 필요하면 [다시 받기]를 눌러요 (오늘 받을 수 있는 개수에 들어가요: 분석노트 모의고사 1개·부교재 1개, 워크북 문법 2개·어휘 2개, 학원문법자료 1개).</p>`
+      <p class="meta">카톡 링크는 24시간이 지나면 닫혀요. 다시 필요하면 [다시 받기]를 눌러요 (오늘 받을 수 있는 개수에 들어가요: 분석노트 모의고사 1개·부교재 1개, 워크북 문법 1개·어휘 1개·학원문법자료 1개).</p>`
       : '<p class="muted">최근 30일 동안 받은 자료가 없어요.</p>') + '</section>' +
     `<p class="mt"><a class="btn btn-navy btn-sm" href="/notes/#note-req">분석노트 요청하기</a> <a class="btn btn-line btn-sm" href="/workbook/">문법 워크북</a> <a class="btn btn-line btn-sm" href="/vocab/">어휘 워크북</a></p>`;
   box.querySelectorAll('button[data-get]').forEach(b => b.onclick = () => {
@@ -741,15 +741,15 @@ async function noteRequest(user) {
 }
 
 /* ---------- 문법 워크북 받기 (/workbook/<slug>/ 의 #wb-req, 2026-11-29 원장님) ----------
-   카카오 회원, 하루 2개 (분석노트 한도와 따로). 파일은 드라이브 비공개 '기타자료/문법 워크북' → 함수 note-request kind 'wb' 가 24시간 링크를 카톡으로 */
-const WB_LIMIT = 2; // note-request LIMIT.wb 와 같게
+   카카오 회원, 문법 하루 1개 · 어휘 하루 1개 (2026-12-01 원장님, 전엔 2개씩. 분석노트 한도와 따로). 파일은 드라이브 비공개 '기타자료/문법 워크북' → 함수 note-request kind 'wb' 가 24시간 링크를 카톡으로 */
+const WB_LIMIT = 1; // note-request LIMIT.wb 와 같게
 async function wbRequest(user) {
   const card = document.getElementById('wb-req');
   if (!card) return;
   const stem = card.dataset.wb, title = card.dataset.title || '문법';
   const isKakao = user && ((user.app_metadata?.providers || [user.app_metadata?.provider]).includes('kakao'));
   const head = `<h2>${esc(title)} 워크북 PDF 받기</h2>
-    <p class="muted">카카오로 로그인하면 워크북 PDF(A4)를 <b>카카오톡 '나와의 채팅'</b>으로 보내 드려요. 워크북은 <b>문법 하루 ${WB_LIMIT}개 · 어휘 하루 ${WB_LIMIT}개</b>(따로 세요)까지 받을 수 있어요 (분석노트 한도와 따로).</p>`;
+    <p class="muted">카카오로 로그인하면 워크북 PDF(A4)를 <b>카카오톡 '나와의 채팅'</b>으로 보내 드려요. 워크북은 <b>문법 하루 ${WB_LIMIT}개 · 어휘 하루 ${WB_LIMIT}개 · 학원문법자료 하루 1개</b>(따로 세요, 모두 3개)까지 받을 수 있어요 (분석노트 한도와 따로).</p>`;
   if (!isKakao) { card.innerHTML = head + `<p class="muted">카카오로 로그인한 회원만 받을 수 있어요.</p>${loginButtons()}`; return; }
   card.innerHTML = head + `<p class="mt"><button type="button" class="btn btn-gold" id="wb-go">카톡으로 워크북 받기</button></p><div id="wb-out"></div>`;
   const go = document.getElementById('wb-go'), out = document.getElementById('wb-out');

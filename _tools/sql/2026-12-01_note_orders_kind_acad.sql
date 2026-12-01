@@ -27,4 +27,27 @@ drop trigger if exists note_orders_acad_daily on public.note_orders;
 create trigger note_orders_acad_daily before insert on public.note_orders
   for each row when (new.kind = 'acad') execute function public.note_orders_acad_daily();
 
+-- 워크북 한도도 하루 1개로 통일 (2026-12-01 원장님: 문법 1 · 어휘 1 · 학원문법자료 1 = 워크북 메뉴 하루 최대 3개, 전엔 문법 2 · 어휘 2).
+-- kind 'wb' 받기 기록(status sent)은 label 이 '문법 워크북 …' / '어휘 워크북 …'. 같은 종류에서 오늘 다른 워크북을 이미 받았으면 막아요.
+-- 요청해서 만든 워크북의 자동 카톡(query.auto = true, 함수 note-deliver)은 세지도 막지도 않아요.
+create or replace function public.note_orders_wb_daily() returns trigger
+language plpgsql security definer set search_path = public as $$
+declare
+  day_start timestamptz := date_trunc('day', now() at time zone 'Asia/Seoul') at time zone 'Asia/Seoul';
+  cat text := case when new.label like '어휘 워크북%' then '어휘 워크북' else '문법 워크북' end;
+  other int;
+begin
+  if new.kind <> 'wb' or new.status <> 'sent' or coalesce(new.query->>'auto', '') = 'true' then return new; end if;
+  perform pg_advisory_xact_lock(hashtext('wb:' || new.user_id::text));
+  select count(distinct label) into other from public.note_orders
+   where user_id = new.user_id and kind = 'wb' and status = 'sent' and created_at >= day_start
+     and coalesce(query->>'auto', '') <> 'true' and label like cat || '%' and label <> new.label;
+  if other >= 1 then raise exception 'wb_daily_limit'; end if;
+  return new;
+end $$;
+
+drop trigger if exists note_orders_wb_daily on public.note_orders;
+create trigger note_orders_wb_daily before insert on public.note_orders
+  for each row when (new.kind = 'wb') execute function public.note_orders_wb_daily();
+
 -- 집계: select query->>'mat' mat, count(distinct user_id) from note_orders where kind = 'acad' group by 1;
