@@ -57,7 +57,7 @@
     function lab() { return box.classList.contains('open') ? '접기 ▴' : '이전 공지 ' + (total - SHOW) + '개 보기 ▾'; }
     function more(n) {
       total = n;
-      var cnt = document.querySelector('[data-pn-count]'); if (cnt && n) cnt.textContent = '최근 ' + n + '개';
+      var cnt = document.querySelector('[data-pn-count]'); if (cnt && n) cnt.textContent = '최근 ' + n + '개 · 알림 켜는 법';
       var old = box.querySelector('.pn-more'); if (old) old.remove();
       if (n <= SHOW) return;
       var b = document.createElement('button');
@@ -66,7 +66,12 @@
       box.appendChild(b);
     }
     [].forEach.call(document.querySelectorAll('[data-pn-open]'), function (x) {
-      x.addEventListener('click', function () { box.classList.add('open'); var b = box.querySelector('.pn-more'); if (b) b.textContent = lab(); });
+      x.addEventListener('click', function (ev) { // 누르면 공지 칸이 열리고, 다시 누르면 닫혀요 (첫 화면에선 평소에 숨겨 둠)
+        ev.preventDefault();
+        var o = box.classList.toggle('open'); x.setAttribute('aria-expanded', o ? 'true' : 'false');
+        var b = box.querySelector('.pn-more'); if (b) b.textContent = lab();
+        if (o && box.scrollIntoView) box.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+      });
     });
     fetch(FN, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{"action":"recent"}' })
       .then(function (r) { return r.json(); }).then(function (j) {

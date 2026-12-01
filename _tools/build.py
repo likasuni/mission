@@ -391,7 +391,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
 <a href="/privacy.html">개인정보처리방침</a> <a href="/admin.html" rel="nofollow">관리자</a>
 <div class="biz">기출문제 저작권은 한국교육과정평가원·각 시도교육청에 있으며, 학습 목적으로 공개 자료를 정리해 제공합니다.<br>상호: 리카수니</div>
 </footer>
-<script src="/push.js?v=8" defer></script>
+<script src="/push.js?v=9" defer></script>
 {VISIT_JS}
 <script>
 /* 로그인·댓글 기능은 필요할 때만 불러옴: 로그인했던 회원 / 댓글 영역 근처까지 스크롤 / 로그인 버튼 클릭 */
@@ -1157,6 +1157,7 @@ HB_CSS = ('<style>body{overflow-x:hidden;overflow-x:clip}'
           '.hb-b:hover{background:rgba(255,255,255,.26)}.hb-b small{font-size:.78rem;font-weight:500;opacity:.92}'
           '.hb-b.p{background:#ffe103;border-color:#ffe103;color:#10243f}.hb-b.p:hover{background:#fff06a}'
           '.hb-b.on{background:rgba(255,255,255,.3)}'
+          '#push-news:not(.open),#push-news:not(.open)+.push-help{display:none}#push-news{margin-top:0}'  # 공지 칸·알림 켜는 법은 띠의 '공지사항' 버튼을 눌렀을 때만 (2026-12-01 원장님: 띠 버튼과 겹쳐서 평소엔 숨김)
           '.push-help summary{position:static;display:inline-block}.push-help:not([open]){border:0;background:none;padding:0;margin:0 0 14px}.push-help[open]{margin:0 0 14px}.push-help[open] summary{margin-bottom:8px}'
           '@media(max-width:760px){.hband{grid-template-columns:minmax(0,1fr);gap:16px;padding:22px 0}.hband h1{font-size:1.75rem}.hb-lead{font-size:.98rem}.hb-lead br{display:none}.hb-chips{margin-bottom:10px}.hb-chips span+span{display:none}'
           '.hb-btns{flex-direction:row;gap:6px}.hb-b{flex:1 1 0;min-width:0;min-height:50px;padding:6px 4px;align-items:center;text-align:center;font-size:.84rem}.hb-b small{display:none}}'
@@ -1166,7 +1167,8 @@ body = f'''{HB_CSS}<section class="hband"><div class="hb-t"><p class="hb-chips">
 <p class="hb-lead">고1·고2·고3 영어 모의고사를 회차별로 정리했어요.<br> 원장이 직접 만든 <b>분석노트·변형문제·단어</b>를 무료로 받아 가세요.</p></div>
 <div class="hb-btns"><a class="hb-b p" href="/my/"><span>📦 내 자료함</span><small>요청한 자료 · 받은 자료</small></a>
 <button class="push-btn hb-b" type="button"><span>🔔 <span class="pt">새 자료 알림 받기</span></span><small>새 해설·분석노트 소식</small></button>
-<a class="hb-b" href="#push-news" data-pn-open><span>📢 공지사항</span><small data-pn-count>새 소식 보기</small></a></div></section>
+<a class="hb-b" href="#push-news" data-pn-open role="button" aria-expanded="false"><span>📢 공지사항</span><small data-pn-count>새 소식 · 알림 켜는 법</small></a></div></section>
+{{NOTICES}}
 <details class="push-help"><summary>알림 켜는 법</summary><ol>
 <li><b>켜기</b>: 위 '새 자료 알림 받기'를 누르고 알림 <b>'허용'</b>을 눌러 주세요. 휴대폰·PC 크롬, 삼성 인터넷, 엣지에서 바로 돼요.</li>
 <li><b>아이폰·아이패드</b>: 사파리 아래 공유 버튼 → <b>'홈 화면에 추가'</b> → 홈 화면의 '리카수니' 아이콘으로 열고 버튼을 눌러 주세요 (iOS 16.4 이상).</li>
@@ -1174,7 +1176,6 @@ body = f'''{HB_CSS}<section class="hband"><div class="hb-t"><p class="hb-chips">
 <li><b>끄기</b>: '알림 켜짐' 버튼을 다시 누르면 꺼져요.</li>
 <li><b>알림이 안 오면</b>: 휴대폰·브라우저 설정에서 data.likasuni.com 알림이 '허용'인지 확인해 주세요.</li>
 </ol></details>
-{{NOTICES}}
 <h2 class="sec-h">영어 모의고사 핵심 자료</h2>
 <div class="svc">
 <a class="svc-c c3" href="/english/"><b>문항별 분석노트</b><span>번호별 분석노트 PDF · 없는 번호는 카톡으로 요청</span><em>{note_files}개 문항</em></a>
