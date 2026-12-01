@@ -851,7 +851,9 @@ textarea:focus, input:focus { outline-color: var(--navy); }
 
 /* 머리글 '내 자료함' 버튼 (2026-11-30): 좁은 화면에선 📦 만 */
 .my-btn { white-space: nowrap; }
-@media (max-width: 560px) { .my-btn .t { display: none; } .my-btn { padding-left: 10px; padding-right: 10px; } }
+/* 이모티콘 정리 (2026-12-01): PC 는 글자만, 휴대폰은 📦 만 */
+.my-btn .i { display: none; }
+@media (max-width: 560px) { .my-btn .t { display: none; } .my-btn .i { display: inline; } .my-btn { padding-left: 10px; padding-right: 10px; } }
 
 /* 해설 끝 이전·다음 번호 큰 버튼 (2026-11-30: 한 장 더 보게) */
 .pn2 { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 0 0 18px; }

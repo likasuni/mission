@@ -19,7 +19,7 @@ const NOTE_BOOKS = Object.keys(NOTE_BOOK_CFG);
 const zeroName = b => { const c = NOTE_BOOK_CFG[b] || {}; return c.gw ? 'Gateway' : c.ex ? '예시문제' : ''; }; // 번호 0 이름
 const NOTE_LIMIT = { moe: 1, book: 1 }; // 하루에 받을 수 있는 개수 (note-request 함수 LIMIT 와 같게)
 // 하루 한도 안내 (build.py LIM_NOTE 와 같게, 2026-11-27 원장님: 각각 1개씩, 같은 종류 2개는 안 됨)
-const LIM_NOTE = `<p class="lim-note"><b>📌 하루 최대 2개</b><span class="lim-pair"><span class="lim-k">모의고사 1개</span>+<span class="lim-k">부교재 1개</span></span><small>각각 1개씩만 돼요. 모의고사 2개, 부교재 2개는 안 돼요. (요청·받기 모두, 한국 시간 자정에 다시 채워져요)</small></p>`;
+const LIM_NOTE = `<p class="lim-note"><b>하루 최대 2개</b><span class="lim-pair"><span class="lim-k">모의고사 1개</span>+<span class="lim-k">부교재 1개</span></span><small>각각 1개씩만 돼요. 모의고사 2개, 부교재 2개는 안 돼요. (요청·받기 모두, 한국 시간 자정에 다시 채워져요)</small></p>`;
 
 // 옛 '기타 자료 요청' 링크(/notes/#etc-req)는 첫 화면 '자료 문의'로 (2026-11-14)
 if (location.pathname.startsWith('/notes') && location.hash === '#etc-req') location.replace('/#talk');
@@ -236,10 +236,10 @@ async function talkBoard(user) {
   const admin = user ? !!(await sb.rpc('is_admin')).data : false;
   formEl.innerHTML = user ? `
     <textarea id="tk-body" maxlength="1000" placeholder="예) 자이스토리 2027 전국연합 모의고사 고1 분석노트도 받을 수 있나요? / 리딩파워 유형편 완성 자료 가능할까요? / 올림포스 단어 시험지 있나요?"></textarea>
-    <div class="row between mt tk-bar">${admin ? '<label class="tk-secret"><input type="checkbox" id="tk-pin" checked> 📌 공지로 고정</label>' : ''}<label class="tk-secret"><input type="checkbox" id="tk-secret"> 🔒 비밀글 <span class="meta">(나와 원장님만 볼 수 있어요)</span></label>
+    <div class="row between mt tk-bar">${admin ? '<label class="tk-secret"><input type="checkbox" id="tk-pin" checked> 공지로 고정</label>' : ''}<label class="tk-secret"><input type="checkbox" id="tk-secret"> 🔒 비밀글 <span class="meta">(나와 원장님만 볼 수 있어요)</span></label>
     <span class="row" style="gap:8px"><span class="meta"><span id="tk-count">0</span>/1000</span><button class="btn btn-navy" id="tk-btn">${admin ? '글 올리기' : '문의 올리기'}</button></span></div>
     <p class="meta tk-note">요청 목록에 있는 모의고사·부교재는 위 <b>자료 요청</b>에서 바로 받아요. 신간 교재나 목록에 없는 교재·단어 시험지·변형문제는 여기에 남겨 주세요. 가능한 자료는 원장님이 <b>요청 목록에 추가</b>해 드려요. 욕설·광고 글은 지워질 수 있어요.</p>`
-    : (ask ? `<p class="tk-ask">📮 <b>${esc(ask)}</b> 자료 요청을 남기려면 먼저 카카오로 로그인해 주세요. 로그인하면 글 칸이 채워져 있어요.</p>` : '') + `<p class="muted tk-login">신간 교재나 목록에 없는 자료가 필요하면 카카오로 로그인해서 원장님께 물어봐 주세요. 가능한 자료는 요청 목록에 추가해 드려요. 개인적인 내용은 <b>비밀글</b>로 남길 수 있어요.</p>${loginButtons()}`;
+    : (ask ? `<p class="tk-ask"><b>${esc(ask)}</b> 자료 요청을 남기려면 먼저 카카오로 로그인해 주세요. 로그인하면 글 칸이 채워져 있어요.</p>` : '') + `<p class="muted tk-login">신간 교재나 목록에 없는 자료가 필요하면 카카오로 로그인해서 원장님께 물어봐 주세요. 가능한 자료는 요청 목록에 추가해 드려요. 개인적인 내용은 <b>비밀글</b>로 남길 수 있어요.</p>${loginButtons()}`;
   if (user) {
     const t = document.getElementById('tk-body');
     if (ask) {
@@ -271,7 +271,7 @@ async function talkBoard(user) {
       : p.reply ? '<span class="tk-st ok">답변 완료</span>' : '<span class="tk-st">검토 중</span>';
     const go = p.ask_status === 'added' && p.ask_link && /^\//.test(p.ask_link) ? `<a class="btn btn-gold btn-sm tk-go" href="${esc(p.ask_link)}">요청하러 가기 →</a>` : '';
     return `<div class="tk-item${p.staff ? ' own' : ''}${p.pinned ? ' pin' : ''}">
-      <div class="tk-top">${p.pinned ? '<span class="tk-pin">📌 공지</span>' : ''}${st}<b>${esc(nm)}</b>${p.staff ? '<span class="rc-badge">운영자</span>' : ''}${p.mine ? '<span class="tk-mine">내 글</span>' : ''}${p.secret ? '<span class="tk-lock">🔒 비밀글</span>' : ''}<span class="meta">${ago(p.created_at)}</span>${admin ? `<button class="tk-pbtn" data-id="${p.id}" data-p="${p.pinned ? 1 : 0}">${p.pinned ? '고정 해제' : '📌 고정'}</button>` : ''}</div>
+      <div class="tk-top">${p.pinned ? '<span class="tk-pin">공지</span>' : ''}${st}<b>${esc(nm)}</b>${p.staff ? '<span class="rc-badge">운영자</span>' : ''}${p.mine ? '<span class="tk-mine">내 글</span>' : ''}${p.secret ? '<span class="tk-lock">🔒 비밀글</span>' : ''}<span class="meta">${ago(p.created_at)}</span>${admin ? `<button class="tk-pbtn" data-id="${p.id}" data-p="${p.pinned ? 1 : 0}">${p.pinned ? '고정 해제' : '고정'}</button>` : ''}</div>
       <p class="tk-tx${hidden ? ' tk-hid' : ''}">${hidden ? '비밀글이에요. 글쓴이와 원장님만 볼 수 있어요.' : esc(p.content)}</p>
       ${p.reply ? `<div class="tk-rp"><b>리카수니 원장</b><span class="meta">${p.replied_at ? ago(p.replied_at) : ''}</span><p>${esc(p.reply)}</p>${go}</div>` : go}
     </div>`;
@@ -306,7 +306,7 @@ async function talkBoard(user) {
 function pushAsk(msg) {
   const P = window.likaPush;
   if (!P || !P.supported || P.isOn()) return '';
-  return `<div class="push-ask"><span>🔔 ${msg}</span><button type="button" class="btn btn-navy btn-sm" onclick="window.likaPush && window.likaPush.click()">알림 켜기</button></div>`;
+  return `<div class="push-ask"><span>${msg}</span><button type="button" class="btn btn-navy btn-sm" onclick="window.likaPush && window.likaPush.click()">알림 켜기</button></div>`;
 }
 function nextResetText() { // 하루 한도는 한국 시간 자정에 다시 채워짐
   return '내일(자정 지나면) 다시 받을 수 있어요';
@@ -349,7 +349,7 @@ function noteLinks(kind, q, eb) {
   if (kind !== 'moe' || !q || !q.g) return '';
   const e = eb[`moe-g${q.g}-${q.y}-${q.m}-${q.n}`];  // 수능은 m 0 · y 학년도
   if (+q.m === 0 && !e) return `<a class="btn btn-line btn-sm" href="/suneung/${q.y}/eng/">수능 해설·자료 보기</a>`;
-  return e ? `<a class="btn btn-navy btn-sm" href="${e}">📘 ${q.n}번 전자책 보기</a> <a class="btn btn-line btn-sm" href="${e.replace('#ebook', '')}">해설 보기</a>`
+  return e ? `<a class="btn btn-navy btn-sm" href="${e}">${q.n}번 전자책 보기</a> <a class="btn btn-line btn-sm" href="${e.replace('#ebook', '')}">해설 보기</a>`
     : `<a class="btn btn-line btn-sm" href="/moe/go${q.g}/${q.y}-${String(q.m).padStart(2, '0')}/eng/">회차 자료 보기</a>`;
 }
 async function myNotes(user) { // 내 자료함: 준비된 것(받기 가능) · 만드는 중 · 받은 자료(최근 30일)
@@ -394,7 +394,7 @@ async function readyBanner(user) {
   const short = l => esc(l.replace(' 영어 모의고사', '').replace(/ 분석노트$/, ''));
   const el = document.createElement('section');
   el.className = 'card my-notes';
-  el.innerHTML = `<h2>📦 내 자료함 <a href="/my/" style="font-size:.85rem;font-weight:700">전체 보기 →</a></h2>` +
+  el.innerHTML = `<h2>내 자료함 <a href="/my/" style="font-size:.85rem;font-weight:700">전체 보기 →</a></h2>` +
     (m.ready.length ? `<p class="mn-ready"><b>준비됐어요 ${m.ready.length}개</b> · ${m.ready.slice(0, 3).map(x => short(x.label)).join(', ')}${m.ready.length > 3 ? ' 외' : ''}</p>
       <p><a class="btn btn-gold" href="/notes/#note-req">받으러 가기 →</a> <span class="meta">하루 모의고사 1개 · 부교재 1개씩 받아요</span></p>` : '') +
     (m.making.length ? `<p class="meta">원장님이 만드는 중 ${m.making.length}개 · ${m.making.slice(0, 3).map(short).join(', ')}${m.making.length > 3 ? ' 외' : ''}</p>` : '');
@@ -434,16 +434,16 @@ async function myPage(user) {
     if (o.kind === 'moe' || o.kind === 'book') return `<button type="button" class="btn btn-line btn-sm" data-get='${esc(JSON.stringify({ kind: o.kind, ...(o.query || {}), auto: undefined }))}'>다시 받기</button>`;
     return '';
   };
-  const icon = k => ({ moe: '📘', book: '📗', wb: '📒', etc: '📎' }[k] || '📄');
+  const icon = k => '';
   box.innerHTML =
     `<section class="my-sec"><h2>✅ 받을 수 있어요 <small>${m.ready.length}개</small></h2>` +
-    (m.ready.length ? `<ul class="my-list">${m.ready.map(x => `<li><span>${icon(x.kind)} ${short(x.label)}</span>${x.href ? `<a class="btn btn-gold btn-sm" href="${x.href}">워크북 받기</a>` : `<button type="button" class="btn btn-gold btn-sm" data-get='${esc(JSON.stringify({ kind: x.kind, ...x.query }))}'>카톡으로 받기</button>`}</li>`).join('')}</ul>`
+    (m.ready.length ? `<ul class="my-list">${m.ready.map(x => `<li><span>${short(x.label)}</span>${x.href ? `<a class="btn btn-gold btn-sm" href="${x.href}">워크북 받기</a>` : `<button type="button" class="btn btn-gold btn-sm" data-get='${esc(JSON.stringify({ kind: x.kind, ...x.query }))}'>카톡으로 받기</button>`}</li>`).join('')}</ul>`
       : '<p class="muted">지금 받을 자료가 없어요. 요청한 자료가 완성되면 여기에 나타나요.</p>') + '</section>' +
     `<section class="my-sec"><h2>⏳ 원장님이 만드는 중 <small>${m.making.length}개</small></h2>` +
     (m.making.length ? `<ul class="my-list">${m.making.map(l => `<li><span>${short(l)}</span><span class="meta">${askedAt[l] ? day(askedAt[l]) + ' 요청' : ''}${/워크북 요청:/.test(l) ? ' · 원장님 확인 후 제작' : ''}</span></li>`).join('')}</ul><p class="meta">보통 1~2일 걸려요. 워크북 요청은 원장님이 확인한 것만 만들어요. 처음 요청한 1개는 완성되면 카톡으로 자동으로 보내 드려요.</p>`
       : '<p class="muted">만드는 중인 자료가 없어요. <a href="/notes/#note-req">새 자료 요청하기 →</a></p>') + '</section>' +
-    `<section class="my-sec"><h2>📥 받은 자료 <small>최근 30일 · ${got.length}개</small></h2>` +
-    (got.length ? `<ul class="my-list">${got.map(o => `<li><span>${icon(o.kind)} ${o.kind === 'wb' && WB[o.query && o.query.wb] && WB[o.query.wb].n ? esc((/^어휘_/.test(o.query.wb) ? '어휘 워크북 · ' : '문법 워크북 · ') + WB[o.query.wb].n) : short(o.label)} <span class="meta">${day(o.created_at)}</span></span><span class="my-go">${noteLinks(o.kind, o.query, eb)} ${again(o)}</span></li>`).join('')}</ul>
+    `<section class="my-sec"><h2>받은 자료 <small>최근 30일 · ${got.length}개</small></h2>` +
+    (got.length ? `<ul class="my-list">${got.map(o => `<li><span>${o.kind === 'wb' && WB[o.query && o.query.wb] && WB[o.query.wb].n ? esc((/^어휘_/.test(o.query.wb) ? '어휘 워크북 · ' : '문법 워크북 · ') + WB[o.query.wb].n) : short(o.label)} <span class="meta">${day(o.created_at)}</span></span><span class="my-go">${noteLinks(o.kind, o.query, eb)} ${again(o)}</span></li>`).join('')}</ul>
       <p class="meta">카톡 링크는 24시간이 지나면 닫혀요. 다시 필요하면 [다시 받기]를 눌러요 (오늘 받을 수 있는 개수에 들어가요: 분석노트 모의고사 1개·부교재 1개, 워크북 문법 2개·어휘 2개).</p>`
       : '<p class="muted">최근 30일 동안 받은 자료가 없어요.</p>') + '</section>' +
     `<p class="mt"><a class="btn btn-navy btn-sm" href="/notes/#note-req">분석노트 요청하기</a> <a class="btn btn-line btn-sm" href="/workbook/">문법 워크북</a> <a class="btn btn-line btn-sm" href="/vocab/">어휘 워크북</a></p>`;
@@ -507,7 +507,7 @@ async function noteRequest(user) {
     ${hasEtc ? '<p class="meta">기타 자료는 원장님이 준비되면 카톡으로 보내 드려요. 이메일·전화번호는 적지 않아도 돼요.</p>' : ''}</details>
     <p class="meta nr-ask">신간 교재나 목록에 없는 교재·단어 시험지·변형문제는 <a href="/#talk"><b>신간교재 요청</b></a>에 먼저 물어봐 주세요. 가능한 자료는 요청 목록에 추가해 드려요.</p>
     <div id="nr-talk"></div><div id="nr-ready"></div>`;
-  const TALK_NOTE = `<p class="nr-talknote">📩 자료는 카카오톡 <b>'나와의 채팅'</b>으로 와요. 알림이 울리지 않으니 카톡에서 직접 열어 확인해 주세요.</p>`;
+  const TALK_NOTE = `<p class="nr-talknote">자료는 카카오톡 <b>'나와의 채팅'</b>으로 와요. 알림이 울리지 않으니 카톡에서 직접 열어 확인해 주세요.</p>`;
   const etcPanel = on => hasEtc ? `<div id="etc-req"${on ? '' : ' style="display:none"'}></div>` : '';
 
   if (!isKakao) {
@@ -668,7 +668,7 @@ async function noteRequest(user) {
       `</ul><p class="meta">하루에 모의고사 1개 · 부교재 1개까지 받을 수 있어요.${later ? ` 남은 ${later}개는 ${nextResetText()}.` : ''}</p>` +
       (later ? pushAsk('내일 잊지 않게, 새 자료 소식을 알림으로 받아 볼까요?') : '') + `</div>` : '') +
       (m.making.length ? `<div class="making-box"><b>원장님이 만드는 중 ${m.making.length}개</b><ul>${m.making.map(l => `<li>${esc(l)}</li>`).join('')}</ul>
-        <p class="meta">완성되면 이 칸 위 '준비됐어요'와 <a href="/my/">📦 내 자료함</a>에 나타나요. (처음 요청한 1개는 카톡으로 자동 발송)</p>${later ? '' : pushAsk('완성되면 알림으로 바로 알려 드릴까요?')}</div>` : '');  // 받은 자료는 첫 화면 '내 자료함'에만 (요청 칸은 간단하게, 2026-11-04)
+        <p class="meta">완성되면 이 칸 위 '준비됐어요'와 <a href="/my/">내 자료함</a>에 나타나요. (처음 요청한 1개는 카톡으로 자동 발송)</p>${later ? '' : pushAsk('완성되면 알림으로 바로 알려 드릴까요?')}</div>` : '');  // 받은 자료는 첫 화면 '내 자료함'에만 (요청 칸은 간단하게, 2026-11-04)
     slot.querySelectorAll('button[data-i]').forEach(btn => btn.onclick = () => {
       const x = list[+btn.dataset.i];
       if (!document.getElementById('nr-go')) { // 받은 직후 화면에서 누르면 요청 칸을 다시 열고 이어서 받기
@@ -732,7 +732,7 @@ async function noteRequest(user) {
       ${r.kakao ? '를 카카오톡 <b>\'나와의 채팅\'</b>으로 보냈어요!' : '가 준비됐어요. (카톡 발송이 안 돼서 아래 버튼으로 바로 열어 주세요)'}
       <br><span class="meta">링크는 ${fmtDate(r.expires_at)}까지(24시간) 열려요.</span>
       <p class="mt"><a class="btn btn-gold btn-sm" href="${esc(r.link)}" target="_blank" rel="noopener">지금 열기</a></p>
-      ${b.kind === 'moe' ? `<div class="next-box"><b>이어서 공부하기</b><p>${noteLinks('moe', b, await ebList())}</p><p class="meta">받은 자료는 <a href="/my/"><b>📦 내 자료함</b></a>에 남아요. 다음에 올 땐 다운로드 없이 전자책으로 바로 볼 수 있어요.</p></div>` : ''}
+      ${b.kind === 'moe' ? `<div class="next-box"><b>이어서 공부하기</b><p>${noteLinks('moe', b, await ebList())}</p><p class="meta">받은 자료는 <a href="/my/"><b>내 자료함</b></a>에 남아요. 다음에 올 땐 다운로드 없이 전자책으로 바로 볼 수 있어요.</p></div>` : ''}
       ${r.left && (r.left.moe > 0 || r.left.book > 0) ? `<p class="meta mt">오늘 더 받을 수 있어요: 모의고사 ${r.left.moe}개 · 부교재 ${r.left.book}개 <a href="#" onclick="location.reload();return false"><b>다른 번호 받기 →</b></a></p>` : `<p class="meta mt">오늘 받을 수 있는 분석노트를 모두 받았어요. ${nextResetText()}.</p>`}</div>` + pushAsk('다음 분석노트가 올라오면 바로 알려 드릴까요?');
     showReady({ ...used, [b.kind]: (used[b.kind] || 0) + 1 });
   }
@@ -746,7 +746,7 @@ async function wbRequest(user) {
   if (!card) return;
   const stem = card.dataset.wb, title = card.dataset.title || '문법';
   const isKakao = user && ((user.app_metadata?.providers || [user.app_metadata?.provider]).includes('kakao'));
-  const head = `<h2>📗 ${esc(title)} 워크북 PDF 받기</h2>
+  const head = `<h2>${esc(title)} 워크북 PDF 받기</h2>
     <p class="muted">카카오로 로그인하면 워크북 PDF(A4)를 <b>카카오톡 '나와의 채팅'</b>으로 보내 드려요. 워크북은 <b>문법 하루 ${WB_LIMIT}개 · 어휘 하루 ${WB_LIMIT}개</b>(따로 세요)까지 받을 수 있어요 (분석노트 한도와 따로).</p>`;
   if (!isKakao) { card.innerHTML = head + `<p class="muted">카카오로 로그인한 회원만 받을 수 있어요.</p>${loginButtons()}`; return; }
   card.innerHTML = head + `<p class="mt"><button type="button" class="btn btn-gold" id="wb-go">카톡으로 워크북 받기</button></p><div id="wb-out"></div>`;
@@ -800,8 +800,8 @@ async function wbAsk(user) {
   if (!card) return;
   const home = !!card.dataset.home; // 첫 화면: [문법][어휘] 골라서 요청
   let g = card.dataset.cat !== 'vocab', what = g ? '문법' : '단어';
-  const cats = () => home ? `<div class="wa-cats"><button type="button" data-c="grammar" class="${g ? 'on' : ''}">📗 문법</button><button type="button" data-c="vocab" class="${g ? '' : 'on'}">📘 어휘(단어)</button></div>` : '';
-  const head = () => `<h2>✍️ 원하는 ${home ? '' : what + ' '}워크북 요청하기</h2>
+  const cats = () => home ? `<div class="wa-cats"><button type="button" data-c="grammar" class="${g ? 'on' : ''}">문법</button><button type="button" data-c="vocab" class="${g ? '' : 'on'}">어휘(단어)</button></div>` : '';
+  const head = () => `<h2>원하는 ${home ? '' : what + ' '}워크북 요청하기</h2>
     <p class="muted">찾는 워크북이 없으면 ${home ? '문법 이름이나 헷갈리는 단어' : g ? '문법 이름' : '헷갈리는 단어'}를 적어 주세요. 원장님이 요청을 확인한 뒤 워크북(정리 + 연습문제 20문항 + 정답·해설)을 만들어 자료실에 올리고, 완성되면 <b>카카오톡 '나와의 채팅'으로 보내 드려요</b>. 요청에 따라 만들지 않을 수도 있어요. (${home ? '요청은 하루 문법 1개 · 어휘 1개' : (g ? '문법' : '어휘') + ' 요청은 하루 1개'})</p>` + cats();
   document.querySelectorAll('a[data-askcat]').forEach(a => a.addEventListener('click', () => setCat(a.dataset.askcat)));
   function setCat(c) {
@@ -856,7 +856,7 @@ async function wbAsk(user) {
     if (r.error) { out.innerHTML = `<p style="color:var(--danger)">${esc(r.error)}</p>`; return; }
     try { gtag('event', 'wb_ask', { cat: card.dataset.cat }); } catch (e) { /* 무시 */ }
     out.innerHTML = `<div class="info-box"><b>✅ ${esc(topic)}</b> — ${r.dup ? '이미 요청해 둔 워크북이에요. 완성되면 카톡으로 보내 드려요.' : '요청 접수됐어요! 원장님이 확인한 뒤 만들어서 카카오톡으로 보내 드려요.'}
-      <br><span class="meta">진행 상황은 <a href="/my/">📦 내 자료함</a>에서 볼 수 있어요.</span></div>` + (r.talk === false ? talkWarn(true) : pushAsk('워크북이 완성되면 알림으로도 받아 볼까요?'));
+      <br><span class="meta">진행 상황은 <a href="/my/">내 자료함</a>에서 볼 수 있어요.</span></div>` + (r.talk === false ? talkWarn(true) : pushAsk('워크북이 완성되면 알림으로도 받아 볼까요?'));
     inp.value = ''; delete inp.dataset.typed;
   }
   go.onclick = () => send(false);
@@ -931,17 +931,17 @@ function nsExamHTML(p) {
   const card = q => `<section class="nq" data-n="${esc(q.n)}">
     <div class="nq-h"><b>${esc(q.n)}${/^\d+$/.test(q.n) ? '번' : ''}</b><span>${esc(q.type)}</span><span class="meta">${esc(q.points)}</span>${q.answer.length <= 3 ? `<span class="nq-ans">정답 ${esc(q.answer)}</span>` : ''}</div>
     ${q.answer.length > 3 ? `<div class="nq-model"><b>모범 답안</b> ${esc(q.answer)}</div>` : ''}
-    ${q.where ? `<div class="nq-where">📄 <b>시험지에서 볼 곳</b> ${q.where}</div>` : ''}
+    ${q.where ? `<div class="nq-where"><b>시험지에서 볼 곳</b> ${q.where}</div>` : ''}
     ${q.steps ? `<h4>풀이 흐름</h4><ol>${li(q.steps)}</ol>` : ''}
     ${q.choices ? `<h4>선택지 판단</h4><table class="nq-ch">${q.choices.map(([c, ok, why]) => `<tr class="${String(c).trim().startsWith(q.answer) ? 'bad' : ''}"><td>${c}</td><td>${esc(ok)}</td><td>${why}</td></tr>`).join('')}</table>` : ''}
     ${q.points_more ? `<h4>꼭 알아 둘 문법·어휘</h4><ul>${li(q.points_more)}</ul>` : ''}
-    ${q.checks ? `<h4>✍️ 확인 문제 <span class="meta">원장님이 새로 만든 문제예요</span></h4><ol class="nq-checks">${q.checks.map(c => `<li>${c.q}<details><summary>정답·해설</summary>${c.a}</details></li>`).join('')}</ol>` : ''}
-    ${q.next ? `<div class="nq-next">🎯 <b>다음 시험 대비</b> ${q.next}</div>` : ''}
+    ${q.checks ? `<h4>확인 문제 <span class="meta">원장님이 새로 만든 문제예요</span></h4><ol class="nq-checks">${q.checks.map(c => `<li>${c.q}<details><summary>정답·해설</summary>${c.a}</details></li>`).join('')}</ol>` : ''}
+    ${q.next ? `<div class="nq-next"><b>다음 시험 대비</b> ${q.next}</div>` : ''}
   </section>`;
   return `${p.body || ''}
     <div class="nq-pick no-print"><b>틀린 번호만 보기</b> <span class="meta">번호를 누르면 그 문항만 남아요. 여러 개 고를 수 있어요.</span>
       <div class="nq-nums">${it.map(q => `<button type="button" class="nq-num" data-n="${esc(q.n)}">${esc(q.n.replace('논술형 ', '서'))}</button>`).join('')}</div>
-      <p><button type="button" class="btn btn-line btn-sm nq-all">전체 보기</button> <button type="button" class="btn btn-gold btn-sm nq-print">🖨️ 확인 학습지 인쇄</button></p></div>
+      <p><button type="button" class="btn btn-line btn-sm nq-all">전체 보기</button> <button type="button" class="btn btn-gold btn-sm nq-print">확인 학습지 인쇄</button></p></div>
     <div class="nq-list">${it.map(card).join('')}</div>`;
 }
 function nsBind() {
