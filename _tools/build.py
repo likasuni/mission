@@ -1123,15 +1123,15 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' 2단 (2026-11-30 원장님)
            '.wb-ask-home{margin-top:18px;padding:16px 18px;border:2px dashed #c9d6f5;border-radius:14px}.wb-ask-home h2{margin:0 0 4px;font-size:1.05rem}'
            '.wb-ask-home .row{display:flex;gap:8px;flex-wrap:wrap}.wb-ask-home input{flex:1 1 220px;min-width:0;font-size:1rem;padding:11px 14px;border:1.5px solid #c9d6f5;border-radius:10px}'
            '.wa-cats{display:flex;gap:6px;margin:6px 0 10px}.wa-cats button{border:1.5px solid #c9d6f5;background:#fff;border-radius:999px;padding:6px 14px;font-weight:700;cursor:pointer;color:var(--navy-d)}.wa-cats button.on{background:var(--navy);border-color:var(--navy);color:#fff}</style>')
-    return (f'<section class="card mm-home" id="workbooks"><style>{MEMO_CSS}</style>{css}<h2 style="margin:0 0 2px;font-size:1.05rem">워크북 PDF '
-            '<small class="muted" style="font-size:.8rem;font-weight:600">하루 문법 2개 · 어휘 2개, 카톡으로 받기</small></h2>'
-            '<div class="wbh-cols">' + col('문법 워크북', g, '/workbook/', '문법 검색 (예: used to, 관계대명사)', '문법 워크북',
+    return (f'<section class="card mm-home bx" id="workbooks"><style>{MEMO_CSS}</style>{css}<h2 class="bx-h">워크북 PDF '
+            '<small>하루 문법 2개 · 어휘 2개, 카톡으로 받기</small></h2>'
+            '<div class="bx-b"><div class="wbh-cols">' + col('문법 워크북', g, '/workbook/', '문법 검색 (예: used to, 관계대명사)', '문법 워크북',
                     'used to·would, make·let·have처럼 <b>헷갈리는 문법을 한 주제씩</b> 개념·연습문제로 정리했어요. 원하는 주제는 요청하면 만들어 드려요.')  # 문법 칸 소개 줄 (2026-12-01 원장님: 어휘 칸처럼)
             
             + col('어휘 워크북', v, '/vocab/', '단어 검색 (예: adapt, lie)', '어휘 워크북',
                     'adapt·adopt, rise·raise처럼 <b>헷갈리는 어휘를 짝으로</b> 뜻 비교·연습문제로 정리했어요. 원하는 단어는 요청하면 만들어 드려요.') + '</div>'  # 어휘 칸 소개 줄 (2026-12-01 원장님)
             # 원하는 워크북 요청 칸 (2026-11-30 원장님: 첫 화면에도) — [문법][어휘] 골라서 요청, lib.js wbAsk
-            '<p style="margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line)">원하는 주제가 없나요? <a href="/workbook/#wb-ask"><b>문법 워크북 요청</b></a> · <a href="/vocab/#wb-ask"><b>어휘 워크북 요청</b></a> — 만들어서 카톡으로 보내 드려요.</p></section>')
+            '<p style="margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line)">원하는 주제가 없나요? <a href="/workbook/#wb-ask"><b>문법 워크북 요청</b></a> · <a href="/vocab/#wb-ask"><b>어휘 워크북 요청</b></a> — 만들어서 카톡으로 보내 드려요.</p></div></section>')
 memo_home = _wb_home()
 
 var_files = sum(len(dict(VAR[k])) for k in var_sess)
@@ -1181,10 +1181,9 @@ body = f'''{HB_CSS}<section class="hband"><div class="hb-t"><p class="hb-chips">
 <li><b>끄기</b>: '알림 켜짐' 버튼을 다시 누르면 꺼져요.</li>
 <li><b>알림이 안 오면</b>: 휴대폰·브라우저 설정에서 data.likasuni.com 알림이 '허용'인지 확인해 주세요.</li>
 </ol></details>
-<h2 class="sec-h">최근 영어 모의고사</h2>
-<div class="card"><div class="chips chip-grid">''' + ''.join(
+<section class="card bx"><h2 class="bx-h">최근 영어 모의고사</h2><div class="bx-b"><div class="chips chip-grid">''' + ''.join(
     f'<a class="chip" href="{subj_url(k, "영어")}">{e(s_name(k))}</a>' for k in sorted(en_sess, key=lambda k: (-s_year(k), -k[3], k[1]))[:6]) + '''</div>
-<p class="hm-links"><a href="/english/"><b>분석노트</b> ''' + f'{note_files}개' + '''</a><a href="/variants/"><b>변형문제</b> ''' + f'{len(var_sess)}회차' + '''</a><a href="/words/"><b>단어</b> ''' + f'{len(word_sess)}회차' + '''</a><a href="/books/"><b>부교재</b> {NBOOKS}권</a><a href="/exams/"><b>전과목 기출</b> 국어·수학·탐구</a></p></div>''' + f'''
+<p class="hm-links"><a href="/english/"><b>분석노트</b> ''' + f'{note_files}개' + '''</a><a href="/variants/"><b>변형문제</b> ''' + f'{len(var_sess)}회차' + '''</a><a href="/words/"><b>단어</b> ''' + f'{len(word_sess)}회차' + '''</a><a href="/books/"><b>부교재</b> {NBOOKS}권</a><a href="/exams/"><b>전과목 기출</b> 국어·수학·탐구</a></p></div></section>''' + f'''
 <!--WBHOME-->
 <section id="recent-cmt">{RQ_CSS}<div class="rc-head"><span class="rc-live"><i></i>실시간</span><b class="rc-title">자료 요청 · 신간교재 요청</b></div>
 <div class="rc-body"><div class="rq-box-btns rq-in"><a class="rqb r1" href="/notes/"><b>모의고사 분석노트</b><small>18~45번 요청</small></a>
