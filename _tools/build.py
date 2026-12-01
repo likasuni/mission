@@ -1108,15 +1108,16 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' 2단 (2026-11-30 원장님)
         if w['date'] <= TODAY: ws.append(w)
     if not ws: return ''
     ws.sort(key=lambda w: (w['date'], w.get('no', 0)), reverse=True)
-    def col(title, lst, act, ph, more):
+    def col(title, lst, act, ph, more, intro=''):
         li = ''.join(f'<li><a href="/workbook/{w["slug"]}/" style="padding:7px 0"><small>{w["date"][5:].replace("-", ".")} · {e(w.get("pack_short", ""))}</small> '
                      f'<b style="font-size:.95rem">{e(w["name"])}</b></a></li>' for w in lst[:3])
         return (f'<div class="wbh-c"><h3>{title} <small>{len(lst)}종</small></h3>'
+                + (f'<p class="wbh-i">{intro}</p>' if intro else '') +
                 f'<form action="{act}" method="get" class="wbh-f"><input name="q" type="search" placeholder="{ph}" aria-label="{e(more)} 검색"><button class="btn btn-navy btn-sm" type="submit">검색</button></form>'
                 f'<ul class="mm-list">{li}</ul><p style="margin:6px 0 0"><a href="{act}">{more} 전체 보기 →</a></p></div>')
     g = [w for w in ws if w.get('cat') != 'vocab']; v = [w for w in ws if w.get('cat') == 'vocab']
     css = ('<style>.wbh-cols{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px}.wbh-c{min-width:0}.wbh-c h3{margin:6px 0 2px;font-size:1rem;color:var(--navy-d)}'
-           '.wbh-c h3 small{color:var(--muted);font-size:.78rem;font-weight:600}.wbh-f{display:flex;gap:6px;margin:6px 0 2px}.wbh-f input{flex:1;min-width:0;font-size:.95rem;padding:9px 12px;border:1.5px solid #c9d6f5;border-radius:10px}'
+           '.wbh-i{margin:2px 0 4px;font-size:.88rem;line-height:1.5;color:var(--muted)}.wbh-c h3 small{color:var(--muted);font-size:.78rem;font-weight:600}.wbh-f{display:flex;gap:6px;margin:6px 0 2px}.wbh-f input{flex:1;min-width:0;font-size:.95rem;padding:9px 12px;border:1.5px solid #c9d6f5;border-radius:10px}'
            '@media(max-width:760px){.wbh-cols{grid-template-columns:1fr}.wbh-c+.wbh-c{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line)}}'
            '.wb-ask-home{margin-top:18px;padding:16px 18px;border:2px dashed #c9d6f5;border-radius:14px}.wb-ask-home h2{margin:0 0 4px;font-size:1.05rem}'
            '.wb-ask-home .row{display:flex;gap:8px;flex-wrap:wrap}.wb-ask-home input{flex:1 1 220px;min-width:0;font-size:1rem;padding:11px 14px;border:1.5px solid #c9d6f5;border-radius:10px}'
@@ -1124,7 +1125,8 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' 2단 (2026-11-30 원장님)
     return (f'<section class="card mm-home" id="workbooks"><style>{MEMO_CSS}</style>{css}<h2 style="margin:0 0 2px;font-size:1.05rem">📚 워크북 PDF 받기 '
             '<small class="muted" style="font-size:.8rem;font-weight:600">정리 + 연습문제 20문항 + 정답 해설 · 카카오 로그인 후 문법 2개 · 어휘 2개 매일 카톡</small></h2>'
             '<div class="wbh-cols">' + col('📗 문법 워크북', g, '/workbook/', '문법 검색 (예: used to, 관계대명사)', '문법 워크북')
-            + col('📘 어휘 워크북', v, '/vocab/', '단어 검색 (예: adapt, lie)', '어휘 워크북') + '</div>'
+            + col('📘 어휘 워크북', v, '/vocab/', '단어 검색 (예: adapt, lie)', '어휘 워크북',
+                    'adapt·adopt, rise·raise처럼 <b>헷갈리는 어휘를 짝으로</b> 뜻 비교·연습문제로 정리했어요. 원하는 단어는 요청하면 만들어 드려요.') + '</div>'  # 어휘 칸 소개 줄 (2026-12-01 원장님)
             # 원하는 워크북 요청 칸 (2026-11-30 원장님: 첫 화면에도) — [문법][어휘] 골라서 요청, lib.js wbAsk
             '<p style="margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line)">✍️ 원하는 주제가 없나요? <a href="/workbook/#wb-ask"><b>문법 워크북 요청</b></a> · <a href="/vocab/#wb-ask"><b>어휘 워크북 요청</b></a> — 만들어서 카톡으로 보내 드려요.</p></section>')
 memo_home = _wb_home()
