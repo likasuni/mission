@@ -76,12 +76,36 @@
 "year": 2016,
 "grade": 1,
 "month": 3,
-"subject": "통합사회",
-"group": "사회",
+"subject": "통합과학",
+"group": "과학",
 "kind": "문제",
 "id": "19cYpmGaAqqVrVlW7kFzGrZ9CyMM1VsUB",
 "size": 6395995,
 "title": "2016년 3월 고1 모의고사_ 과학탐구 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 1,
+"month": 3,
+"subject": "통합과학",
+"group": "과학",
+"kind": "해설",
+"id": "1HgUII1ElTqem79EcACRlCI3z5vbPZRip",
+"size": 436457,
+"title": "2016년 3월 고1 모의고사_ 과학탐구 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 1,
+"month": 3,
+"subject": "통합사회",
+"group": "사회",
+"kind": "문제",
+"id": "1UAIHvdoJpV92MhZN_mgFAJOZ_PyDFmGJ",
+"size": 4555502,
+"title": "2016년 3월 고1 모의고사_ 사회탐구 문제.pdf"
 },
 {
 "exam": "moe",
@@ -1612,6 +1636,30 @@
 "year": 2016,
 "grade": 2,
 "month": 9,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1db6YNkGcFrqpImmYUt8H3jvcYEStsQzi",
+"size": 1156884,
+"title": "2016년 9월 고2 모의고사 과학탐구_ 물리학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 2,
+"month": 9,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "18350dA-2GhAUin3xLwUoThVsmgT18Zx8",
+"size": 161704,
+"title": "2016년 9월 고2 모의고사 과학탐구_ 물리학1 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 2,
+"month": 9,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -1630,6 +1678,30 @@
 "id": "18cFkrBmgdMCxqIGtoIwm_vYc_fhwZrHu",
 "size": 140554,
 "title": "2016년 9월 고2 모의고사 사회탐구_ 사회문화 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 2,
+"month": 9,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1P99s529WVV4KyVKEjgrhRFScKuI_HAuf",
+"size": 1300425,
+"title": "2016년 9월 고2 모의고사 과학탐구_ 생명과학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 2,
+"month": 9,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1rmAQzeT_PHG1lduDr7WqvMez2Un9VQtH",
+"size": 189656,
+"title": "2016년 9월 고2 모의고사 과학탐구_ 생명과학1 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -1708,24 +1780,48 @@
 "year": 2016,
 "grade": 2,
 "month": 9,
-"subject": "수학",
+"subject": "수학 가형",
 "group": "수학",
 "kind": "문제",
 "id": "15fdwDHzMmCIybQJ32Kjcl2IvQtxC0Ljb",
 "size": 500474,
-"title": "2016년 9월 고2 모의고사_ 수학(가) 문제.pdf"
+"title": "2016년 9월 고2 모의고사_ 수학 가형 문제.pdf"
 },
 {
 "exam": "moe",
 "year": 2016,
 "grade": 2,
 "month": 9,
-"subject": "수학",
+"subject": "수학 가형",
 "group": "수학",
 "kind": "해설",
 "id": "1MRXITvYsXSb945VL0aqe-wKMdtagYQNT",
 "size": 329814,
-"title": "2016년 9월 고2 모의고사_ 수학(가) 정답 및 해설.pdf"
+"title": "2016년 9월 고2 모의고사_ 수학 가형 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 2,
+"month": 9,
+"subject": "수학 나형",
+"group": "수학",
+"kind": "문제",
+"id": "1ieKw1tazqX8BO0FANznErSnwYrvq8-iA",
+"size": 409767,
+"title": "2016년 9월 고2 모의고사_ 수학 나형 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 2,
+"month": 9,
+"subject": "수학 나형",
+"group": "수학",
+"kind": "해설",
+"id": "1eXUErh3EQ56o7mfWZoyNfFxdHW2LdPe9",
+"size": 300043,
+"title": "2016년 9월 고2 모의고사_ 수학 나형 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -1816,24 +1912,24 @@
 "year": 2016,
 "grade": 2,
 "month": 9,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "문제",
 "id": "1O7vec4iJWn5qRrBAcuMp4OXUNooo0bOA",
 "size": 5300935,
-"title": "2016년 9월 고2 모의고사 과학탐구_ 지구과학 문제.pdf"
+"title": "2016년 9월 고2 모의고사 과학탐구_ 지구과학1 문제.pdf"
 },
 {
 "exam": "moe",
 "year": 2016,
 "grade": 2,
 "month": 9,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "해설",
-"id": "1rmAQzeT_PHG1lduDr7WqvMez2Un9VQtH",
-"size": 189656,
-"title": "2016년 9월 고2 모의고사 과학탐구_ 생명과학 정답 및 해설.pdf"
+"id": "1QaaFrdhXHQ6t3Sm-ZnTN99j9opmU-nIX",
+"size": 185828,
+"title": "2016년 9월 고2 모의고사 과학탐구_ 지구과학1 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -1882,6 +1978,30 @@
 "id": "1GnozNxPUGhLw1NI7-hFByXXkJEHq17wC",
 "size": 144313,
 "title": "2016년 9월 고2 모의고사 사회탐구_ 한국지리 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 2,
+"month": 9,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1H_nZywlfFLObEwFyzU7q8srfnhc-Dkgq",
+"size": 1421547,
+"title": "2016년 9월 고2 모의고사 과학탐구_ 화학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 2,
+"month": 9,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1Ic5wqDoSaRzuY3zDHgGuMMK0YF3L4aST",
+"size": 165864,
+"title": "2016년 9월 고2 모의고사 과학탐구_ 화학1 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -1960,6 +2080,30 @@
 "year": 2016,
 "grade": 2,
 "month": 11,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1vN6eIGZFSDnAqrVMdr38Pxg9LHRQLKYO",
+"size": 1181577,
+"title": "2016년 11월 고2 모의고사 과학탐구 - 물리학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 2,
+"month": 11,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1j7Af9P1J6wGKU1T_juBNDg3QVhv12FWs",
+"size": 164186,
+"title": "2016년 11월 고2 모의고사 과학탐구 - 물리학1 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 2,
+"month": 11,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -1978,6 +2122,30 @@
 "id": "1sgoUfK6jeuAK2M4kTjV1UPxMEAeKQMC1",
 "size": 140326,
 "title": "2016년 11월 고2 모의고사 사회탐구 - 사회문화 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 2,
+"month": 11,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1YirqRiyskMOXChZ0mY41nMFXySGGc_yo",
+"size": 789961,
+"title": "2016년 11월 고2 모의고사 과학탐구 - 생명과학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 2,
+"month": 11,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1SajKHZPX6otOtOkPe16LTmmcaoDC0-ld",
+"size": 147438,
+"title": "2016년 11월 고2 모의고사 과학탐구 - 생명과학1 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -2188,24 +2356,24 @@
 "year": 2016,
 "grade": 2,
 "month": 11,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "문제",
 "id": "1-p_4eRfnBa-FykgJz1TNPwg-XU5YPf6K",
 "size": 2420854,
-"title": "2016년 11월 고2 모의고사 과학탐구 - 지구과학 문제.pdf"
+"title": "2016년 11월 고2 모의고사 과학탐구 - 지구과학1 문제.pdf"
 },
 {
 "exam": "moe",
 "year": 2016,
 "grade": 2,
 "month": 11,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "해설",
-"id": "1j7Af9P1J6wGKU1T_juBNDg3QVhv12FWs",
-"size": 164186,
-"title": "2016년 11월 고2 모의고사 과학탐구 - 물리 정답 및 해설.pdf"
+"id": "10RqWt21Zm6uXxmDXEKwCnD9zAre4sT-A",
+"size": 163562,
+"title": "2016년 11월 고2 모의고사 과학탐구 - 지구과학1 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -2254,6 +2422,30 @@
 "id": "121JYvJttgXIeqT15Z4xR7_7-WRwARkus",
 "size": 165780,
 "title": "2016년 11월 고2 모의고사 사회탐구 - 한국지리 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 2,
+"month": 11,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1ZQ3LzhHBUZ9SE5rUIMkMyqOGu0EvwPBm",
+"size": 485450,
+"title": "2016년 11월 고2 모의고사 과학탐구 - 화학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 2,
+"month": 11,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1M6-e9Plu2PRlGV_gOa84Ol_VTpoX_3WE",
+"size": 150390,
+"title": "2016년 11월 고2 모의고사 과학탐구 - 화학1 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -3319,9 +3511,9 @@
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
-"id": "1ysxrOT06vq9aTbIyAUY9kXOCl2HBlxjc",
-"size": 1853954,
-"title": "2016학년도 고3 6월 모의평가 - 중국어 문제.pdf"
+"id": "1jqm-cP-8hAg8_Ox2Cz6rzJkPtXwtXmx7",
+"size": 1603885,
+"title": "2016학년도 고3 6월 대수능 모의평가 - 국어B 문제.pdf"
 },
 {
 "exam": "moe",
@@ -3334,6 +3526,30 @@
 "id": "1QaIKe4UoVR5vwAXdpLMlprYen7_WJFWA",
 "size": 240946,
 "title": "2016학년도 고3 6월 대수능 모의평가 - 국어A 정답 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 6,
+"subject": "농생명산업",
+"group": "직업탐구",
+"kind": "문제",
+"id": "1KjTJwNEkEFcRmraEHcnK1SMO1nKdIE1A",
+"size": 1376743,
+"title": "2016학년도 고3 6월 모의평가 직업탐구 - 농생명산업 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 6,
+"subject": "농생명산업",
+"group": "직업탐구",
+"kind": "해설",
+"id": "1jKwRvraaziQDpGqGjRqnGe1F3F-ucxpt",
+"size": 337517,
+"title": "2016학년도 고3 6월 모의평가 직업탐구 - 농생명산업 정답 해설.pdf"
 },
 {
 "exam": "moe",
@@ -3856,6 +4072,30 @@
 "year": 2016,
 "grade": 3,
 "month": 6,
+"subject": "중국어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1ysxrOT06vq9aTbIyAUY9kXOCl2HBlxjc",
+"size": 1853954,
+"title": "2016학년도 고3 6월 모의평가 - 중국어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 6,
+"subject": "중국어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "15KcrK3O-RhMNxSqFiCXaZY6mNtLyClqB",
+"size": 225203,
+"title": "2016학년도 고3 6월 모의평가 - 중국어 정답 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 6,
 "subject": "지구과학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -3898,30 +4138,6 @@
 "id": "1eCGuEwrufS8vvdBMhjs6ykBho27YcSKe",
 "size": 105894,
 "title": "2016학년도 고3 6월 모의평가 과학탐구 - 지구과학2 정답 해설.pdf"
-},
-{
-"exam": "moe",
-"year": 2016,
-"grade": 3,
-"month": 6,
-"subject": "통합과학",
-"group": "과학",
-"kind": "문제",
-"id": "1KjTJwNEkEFcRmraEHcnK1SMO1nKdIE1A",
-"size": 1376743,
-"title": "2016학년도 고3 6월 모의평가 직업탐구 - 농생명산업 문제.pdf"
-},
-{
-"exam": "moe",
-"year": 2016,
-"grade": 3,
-"month": 6,
-"subject": "통합과학",
-"group": "과학",
-"kind": "해설",
-"id": "1jKwRvraaziQDpGqGjRqnGe1F3F-ucxpt",
-"size": 337517,
-"title": "2016학년도 고3 6월 모의평가 직업탐구 - 농생명산업 정답 해설.pdf"
 },
 {
 "exam": "moe",
@@ -4699,9 +4915,57 @@
 "subject": "국어",
 "group": "국어",
 "kind": "해설",
-"id": "1cBOwMwSiGLI_IBKRmjCBF6OoFlFozOzu",
-"size": 482604,
-"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어 - 프랑스어 정답 해설.pdf"
+"id": "1GyAuRniCoH0b22a7k-1lFg463eKb9qC7",
+"size": 266456,
+"title": "2016학년도 고3 9월 대수능 모의평가 - 국어B 정답 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
+"subject": "농생명산업",
+"group": "직업탐구",
+"kind": "문제",
+"id": "1HXKz6CRa5inZgRTHKeqMvgoZN4iZdmQF",
+"size": 878553,
+"title": "2016학년도 고3 9월 대수능 모의평가 직업탐구 - 농생명산업 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
+"subject": "농생명산업",
+"group": "직업탐구",
+"kind": "해설",
+"id": "1cyRAEDV9-BW0rD5ICjG5-vJpmtvEiviJ",
+"size": 372223,
+"title": "2016학년도 고3 9월 대수능 모의평가 직업탐구 - 농생명산업 정답 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
+"subject": "독일어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1T4mElkoDEsGI-1QZwWcKaEZ771mVRUzR",
+"size": 595199,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어 - 독일어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
+"subject": "독일어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1ee9MwIecn2wG-Nzp0-Mj4C3j9ZpYZsQZ",
+"size": 359442,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어 - 독일어 정답 해설.pdf"
 },
 {
 "exam": "moe",
@@ -4726,6 +4990,30 @@
 "id": "1IgmDtHFFhgtP24vubhJZxSUjJ7rweVMj",
 "size": 332926,
 "title": "2016학년도 고3 9월 대수능 모의평가 사회탐구 - 동아시아사 정답 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
+"subject": "러시아어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "17euE5WW1EzD9uGTsvXKXTDggFRPgSFB8",
+"size": 772257,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어 - 러시아어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
+"subject": "러시아어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1YYZmK00wPa74HDHfGwCdmuy0idH57WqB",
+"size": 316526,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어 - 러시아어 정답 해설.pdf"
 },
 {
 "exam": "moe",
@@ -4774,6 +5062,30 @@
 "id": "1-kiBCELQfDyTYY8MWDEyUO86DJSPDoCM",
 "size": 402452,
 "title": "2016학년도 고3 9월 대수능 모의평가 과학탐구 - 물리2 정답 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
+"subject": "베트남어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1bJVRqPYWF886mLdM_qNV8YLS678rkGZ3",
+"size": 850504,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어 - 베트남어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
+"subject": "베트남어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1kxnJg0CN_MtV1bC0QAEXx9Oi-QqBjYtK",
+"size": 445430,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어 - 베트남어 정답 해설.pdf"
 },
 {
 "exam": "moe",
@@ -4996,6 +5308,54 @@
 "year": 2016,
 "grade": 3,
 "month": 9,
+"subject": "스페인어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "10K0gaocy_KgrT8pxnGey2URvzb4wH5E9",
+"size": 746318,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어 - 스페인어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
+"subject": "스페인어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1gvfy4cXc81gFO_c0Mv_2gSYOgiRdK94Q",
+"size": 317336,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어 - 스페인어 정답 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
+"subject": "아랍어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "17zO0zi8fg6t0ipmq5ZQjkqOIkcS3onN8",
+"size": 625650,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어 - 아랍어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
+"subject": "아랍어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1TxAQsWrLk8LcMU9BPD7sHmbOxkxRPTeK",
+"size": 445430,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어 - 아랍어 정답 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
 "subject": "영어",
 "group": "영어",
 "kind": "듣기대본",
@@ -5056,6 +5416,30 @@
 "year": 2016,
 "grade": 3,
 "month": 9,
+"subject": "일본어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1tjKDFWudo_1f212xaOfkme7WR_Q3_jEP",
+"size": 708209,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어 - 일본어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
+"subject": "일본어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1jJMiUluGarrGq86U6-63k9yP4a8ScI_Q",
+"size": 351566,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어 - 일본어 정답 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
 "subject": "정치와법",
 "group": "사회탐구",
 "kind": "문제",
@@ -5074,6 +5458,30 @@
 "id": "1dbg7dKdIIZW5iOkN5HELHV85QXPpMBhi",
 "size": 318967,
 "title": "2016학년도 고3 9월 대수능 모의평가 사회탐구 - 법과정치 정답 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
+"subject": "중국어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1r6EgdEMRLVjfmsFAWB8kOxou67liGXVO",
+"size": 807877,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어 - 중국어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
+"subject": "중국어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1IMDEvxYMV25bYC7IEK-eKmA7ENVjfnzd",
+"size": 448021,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어 - 중국어 정답 해설.pdf"
 },
 {
 "exam": "moe",
@@ -5128,24 +5536,24 @@
 "year": 2016,
 "grade": 3,
 "month": 9,
-"subject": "통합과학",
-"group": "과학",
+"subject": "프랑스어",
+"group": "제2외국어·한문",
 "kind": "문제",
-"id": "1HXKz6CRa5inZgRTHKeqMvgoZN4iZdmQF",
-"size": 878553,
-"title": "2016학년도 고3 9월 대수능 모의평가 직업탐구 - 농생명산업 문제.pdf"
+"id": "1MOJKElQ1KxPCRgXN04amNfZhIlPkm-dR",
+"size": 550312,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어 - 프랑스어 문제.pdf"
 },
 {
 "exam": "moe",
 "year": 2016,
 "grade": 3,
 "month": 9,
-"subject": "통합과학",
-"group": "과학",
+"subject": "프랑스어",
+"group": "제2외국어·한문",
 "kind": "해설",
-"id": "1cyRAEDV9-BW0rD5ICjG5-vJpmtvEiviJ",
-"size": 372223,
-"title": "2016학년도 고3 9월 대수능 모의평가 직업탐구 - 농생명산업 정답 해설.pdf"
+"id": "1cBOwMwSiGLI_IBKRmjCBF6OoFlFozOzu",
+"size": 482604,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어 - 프랑스어 정답 해설.pdf"
 },
 {
 "exam": "moe",
@@ -5194,6 +5602,30 @@
 "id": "14AP7WKsLix0udEZs0vP_rkMmquXtso83",
 "size": 328883,
 "title": "2016학년도 고3 9월 대수능 모의평가 사회탐구 - 한국지리 정답 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
+"subject": "한문",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1RAifw0twnNY-R23gZxPghkEvDhl072Yp",
+"size": 753237,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어,한문 - 한문 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 9,
+"subject": "한문",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1ynMPB2uw4LflPetqQa0aozWvqPwrVpVj",
+"size": 453490,
+"title": "2016학년도 고3 9월 대수능 모의평가 제2외국어,한문 - 한문 정답 해설.pdf"
 },
 {
 "exam": "moe",
@@ -5275,9 +5707,9 @@
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
-"id": "1_PVzv37MAekva8JFOS6Q04NW2LgpSl4s",
-"size": 3665095,
-"title": "2016년 10월 고3 모의고사 제2외국어_ 독일어 문제.pdf"
+"id": "1MeWP8vB5waitMJwVkGB8fuG5eJMuhsYz",
+"size": 721656,
+"title": "2016년 10월 고3 모의고사_ 국어 문제.pdf"
 },
 {
 "exam": "moe",
@@ -5290,6 +5722,30 @@
 "id": "1zdiNGLibaVbzALGyqtLgw9OS30frofA_",
 "size": 314992,
 "title": "2016년 10월 고3 모의고사_ 국어 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 10,
+"subject": "독일어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1_PVzv37MAekva8JFOS6Q04NW2LgpSl4s",
+"size": 3665095,
+"title": "2016년 10월 고3 모의고사 제2외국어_ 독일어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 10,
+"subject": "독일어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1yOPB5UTF2ly90W2iaYaGcQeiMxr7tVhr",
+"size": 166258,
+"title": "2016년 10월 고3 모의고사 제2외국어_ 독일어 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -5314,6 +5770,30 @@
 "id": "199Eh0-fvfUCxGc6md0nhTybhMgN32Y-8",
 "size": 162476,
 "title": "2016년 10월 고3 모의고사 사회탐구_ 동아시아사 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 10,
+"subject": "러시아어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1uC297SJxVUs_g7NRmhhc2AATLQipkJQ9",
+"size": 302926,
+"title": "2016년 10월 고3 모의고사 제2외국어_ 러시아어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 10,
+"subject": "러시아어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1S8tzHqOzFYG8GlfE371Nv1KD_KsM1KUd",
+"size": 176387,
+"title": "2016년 10월 고3 모의고사 제2외국어_ 러시아어 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -5560,6 +6040,30 @@
 "year": 2016,
 "grade": 3,
 "month": 10,
+"subject": "스페인어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "15FMO13vRm4d8bit5MwG-RZf0pmvUYI8o",
+"size": 1686429,
+"title": "2016년 10월 고3 모의고사 제2외국어_ 스페인어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 10,
+"subject": "스페인어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1BLX_u_whCvLPgCFKxJFZ_I96b6qntcfk",
+"size": 186067,
+"title": "2016년 10월 고3 모의고사 제2외국어_ 스페인어 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 10,
 "subject": "영어",
 "group": "영어",
 "kind": "듣기대본",
@@ -5620,6 +6124,30 @@
 "year": 2016,
 "grade": 3,
 "month": 10,
+"subject": "일본어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1XYuQV_1gAQTrtsAvTr2qv3Jdvo_NDifp",
+"size": 3276797,
+"title": "2016년 10월 고3 모의고사 제2외국어_ 일본어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 10,
+"subject": "일본어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1XTg7BU6tBYdg9A3FQ2fvapN3t7sFyPDw",
+"size": 195050,
+"title": "2016년 10월 고3 모의고사 제2외국어_ 일본어 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 10,
 "subject": "정치와법",
 "group": "사회탐구",
 "kind": "문제",
@@ -5638,6 +6166,30 @@
 "id": "1o5d1xq0mfTT-R2GuIyWjiMq6eCkZdLAp",
 "size": 132289,
 "title": "2016년 10월 고3 모의고사 사회탐구_ 법과정치 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 10,
+"subject": "중국어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1MoNJ4ZKMXSSA_RLLRzVKmOKeTXzmyEqd",
+"size": 3446865,
+"title": "2016년 10월 고3 모의고사 제2외국어_ 중국어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 10,
+"subject": "중국어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1Cjn2PPD3nYvESD0zzgBtDGZCZyxtFtjd",
+"size": 229441,
+"title": "2016년 10월 고3 모의고사 제2외국어_ 중국어 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -5692,6 +6244,30 @@
 "year": 2016,
 "grade": 3,
 "month": 10,
+"subject": "프랑스어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "18BAa9ZB0zh2zCqSUWx7N9Ygd5XTgnuFr",
+"size": 3082464,
+"title": "2016년 10월 고3 모의고사 제2외국어_ 프랑스어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 10,
+"subject": "프랑스어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1DJcIMwEf-2UftPWx6oVtDBVBZpum9Mgy",
+"size": 183623,
+"title": "2016년 10월 고3 모의고사 제2외국어_ 프랑스어 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 10,
 "subject": "한국사",
 "group": "한국사",
 "kind": "문제",
@@ -5734,6 +6310,30 @@
 "id": "1QNEsj5m36Gk8Pq_ArtXccedR0smrHCGU",
 "size": 153827,
 "title": "2016년 10월 고3 모의고사 사회탐구_ 한국지리 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 10,
+"subject": "한문",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1lg-fjhLQVFY1qLjnGxOA-oPu264mlUg1",
+"size": 629473,
+"title": "2016년 10월 고3 모의고사 제2외국어,한문_ 한문 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2016,
+"grade": 3,
+"month": 10,
+"subject": "한문",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1wZZ1n99t6xlJlcq4nX0fJH7Y3QFO1OXi",
+"size": 206559,
+"title": "2016년 10월 고3 모의고사 제2외국어,한문_ 한문 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -5866,6 +6466,30 @@
 "id": "1NHA9mA3VmyFHx8vHl0P8YJGJGXS3y41e",
 "size": 352198,
 "title": "2017년 3월 고1 모의고사_ 영어 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 1,
+"month": 3,
+"subject": "통합과학",
+"group": "과학",
+"kind": "문제",
+"id": "1jZEZ4UOaKUpAL0SRGLQf-t6AIIAJTGpF",
+"size": 340349,
+"title": "2017년 3월 고1 모의고사_ 과학 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 1,
+"month": 3,
+"subject": "통합과학",
+"group": "과학",
+"kind": "해설",
+"id": "1ErKvox0Szcdbi9VBO-SMV-C-J76hkdox",
+"size": 168251,
+"title": "2017년 3월 고1 모의고사_ 과학 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -6532,6 +7156,30 @@
 "year": 2017,
 "grade": 2,
 "month": 3,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1r3_o0pMmAYYWWlQHSP5WHB7lU7g8rGQ0",
+"size": 421102,
+"title": "2017년 3월 고2 모의고사 과학탐구_ 물리학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 3,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "19PhOfYZx0vvq66wPoIP-hLCXbPmqB9m3",
+"size": 148730,
+"title": "2017년 3월 고2 모의고사 과학탐구_ 물리학1 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 3,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -6550,6 +7198,30 @@
 "id": "1eqKBzFgZEe6Cy5r7Q81SW1KXkIFcVyJh",
 "size": 138015,
 "title": "2017년 3월 고2 모의고사 사회탐구_ 사회문화 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 3,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1x0dvDuOvuV6A_Ho-77hVPzIxT2l4PiNl",
+"size": 445507,
+"title": "2017년 3월 고2 모의고사 과학탐구_ 생명과학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 3,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "19V4p618A5nZmG9ZM4O064df_pJyTACWn",
+"size": 158670,
+"title": "2017년 3월 고2 모의고사 과학탐구_ 생명과학1 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -6760,24 +7432,24 @@
 "year": 2017,
 "grade": 2,
 "month": 3,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "문제",
-"id": "1x0dvDuOvuV6A_Ho-77hVPzIxT2l4PiNl",
-"size": 445507,
-"title": "2017년 3월 고2 모의고사 과학탐구_ 생명과학 문제.pdf"
+"id": "1u-ZLrgB0DTSKAp7JUG0Syol3oaIjve5g",
+"size": 354414,
+"title": "2017년 3월 고2 모의고사 과학탐구_ 지구과학1 문제.pdf"
 },
 {
 "exam": "moe",
 "year": 2017,
 "grade": 2,
 "month": 3,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "해설",
-"id": "19V4p618A5nZmG9ZM4O064df_pJyTACWn",
-"size": 158670,
-"title": "2017년 3월 고2 모의고사 과학탐구_ 생명과학 정답 및 해설.pdf"
+"id": "1zF3ZtWF1hrs7nNdn91_Gt-OjMSkCqmQN",
+"size": 141427,
+"title": "2017년 3월 고2 모의고사 과학탐구_ 지구과학1 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -6826,6 +7498,30 @@
 "id": "1miXHd-yL8aV237bxN3h76JimDOe8aXMM",
 "size": 148560,
 "title": "2017년 3월 고2 모의고사 사회탐구_ 한국지리 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 3,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1YRSbx4bzH2W36sbzPl84IjUgt0clXb5F",
+"size": 324488,
+"title": "2017년 3월 고2 모의고사 과학탐구_ 화학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 3,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1kiZkwCT5dDnGbV-HGOazYXcjoquOkz8l",
+"size": 136608,
+"title": "2017년 3월 고2 모의고사 과학탐구_ 화학1 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -6904,6 +7600,30 @@
 "year": 2017,
 "grade": 2,
 "month": 6,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1vyp9nK10Kd_DoBsnrLcg_30ZOxQkTzK0",
+"size": 743756,
+"title": "2017년 6월 고2 모의고사 과학탐구_ 물리학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 6,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1O3pKPeBidG0iUXAMNiOJUqIgEDg_by4L",
+"size": 157543,
+"title": "2017년 6월 고2 모의고사 과학탐구_ 물리학1 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 6,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -6922,6 +7642,30 @@
 "id": "1_2OOEaGe0zUzTWhHP0tWuQkEBlCysN6a",
 "size": 150186,
 "title": "2017년 6월 고2 모의고사 사회탐구_ 사회문화 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 6,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1DCyXCFo47r4pipnYlFQTLip4EafClssE",
+"size": 817874,
+"title": "2017년 6월 고2 모의고사 과학탐구_ 생명과학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 6,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1QoTBL2QkEX0FIRTfAAViNxXxUmaI50kS",
+"size": 207964,
+"title": "2017년 6월 고2 모의고사 과학탐구_ 생명과학1 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -7132,24 +7876,24 @@
 "year": 2017,
 "grade": 2,
 "month": 6,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "문제",
 "id": "10ZRLsp2a9tiPSVFOsNr93h9Neh6PHsCt",
 "size": 989753,
-"title": "2017년 6월 고2 모의고사 과학탐구_ 지구과학 문제.pdf"
+"title": "2017년 6월 고2 모의고사 과학탐구_ 지구과학1 문제.pdf"
 },
 {
 "exam": "moe",
 "year": 2017,
 "grade": 2,
 "month": 6,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "해설",
-"id": "1QoTBL2QkEX0FIRTfAAViNxXxUmaI50kS",
-"size": 207964,
-"title": "2017년 6월 고2 모의고사 과학탐구_ 생명과학 정답 및 해설.pdf"
+"id": "18K716M0cwgKohETH6Loy4kdi5SoY5SG4",
+"size": 166551,
+"title": "2017년 6월 고2 모의고사 과학탐구_ 지구과학1 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -7198,6 +7942,30 @@
 "id": "10S0p8YmsWm41rpYiEpSstlbRQvyq1EWT",
 "size": 180982,
 "title": "2017년 6월 고2 모의고사 사회탐구_ 한국지리 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 6,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1uWqymHIi4YrRQXZmAxP8aP0ASmNkyBN5",
+"size": 586265,
+"title": "2017년 6월 고2 모의고사 과학탐구_ 화학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 6,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "16rAXgzTERgzr2bE1W6cxb96TYL0Yjd5I",
+"size": 134942,
+"title": "2017년 6월 고2 모의고사 과학탐구_ 화학1 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -7276,6 +8044,30 @@
 "year": 2017,
 "grade": 2,
 "month": 9,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1CdQ75zTXHLJ3IMuwz2cQ7O2b_8yL_AWo",
+"size": 455011,
+"title": "2017학년도 9월 고2 모의고사 과학탐구_ 물리학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 9,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1xzNIhMj_cLTheZ8wMUfNJU_dGUoCSVMV",
+"size": 159901,
+"title": "2017학년도 9월 고2 모의고사 과학탐구_ 물리학1 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 9,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -7294,6 +8086,30 @@
 "id": "1f3jp751u-6Fdq-4WeQ_LRKcju8OIQEz7",
 "size": 136551,
 "title": "2017학년도 9월 고2 모의고사 사회탐구_ 사회문화 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 9,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1Gn1G3lu-bkf4nnG5_aCMno3E6wutU3Zs",
+"size": 420088,
+"title": "2017학년도 9월 고2 모의고사 과학탐구_ 생명과학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 9,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1ls1tk5lVWD_VgJDLqaJWRyWhk2dt5T9B",
+"size": 207561,
+"title": "2017학년도 9월 고2 모의고사 과학탐구_ 생명과학1 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -7504,24 +8320,24 @@
 "year": 2017,
 "grade": 2,
 "month": 9,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "문제",
-"id": "1lKtL_B0a9lSPBt8nI1pPNN1ZYPvK51mf",
-"size": 1119644,
-"title": "2017학년도 9월 고2 모의고사 과학탐구_ 화학 문제.pdf"
+"id": "1lH9v_Y4lKDkt2_0O7bL-60hyDWqTwE3a",
+"size": 591763,
+"title": "2017학년도 9월 고2 모의고사 과학탐구_ 지구과학1 문제.pdf"
 },
 {
 "exam": "moe",
 "year": 2017,
 "grade": 2,
 "month": 9,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "해설",
 "id": "11nl08KbzUubdt88Nxf1hkspHanlydFJy",
 "size": 283657,
-"title": "2017학년도 9월 고2 모의고사 과학탐구_ 지구과학 정답,해설.pdf"
+"title": "2017학년도 9월 고2 모의고사 과학탐구_ 지구과학1 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -7570,6 +8386,30 @@
 "id": "1NYHbB1SLaHDyaK4tuG0cO6nO3Va7aE4o",
 "size": 137483,
 "title": "2017학년도 9월 고2 모의고사 사회탐구_ 한국지리 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 9,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1lKtL_B0a9lSPBt8nI1pPNN1ZYPvK51mf",
+"size": 1119644,
+"title": "2017학년도 9월 고2 모의고사 과학탐구_ 화학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 9,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1MP8Gnhjj55TxpmByMq30MPSpNlHBYzfD",
+"size": 158143,
+"title": "2017학년도 9월 고2 모의고사 과학탐구_ 화학1 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -7648,6 +8488,30 @@
 "year": 2017,
 "grade": 2,
 "month": 11,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1XzN_f4jAkd9_ZXN83aYy5382cl7xaSzE",
+"size": 472260,
+"title": "2017년 11월 고2 모의고사 과학탐구_ 물리학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 11,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "16oqcNtnj9P63wSGeMgWUQicJAc5Y79Nm",
+"size": 494002,
+"title": "2017년 11월 고2 모의고사 과학탐구_ 물리학1 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 11,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -7666,6 +8530,30 @@
 "id": "1INDNA2JUrqA5RoTUEbCuJjWXYKKPbQoI",
 "size": 134381,
 "title": "2017년 11월 고2 모의고사 사회탐구_ 사회문화 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 11,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1TLpD1AMSWN4l6m9Qq8DBjfqlF3jjJoY1",
+"size": 566980,
+"title": "2017년 11월 고2 모의고사 과학탐구_ 생명과학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 11,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1NW7-ExlP_1NtED8WqD1IeTadZyM4USMC",
+"size": 140538,
+"title": "2017년 11월 고2 모의고사 과학탐구_ 생명과학1 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -7876,24 +8764,24 @@
 "year": 2017,
 "grade": 2,
 "month": 11,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "문제",
 "id": "13DJN-bZszEpWA6KtGdGwJ2dwx37KcSxY",
 "size": 881068,
-"title": "2017년 11월 고2 모의고사 과학탐구_ 지구과학 문제.pdf"
+"title": "2017년 11월 고2 모의고사 과학탐구_ 지구과학1 문제.pdf"
 },
 {
 "exam": "moe",
 "year": 2017,
 "grade": 2,
 "month": 11,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "해설",
-"id": "16oqcNtnj9P63wSGeMgWUQicJAc5Y79Nm",
-"size": 494002,
-"title": "2017년 11월 고2 모의고사 과학탐구_ 물리 정답,해설.pdf"
+"id": "1b6wFM7pTJkg8e9slB278o4bLcmZrDCOv",
+"size": 151065,
+"title": "2017년 11월 고2 모의고사 과학탐구_ 지구과학1 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -7942,6 +8830,30 @@
 "id": "1lMm5W5hmOGUfPdFt8woKrRyKjzevJLj2",
 "size": 153125,
 "title": "2017년 11월 고2 모의고사 사회탐구_ 한국지리 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 11,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1GvDWvBCGmnF71S-yIqRP3XqmobQhq93P",
+"size": 316872,
+"title": "2017년 11월 고2 모의고사 과학탐구_ 화학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 2,
+"month": 11,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1XluNX59Ye5g6c2oUHBqk0Pp3pBU6KYf4",
+"size": 157077,
+"title": "2017년 11월 고2 모의고사 과학탐구_ 화학1 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -8020,6 +8932,30 @@
 "year": 2017,
 "grade": 3,
 "month": 3,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1qg6dnOyNS5dNMamMXIdU-FLnY5PMfWU_",
+"size": 374273,
+"title": "2017년 3월 고3 모의고사 과학탐구_ 물리학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 3,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1VCEUxvF8R0IsNFLN3_TsTi1u8pRJOCfy",
+"size": 155654,
+"title": "2017년 3월 고3 모의고사 과학탐구_ 물리학1 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 3,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -8038,6 +8974,30 @@
 "id": "1y9D5jQVST7WMmqkLZJnDnR1wdKVLkCN8",
 "size": 154367,
 "title": "2017년 3월 고3 모의고사 사회탐구_ 사회문화 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 3,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1Q9EtW5T7rCFIIikOh6bADXYdvxlrNMVZ",
+"size": 465456,
+"title": "2017년 3월 고3 모의고사 과학탐구_ 생명과학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 3,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1CdsGtLF0lr5lqnSVdxxwDrRab9TEG8D9",
+"size": 159951,
+"title": "2017년 3월 고3 모의고사 과학탐구_ 생명과학1 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -8248,24 +9208,24 @@
 "year": 2017,
 "grade": 3,
 "month": 3,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "문제",
-"id": "1Q9EtW5T7rCFIIikOh6bADXYdvxlrNMVZ",
-"size": 465456,
-"title": "2017년 3월 고3 모의고사 과학탐구_ 생명과학 문제.pdf"
+"id": "1I0SrIha6a8jIxof4bkjtXBkMKs6CDeiX",
+"size": 365618,
+"title": "2017년 3월 고3 모의고사 과학탐구_ 지구과학1 문제.pdf"
 },
 {
 "exam": "moe",
 "year": 2017,
 "grade": 3,
 "month": 3,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "해설",
-"id": "1CdsGtLF0lr5lqnSVdxxwDrRab9TEG8D9",
-"size": 159951,
-"title": "2017년 3월 고3 모의고사 과학탐구_ 생명과학 정답 및 해설.pdf"
+"id": "1P7FESa_jp5-m7DS2ljR-AS_ayJo84DWS",
+"size": 155891,
+"title": "2017년 3월 고3 모의고사 과학탐구_ 지구과학1 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -8314,6 +9274,30 @@
 "id": "12SxsKqH1f8xCLTWV0ds6kLzDC9ATKZWG",
 "size": 156530,
 "title": "2017년 3월 고3 모의고사 사회탐구_ 한국지리 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 3,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1GSL4RRuqi5GmWWcE-9Bhm-QjpAEw9OFV",
+"size": 271210,
+"title": "2017년 3월 고3 모의고사 과학탐구_ 화학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 3,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1oOsCHKUsWiGLGh7V_pHfuml7Iba_hOn6",
+"size": 131965,
+"title": "2017년 3월 고3 모의고사 과학탐구_ 화학1 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -9979,9 +10963,9 @@
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
-"id": "1r8T768CLuPcy_6vgUkEDT-JiEwVBNyeB",
-"size": 6187135,
-"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 중국어 문제.pdf"
+"id": "1FhnEqFP9vzwRiK2GvZw7T8sgBgOqEfP2",
+"size": 832426,
+"title": "2017학년도 고3 9월 대수능 모의평가_ 국어 문제.pdf"
 },
 {
 "exam": "moe",
@@ -9991,9 +10975,9 @@
 "subject": "국어",
 "group": "국어",
 "kind": "해설",
-"id": "10CjHDy5GLxpRhh3KaXQWtsMhdgHwtbfK",
-"size": 1427234,
-"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 베트남어 정답 및 해설.pdf"
+"id": "1GOLzkTDS-UAUslM8kmyXPpdX8cOiYGE_",
+"size": 478631,
+"title": "2017학년도 고3 9월 대수능 모의평가_ 국어 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -10072,6 +11056,30 @@
 "year": 2017,
 "grade": 3,
 "month": 9,
+"subject": "독일어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "19xp1WndgY9QPkaoTHpAdf1Fb63xj0s4J",
+"size": 2891561,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 독일어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
+"subject": "독일어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1xFgOl7wZ3mU6pC4YI-VcXRX7rZooEjPn",
+"size": 334486,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 독일어 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
 "subject": "동아시아사",
 "group": "사회탐구",
 "kind": "문제",
@@ -10090,6 +11098,30 @@
 "id": "1UMWNsX546lED58juIyukNt_RokQOUAtY",
 "size": 333764,
 "title": "2017학년도 고3 9월 대수능 모의평가 사회탐구_ 동아시아사 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
+"subject": "러시아어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1idXTJAPPLY_Am-3gswVi1tT4CR0-x9Vm",
+"size": 408055,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 러시아어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
+"subject": "러시아어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1BLrx2qiviA9qXFK-rDPDqkC7UoqyI2Yo",
+"size": 384591,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 러시아어 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -10138,6 +11170,30 @@
 "id": "1esLZqYd3AyM9YPvwXB-sNCS-LLKRmnfd",
 "size": 394636,
 "title": "2017학년도 고3 9월 대수능 모의평가 과학탐구_ 물리2 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
+"subject": "베트남어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1TcmCCXr7OGx1NBicZHEBaYYdsUaG9zoq",
+"size": 4970645,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 베트남어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
+"subject": "베트남어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "10CjHDy5GLxpRhh3KaXQWtsMhdgHwtbfK",
+"size": 1427234,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 베트남어 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -10384,6 +11440,54 @@
 "year": 2017,
 "grade": 3,
 "month": 9,
+"subject": "스페인어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1v92LVw9NiBSNJlIgne3QeKN04ma041OO",
+"size": 3061538,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 스페인어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
+"subject": "스페인어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1LDsyaLZuEhA-ummDdFZeEBDGVXleIhFQ",
+"size": 322034,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 스페인어 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
+"subject": "아랍어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1vY2BmEibdfllMQd0NbYScbApbrZvf_J7",
+"size": 1943758,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 아랍어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
+"subject": "아랍어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1EMg5Gv6HZ9Y9T8yUBFReMeZaAFe6qNJD",
+"size": 184024,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 아랍어 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
 "subject": "영어",
 "group": "영어",
 "kind": "듣기대본",
@@ -10468,6 +11572,30 @@
 "year": 2017,
 "grade": 3,
 "month": 9,
+"subject": "일본어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "14VU8vycFlkxEktIP3qg0YBnsxh8AVprz",
+"size": 5387071,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 일본어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
+"subject": "일본어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1Drbor4m4CUsJwuOVqkGWZU9-UWRJAXqK",
+"size": 468595,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 일본어 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
 "subject": "정치와법",
 "group": "사회탐구",
 "kind": "문제",
@@ -10486,6 +11614,30 @@
 "id": "1hW-2SPy5OyU4IidqQargNAwlNTTpvFBN",
 "size": 315417,
 "title": "2017학년도 고3 9월 대수능 모의평가 사회탐구_ 법과정치 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
+"subject": "중국어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1r8T768CLuPcy_6vgUkEDT-JiEwVBNyeB",
+"size": 6187135,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 중국어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
+"subject": "중국어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1e7-KKWdjX0mL9Vf_RtlruNRZt_y8fYc_",
+"size": 440909,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 중국어 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -10540,6 +11692,30 @@
 "year": 2017,
 "grade": 3,
 "month": 9,
+"subject": "프랑스어",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1lpBEM9YXd6m8znycQoUwd3ryzPXuW6MY",
+"size": 3732332,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 프랑스어 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
+"subject": "프랑스어",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1ApFbgeIl2-NeRluPV4UHbC_T_PYdixuX",
+"size": 458702,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 프랑스어 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
 "subject": "한국사",
 "group": "한국사",
 "kind": "문제",
@@ -10582,6 +11758,30 @@
 "id": "1S6tBGkgrs2cHGijgtBYtw5i97rm7fBYG",
 "size": 347383,
 "title": "2017학년도 고3 9월 대수능 모의평가 사회탐구_ 한국지리 정답 및 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
+"subject": "한문",
+"group": "제2외국어·한문",
+"kind": "문제",
+"id": "1Jw6E2b9ihdWo-iLBdnNRkvfZyW1mKZ8G",
+"size": 715805,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 한문 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2017,
+"grade": 3,
+"month": 9,
+"subject": "한문",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1gVrIKfJKjSeEgXFwqLT2yy8pAhBtCD5H",
+"size": 379767,
+"title": "2017학년도 고3 9월 대수능 모의평가 제2외국어.한문_ 한문 정답 및 해설.pdf"
 },
 {
 "exam": "moe",
@@ -11308,12 +12508,36 @@
 "year": 2018,
 "grade": 1,
 "month": 3,
-"subject": "통합사회",
-"group": "사회",
+"subject": "통합과학",
+"group": "과학",
 "kind": "문제",
 "id": "1-2kUMjz0MwVWn_6LTsULU8mj9JJGiLHW",
 "size": 842584,
 "title": "2018년 3월 고1 모의고사_ 과학 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2018,
+"grade": 1,
+"month": 3,
+"subject": "통합과학",
+"group": "과학",
+"kind": "해설",
+"id": "1EUlI9vO1BXNVXJShQ2m3LCIxWxu_zdMz",
+"size": 165200,
+"title": "2018년 3월 고1 모의고사_ 과학 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2018,
+"grade": 1,
+"month": 3,
+"subject": "통합사회",
+"group": "사회",
+"kind": "문제",
+"id": "1-HqgCkn63lTU9-PFw8e2D1efbbM7OtMU",
+"size": 779396,
+"title": "2018년 3월 고1 모의고사_ 사회 문제.pdf"
 },
 {
 "exam": "moe",
@@ -11884,6 +13108,30 @@
 "year": 2018,
 "grade": 2,
 "month": 3,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1pPNiJXYTW9-PcX7pZ3xLF7dIRsSB6mOG",
+"size": 1256524,
+"title": "2018년 3월 고2 모의고사 과학탐구_물리학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2018,
+"grade": 2,
+"month": 3,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1lXtGz5m5wWmo6xQUCsfSsOu8r69Cqu9z",
+"size": 274704,
+"title": "2018년 3월 고2 모의고사 과학탐구_물리학1 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2018,
+"grade": 2,
+"month": 3,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -11902,6 +13150,30 @@
 "id": "1Q2On116dPn0tYhQjyGK0ncJw97Q8wIfv",
 "size": 256233,
 "title": "2018년 3월 고2 모의고사 사회탐구_사회문화 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2018,
+"grade": 2,
+"month": 3,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1fCWLS8v20H2AKKtdzholE6t66Nvm4ctw",
+"size": 630553,
+"title": "2018년 3월 고2 모의고사 과학탐구_생명과학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2018,
+"grade": 2,
+"month": 3,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "14MAbIz4s3ekT2T89ri5u4Q9a6NsmST1G",
+"size": 263971,
+"title": "2018년 3월 고2 모의고사 과학탐구_생명과학1 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -12112,24 +13384,24 @@
 "year": 2018,
 "grade": 2,
 "month": 3,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "문제",
-"id": "1pPNiJXYTW9-PcX7pZ3xLF7dIRsSB6mOG",
-"size": 1256524,
-"title": "2018년 3월 고2 모의고사 과학탐구_물리 문제.pdf"
+"id": "1XWihNub-DcshPKLtZsrbHbdXEpQxeMxX",
+"size": 1100271,
+"title": "2018년 3월 고2 모의고사 과학탐구_지구과학1 문제.pdf"
 },
 {
 "exam": "moe",
 "year": 2018,
 "grade": 2,
 "month": 3,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "해설",
-"id": "1lXtGz5m5wWmo6xQUCsfSsOu8r69Cqu9z",
-"size": 274704,
-"title": "2018년 3월 고2 모의고사 과학탐구_물리 정답,해설.pdf"
+"id": "18aqcU_x16OcrnASaCmfAbipm9205zt9S",
+"size": 263373,
+"title": "2018년 3월 고2 모의고사 과학탐구_지구과학1 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -12178,6 +13450,30 @@
 "id": "1wJPKF4YyGL_rXPX2RLnandX_19XUsF9f",
 "size": 267162,
 "title": "2018년 3월 고2 모의고사 사회탐구_한국지리 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2018,
+"grade": 2,
+"month": 3,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1HCwooHTACxYJGv3ocQZCPcZrOsvO9F5I",
+"size": 799721,
+"title": "2018년 3월 고2 모의고사 과학탐구_화학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2018,
+"grade": 2,
+"month": 3,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1wXrVplDgwl6j4IymVqL78Ew3RX9P3A75",
+"size": 267007,
+"title": "2018년 3월 고2 모의고사 과학탐구_화학1 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -12760,6 +14056,18 @@
 "year": 2018,
 "grade": 2,
 "month": 9,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1OANbYqJqKl3BS1X88GNqb1H-UsIO_WBt",
+"size": 332634,
+"title": "2018년 9월 고2 모의고사 과학탐구 - 생명과학1 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2018,
+"grade": 2,
+"month": 9,
 "subject": "생활과윤리",
 "group": "사회탐구",
 "kind": "문제",
@@ -12964,24 +14272,24 @@
 "year": 2018,
 "grade": 2,
 "month": 9,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "문제",
 "id": "18RCHVkzHdaFwo1Yf1yigNXMDwxQGBU2L",
 "size": 991194,
-"title": "2018년 9월 고2 모의고사 과학탐구 - 지구과1학 문제.pdf"
+"title": "2018년 9월 고2 모의고사 과학탐구 - 지구과학1 문제.pdf"
 },
 {
 "exam": "moe",
 "year": 2018,
 "grade": 2,
 "month": 9,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "해설",
-"id": "1OANbYqJqKl3BS1X88GNqb1H-UsIO_WBt",
-"size": 332634,
-"title": "2018년 9월 고2 모의고사 과학탐구 - 생명과학 정답,해설.pdf"
+"id": "1bbLfnqjLlBkge7Y8u7aqVso_VBC455oY",
+"size": 161926,
+"title": "2018년 9월 고2 모의고사 과학탐구 - 지구과학1 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -16180,12 +17488,36 @@
 "year": 2018,
 "grade": 3,
 "month": 10,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1m4NEsWXw-JoMNfTnRZl-Dw035pIt-Eab",
+"size": 276453,
+"title": "2018년 10월 고3 모의고사 과학탐구 - 물리학1 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2018,
+"grade": 3,
+"month": 10,
 "subject": "물리학2",
 "group": "과학탐구",
 "kind": "문제",
 "id": "1aozvUjRNRf_nHzz4Nn9LPMOW94-XgBxD",
 "size": 780878,
 "title": "2018년 10월 고3 모의고사 과학탐구 - 물리2 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2018,
+"grade": 3,
+"month": 10,
+"subject": "물리학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1XJ_XH55tCbMOZksLCe7cbmAguxLRWuZK",
+"size": 288610,
+"title": "2018년 10월 고3 모의고사 과학탐구 - 물리학2 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -16510,18 +17842,6 @@
 "id": "1jmLdq_fprHlhHJVECLGF4SdtLO6k1U1z",
 "size": 327524,
 "title": "2018년 10월 고3 모의고사 과학탐구 - 지구과학II 정답,해설.pdf"
-},
-{
-"exam": "moe",
-"year": 2018,
-"grade": 3,
-"month": 10,
-"subject": "통합과학",
-"group": "과학",
-"kind": "해설",
-"id": "1XJ_XH55tCbMOZksLCe7cbmAguxLRWuZK",
-"size": 288610,
-"title": "2018년 10월 고3 모의고사 과학탐구 - 물리II 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -17284,6 +18604,30 @@
 "year": 2019,
 "grade": 2,
 "month": 3,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1RF36yIUdNbxGjWX5JgXK4WHwP9hX6aYs",
+"size": 855161,
+"title": "2019년 3월 고2 모의고사 과학탐구 - 물리학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2019,
+"grade": 2,
+"month": 3,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1gwuc8D0T3ChPxPnLB4lRfSzyf9U8L_8R",
+"size": 136687,
+"title": "2019년 3월 고2 모의고사 과학탐구 - 물리학1 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2019,
+"grade": 2,
+"month": 3,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -17302,6 +18646,30 @@
 "id": "1RE2dq5qSXANdqMfK6eD1t_KnAyTpMqLf",
 "size": 129290,
 "title": "2019년 3월 고2 모의고사 사회탐구 - 사회문화 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2019,
+"grade": 2,
+"month": 3,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1mdjV8U4EZZvMZWu8ZhRpPBRy801uDHOn",
+"size": 1481702,
+"title": "2019년 3월 고2 모의고사 과학탐구 - 생명과학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2019,
+"grade": 2,
+"month": 3,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "12iXW9Iahi_Huc-uaB9ikgkPV_J3AdLh0",
+"size": 138472,
+"title": "2019년 3월 고2 모의고사 과학탐구 - 생명과학1 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -17500,24 +18868,24 @@
 "year": 2019,
 "grade": 2,
 "month": 3,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "문제",
 "id": "1gmzuKtRB3Ly1D1Xyh0ioFVH8mlXTfBrw",
 "size": 1809598,
-"title": "2019년 3월 고2 모의고사 과학탐구 - 지구과학 문제.pdf"
+"title": "2019년 3월 고2 모의고사 과학탐구 - 지구과학1 문제.pdf"
 },
 {
 "exam": "moe",
 "year": 2019,
 "grade": 2,
 "month": 3,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "해설",
-"id": "12iXW9Iahi_Huc-uaB9ikgkPV_J3AdLh0",
-"size": 138472,
-"title": "2019년 3월 고2 모의고사 과학탐구 - 생명과학 정답,해설.pdf"
+"id": "1hkv7cq4RFiKwE59W_WfG4RIowll2bxsx",
+"size": 134972,
+"title": "2019년 3월 고2 모의고사 과학탐구 - 지구과학1 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -17566,6 +18934,30 @@
 "id": "14WNujEMoEARY3ZLXtEk4KdA5yqMoYVfG",
 "size": 135028,
 "title": "2019년 3월 고2 모의고사 사회탐구 - 한국지리 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2019,
+"grade": 2,
+"month": 3,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "12maTmjGbKvLpA8lW8CmTTSgcBMVoUBf0",
+"size": 661129,
+"title": "2019년 3월 고2 모의고사 과학탐구 - 화학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2019,
+"grade": 2,
+"month": 3,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1T4O8iUBvm0jyRsi2FB-vX7UH07uaJm6g",
+"size": 116927,
+"title": "2019년 3월 고2 모의고사 과학탐구 - 화학1 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -18952,6 +20344,30 @@
 "year": 2019,
 "grade": 3,
 "month": 3,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1tCMyf-XBei0DdxgD9U8W4lfO3f8-c5GA",
+"size": 1430843,
+"title": "2019년 3월 고3 모의고사 과학탐구 - 물리학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2019,
+"grade": 3,
+"month": 3,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1rs1J-Se44K4YRfKndnvNq2JG4yAV22to",
+"size": 142675,
+"title": "2019년 3월 고3 모의고사 과학탐구 - 물리학1 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2019,
+"grade": 3,
+"month": 3,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -18970,6 +20386,30 @@
 "id": "1XffkYN7gYgQ69jZWcHJd8wqZZEl4aavR",
 "size": 141051,
 "title": "2019년 3월 고3 모의고사 사회탐구 - 사회문화 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2019,
+"grade": 3,
+"month": 3,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1zLPQgozxoeg6WdUPzn9h1mGSG02JvfYj",
+"size": 538469,
+"title": "2019년 3월 고3 모의고사 과학탐구 - 생명과학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2019,
+"grade": 3,
+"month": 3,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1EtDgKeXvvyzSVKz_BApZj-gLtKLSkyRQ",
+"size": 144013,
+"title": "2019년 3월 고3 모의고사 과학탐구 - 생명과학1 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -19180,24 +20620,24 @@
 "year": 2019,
 "grade": 3,
 "month": 3,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "문제",
 "id": "1RsmXHzs0WckKI25x9-CSLOfFKLQTFhGh",
 "size": 1612510,
-"title": "2019년 3월 고3 모의고사 과학탐구 - 지구과학 문제.pdf"
+"title": "2019년 3월 고3 모의고사 과학탐구 - 지구과학1 문제.pdf"
 },
 {
 "exam": "moe",
 "year": 2019,
 "grade": 3,
 "month": 3,
-"subject": "통합과학",
-"group": "과학",
+"subject": "지구과학1",
+"group": "과학탐구",
 "kind": "해설",
 "id": "1n49pAM3WvZtZoVIqpLDSioQCkRjzpjjo",
 "size": 146942,
-"title": "2019년 3월 고3 모의고사 과학탐구 - 지구과학 정답,해설.pdf"
+"title": "2019년 3월 고3 모의고사 과학탐구 - 지구과학1 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -19246,6 +20686,30 @@
 "id": "1KNkz1LptxqQsALYQOywhw2l7CRXDOvls",
 "size": 144997,
 "title": "2019년 3월 고3 모의고사 사회탐구 - 한국지리 정답,해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2019,
+"grade": 3,
+"month": 3,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "문제",
+"id": "1-w2v8mqGwIjvnySg2ZRjgQfsiJ3iXV9P",
+"size": 341915,
+"title": "2019년 3월 고3 모의고사 과학탐구 - 화학1 문제.pdf"
+},
+{
+"exam": "moe",
+"year": 2019,
+"grade": 3,
+"month": 3,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1BqzBn-2ni9HLAOr4QNNbOzhde2I4UBVZ",
+"size": 118402,
+"title": "2019년 3월 고3 모의고사 과학탐구 - 화학1 정답,해설.pdf"
 },
 {
 "exam": "moe",
@@ -35920,6 +37384,18 @@
 "year": 2022,
 "grade": 3,
 "month": 6,
+"subject": "경제",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1z04Qu8VGqlKmppO2LARAtYm6uiv2Tauk",
+"size": 147479,
+"title": "2022학년도-대수능-6월-모의평가-경제-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
@@ -35938,6 +37414,18 @@
 "id": "1sD2_sy4nAH6ouamDi_F5zYGzn6BGjKw3",
 "size": 55034,
 "title": "2022학년도-대수능-6월-모의평가-국어-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1jVdtE-kX9RaL_pqgE39ykIp-hhvtdtM_",
+"size": 390422,
+"title": "2022학년도-대수능-6월-모의평가-국어-해설(언어와매체).pdf"
 },
 {
 "exam": "moe",
@@ -35968,6 +37456,18 @@
 "year": 2022,
 "grade": 3,
 "month": 6,
+"subject": "동아시아사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1jtA78Yu0edLDdQZgHAiD1g5GOkPIOMQv",
+"size": 153377,
+"title": "2022학년도-대수능-6월-모의평가-동아시아사-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
 "subject": "물리학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -35986,6 +37486,18 @@
 "id": "1xoTzvo6tQJgPlv701QA2QggraLR1hG7C",
 "size": 51285,
 "title": "2022학년도-대수능-6월-모의평가-물리학1-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1FkY7sG6cwF7SLmU5sHA5XCOXMRqDDIor",
+"size": 180031,
+"title": "2022학년도-대수능-6월-모의평가-물리학1-해설.pdf"
 },
 {
 "exam": "moe",
@@ -36016,6 +37528,18 @@
 "year": 2022,
 "grade": 3,
 "month": 6,
+"subject": "물리학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1BzMub3eaxYbGX-bLM2kjjndzy-C5G-C2",
+"size": 199317,
+"title": "2022학년도-대수능-6월-모의평가-물리학2-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -36034,6 +37558,18 @@
 "id": "1Js3BRZS1OQVlZAkHIThTPMi2sONlBK8C",
 "size": 51388,
 "title": "2022학년도-대수능-6월-모의평가-사회문화-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
+"subject": "사회문화",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1iV8hEYRnylrbCR0-WdSOsGyUcj0-TXxz",
+"size": 151420,
+"title": "2022학년도-대수능-6월-모의평가-사회문화-해설.pdf"
 },
 {
 "exam": "moe",
@@ -36064,6 +37600,18 @@
 "year": 2022,
 "grade": 3,
 "month": 6,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1JLQQD0lPo2AqqzV8uUTicevjZeg9eLjt",
+"size": 226327,
+"title": "2022학년도-대수능-6월-모의평가-생명과학1-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
 "subject": "생명과학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -36082,6 +37630,18 @@
 "id": "1GtNy-XpL-BpfhEV7otDS-mzZ6NTmDg6M",
 "size": 51316,
 "title": "2022학년도-대수능-6월-모의평가-생명과학2-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
+"subject": "생명과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1oNa2klVp3OwRm6kiAz2__IsM1xl3J5rg",
+"size": 227853,
+"title": "2022학년도-대수능-6월-모의평가-생명과학2-해설.pdf"
 },
 {
 "exam": "moe",
@@ -36112,6 +37672,18 @@
 "year": 2022,
 "grade": 3,
 "month": 6,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1LaAkA3id9BtXLySDWQlqcWN8HMP3DF59",
+"size": 141206,
+"title": "2022학년도-대수능-6월-모의평가-생활과윤리-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
 "subject": "세계사",
 "group": "사회탐구",
 "kind": "문제",
@@ -36130,6 +37702,18 @@
 "id": "1BgbM-iwcZPXVeo4ZZo9L2dw5XnrGJhe7",
 "size": 51531,
 "title": "2022학년도-대수능-6월-모의평가-세계사-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
+"subject": "세계사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1J4ZN5kZr-1fhzcTWdCkJazzX3kuCHqeZ",
+"size": 178865,
+"title": "2022학년도-대수능-6월-모의평가-세계사-해설.pdf"
 },
 {
 "exam": "moe",
@@ -36160,6 +37744,18 @@
 "year": 2022,
 "grade": 3,
 "month": 6,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1_md_ZNTjHpx8ZIrhiFU4lZHM9V5M43nv",
+"size": 161565,
+"title": "2022학년도-대수능-6월-모의평가-세계지리-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
 "subject": "수학",
 "group": "수학",
 "kind": "문제",
@@ -36178,6 +37774,18 @@
 "id": "16esd3GtTVsJz-oNJylm8yA_fxgIyIWK5",
 "size": 54935,
 "title": "2022학년도-대수능-6월-모의평가-수학-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "1x-VGqyS1y1Snno3JMwM8RQ6sHLgIZWon",
+"size": 547022,
+"title": "2022학년도-대수능-6월-모의평가-수학-해설(기하).pdf"
 },
 {
 "exam": "moe",
@@ -36220,6 +37828,18 @@
 "year": 2022,
 "grade": 3,
 "month": 6,
+"subject": "영어",
+"group": "영어",
+"kind": "해설",
+"id": "1BkSXLWOXUwheMIRuPTp9rCxtfuW8a14H",
+"size": 319141,
+"title": "2022학년도-대수능-6월-모의평가-영어-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
 "subject": "윤리와사상",
 "group": "사회탐구",
 "kind": "문제",
@@ -36238,6 +37858,18 @@
 "id": "1sy0HMi5boP84K4Y9tTQDSZ0AC_fCkAvc",
 "size": 51946,
 "title": "2022학년도-대수능-6월-모의평가-윤리와사상-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "해설",
+"id": "13zykHK4nhMThs3e7cVggAJMDsJxBcTFA",
+"size": 165119,
+"title": "2022학년도-대수능-6월-모의평가-윤리와사상-해설.pdf"
 },
 {
 "exam": "moe",
@@ -36268,6 +37900,18 @@
 "year": 2022,
 "grade": 3,
 "month": 6,
+"subject": "정치와법",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1XTskN2L2r4y-5LZDPFUk9D2-neBESCgL",
+"size": 162572,
+"title": "2022학년도-대수능-6월-모의평가-정치와법-해설-1.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
 "subject": "지구과학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -36286,6 +37930,18 @@
 "id": "1Xj3Jd7o-gKwZaaSLsaxD9UNcq0LLNekk",
 "size": 50920,
 "title": "2022학년도-대수능-6월-모의평가-지구과학1-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
+"subject": "지구과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1F6mPw4MkjI_O25e9ZLjFD2COChg98Lp7",
+"size": 202298,
+"title": "2022학년도-대수능-6월-모의평가-지구과학1-해설.pdf"
 },
 {
 "exam": "moe",
@@ -36316,6 +37972,18 @@
 "year": 2022,
 "grade": 3,
 "month": 6,
+"subject": "지구과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1ReRawMybffqUiTJ40c66BFj61v-75v9O",
+"size": 178297,
+"title": "2022학년도-대수능-6월-모의평가-지구과학2-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
 "subject": "한국사",
 "group": "한국사",
 "kind": "문제",
@@ -36334,6 +38002,18 @@
 "id": "1b6RLl2ibk4CsBzW5w2Si782BofQIfarO",
 "size": 50134,
 "title": "2022학년도-대수능-6월-모의평가-한국사-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
+"subject": "한국사",
+"group": "한국사",
+"kind": "해설",
+"id": "1LcOhFQm7rYDCkMbZ6_j2Yi6WRMfyjKJf",
+"size": 148672,
+"title": "2022학년도-대수능-6월-모의평가-한국사-해설.pdf"
 },
 {
 "exam": "moe",
@@ -36364,6 +38044,18 @@
 "year": 2022,
 "grade": 3,
 "month": 6,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1l4WdujfBvF2tCntKwPE8R5rqxa1-A41n",
+"size": 147729,
+"title": "2022학년도-대수능-6월-모의평가-한국지리-해설-1.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
 "subject": "화학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -36388,6 +38080,18 @@
 "year": 2022,
 "grade": 3,
 "month": 6,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1aNIyw5Eii6wNMMu1hKaO44SW8WDqLMxL",
+"size": 166693,
+"title": "2022학년도-대수능-6월-모의평가-화학1-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
 "subject": "화학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -36406,6 +38110,18 @@
 "id": "1PS7blxPlQEOdM7KOD_TXzqG9yXt3-Ecm",
 "size": 53754,
 "title": "2022학년도-대수능-6월-모의평가-화학2-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 6,
+"subject": "화학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1HkLV5FTIeczOI32kCJJnUhuR5e3BXLeL",
+"size": 170057,
+"title": "2022학년도-대수능-6월-모의평가-화학2-해설.pdf"
 },
 {
 "exam": "moe",
@@ -36964,6 +38680,18 @@
 "year": 2022,
 "grade": 3,
 "month": 9,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1LDTqJ5M9nN560iC-ufOfb4Y5L8cg60V2",
+"size": 352641,
+"title": "2022학년도-대수능-9월-모의평가-국어-해설(언어와매체).pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 9,
 "subject": "동아시아사",
 "group": "사회탐구",
 "kind": "문제",
@@ -37204,6 +38932,18 @@
 "year": 2022,
 "grade": 3,
 "month": 9,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "1_AV1J1lZU36-wPwf1zsesgKu7h1-_Lrm",
+"size": 1819807,
+"title": "2022학년도-대수능-9월-모의평가-수학-해설(기하).pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 9,
 "subject": "영어",
 "group": "영어",
 "kind": "듣기대본",
@@ -37234,6 +38974,18 @@
 "id": "1geLQ8APJYVIW1XQPcjbdmSHdzd_oVGaZ",
 "size": 45594,
 "title": "2022학년도-대수능-9월-모의평가-영어-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 9,
+"subject": "영어",
+"group": "영어",
+"kind": "해설",
+"id": "1VrbuCzjQc9yb9equAdpmDrtEbN9vhhNa",
+"size": 320612,
+"title": "2022학년도-대수능-9월-모의평가-영어-해설.pdf"
 },
 {
 "exam": "moe",
@@ -37354,6 +39106,18 @@
 "id": "1hWty0BEkMPbTFEg7JqgG4j5Zjb6Ugsq9",
 "size": 45701,
 "title": "2022학년도-대수능-9월-모의평가-한국사-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2022,
+"grade": 3,
+"month": 9,
+"subject": "한국사",
+"group": "한국사",
+"kind": "해설",
+"id": "1hk0X7pbOIZTkR8UYHVfkkaVoW5pre7Uk",
+"size": 159446,
+"title": "2022학년도-대수능-9월-모의평가-한국사-해설.pdf"
 },
 {
 "exam": "moe",
@@ -40888,6 +42652,18 @@
 "year": 2023,
 "grade": 3,
 "month": 6,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1ot444ox10vBy_VKt71pfXLN9Ux2z7hP-",
+"size": 3589963,
+"title": "2023학년도-6월-모의평가-국어-해설(언어와매체).pdf"
+},
+{
+"exam": "moe",
+"year": 2023,
+"grade": 3,
+"month": 6,
 "subject": "동아시아사",
 "group": "사회탐구",
 "kind": "문제",
@@ -41128,6 +42904,18 @@
 "year": 2023,
 "grade": 3,
 "month": 6,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "1U1iwl50aoQwK-Q3RWCCd_qoCXxEGgVlt",
+"size": 1640498,
+"title": "2023학년도-6월-모의평가-수학-해설(미적분).pdf"
+},
+{
+"exam": "moe",
+"year": 2023,
+"grade": 3,
+"month": 6,
 "subject": "영어",
 "group": "영어",
 "kind": "듣기대본",
@@ -41158,6 +42946,18 @@
 "id": "1tyhmQ_tn3d2KTIYhR4_5bKzsJyq6zsHq",
 "size": 45604,
 "title": "2023학년도-6월-모의평가-영어-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2023,
+"grade": 3,
+"month": 6,
+"subject": "영어",
+"group": "영어",
+"kind": "해설",
+"id": "1JFo9nQUSjLyqN0nou2LeMrx2hpg2ZXFS",
+"size": 298643,
+"title": "2023학년도-6월-모의평가-영어-해설.pdf"
 },
 {
 "exam": "moe",
@@ -41920,6 +43720,18 @@
 "year": 2023,
 "grade": 3,
 "month": 9,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1ayrrhC0K6au8vEPmTNv8B8P9vCvxV_jb",
+"size": 305385,
+"title": "2023학년도-9월-모의평가-국어-해설(언어와매체).pdf"
+},
+{
+"exam": "moe",
+"year": 2023,
+"grade": 3,
+"month": 9,
 "subject": "동아시아사",
 "group": "사회탐구",
 "kind": "문제",
@@ -41968,6 +43780,18 @@
 "year": 2023,
 "grade": 3,
 "month": 9,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "15Z7LypouMeAo8yVnotoCCaa10IkY3xD5",
+"size": 260288,
+"title": "2023학년도-9월-모의평가-물리학1-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2023,
+"grade": 3,
+"month": 9,
 "subject": "물리학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -41986,6 +43810,18 @@
 "id": "1psxek_6RuESVCcwVZ6JvdOjK1JvQxrxX",
 "size": 46823,
 "title": "2023학년도-9월-모의평가-물리학2-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2023,
+"grade": 3,
+"month": 9,
+"subject": "물리학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1nmu_aZcMbo5Drth1MhqE-Grf2b_ZEer0",
+"size": 209686,
+"title": "2023학년도-9월-모의평가-물리학2-해설.pdf"
 },
 {
 "exam": "moe",
@@ -42040,6 +43876,18 @@
 "year": 2023,
 "grade": 3,
 "month": 9,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1T6hMpJzBZ2DUqa2CO5B_TWMa_mhBONuN",
+"size": 312389,
+"title": "2023학년도-9월-모의평가-생명과학1-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2023,
+"grade": 3,
+"month": 9,
 "subject": "생명과학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -42058,6 +43906,18 @@
 "id": "10K0o02oFgPqsm-Yrz7yWsFPwHkJ7ikWU",
 "size": 46827,
 "title": "2023학년도-9월-모의평가-생명과학2-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2023,
+"grade": 3,
+"month": 9,
+"subject": "생명과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1nc45UDOTy7Z3Rem4N9s-wHtICg5AMBJC",
+"size": 216563,
+"title": "2023학년도-9월-모의평가-생명과학2-해설.pdf"
 },
 {
 "exam": "moe",
@@ -42160,6 +44020,18 @@
 "year": 2023,
 "grade": 3,
 "month": 9,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "1LqVHVCfKt3TFz8pQvFpZWsDdGJBlEYSM",
+"size": 2555632,
+"title": "2023학년도-9월-모의평가-수학-해설(미적분).pdf"
+},
+{
+"exam": "moe",
+"year": 2023,
+"grade": 3,
+"month": 9,
 "subject": "영어",
 "group": "영어",
 "kind": "듣기대본",
@@ -42190,6 +44062,18 @@
 "id": "1Iwg3DN7CPokBMvbeAxR-h8cI5wbrGdeQ",
 "size": 45615,
 "title": "2023학년도-9월-모의평가-영어-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2023,
+"grade": 3,
+"month": 9,
+"subject": "영어",
+"group": "영어",
+"kind": "해설",
+"id": "1SypQVjrsHt0vLbsEZZmcRfqykduxMuDP",
+"size": 286780,
+"title": "2023학년도-9월-모의평가-영어-해설.pdf"
 },
 {
 "exam": "moe",
@@ -42268,6 +44152,18 @@
 "year": 2023,
 "grade": 3,
 "month": 9,
+"subject": "지구과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1-wyu4fuxN7fzK05rtPs17WtAEqwIHlLR",
+"size": 182029,
+"title": "2023학년도-9월-모의평가-지구과학1-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2023,
+"grade": 3,
+"month": 9,
 "subject": "지구과학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -42292,6 +44188,18 @@
 "year": 2023,
 "grade": 3,
 "month": 9,
+"subject": "지구과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1vkemOEi8b5LxhOy0w6g5uNHIR1xJ7nN1",
+"size": 178535,
+"title": "2023학년도-9월-모의평가-지구과학2-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2023,
+"grade": 3,
+"month": 9,
 "subject": "한국사",
 "group": "한국사",
 "kind": "문제",
@@ -42310,6 +44218,18 @@
 "id": "1SbMEg67HiTps8Ayvm2RCRjHRje6ZNFea",
 "size": 45701,
 "title": "2023학년도-9월-모의평가-한국사-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2023,
+"grade": 3,
+"month": 9,
+"subject": "한국사",
+"group": "한국사",
+"kind": "해설",
+"id": "1FyGd4t7G70rv9G3WbBgz7u6VRhStWvVc",
+"size": 158606,
+"title": "2023학년도-9월-모의평가-한국사-해설.pdf"
 },
 {
 "exam": "moe",
@@ -42364,6 +44284,18 @@
 "year": 2023,
 "grade": 3,
 "month": 9,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1rhkloNqMQZIf0cqZWBhaOTrjhJeemHP2",
+"size": 177591,
+"title": "2023학년도-9월-모의평가-화학1-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2023,
+"grade": 3,
+"month": 9,
 "subject": "화학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -42382,6 +44314,18 @@
 "id": "1H-XMzr606pRDwOJ3PObsSekAQhSpRh_L",
 "size": 46544,
 "title": "2023학년도-9월-모의평가-화학2-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2023,
+"grade": 3,
+"month": 9,
+"subject": "화학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1wExmxsl-sLrYvs9Yl4HRk_LcKGv5qU45",
+"size": 200123,
+"title": "2023학년도-9월-모의평가-화학2-해설.pdf"
 },
 {
 "exam": "moe",
@@ -46144,6 +48088,18 @@
 "year": 2024,
 "grade": 3,
 "month": 6,
+"subject": "경제",
+"group": "사회탐구",
+"kind": "해설",
+"id": "18Xg_ZwdneNBMLre2nAur0mDG_YmL-yjY",
+"size": 154455,
+"title": "2024학년도-6월-모의평가-경제-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
@@ -46162,6 +48118,18 @@
 "id": "1tY_54ipbRczZkzQMxGYQjhHT89kg_MKq",
 "size": 50608,
 "title": "2024학년도-6월-모의평가-국어-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1A163VTnvje7ifa5glOixI2EHkIC0wmZ6",
+"size": 4324258,
+"title": "2024학년도-6월-모의평가-국어-해설(화법과작문).pdf"
 },
 {
 "exam": "moe",
@@ -46192,6 +48160,18 @@
 "year": 2024,
 "grade": 3,
 "month": 6,
+"subject": "동아시아사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1V7w9OsU8g9Y4kf71C8jWChPqVstzD907",
+"size": 173982,
+"title": "2024학년도-6월-모의평가-동아시아사-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
 "subject": "물리학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -46210,6 +48190,18 @@
 "id": "1fMwMNLKrDRBUGw3lbgUsOSLyn2M4BkGO",
 "size": 46797,
 "title": "2024학년도-6월-모의평가-물리학1-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1Sq4F40h5lQwF8DRRnNh-5JgOpVKKjXHK",
+"size": 199640,
+"title": "2024학년도-6월-모의평가-물리학1-해설.pdf"
 },
 {
 "exam": "moe",
@@ -46240,6 +48232,18 @@
 "year": 2024,
 "grade": 3,
 "month": 6,
+"subject": "물리학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1QKKpTUxudBiRsbnfd0w3KrcPT-2xjc0a",
+"size": 358458,
+"title": "2024학년도-6월-모의평가-물리학2-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -46258,6 +48262,18 @@
 "id": "1m1qklEf6F9x2S0k59Fc-kGC_c_FsF6Tx",
 "size": 46909,
 "title": "2024학년도-6월-모의평가-사회문화-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
+"subject": "사회문화",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1tEi3MjPsnfXj8_Ppv-mndQK2UhrLJvaW",
+"size": 185646,
+"title": "2024학년도-6월-모의평가-사회문화-해설.pdf"
 },
 {
 "exam": "moe",
@@ -46288,6 +48304,18 @@
 "year": 2024,
 "grade": 3,
 "month": 6,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1X2YPQ-YGuYdAJn38S7gMUoVh6F0pePjD",
+"size": 238518,
+"title": "2024학년도-6월-모의평가-생명과학1-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
 "subject": "생명과학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -46306,6 +48334,18 @@
 "id": "1rl58iDATXW_lnCbEy3iThbPtlUDt9VVx",
 "size": 46835,
 "title": "2024학년도-6월-모의평가-생명과학2-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
+"subject": "생명과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1H_ANszlz_nYzg_waH95LZ9snCTN5rXVP",
+"size": 206770,
+"title": "2024학년도-6월-모의평가-생명과학2-해설.pdf"
 },
 {
 "exam": "moe",
@@ -46336,6 +48376,18 @@
 "year": 2024,
 "grade": 3,
 "month": 6,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1repkWRhbEG7zWGG5PWi1kRyjrhSx788v",
+"size": 150241,
+"title": "2024학년도-6월-모의평가-생활과윤리-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
 "subject": "세계사",
 "group": "사회탐구",
 "kind": "문제",
@@ -46354,6 +48406,18 @@
 "id": "1ZJQgiDOmFMfpLJEnqF6ctZT9wbVOZbED",
 "size": 47049,
 "title": "2024학년도-6월-모의평가-세계사-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
+"subject": "세계사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1hNJMutO1ObO4dqweD-UiRr69z-3JF2XT",
+"size": 178043,
+"title": "2024학년도-6월-모의평가-세계사-해설.pdf"
 },
 {
 "exam": "moe",
@@ -46384,6 +48448,18 @@
 "year": 2024,
 "grade": 3,
 "month": 6,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1yz42LMOrkR_4OEfAfdJFvM5qVtP8X7yd",
+"size": 172339,
+"title": "2024학년도-6월-모의평가-세계지리-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
 "subject": "수학",
 "group": "수학",
 "kind": "문제",
@@ -46402,6 +48478,18 @@
 "id": "1fcTsiderekVnNgGMfwpkscNNB9Ytehr2",
 "size": 50608,
 "title": "2024학년도-6월-모의평가-수학-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "1avs5_gpUC_kWtTa_aotnLeV0xvysWl5T",
+"size": 1944602,
+"title": "2024학년도-6월-모의평가-수학-해설(기하).pdf"
 },
 {
 "exam": "moe",
@@ -46444,6 +48532,18 @@
 "year": 2024,
 "grade": 3,
 "month": 6,
+"subject": "영어",
+"group": "영어",
+"kind": "해설",
+"id": "1807fGwii3SDvsOQdhd1zawRFY-mWyW2W",
+"size": 371572,
+"title": "2024학년도-6월-모의평가-영어-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
 "subject": "윤리와사상",
 "group": "사회탐구",
 "kind": "문제",
@@ -46462,6 +48562,18 @@
 "id": "1-MomKJX2RTdXkW59lOUdcjPrF00TcLcO",
 "size": 47465,
 "title": "2024학년도-6월-모의평가-윤리와사상-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1DubY7BP7YPjV8OfnSr-UXJuiz6YEz-lv",
+"size": 165588,
+"title": "2024학년도-6월-모의평가-윤리와사상-해설.pdf"
 },
 {
 "exam": "moe",
@@ -46492,6 +48604,18 @@
 "year": 2024,
 "grade": 3,
 "month": 6,
+"subject": "정치와법",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1ugD3LlJysqtK-O1F2w8ZC7o1z8U1SHoK",
+"size": 152209,
+"title": "2024학년도-6월-모의평가-정치와법-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
 "subject": "지구과학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -46510,6 +48634,18 @@
 "id": "1AljvMDRPNE4EcoWgh7ndRW3TkS1SZyk1",
 "size": 46442,
 "title": "2024학년도-6월-모의평가-지구과학1-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
+"subject": "지구과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1QUvryDt01nFcJAU6q_zGmL_3mtABi_lR",
+"size": 157893,
+"title": "2024학년도-6월-모의평가-지구과학1-해설.pdf"
 },
 {
 "exam": "moe",
@@ -46540,6 +48676,18 @@
 "year": 2024,
 "grade": 3,
 "month": 6,
+"subject": "지구과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1yy5JBP6P5yXPUw6DeWp88PPP71bH3_8y",
+"size": 169282,
+"title": "2024학년도-6월-모의평가-지구과학2-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
 "subject": "한국사",
 "group": "한국사",
 "kind": "문제",
@@ -46558,6 +48706,18 @@
 "id": "1RchBt-C6HyZElzJB2hjPd1x5UXKIdYmO",
 "size": 45691,
 "title": "2024학년도-6월-모의평가-한국사-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
+"subject": "한국사",
+"group": "한국사",
+"kind": "해설",
+"id": "1HO-bW8kDAFy0e5q_wuVbxlgiHvNMO_oL",
+"size": 160611,
+"title": "2024학년도-6월-모의평가-한국사-해설.pdf"
 },
 {
 "exam": "moe",
@@ -46588,6 +48748,18 @@
 "year": 2024,
 "grade": 3,
 "month": 6,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1OxTPftg2_5ID2Kz9sfX7Q71LDnMnqxIq",
+"size": 185612,
+"title": "2024학년도-6월-모의평가-한국지리-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
 "subject": "화학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -46612,6 +48784,18 @@
 "year": 2024,
 "grade": 3,
 "month": 6,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "10GF7CKdtCozM9O2uDEyAFBOKAGeK_7jz",
+"size": 186304,
+"title": "2024학년도-6월-모의평가-화학1-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
 "subject": "화학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -46630,6 +48814,18 @@
 "id": "1_A7tvJwmFygd3tzP9u2LKkDP8FgRtL0C",
 "size": 46544,
 "title": "2024학년도-6월-모의평가-화학2-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2024,
+"grade": 3,
+"month": 6,
+"subject": "화학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1P7QGW_81MwCO_bA6msTRv3hYysG4cMT3",
+"size": 182265,
+"title": "2024학년도-6월-모의평가-화학2-해설.pdf"
 },
 {
 "exam": "moe",
@@ -51532,6 +53728,18 @@
 "year": 2025,
 "grade": 3,
 "month": 6,
+"subject": "경제",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1vVmVup27TONTW5R_hrhQ-ZQmRpvoGQNp",
+"size": 207720,
+"title": "2025학년도-6월-모의평가-경제-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
@@ -51550,6 +53758,18 @@
 "id": "19HB9Cg-_aW3rnpBni5yF82zUxseVIObn",
 "size": 50608,
 "title": "2025학년도-6월-모의평가-국어-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1G7qMRiJEQr__pC_HFRX_OQP4Zvk8XMwK",
+"size": 297667,
+"title": "2025학년도-6월-모의평가-국어-해설(언어와매체).pdf"
 },
 {
 "exam": "moe",
@@ -51580,6 +53800,18 @@
 "year": 2025,
 "grade": 3,
 "month": 6,
+"subject": "동아시아사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1mFVEFxSR4T3w9pe5YXT95reIoih_52N5",
+"size": 149495,
+"title": "2025학년도-6월-모의평가-동아시아사-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
 "subject": "물리학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -51598,6 +53830,18 @@
 "id": "1intB92igfLcp8x2WTa4UxL2TM2wJ7hr4",
 "size": 46805,
 "title": "2025학년도-6월-모의평가-물리학1-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1W6QP-t2v-1xmvb2CvnkAP--amsrgfRYl",
+"size": 401656,
+"title": "2025학년도-6월-모의평가-물리학1-해설.pdf"
 },
 {
 "exam": "moe",
@@ -51628,6 +53872,18 @@
 "year": 2025,
 "grade": 3,
 "month": 6,
+"subject": "물리학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "13X4SZsFNNwUFOsk4Whjpj76qR9BTZVNX",
+"size": 228983,
+"title": "2025학년도-6월-모의평가-물리학2-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -51646,6 +53902,18 @@
 "id": "16fO5rEVwLNP27_eZXv23-Q4hZlM3Rpxj",
 "size": 46901,
 "title": "2025학년도-6월-모의평가-사회문화-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
+"subject": "사회문화",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1rmBThdSNbHvh-0HtBlcY3HbnfYwJetE_",
+"size": 165399,
+"title": "2025학년도-6월-모의평가-사회문화-해설.pdf"
 },
 {
 "exam": "moe",
@@ -51676,6 +53944,18 @@
 "year": 2025,
 "grade": 3,
 "month": 6,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1ZUS2QLMzY3fKAybrqPwBWPLseUU02LlK",
+"size": 293716,
+"title": "2025학년도-6월-모의평가-생명과학1-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
 "subject": "생명과학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -51694,6 +53974,18 @@
 "id": "1hu3ogRn5KbWkgULaHVIpFNh7kbh1iJ4O",
 "size": 46826,
 "title": "2025학년도-6월-모의평가-생명과학2-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
+"subject": "생명과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1G7DPCWzsYBwCQhfw6gNrsdmNWmY4UH34",
+"size": 381003,
+"title": "2025학년도-6월-모의평가-생명과학2-해설.pdf"
 },
 {
 "exam": "moe",
@@ -51724,6 +54016,18 @@
 "year": 2025,
 "grade": 3,
 "month": 6,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1VDpaLUX3fE3_qUuHiFIaub8YCSqXHokX",
+"size": 168400,
+"title": "2025학년도-6월-모의평가-생활과윤리-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
 "subject": "세계사",
 "group": "사회탐구",
 "kind": "문제",
@@ -51742,6 +54046,18 @@
 "id": "14GR9PbK3XiflK29-X5WdirleRKd7ik4b",
 "size": 47054,
 "title": "2025학년도-6월-모의평가-세계사-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
+"subject": "세계사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1Um6r9nvrg7Luj_uWvcq0NS3LWEb7Yv4a",
+"size": 149655,
+"title": "2025학년도-6월-모의평가-세계사-해설.pdf"
 },
 {
 "exam": "moe",
@@ -51772,6 +54088,18 @@
 "year": 2025,
 "grade": 3,
 "month": 6,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1zvOGjqJTX7yyuZwlasRHqQ3bY3Rawknv",
+"size": 172795,
+"title": "2025학년도-6월-모의평가-세계지리-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
 "subject": "수학",
 "group": "수학",
 "kind": "문제",
@@ -51790,6 +54118,18 @@
 "id": "1-TqokZIUoU6IvpaUIEJ_efpOebBOtgzn",
 "size": 50511,
 "title": "2025학년도-6월-모의평가-수학-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "1byFbSQKDxwHEdB3tO3x7dYh8kQQxwYIy",
+"size": 511320,
+"title": "2025학년도-6월-모의평가-수학-해설(기하).pdf"
 },
 {
 "exam": "moe",
@@ -51832,6 +54172,18 @@
 "year": 2025,
 "grade": 3,
 "month": 6,
+"subject": "영어",
+"group": "영어",
+"kind": "해설",
+"id": "14a17wOnuoWIDQ-l8NEk1k2WdeUQFdoSR",
+"size": 289734,
+"title": "2025학년도-6월-모의평가-영어-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
 "subject": "윤리와사상",
 "group": "사회탐구",
 "kind": "문제",
@@ -51850,6 +54202,18 @@
 "id": "1FbTG2Zf2Y6AiE136jDYhXjuevMwxaeAK",
 "size": 47459,
 "title": "2025학년도-6월-모의평가-윤리와사상-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1qMn8zc_yBoS2cUKRybcuTz0SsneSrXmD",
+"size": 143632,
+"title": "2025학년도-6월-모의평가-윤리와사상-해설.pdf"
 },
 {
 "exam": "moe",
@@ -51880,6 +54244,18 @@
 "year": 2025,
 "grade": 3,
 "month": 6,
+"subject": "정치와법",
+"group": "사회탐구",
+"kind": "해설",
+"id": "12vutYIX_1f6QUzDCw90oXN1vXjSS56Mj",
+"size": 327503,
+"title": "2025학년도-6월-모의평가-정치와법-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
 "subject": "지구과학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -51898,6 +54274,18 @@
 "id": "19kuX9YA1uLZa1R0ZsMKya-40vcQyPLX2",
 "size": 46434,
 "title": "2025학년도-6월-모의평가-지구과학1-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
+"subject": "지구과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1AQyMm8sjieMNodP_jyJ6GmTNLkHX9tPz",
+"size": 149597,
+"title": "2025학년도-6월-모의평가-지구과학1-해설.pdf"
 },
 {
 "exam": "moe",
@@ -51928,6 +54316,18 @@
 "year": 2025,
 "grade": 3,
 "month": 6,
+"subject": "지구과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1Ef3UKVjoHEltOQQ1TnqADmvSYh6L8Upm",
+"size": 180105,
+"title": "2025학년도-6월-모의평가-지구과학2-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
 "subject": "한국사",
 "group": "한국사",
 "kind": "문제",
@@ -51946,6 +54346,18 @@
 "id": "1VBTxjMh-qOBLxAMgACWOs2Cp0d7hhM9W",
 "size": 45703,
 "title": "2025학년도-6월-모의평가-한국사-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
+"subject": "한국사",
+"group": "한국사",
+"kind": "해설",
+"id": "1lNRAvpwsEq6xq5XM5NG5Q4ZGw7jSVuL6",
+"size": 136078,
+"title": "2025학년도-6월-모의평가-한국사-해설.pdf"
 },
 {
 "exam": "moe",
@@ -51976,6 +54388,18 @@
 "year": 2025,
 "grade": 3,
 "month": 6,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "10klIwQuosO9STW88vDhcDh_RSdm4K7xm",
+"size": 141197,
+"title": "2025학년도-6월-모의평가-한국지리-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
 "subject": "화학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -52000,6 +54424,18 @@
 "year": 2025,
 "grade": 3,
 "month": 6,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1WgofpBD4Tj2IXpALaqAE3ZDbe9jqM5yx",
+"size": 160264,
+"title": "2025학년도-6월-모의평가-화학1-해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
 "subject": "화학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -52018,6 +54454,18 @@
 "id": "1hf2TL-vUDQui_AkKlqsu4-tAdmfgpBGD",
 "size": 46545,
 "title": "2025학년도-6월-모의평가-화학2-정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 6,
+"subject": "화학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1oxxl5Vj76nvTx-7dg2LNhDgqIvMBvAuw",
+"size": 186377,
+"title": "2025학년도-6월-모의평가-화학2-해설.pdf"
 },
 {
 "exam": "moe",
@@ -52564,6 +55012,18 @@
 "year": 2025,
 "grade": 3,
 "month": 9,
+"subject": "경제",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1s0p0eRK5aKdHUZAfQYhzjJZVhiLnnC-o",
+"size": 147680,
+"title": "2025학년도 9월 모의평가 경제 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
@@ -52582,6 +55042,18 @@
 "id": "15La8o8_76DP6tstK4ROOKkNbVanI5lvk",
 "size": 50620,
 "title": "2025학년도 9월 모의평가 국어 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1hh9Daw_9svdballvkWCIRbLNYxCvcZn8",
+"size": 343341,
+"title": "2025학년도 9월 모의평가 국어 해설(언어와매체).pdf"
 },
 {
 "exam": "moe",
@@ -52612,6 +55084,18 @@
 "year": 2025,
 "grade": 3,
 "month": 9,
+"subject": "동아시아사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1DJwzbAJoeDjtEqJ2FBKrt8Ikkw_gmssM",
+"size": 147378,
+"title": "2025학년도 9월 모의평가 동아시아사 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
 "subject": "물리학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -52630,6 +55114,18 @@
 "id": "1BgwcyrrCaSuZEYUUMDaPe415Lwrft698",
 "size": 46774,
 "title": "2025학년도 9월 모의평가 물리학1 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1ZpRx7rAfczRSSpkI1cmFEr7jxsTsI_lR",
+"size": 254389,
+"title": "2025학년도 9월 모의평가 물리학1 해설.pdf"
 },
 {
 "exam": "moe",
@@ -52660,6 +55156,18 @@
 "year": 2025,
 "grade": 3,
 "month": 9,
+"subject": "물리학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1-GGl3oTIbALpqRrTHXRIMYYaP0DmS3c1",
+"size": 259432,
+"title": "2025학년도 9월 모의평가 물리학2 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -52678,6 +55186,18 @@
 "id": "1adJLUsbAP-aMdUINMfcmgaoe-AMoSjMu",
 "size": 46897,
 "title": "2025학년도 9월 모의평가 사회문화 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
+"subject": "사회문화",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1BD3ocjA77oFJjohJ3zFPsq2Xp_RVitx4",
+"size": 139356,
+"title": "2025학년도 9월 모의평가 사회문화 해설.pdf"
 },
 {
 "exam": "moe",
@@ -52708,6 +55228,18 @@
 "year": 2025,
 "grade": 3,
 "month": 9,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1s809O5jUByg4T2Too_wTNmzmQf4OuPua",
+"size": 250146,
+"title": "2025학년도 9월 모의평가 생명과학1 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
 "subject": "생명과학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -52726,6 +55258,18 @@
 "id": "1hNb97507BpzeHXv9OXjXhkVNs6kgMVxH",
 "size": 46798,
 "title": "2025학년도 9월 모의평가 생명과학2 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
+"subject": "생명과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "18HHdWz3rT1Quh09DUpYWUf8wJqFx1QR3",
+"size": 532412,
+"title": "2025학년도 9월 모의평가 생명과학2 해설.pdf"
 },
 {
 "exam": "moe",
@@ -52756,6 +55300,18 @@
 "year": 2025,
 "grade": 3,
 "month": 9,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1AQlto42uhQjjobDE9mX7pJIhFLHNSkdI",
+"size": 135809,
+"title": "2025학년도 9월 모의평가 생활과윤리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
 "subject": "세계사",
 "group": "사회탐구",
 "kind": "문제",
@@ -52774,6 +55330,18 @@
 "id": "1cqCt9mGqbclwB7-MEKfo_vBLKHme_V3O",
 "size": 47028,
 "title": "2025학년도 9월 모의평가 세계사 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
+"subject": "세계사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "13709FpMC96QEYISDvyf5R3zbFx5qdGvq",
+"size": 143319,
+"title": "2025학년도 9월 모의평가 세계사 해설.pdf"
 },
 {
 "exam": "moe",
@@ -52804,6 +55372,18 @@
 "year": 2025,
 "grade": 3,
 "month": 9,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1jqiDGSznlrRTHHXoEjh-OjUGSATRaAoz",
+"size": 132731,
+"title": "2025학년도 9월 모의평가 세계지리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
 "subject": "수학",
 "group": "수학",
 "kind": "문제",
@@ -52822,6 +55402,18 @@
 "id": "1nU7m3UN-WydZBFQavImg1ScYXk0vNd35",
 "size": 50512,
 "title": "2025학년도 9월 모의평가 수학 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "1WJtu6JZ-ZW-mc1_OZs0_ZR2OTqhSP_4x",
+"size": 342765,
+"title": "2025학년도 9월 모의평가 수학 해설(기하).pdf"
 },
 {
 "exam": "moe",
@@ -52864,6 +55456,18 @@
 "year": 2025,
 "grade": 3,
 "month": 9,
+"subject": "영어",
+"group": "영어",
+"kind": "해설",
+"id": "1BFd1Ti6DOw5WPc5DWrhvbnOtjsELxSQh",
+"size": 286968,
+"title": "2025학년도 9월 모의평가 영어 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
 "subject": "윤리와사상",
 "group": "사회탐구",
 "kind": "문제",
@@ -52882,6 +55486,18 @@
 "id": "1LZCSnC2LkXdO5Nba93pVnnwFODgmUMA6",
 "size": 47443,
 "title": "2025학년도 9월 모의평가 윤리와사상 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1eZ_vguUbdcd8qaAAVvNNxJTJgKHVGAm0",
+"size": 160560,
+"title": "2025학년도 9월 모의평가 윤리와사상 해설.pdf"
 },
 {
 "exam": "moe",
@@ -52912,6 +55528,18 @@
 "year": 2025,
 "grade": 3,
 "month": 9,
+"subject": "정치와법",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1MHsiGrJ73v6kljlyrDbfq0cc339JlnJR",
+"size": 122879,
+"title": "2025학년도 9월 모의평가 정치와법 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
 "subject": "지구과학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -52930,6 +55558,18 @@
 "id": "1UaDgUKmGcIVvsCrCKahlAhyaLa67Ce2M",
 "size": 46406,
 "title": "2025학년도 9월 모의평가 지구과학1 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
+"subject": "지구과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1wKLUn0Q2EpxnN9--ZK-H3fve4SG1xF9w",
+"size": 251510,
+"title": "2025학년도 9월 모의평가 지구과학1 해설.pdf"
 },
 {
 "exam": "moe",
@@ -52960,6 +55600,18 @@
 "year": 2025,
 "grade": 3,
 "month": 9,
+"subject": "지구과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1NiKek79JsP3zrimPbd7cvruKIPQEYBEQ",
+"size": 152229,
+"title": "2025학년도 9월 모의평가 지구과학2 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
 "subject": "한국사",
 "group": "한국사",
 "kind": "문제",
@@ -52978,6 +55630,18 @@
 "id": "1cDSO6pwEfO6KTxPgbOnzUWpXobHgW0v5",
 "size": 45707,
 "title": "2025학년도 9월 모의평가 한국사 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
+"subject": "한국사",
+"group": "한국사",
+"kind": "해설",
+"id": "1jPM_29Myo6CiaJy87ZRFOOi-jEvyfUxh",
+"size": 132492,
+"title": "2025학년도 9월 모의평가 한국사 해설.pdf"
 },
 {
 "exam": "moe",
@@ -53008,6 +55672,18 @@
 "year": 2025,
 "grade": 3,
 "month": 9,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1H-VNqqAJdp5j8RFUFXnlmYv2Z1iQgp4D",
+"size": 140834,
+"title": "2025학년도 9월 모의평가 한국지리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
 "subject": "화학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -53032,6 +55708,18 @@
 "year": 2025,
 "grade": 3,
 "month": 9,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1aWczCH5sqgALHd8Wxo7htnZVYUWELTbQ",
+"size": 148106,
+"title": "2025학년도 9월 모의평가 화학1 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
 "subject": "화학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -53050,6 +55738,18 @@
 "id": "15lTqQU18zqF3mf6DwPmQQypeoGbYRgi0",
 "size": 46513,
 "title": "2025학년도 9월 모의평가 화학2 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2025,
+"grade": 3,
+"month": 9,
+"subject": "화학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1l3LSs8EQe0LAcAh3XdoJvNUKGxjxj4xV",
+"size": 235449,
+"title": "2025학년도 9월 모의평가 화학2 해설.pdf"
 },
 {
 "exam": "moe",
@@ -55780,6 +58480,18 @@
 "year": 2026,
 "grade": 3,
 "month": 6,
+"subject": "경제",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1Fr8ZTw09KtnkvTyLsOV5Bd-Emo5VZRkU",
+"size": 179145,
+"title": "2026학년도 6월 모의평가 경제 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
@@ -55798,6 +58510,18 @@
 "id": "1tgPQkRFkhoMNlfTJlplj9SJHe-uCZzs3",
 "size": 50495,
 "title": "2026학년도 6월 모의평가 국어 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1fVWEWZljXY8McaSBU7pZwr62WGfuIpms",
+"size": 293310,
+"title": "2026학년도 6월 모의평가 국어 해설(언어와매체).pdf"
 },
 {
 "exam": "moe",
@@ -55828,6 +58552,18 @@
 "year": 2026,
 "grade": 3,
 "month": 6,
+"subject": "동아시아사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1p23veRvV2uT3VvmSsI3SeTHe8_DpYPMp",
+"size": 141457,
+"title": "2026학년도 6월 모의평가 동아시아사 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
 "subject": "물리학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -55846,6 +58582,18 @@
 "id": "1Qqn2oFdeAxS6MiLe-rIP3PmqDspaeD4n",
 "size": 46636,
 "title": "2026학년도 6월 모의평가 물리학1 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1YfsDrnK14zJLh87b2FRTzQe24xHKoUCI",
+"size": 209753,
+"title": "2026학년도 6월 모의평가 물리학1 해설.pdf"
 },
 {
 "exam": "moe",
@@ -55876,6 +58624,18 @@
 "year": 2026,
 "grade": 3,
 "month": 6,
+"subject": "물리학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1McUQtIaAd1fg9uVIaUJ6rKYKlM5o9W-8",
+"size": 278826,
+"title": "2026학년도 6월 모의평가 물리학2 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -55894,6 +58654,18 @@
 "id": "1tBIp0NkfZPR7AEXfWZvrohI11GlUIQuD",
 "size": 46738,
 "title": "2026학년도 6월 모의평가 사회문화 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
+"subject": "사회문화",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1gkwACLunb4izWRH4xFDLcD6TlEo99vxv",
+"size": 164425,
+"title": "2026학년도 6월 모의평가 사회문화 해설.pdf"
 },
 {
 "exam": "moe",
@@ -55924,6 +58696,18 @@
 "year": 2026,
 "grade": 3,
 "month": 6,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1eLMIhLjVvn1RCgPMbfUQrI7y66_Rh2et",
+"size": 195930,
+"title": "2026학년도 6월 모의평가 생명과학1 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
 "subject": "생명과학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -55942,6 +58726,18 @@
 "id": "1Ea3Xl1MU-id8wzM2l3qmHlcB4eXj70fi",
 "size": 46658,
 "title": "2026학년도 6월 모의평가 생명과학2 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
+"subject": "생명과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "10C7_mfudDVJa_b6HjP2Q_1pGoKgnVi_a",
+"size": 285726,
+"title": "2026학년도 6월 모의평가 생명과학2 해설.pdf"
 },
 {
 "exam": "moe",
@@ -55972,6 +58768,18 @@
 "year": 2026,
 "grade": 3,
 "month": 6,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1VjWVNetxz0SLxtXBqwGUJP4YTi2F8Gn0",
+"size": 165832,
+"title": "2026학년도 6월 모의평가 생활과윤리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
 "subject": "세계사",
 "group": "사회탐구",
 "kind": "문제",
@@ -55990,6 +58798,18 @@
 "id": "1TNuRlf-DIEmZ6Vvdhruao7RF243tp_Xm",
 "size": 46883,
 "title": "2026학년도 6월 모의평가 세계사 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
+"subject": "세계사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1HQIW0DxJFTehpz6jEk7pKej0nohgVJs5",
+"size": 140840,
+"title": "2026학년도 6월 모의평가 세계사 해설.pdf"
 },
 {
 "exam": "moe",
@@ -56020,6 +58840,18 @@
 "year": 2026,
 "grade": 3,
 "month": 6,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1LZsnTCpMn6iRe62hUM7e3uq2y-ehKpwg",
+"size": 131988,
+"title": "2026학년도 6월 모의평가 세계지리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
 "subject": "수학",
 "group": "수학",
 "kind": "문제",
@@ -56038,6 +58870,18 @@
 "id": "1FEko2ge6izxZoNVbP_0RDSg0FUJzqBLi",
 "size": 50398,
 "title": "2026학년도 6월 모의평가 수학 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "1eTDE6lIyOo7axP1tJuNGygNpv7gu_GAd",
+"size": 568974,
+"title": "2026학년도 6월 모의평가 수학 해설(기하).pdf"
 },
 {
 "exam": "moe",
@@ -56080,6 +58924,18 @@
 "year": 2026,
 "grade": 3,
 "month": 6,
+"subject": "영어",
+"group": "영어",
+"kind": "해설",
+"id": "1ZfjTiw32rSrfeAJhVhSCtXhiGfWZFO_F",
+"size": 291331,
+"title": "2026학년도 6월 모의평가 영어 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
 "subject": "윤리와사상",
 "group": "사회탐구",
 "kind": "문제",
@@ -56098,6 +58954,18 @@
 "id": "142FfuG2y207rqG08XT72LyCytjlskuy8",
 "size": 47290,
 "title": "2026학년도 6월 모의평가 윤리와사상 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "해설",
+"id": "16_gZl8X8ELQsH7SmFLKiBDIPLlClm6fR",
+"size": 134864,
+"title": "2026학년도 6월 모의평가 윤리와사상 해설.pdf"
 },
 {
 "exam": "moe",
@@ -56128,6 +58996,18 @@
 "year": 2026,
 "grade": 3,
 "month": 6,
+"subject": "정치와법",
+"group": "사회탐구",
+"kind": "해설",
+"id": "18bCIm8Knt3uJHTUWFpqkYR1sfqfHPTK0",
+"size": 147755,
+"title": "2026학년도 6월 모의평가 정치와법 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
 "subject": "지구과학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -56146,6 +59026,18 @@
 "id": "1J9O-xPk5hL5PgKoGDMR5pouOSAO0fTGm",
 "size": 46264,
 "title": "2026학년도 6월 모의평가 지구과학1 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
+"subject": "지구과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1EoDlR3lfCPPGWA3Rlu5-fA2tQRUC7gE9",
+"size": 153821,
+"title": "2026학년도 6월 모의평가 지구과학1 해설.pdf"
 },
 {
 "exam": "moe",
@@ -56176,6 +59068,18 @@
 "year": 2026,
 "grade": 3,
 "month": 6,
+"subject": "지구과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1YSJlDRqGHu2A8nmGqVEq5mqE5iEE3Avu",
+"size": 145018,
+"title": "2026학년도 6월 모의평가 지구과학2 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
 "subject": "한국사",
 "group": "한국사",
 "kind": "문제",
@@ -56194,6 +59098,18 @@
 "id": "1Su-SO_S1c5X59AAt4b4l4ocjbJbOi2v8",
 "size": 45576,
 "title": "2026학년도 6월 모의평가 한국사 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
+"subject": "한국사",
+"group": "한국사",
+"kind": "해설",
+"id": "1DF92_VN6ia6Phn9ZY-wHhvzRQaoBZRsa",
+"size": 133741,
+"title": "2026학년도 6월 모의평가 한국사 해설.pdf"
 },
 {
 "exam": "moe",
@@ -56224,6 +59140,18 @@
 "year": 2026,
 "grade": 3,
 "month": 6,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1dHOKxSHDxq_rE_ZKEeSw9qLHdr-JKDBO",
+"size": 138252,
+"title": "2026학년도 6월 모의평가 한국지리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
 "subject": "화학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -56248,6 +59176,18 @@
 "year": 2026,
 "grade": 3,
 "month": 6,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1vHzohDI9CrC5yvHozZl8ufqhWhUHD6HK",
+"size": 172619,
+"title": "2026학년도 6월 모의평가 화학1 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
 "subject": "화학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -56266,6 +59206,18 @@
 "id": "15ujIjbJg4bbwj3nDJEeB1NMnt5MfCemw",
 "size": 198716,
 "title": "2026학년도 6월 모의평가 화학2 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 6,
+"subject": "화학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "16pcjRlUaURCEGkxGWlbS_goUeRWdBJpk",
+"size": 198716,
+"title": "2026학년도 6월 모의평가 화학2 해설.pdf"
 },
 {
 "exam": "moe",
@@ -56812,6 +59764,18 @@
 "year": 2026,
 "grade": 3,
 "month": 9,
+"subject": "경제",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1nUyqrp4dDTCDGUGXPOWL2DszsHVIM8qg",
+"size": 167808,
+"title": "2025년 9월 고3 모의고사 경제 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
@@ -56830,6 +59794,18 @@
 "id": "1XDOYdGu7PfJotSPFzLpAJRQE5i4AE1bZ",
 "size": 46553,
 "title": "2025년 9월 고3 모의고사 국어 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1KckEEDyDkaezsrKCzG_YMWcGgDYrtPk3",
+"size": 295903,
+"title": "2025년 9월 고3 모의고사 국어 해설(언어와매체).pdf"
 },
 {
 "exam": "moe",
@@ -56860,6 +59836,18 @@
 "year": 2026,
 "grade": 3,
 "month": 9,
+"subject": "동아시아사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1Jt9dtxCofUcLsAtkQHXo-guclhcTE4Zr",
+"size": 149380,
+"title": "2025년 9월 고3 모의고사 동아시아사 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
 "subject": "물리학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -56878,6 +59866,18 @@
 "id": "1VstYOil5MXQUz04UC5Wdq4rVGAebOYNs",
 "size": 42644,
 "title": "2025년 9월 고3 모의고사 물리학1 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1FFxi_2gkkTz9qRfWUt9RoY96joZRJpAG",
+"size": 280428,
+"title": "2025년 9월 고3 모의고사 물리학1 해설.pdf"
 },
 {
 "exam": "moe",
@@ -56908,6 +59908,18 @@
 "year": 2026,
 "grade": 3,
 "month": 9,
+"subject": "물리학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1QqyLhwgGThBv2HsbyjsCRFA38-M8Z1IU",
+"size": 368653,
+"title": "2025년 9월 고3 모의고사 물리학2 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -56926,6 +59938,18 @@
 "id": "1I5cLVFFvuejO-55OVRcuNBa7N-0Daeht",
 "size": 42760,
 "title": "2025년 9월 고3 모의고사 사회문화 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
+"subject": "사회문화",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1eUIqLeEIbLspkCmS922EckGJThRBPjYj",
+"size": 141271,
+"title": "2025년 9월 고3 모의고사 사회문화 해설.pdf"
 },
 {
 "exam": "moe",
@@ -56956,6 +59980,18 @@
 "year": 2026,
 "grade": 3,
 "month": 9,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "19yP8Ypuv5kuUK44AX0G6FpxZJRBqSDYo",
+"size": 328378,
+"title": "2025년 9월 고3 모의고사 생명과학1 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
 "subject": "생명과학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -56974,6 +60010,18 @@
 "id": "1m7Hu0jZIsOgSgyUmBTh4gfMaWbzO-29a",
 "size": 42678,
 "title": "2025년 9월 고3 모의고사 생명과학2 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
+"subject": "생명과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1us6kCukpBDPS2BzPUAyVqqjk6R06NmsG",
+"size": 232474,
+"title": "2025년 9월 고3 모의고사 생명과학2 해설.pdf"
 },
 {
 "exam": "moe",
@@ -57004,6 +60052,18 @@
 "year": 2026,
 "grade": 3,
 "month": 9,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1vWf1zNGjR2twfu286uKbkgJgm9vppnLT",
+"size": 133898,
+"title": "2025년 9월 고3 모의고사 생활과윤리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
 "subject": "세계사",
 "group": "사회탐구",
 "kind": "문제",
@@ -57022,6 +60082,18 @@
 "id": "11lvkx5Z9knhzqnfJUfBiSWtneGkduVqy",
 "size": 42911,
 "title": "2025년 9월 고3 모의고사 세계사 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
+"subject": "세계사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1dkaQ56jO1k-FOM568TKU-jpxl7cQXX_A",
+"size": 142727,
+"title": "2025년 9월 고3 모의고사 세계사 해설.pdf"
 },
 {
 "exam": "moe",
@@ -57052,6 +60124,18 @@
 "year": 2026,
 "grade": 3,
 "month": 9,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "162DUVa5fPEKu2ferL30T9vCKQRTWcYHl",
+"size": 145694,
+"title": "2025년 9월 고3 모의고사 세계지리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
 "subject": "수학",
 "group": "수학",
 "kind": "문제",
@@ -57070,6 +60154,18 @@
 "id": "1kcDeOx1bxIoYOuVG_0HdICC6k5gon7mt",
 "size": 46453,
 "title": "2025년 9월 고3 모의고사 수학 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "1Xl6FuLqMv6s1BORTsVXywjfJxuL2jroR",
+"size": 420822,
+"title": "2025년 9월 고3 모의고사 수학 해설(기하).pdf"
 },
 {
 "exam": "moe",
@@ -57112,6 +60208,18 @@
 "year": 2026,
 "grade": 3,
 "month": 9,
+"subject": "영어",
+"group": "영어",
+"kind": "해설",
+"id": "1-BeGrCkzUhW4KuvHQKPLScFdjrP5ksSR",
+"size": 284854,
+"title": "2025년 9월 고3 모의고사 영어 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
 "subject": "윤리와사상",
 "group": "사회탐구",
 "kind": "문제",
@@ -57130,6 +60238,18 @@
 "id": "1053apY7mz7jPAEv78F1T223dE3inX7d_",
 "size": 43312,
 "title": "2025년 9월 고3 모의고사 윤리와사상 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "해설",
+"id": "11h13pJ8wOuOaQjuDkolovqVB_6bI7IGf",
+"size": 167484,
+"title": "2025년 9월 고3 모의고사 윤리와사상 해설.pdf"
 },
 {
 "exam": "moe",
@@ -57160,6 +60280,18 @@
 "year": 2026,
 "grade": 3,
 "month": 9,
+"subject": "정치와법",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1Zly91Q5GQe758bhbHjjTkh7fiHuuHKlx",
+"size": 126101,
+"title": "2025년 9월 고3 모의고사 정치와법 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
 "subject": "지구과학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -57178,6 +60310,18 @@
 "id": "14-b4yvUUJ4yZ1TjZMhQfF6CXMbtCu_4s",
 "size": 42272,
 "title": "2025년 9월 고3 모의고사 지구과학1 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
+"subject": "지구과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1JG3m-ZDv9pebhronyWJ2-RsuiKVm-1yC",
+"size": 156515,
+"title": "2025년 9월 고3 모의고사 지구과학1 해설.pdf"
 },
 {
 "exam": "moe",
@@ -57208,6 +60352,18 @@
 "year": 2026,
 "grade": 3,
 "month": 9,
+"subject": "지구과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1-bQhzKFJfkZ4Z53nuERE0LblxdvW199E",
+"size": 148996,
+"title": "2025년 9월 고3 모의고사 지구과학2 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
 "subject": "한국사",
 "group": "한국사",
 "kind": "문제",
@@ -57226,6 +60382,18 @@
 "id": "1QACUIC-g5ksO3c7B6stujCeOAg1KSltv",
 "size": 41583,
 "title": "2025년 9월 고3 모의고사 한국사 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
+"subject": "한국사",
+"group": "한국사",
+"kind": "해설",
+"id": "1BGnH_n2xOZLuatBSgaBI4233MqJFs4BL",
+"size": 136514,
+"title": "2025년 9월 고3 모의고사 한국사 해설.pdf"
 },
 {
 "exam": "moe",
@@ -57256,6 +60424,18 @@
 "year": 2026,
 "grade": 3,
 "month": 9,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1NVdreIO8xncuDXYZSJgoFxvAKkz4XjfY",
+"size": 145944,
+"title": "2025년 9월 고3 모의고사 한국지리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
 "subject": "화학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -57280,6 +60460,18 @@
 "year": 2026,
 "grade": 3,
 "month": 9,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1hg_3w3Ra6t7sikavB0JqwIQFKEo6yi2K",
+"size": 154552,
+"title": "2025년 9월 고3 모의고사 화학1 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
 "subject": "화학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -57298,6 +60490,18 @@
 "id": "1Ph0cEdqVzpyoYMWHO37vo8PcCN7ZNu_o",
 "size": 42400,
 "title": "2025년 9월 고3 모의고사 화학2 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2026,
+"grade": 3,
+"month": 9,
+"subject": "화학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1PI6HfTfXX4M-ETbxamZaHG6-2gJ6XF6g",
+"size": 226351,
+"title": "2025년 9월 고3 모의고사 화학2 해설.pdf"
 },
 {
 "exam": "moe",
@@ -57844,6 +61048,18 @@
 "year": 2027,
 "grade": 3,
 "month": 6,
+"subject": "경제",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1DTJOrzQMlxrXwNWr8C5J6PQOIqItxdFU",
+"size": 270630,
+"title": "2027학년도 6월 모의평가 경제 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
@@ -57862,6 +61078,18 @@
 "id": "103COzAAH9JMAl268tyDrNtOh7Q38BDIv",
 "size": 57426,
 "title": "2027학년도 6월 모의평가 국어 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1iD9CKKDm8oMrxOTKZk22V7JMxTcKOOx-",
+"size": 334864,
+"title": "2027학년도 6월 모의평가 국어 해설(언어와매체).pdf"
 },
 {
 "exam": "moe",
@@ -57892,6 +61120,18 @@
 "year": 2027,
 "grade": 3,
 "month": 6,
+"subject": "동아시아사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1GiRkdV48Tnnb2Vn2W1HDUquLvmL4BEvg",
+"size": 178390,
+"title": "2027학년도 6월 모의평가 동아시아사 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
 "subject": "물리학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -57910,6 +61150,18 @@
 "id": "1LWgZtBOi4LueBm5oX7cqYL99cBQXuHS-",
 "size": 49207,
 "title": "2027학년도 6월 모의평가 물리학1 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1w5o2heVATn6F02i0XvBaAzsp7ndduSy2",
+"size": 275961,
+"title": "2027학년도 6월 모의평가 물리학1 해설.pdf"
 },
 {
 "exam": "moe",
@@ -57940,6 +61192,18 @@
 "year": 2027,
 "grade": 3,
 "month": 6,
+"subject": "물리학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1tv-e0FkBPv9FBGyPbUMco9sofDKKcPfA",
+"size": 214694,
+"title": "2027학년도 6월 모의평가 물리학2 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -57958,6 +61222,18 @@
 "id": "1X3dSPtDhE5-QcndyrWKzBNNugzws35j2",
 "size": 46733,
 "title": "2027학년도 6월 모의평가 사회문화 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
+"subject": "사회문화",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1tAmxMxNsdTQJ-lCeOw_K-iEBJMv0k-qb",
+"size": 164878,
+"title": "2027학년도 6월 모의평가 사회문화 해설.pdf"
 },
 {
 "exam": "moe",
@@ -57988,6 +61264,18 @@
 "year": 2027,
 "grade": 3,
 "month": 6,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1cUQLBhR7XhHjFp45k8dUo3zLZeS3HzSI",
+"size": 320841,
+"title": "2027학년도 6월 모의평가 생명과학1 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
 "subject": "생명과학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -58006,6 +61294,18 @@
 "id": "1iagGzNTWuETusgkTcFD1_8X3tLbyjKco",
 "size": 46660,
 "title": "2027학년도 6월 모의평가 생명과학2 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
+"subject": "생명과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1vTy-xU3r_LcVcfnqxMZS77lvWwA0FY7B",
+"size": 381843,
+"title": "2027학년도 6월 모의평가 생명과학2 해설.pdf"
 },
 {
 "exam": "moe",
@@ -58036,6 +61336,18 @@
 "year": 2027,
 "grade": 3,
 "month": 6,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1TZGlRDr3bNvtIYWQqCPBtSAqR7HRybtm",
+"size": 169082,
+"title": "2027학년도 6월 모의평가 생활과윤리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
 "subject": "세계사",
 "group": "사회탐구",
 "kind": "문제",
@@ -58054,6 +61366,18 @@
 "id": "10qDcmMc_RmoecGZ6zPIfM5aiHcuyhsSF",
 "size": 46886,
 "title": "2027학년도 6월 모의평가 세계사 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
+"subject": "세계사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1BlqL2cLiXXjI-KaITSXdBFS6afmpxwp2",
+"size": 171831,
+"title": "2027학년도 6월 모의평가 세계사 해설.pdf"
 },
 {
 "exam": "moe",
@@ -58084,6 +61408,18 @@
 "year": 2027,
 "grade": 3,
 "month": 6,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1BlKTr9V5Ghns1uTbBRUiHHdEeZ1VvL-V",
+"size": 158486,
+"title": "2027학년도 6월 모의평가 세계지리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
 "subject": "수학",
 "group": "수학",
 "kind": "문제",
@@ -58102,6 +61438,18 @@
 "id": "1VgpiM8kMTwV9NytIiCdKPC4uNz115uIs",
 "size": 50410,
 "title": "2027학년도 6월 모의평가 수학 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "1Yo5e7U8-RH7DmxQm5SI-5k5jYGyOwjZo",
+"size": 333318,
+"title": "2027학년도 6월 모의평가 수학 해설(기하).pdf"
 },
 {
 "exam": "moe",
@@ -58144,6 +61492,18 @@
 "year": 2027,
 "grade": 3,
 "month": 6,
+"subject": "영어",
+"group": "영어",
+"kind": "해설",
+"id": "1-SAsF6KFnYhtvbUXQODN4ak6XkJNVqhd",
+"size": 306955,
+"title": "2027학년도 6월 모의평가 영어 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
 "subject": "윤리와사상",
 "group": "사회탐구",
 "kind": "문제",
@@ -58162,6 +61522,18 @@
 "id": "1Eg_-JtkP9P7odvXn9IL7ZYDZrWLZQy12",
 "size": 47288,
 "title": "2027학년도 6월 모의평가 윤리와사상 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1Qi5JEVKD04zclduaOaMk63edBu5OvdMj",
+"size": 179141,
+"title": "2027학년도 6월 모의평가 윤리와사상 해설.pdf"
 },
 {
 "exam": "moe",
@@ -58192,6 +61564,18 @@
 "year": 2027,
 "grade": 3,
 "month": 6,
+"subject": "정치와법",
+"group": "사회탐구",
+"kind": "해설",
+"id": "10Euji4mPxazsbeqlZDLhCuaujYIhHNfw",
+"size": 156741,
+"title": "2027학년도 6월 모의평가 정치와법 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
 "subject": "지구과학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -58210,6 +61594,18 @@
 "id": "1bcZDoFuWy5vYljlrZWpvvQ1ZRY8y05hA",
 "size": 46264,
 "title": "2027학년도 6월 모의평가 지구과학1 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
+"subject": "지구과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1keZLuzCBQTP1GsfvGqbGAoOIU2gHISf5",
+"size": 191493,
+"title": "2027학년도 6월 모의평가 지구과학1 해설.pdf"
 },
 {
 "exam": "moe",
@@ -58240,6 +61636,18 @@
 "year": 2027,
 "grade": 3,
 "month": 6,
+"subject": "지구과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1GcV9xohBYB-xAGGAiM4TKoSDrVTYs-WI",
+"size": 173925,
+"title": "2027학년도 6월 모의평가 지구과학2 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
 "subject": "한국사",
 "group": "한국사",
 "kind": "문제",
@@ -58258,6 +61666,18 @@
 "id": "12QrOaO_mrp5ZuU4NLGNOtmio32WduNpr",
 "size": 45569,
 "title": "2027학년도 6월 모의평가 한국사 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
+"subject": "한국사",
+"group": "한국사",
+"kind": "해설",
+"id": "1yEFTiCZcb0A0hfzMdivvqR7BDZYReUI0",
+"size": 163343,
+"title": "2027학년도 6월 모의평가 한국사 해설.pdf"
 },
 {
 "exam": "moe",
@@ -58288,6 +61708,18 @@
 "year": 2027,
 "grade": 3,
 "month": 6,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1_qwCMtSzxOi8LqIB1t9qIoIHaGn71KWM",
+"size": 156920,
+"title": "2027학년도 6월 모의평가 한국지리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
 "subject": "화학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -58312,6 +61744,18 @@
 "year": 2027,
 "grade": 3,
 "month": 6,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "19pMeyMhr2Rzg99gaJkzitbvMXBCMLCza",
+"size": 203480,
+"title": "2027학년도 6월 모의평가 화학1 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
 "subject": "화학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -58330,6 +61774,18 @@
 "id": "1YjQ_3JZ7EWMVsqwtL5thDm0n0mCNJCmc",
 "size": 46386,
 "title": "2027학년도 6월 모의평가 화학2 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 6,
+"subject": "화학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1AbAiN0Jyfdu5KsAgrwb90cIv_0X385F2",
+"size": 181682,
+"title": "2027학년도 6월 모의평가 화학2 해설.pdf"
 },
 {
 "exam": "moe",
@@ -58360,6 +61816,18 @@
 "year": 2027,
 "grade": 3,
 "month": 9,
+"subject": "경제",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1NU-ZCi6UfIR6WRWb0iDrscdjrZ077wtq",
+"size": 165341,
+"title": "2027학년도 9월 모의평가 경제 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
@@ -58378,6 +61846,18 @@
 "id": "10aoYkmlTaIW_mNmJdpnfXFOF8OTRyr2G",
 "size": 54126,
 "title": "2027학년도 9월 모의평가 국어 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1NgUYyDyIXth0I5ucWGS-welSdagKwN8m",
+"size": 317468,
+"title": "2027학년도 9월 모의평가 국어 해설(언어와매체).pdf"
 },
 {
 "exam": "moe",
@@ -58408,6 +61888,18 @@
 "year": 2027,
 "grade": 3,
 "month": 9,
+"subject": "동아시아사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1W7tFTz1MIJzdlLlGUhlZSihjG4UVySTp",
+"size": 160740,
+"title": "2027학년도 9월 모의평가 동아시아사 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
 "subject": "물리학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -58426,6 +61918,18 @@
 "id": "1M4RBBUEgzmBkV5ofFYd2yev2I-laTdfz",
 "size": 50403,
 "title": "2027학년도 9월 모의평가 물리학1 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1pAsD5dGyvX_WNVs-Z541xL7AhIDsHr7W",
+"size": 286640,
+"title": "2027학년도 9월 모의평가 물리학1 해설.pdf"
 },
 {
 "exam": "moe",
@@ -58456,6 +61960,18 @@
 "year": 2027,
 "grade": 3,
 "month": 9,
+"subject": "물리학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1w0t6FBytbhBMHFl5CvNmWnUTQ8xO8ion",
+"size": 184718,
+"title": "2027학년도 9월 모의평가 물리학2 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -58474,6 +61990,18 @@
 "id": "1MKY-h1ULOcS4rQ8gOv-ngA0CJYRsZ7rn",
 "size": 50509,
 "title": "2027학년도 9월 모의평가 사회문화 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
+"subject": "사회문화",
+"group": "사회탐구",
+"kind": "해설",
+"id": "17B0U70Jc-wghoERypehAOq59WejYBKs8",
+"size": 152659,
+"title": "2027학년도 9월 모의평가 사회문화 해설.pdf"
 },
 {
 "exam": "moe",
@@ -58504,6 +62032,18 @@
 "year": 2027,
 "grade": 3,
 "month": 9,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1UHy37-4cQRy77iyWS5IEN1hJLlspEe9E",
+"size": 287499,
+"title": "2027학년도 9월 모의평가 생명과학1 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
 "subject": "생명과학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -58522,6 +62062,18 @@
 "id": "12Bg66c1x_FpXm5iOL4ONukPWbtGqlXfE",
 "size": 50444,
 "title": "2027학년도 9월 모의평가 생명과학2 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
+"subject": "생명과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "14hycYE39fEE2wU2ZuhzJo10E0jaSZdLy",
+"size": 176364,
+"title": "2027학년도 9월 모의평가 생명과학2 해설.pdf"
 },
 {
 "exam": "moe",
@@ -58552,6 +62104,18 @@
 "year": 2027,
 "grade": 3,
 "month": 9,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1dpa1BkCAFc1mRzJh2gTLlMnm5g-ERMZz",
+"size": 150996,
+"title": "2027학년도 9월 모의평가 생활과윤리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
 "subject": "세계사",
 "group": "사회탐구",
 "kind": "문제",
@@ -58570,6 +62134,18 @@
 "id": "18A8_iPBOvORr_cdUXa_leKAhdYMCJlAQ",
 "size": 50663,
 "title": "2027학년도 9월 모의평가 세계사 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
+"subject": "세계사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1SAoDHzrN5K7pnDFXWkHMSjLQ2cmfeMS7",
+"size": 150192,
+"title": "2027학년도 9월 모의평가 세계사 해설.pdf"
 },
 {
 "exam": "moe",
@@ -58600,6 +62176,18 @@
 "year": 2027,
 "grade": 3,
 "month": 9,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1nisPBFdxxZmr5z2mAqcTZAnLQsJwVx8O",
+"size": 155569,
+"title": "2027학년도 9월 모의평가 세계지리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
 "subject": "수학",
 "group": "수학",
 "kind": "문제",
@@ -58618,6 +62206,18 @@
 "id": "1EPxeeuKodwkPL_fE0eL-PKMpq3AOpulM",
 "size": 54180,
 "title": "2027학년도 9월 모의평가 수학 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "1qvthvD_lg2nVPBbcERRY9R87uUbnecXN",
+"size": 241963,
+"title": "2027학년도 9월 모의평가 수학 해설(미적분).pdf"
 },
 {
 "exam": "moe",
@@ -58660,6 +62260,18 @@
 "year": 2027,
 "grade": 3,
 "month": 9,
+"subject": "영어",
+"group": "영어",
+"kind": "해설",
+"id": "1GmhhvhPNs4dsCsZmNwJ6t3IS24Vhcobq",
+"size": 292706,
+"title": "2027학년도 9월 모의평가 영어 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
 "subject": "윤리와사상",
 "group": "사회탐구",
 "kind": "문제",
@@ -58678,6 +62290,18 @@
 "id": "1eQfLZpjY66mL4FQPt2IDCDGieDT1oCQs",
 "size": 51064,
 "title": "2027학년도 9월 모의평가 윤리와사상 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1EyK1p32povR8UTSKvTYtHfX3yH7UETM0",
+"size": 175059,
+"title": "2027학년도 9월 모의평가 윤리와사상 해설.pdf"
 },
 {
 "exam": "moe",
@@ -58708,6 +62332,18 @@
 "year": 2027,
 "grade": 3,
 "month": 9,
+"subject": "정치와법",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1wc22bkh0Fi-ngHyR1qi7BIEB4wKfJZXh",
+"size": 136012,
+"title": "2027학년도 9월 모의평가 정치와법 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
 "subject": "지구과학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -58726,6 +62362,18 @@
 "id": "1CY_CXkLix9QY2sxAB4xFA34gDGHFvgHS",
 "size": 50035,
 "title": "2027학년도 9월 모의평가 지구과학1 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
+"subject": "지구과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1z9UBRh4UKTRTkPpd6ZhNWpDTfFpmW8EB",
+"size": 198160,
+"title": "2027학년도 9월 모의평가 지구과학1 해설.pdf"
 },
 {
 "exam": "moe",
@@ -58756,6 +62404,18 @@
 "year": 2027,
 "grade": 3,
 "month": 9,
+"subject": "지구과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1ZH72xPNJVHQ0w9bvl5KRHySze8f0asY4",
+"size": 174371,
+"title": "2027학년도 9월 모의평가 지구과학2 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
 "subject": "한국사",
 "group": "한국사",
 "kind": "문제",
@@ -58774,6 +62434,18 @@
 "id": "1YFZJFH4Ol-RG_CTFKfiw65PUrIN8RdM7",
 "size": 49348,
 "title": "2027학년도 9월 모의평가 한국사 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
+"subject": "한국사",
+"group": "한국사",
+"kind": "해설",
+"id": "1Gb5gvMRiSi7rSpHwLBRQlC3224b7BZvG",
+"size": 142732,
+"title": "2027학년도 9월 모의평가 한국사 해설.pdf"
 },
 {
 "exam": "moe",
@@ -58804,6 +62476,18 @@
 "year": 2027,
 "grade": 3,
 "month": 9,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1bFaePqVnFwOuM_hRKB2gEIXLp-3GvZmN",
+"size": 155376,
+"title": "2027학년도 9월 모의평가 한국지리 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
 "subject": "화학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -58828,6 +62512,18 @@
 "year": 2027,
 "grade": 3,
 "month": 9,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1XEpuSqRgOFSuAPFfMWL3ojtDDZF2ctKm",
+"size": 171084,
+"title": "2027학년도 9월 모의평가 화학1 해설.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
 "subject": "화학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -58846,6 +62542,18 @@
 "id": "18T8NnFVo2rJhQ5XsWFGkNF1FBLAx0GoB",
 "size": 50158,
 "title": "2027학년도 9월 모의평가 화학2 정답.pdf"
+},
+{
+"exam": "moe",
+"year": 2027,
+"grade": 3,
+"month": 9,
+"subject": "화학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1YYyG1HqQ9baQcxP9Xh9h7TLm0Nekr-qm",
+"size": 180000,
+"title": "2027학년도 9월 모의평가 화학2 해설.pdf"
 },
 {
 "exam": "sn",
@@ -61940,6 +65648,16 @@
 {
 "exam": "sn",
 "year": 2023,
+"subject": "경제",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1aQjaSZcsYRvSfh9Y_KSuFhj4cPc85VIc",
+"size": 315565,
+"title": "2023학년도 대학수학능력시험 경제 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
@@ -61956,6 +65674,16 @@
 "id": "1Kz0jZV_a6Gzzwj8ObbA9Lbl0e2_gb1vL",
 "size": 104762,
 "title": "2023학년도 대학수학능력시험 국어 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1ozV6_ETS69RjyMxCGwzfJAdzIfQIqUng",
+"size": 4118159,
+"title": "2023학년도 대학수학능력시험 국어 해설(화법과작문).pdf"
 },
 {
 "exam": "sn",
@@ -61980,6 +65708,16 @@
 {
 "exam": "sn",
 "year": 2023,
+"subject": "동아시아사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "11esUkbKm45RYnykGEmnETFLYubdH7ufe",
+"size": 360196,
+"title": "2023학년도 대학수학능력시험 동아시아사 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
 "subject": "물리학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -61996,6 +65734,16 @@
 "id": "1C_uthtzwoxK-lG4b_Rxdhg7aDpxqwWbY",
 "size": 45406,
 "title": "2023학년도 대학수학능력시험 물리학1 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1RqlQbNj0r2SjIQVcL2ZU_Ji-pif6Xqat",
+"size": 209030,
+"title": "2023학년도 대학수학능력시험 물리학1 해설.pdf"
 },
 {
 "exam": "sn",
@@ -62020,6 +65768,16 @@
 {
 "exam": "sn",
 "year": 2023,
+"subject": "물리학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1OedS3PkoZeNzFXCnYo1BDDkdm7R15cWE",
+"size": 464862,
+"title": "2023학년도 대학수학능력시험 물리학2 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -62036,6 +65794,16 @@
 "id": "1mPo1LkAhtcv3wXxnmbFM_-_n8z1q5htz",
 "size": 45490,
 "title": "2023학년도 대학수학능력시험 사회문화 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
+"subject": "사회문화",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1jdcTehtOrq5CgW3I6vTPOyuHqNViKiyP",
+"size": 351654,
+"title": "2023학년도 대학수학능력시험 사회문화 해설.pdf"
 },
 {
 "exam": "sn",
@@ -62060,6 +65828,16 @@
 {
 "exam": "sn",
 "year": 2023,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1pAh7DewKST8ik_HN56y1WTrIBQyj9iOK",
+"size": 163491,
+"title": "2023학년도 대학수학능력시험 생명과학1 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
 "subject": "생명과학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -62076,6 +65854,16 @@
 "id": "1XM0Si7j5JRfwQX9azGruvrxDVu-DR9SG",
 "size": 45437,
 "title": "2023학년도 대학수학능력시험 생명과학2 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
+"subject": "생명과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1QWs2SnUgOafhoeZGz-3idoLzHVDrawlw",
+"size": 276869,
+"title": "2023학년도 대학수학능력시험 생명과학2 해설.pdf"
 },
 {
 "exam": "sn",
@@ -62100,6 +65888,16 @@
 {
 "exam": "sn",
 "year": 2023,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1emerkkGmfb_7XQVADsZhZ3zsxmxw5H5P",
+"size": 351216,
+"title": "2023학년도 대학수학능력시험 생활과윤리 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
 "subject": "세계사",
 "group": "사회탐구",
 "kind": "문제",
@@ -62116,6 +65914,16 @@
 "id": "1ADKTxukLdE5HzhUfbh_JjJ_wuWPBY4Q0",
 "size": 45621,
 "title": "2023학년도 대학수학능력시험 세계사 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
+"subject": "세계사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1i53Soptiksh720ehd_WehptfLxT4Rimz",
+"size": 349872,
+"title": "2023학년도 대학수학능력시험 세계사 해설.pdf"
 },
 {
 "exam": "sn",
@@ -62140,6 +65948,16 @@
 {
 "exam": "sn",
 "year": 2023,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1KOA1guTko7Qkv4KN6M6WuzZ4TuGymLol",
+"size": 326116,
+"title": "2023학년도 대학수학능력시험 세계지리 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
 "subject": "수학",
 "group": "수학",
 "kind": "문제",
@@ -62156,6 +65974,16 @@
 "id": "12ukektK5ZgOzjq3pCiBQPC7_DXD-fme6",
 "size": 86811,
 "title": "2023학년도 대학수학능력시험 수학 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "1jppCNiLtX-iO3Ei7IjiqpeNOQXp58PIS",
+"size": 1971692,
+"title": "2023학년도 대학수학능력시험 수학 해설(확률과통계).pdf"
 },
 {
 "exam": "sn",
@@ -62210,6 +66038,16 @@
 {
 "exam": "sn",
 "year": 2023,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1WmM6uMpeijXCIPm1VSL0R-TslR3M63M8",
+"size": 369832,
+"title": "2023학년도 대학수학능력시험 윤리와사상 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
 "subject": "정치와법",
 "group": "사회탐구",
 "kind": "문제",
@@ -62226,6 +66064,16 @@
 "id": "1wPT9awMC4UZmHiqhWVFUzGNZPL24uL78",
 "size": 45849,
 "title": "2023학년도 대학수학능력시험 정치와법 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
+"subject": "정치와법",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1F91NXUXYyeCYumEdzuTzILLr8m9LyNT7",
+"size": 312065,
+"title": "2023학년도 대학수학능력시험 정치와법 해설.pdf"
 },
 {
 "exam": "sn",
@@ -62250,6 +66098,16 @@
 {
 "exam": "sn",
 "year": 2023,
+"subject": "지구과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1endBNCs-3semV7QnHnJaCVGtKN_GtQM9",
+"size": 259133,
+"title": "2023학년도 대학수학능력시험 지구과학1 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
 "subject": "지구과학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -62266,6 +66124,16 @@
 "id": "10WSgolU6ZQskgt3luyx5loTrjSs0Y3dV",
 "size": 45094,
 "title": "2023학년도 대학수학능력시험 지구과학2 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
+"subject": "지구과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1JWagO1tb3h4pHLblVcFQYh8YOgRjOuhU",
+"size": 198912,
+"title": "2023학년도 대학수학능력시험 지구과학2 해설.pdf"
 },
 {
 "exam": "sn",
@@ -62290,6 +66158,16 @@
 {
 "exam": "sn",
 "year": 2023,
+"subject": "한국사",
+"group": "한국사",
+"kind": "해설",
+"id": "1N2M9fUY_Ahals7TQ--thhOAE3FFhxYRK",
+"size": 341766,
+"title": "2023학년도 대학수학능력시험 한국사 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
 "subject": "한국지리",
 "group": "사회탐구",
 "kind": "문제",
@@ -62306,6 +66184,16 @@
 "id": "1mMNZ0V_-RvZfQaFk4DCmUE2N79ukAqfp",
 "size": 45961,
 "title": "2023학년도 대학수학능력시험 한국지리 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1XW5Vx6i38TNVVqokLdUSj17UIAKglkO5",
+"size": 338850,
+"title": "2023학년도 대학수학능력시험 한국지리 해설.pdf"
 },
 {
 "exam": "sn",
@@ -62330,6 +66218,16 @@
 {
 "exam": "sn",
 "year": 2023,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1_29MOjCpFT_eZz83hU-k9jha9zO-m64X",
+"size": 376101,
+"title": "2023학년도 대학수학능력시험 화학1 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
 "subject": "화학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -62346,6 +66244,16 @@
 "id": "1OB6S8l2d0ShD7hj-9CXjD4L7mhPNcIiv",
 "size": 45178,
 "title": "2023학년도 대학수학능력시험 화학2 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2023,
+"subject": "화학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1aPXOEES3ZqmkFIobW4p_OLuv3U3-2y5K",
+"size": 225656,
+"title": "2023학년도 대학수학능력시험 화학2 해설.pdf"
 },
 {
 "exam": "sn",
@@ -62370,6 +66278,16 @@
 {
 "exam": "sn",
 "year": 2024,
+"subject": "경제",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1c81I-9CeRZe_rcF6zhNMMBljOvfAlxjQ",
+"size": 134092,
+"title": "2024학년도-대학수학능력시험-경제-해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
@@ -62386,6 +66304,16 @@
 "id": "1TcA3WIntQpiwI9RktKrTQZhbs76Xe72_",
 "size": 87116,
 "title": "2024학년도-대학수학능력시험-국어-정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1SE5NIXxz8kCPB_O_nyC__91vCdJLtf7u",
+"size": 305769,
+"title": "2024학년도-대학수학능력시험-국어-해설(언어와매체).pdf"
 },
 {
 "exam": "sn",
@@ -62410,6 +66338,16 @@
 {
 "exam": "sn",
 "year": 2024,
+"subject": "동아시아사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1FPAAnlMRncMVbxVjvQJ_wwf76EwfwQSa",
+"size": 136777,
+"title": "2024학년도-대학수학능력시험-동아시아사-해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
 "subject": "물리학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -62426,6 +66364,16 @@
 "id": "1vyTY_mmo5A6g8F_OkOVYWDd-9iPEL8nw",
 "size": 45407,
 "title": "2024학년도-대학수학능력시험-물리학1-정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1OpTkefAR_b2c5LouGL2PXziTOsS-AF-u",
+"size": 240143,
+"title": "2024학년도-대학수학능력시험-물리학1-해설.pdf"
 },
 {
 "exam": "sn",
@@ -62450,6 +66398,16 @@
 {
 "exam": "sn",
 "year": 2024,
+"subject": "물리학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1_9qDjCin_8eTa-WyNKLMggsI4tO36rJU",
+"size": 323336,
+"title": "2024학년도-대학수학능력시험-물리학2-해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -62466,6 +66424,16 @@
 "id": "1pqbnJyO3KNpjbA43TTUx4XqQHtMYn80k",
 "size": 45494,
 "title": "2024학년도-대학수학능력시험-사회문화-정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
+"subject": "사회문화",
+"group": "사회탐구",
+"kind": "해설",
+"id": "10rUBoP7m5tCGJ1eETz6MFXWJ-glKBPGq",
+"size": 140221,
+"title": "2024학년도-대학수학능력시험-사회문화-해설.pdf"
 },
 {
 "exam": "sn",
@@ -62490,6 +66458,16 @@
 {
 "exam": "sn",
 "year": 2024,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "17Pq_daY0pZCgGgy7zuy8SXjvlTIIQJ2D",
+"size": 597718,
+"title": "2024학년도-대학수학능력시험-생명과학1-해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
 "subject": "생명과학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -62506,6 +66484,16 @@
 "id": "115aR78lw7Uwh43NdzfCEegrNnMcs_vPX",
 "size": 45454,
 "title": "2024학년도-대학수학능력시험-생명과학2-정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
+"subject": "생명과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1QRV4FYx_lmoOkbmMYfCg5ySZ4OLqXAo3",
+"size": 282615,
+"title": "2024학년도-대학수학능력시험-생명과학2-해설.pdf"
 },
 {
 "exam": "sn",
@@ -62530,6 +66518,16 @@
 {
 "exam": "sn",
 "year": 2024,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1vIenUrdezSH0ZPA-lC2xh0QW1MV5r8o2",
+"size": 148479,
+"title": "2024학년도-대학수학능력시험-생활과윤리-해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
 "subject": "세계사",
 "group": "사회탐구",
 "kind": "문제",
@@ -62546,6 +66544,16 @@
 "id": "1NGRFayUxm19rrgogbDFM1R32UKZEXolj",
 "size": 45622,
 "title": "2024학년도-대학수학능력시험-세계사-정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
+"subject": "세계사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1OOAXV54waigLs7BGFmHsfPXN4lOYjM7l",
+"size": 147236,
+"title": "2024학년도-대학수학능력시험-세계사-해설.pdf"
 },
 {
 "exam": "sn",
@@ -62570,6 +66578,16 @@
 {
 "exam": "sn",
 "year": 2024,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "18v_gfsotTuj4-flDak66zwQQZP31TQRq",
+"size": 150914,
+"title": "2024학년도-대학수학능력시험-세계지리-해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
 "subject": "수학",
 "group": "수학",
 "kind": "문제",
@@ -62586,6 +66604,16 @@
 "id": "1fDdL6PnNlpN1v9rYCvstXpHCMdLA8R1v",
 "size": 82236,
 "title": "2024학년도-대학수학능력시험-수학-정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "1dPJPqltGdEun-wla3eDSr4RD2sf8TYvM",
+"size": 1361943,
+"title": "2024학년도-대학수학능력시험-수학-해설(기하).pdf"
 },
 {
 "exam": "sn",
@@ -62620,6 +66648,16 @@
 {
 "exam": "sn",
 "year": 2024,
+"subject": "영어",
+"group": "영어",
+"kind": "해설",
+"id": "1sXr9_tSwK6rBF5aHoOoFKzZKfggI-xFK",
+"size": 288110,
+"title": "2024학년도-대학수학능력시험-영어-해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
 "subject": "윤리와사상",
 "group": "사회탐구",
 "kind": "문제",
@@ -62636,6 +66674,16 @@
 "id": "1BOdGBnvgwotspTWBBRAanMckEDMWZkgS",
 "size": 46005,
 "title": "2024학년도-대학수학능력시험-윤리와사상-정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1_9C69M7-ebWv67RKz0LPFA0cAuI6psrb",
+"size": 130251,
+"title": "2024학년도-대학수학능력시험-윤리와사상-해설.pdf"
 },
 {
 "exam": "sn",
@@ -62660,6 +66708,16 @@
 {
 "exam": "sn",
 "year": 2024,
+"subject": "정치와법",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1WpaaLGYPNlDfzlOmNZhTW686lnIG9IBX",
+"size": 133132,
+"title": "2024학년도-대학수학능력시험-정치와법-해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
 "subject": "지구과학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -62676,6 +66734,16 @@
 "id": "1nUDqQ0ZV0VynPb1MDZoWQZ7bTAVZzYlA",
 "size": 45062,
 "title": "2024학년도-대학수학능력시험-지구과학1-정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
+"subject": "지구과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1WWdT3876yKr2BecZeD6UY_xRo5wWLfz7",
+"size": 219348,
+"title": "2024학년도-대학수학능력시험-지구과학1-해설.pdf"
 },
 {
 "exam": "sn",
@@ -62700,6 +66768,16 @@
 {
 "exam": "sn",
 "year": 2024,
+"subject": "지구과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "18B3E7kFosDOahAUmLzwP_UiyKo4nJVbt",
+"size": 152385,
+"title": "2024학년도-대학수학능력시험-지구과학2-해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
 "subject": "한국사",
 "group": "한국사",
 "kind": "문제",
@@ -62716,6 +66794,16 @@
 "id": "1yJqDRdn-zxpcS6q_95cNWIHNdnKnBmCv",
 "size": 78297,
 "title": "2024학년도-대학수학능력시험-한국사-정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
+"subject": "한국사",
+"group": "한국사",
+"kind": "해설",
+"id": "1F3KD5EC5cAcMDNNQTH45gN-2aNicNbEw",
+"size": 140532,
+"title": "2024학년도-대학수학능력시험-한국사-해설.pdf"
 },
 {
 "exam": "sn",
@@ -62740,6 +66828,16 @@
 {
 "exam": "sn",
 "year": 2024,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1DUMph6372HE2sI8qybrw6JQiLBdbkBIT",
+"size": 135934,
+"title": "2024학년도-대학수학능력시험-한국지리-해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
 "subject": "화학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -62760,6 +66858,16 @@
 {
 "exam": "sn",
 "year": 2024,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1N9nSefzrjpzmhDYNfz84-bHDQVLzfodm",
+"size": 154466,
+"title": "2024학년도-대학수학능력시험-화학1-해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
 "subject": "화학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -62776,6 +66884,16 @@
 "id": "1GZx-0lp8-b7C8I_fWj7W-5gCXwpjpcHX",
 "size": 45184,
 "title": "2024학년도-대학수학능력시험-화학2-정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2024,
+"subject": "화학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1x3_8hWbqxrrFtvnfjbw0RbnlLdSN0pwT",
+"size": 176445,
+"title": "2024학년도-대학수학능력시험-화학2-해설.pdf"
 },
 {
 "exam": "sn",
@@ -62800,6 +66918,16 @@
 {
 "exam": "sn",
 "year": 2025,
+"subject": "경제",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1nJdECmb0MsMsgfLxJf_WN-NuTabuOMNT",
+"size": 196667,
+"title": "2025학년도 대학수학능력시험 경제 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
@@ -62816,6 +66944,16 @@
 "id": "1wc2qyTw77wguY3ouM2JgBNIWsYcfbgCF",
 "size": 303699,
 "title": "2025학년도 대학수학능력시험 국어 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1PSY559yRX4v66-Pc7NXy7zgtCDNSyCVS",
+"size": 381069,
+"title": "2025학년도 대학수학능력시험 국어 해설(언어와매체).pdf"
 },
 {
 "exam": "sn",
@@ -62840,6 +66978,16 @@
 {
 "exam": "sn",
 "year": 2025,
+"subject": "동아시아사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1o5bWMFPZ02csSCQ3e8EGnJvtCMXOv9Pt",
+"size": 168262,
+"title": "2025학년도 대학수학능력시험 동아시아사 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
 "subject": "물리학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -62856,6 +67004,16 @@
 "id": "1Df-_3lHBS1A3GHOFlR07St5Vd0PqtGfK",
 "size": 88690,
 "title": "2025학년도 대학수학능력시험 물리학1 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1QzPVvp3VgRrjZtIOVXc-1fJfhNdVeVSX",
+"size": 317169,
+"title": "2025학년도 대학수학능력시험 물리학1 해설.pdf"
 },
 {
 "exam": "sn",
@@ -62880,6 +67038,16 @@
 {
 "exam": "sn",
 "year": 2025,
+"subject": "물리학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1piyJkaM-v-8lonr379Db3KNRmHlzhStP",
+"size": 336833,
+"title": "2025학년도 대학수학능력시험 물리학2 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -62896,6 +67064,16 @@
 "id": "1KePfXXNyjc7VcpwUP_-YrQG3_iuPyZ7S",
 "size": 89030,
 "title": "2025학년도 대학수학능력시험 사회문화 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
+"subject": "사회문화",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1U2-hUKmXiayykebxpL4VaKwfnBvQBFwo",
+"size": 140086,
+"title": "2025학년도 대학수학능력시험 사회문화 해설.pdf"
 },
 {
 "exam": "sn",
@@ -62920,6 +67098,16 @@
 {
 "exam": "sn",
 "year": 2025,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1esXKHi5cV-iT8Mene_cUp-Em77U-Rt67",
+"size": 514282,
+"title": "2025학년도 대학수학능력시험 생명과학1 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
 "subject": "생명과학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -62936,6 +67124,16 @@
 "id": "1s_yzn3tRcWifbwAt5dWQnh9Z6lHw7IJ8",
 "size": 88686,
 "title": "2025학년도 대학수학능력시험 생명과학2 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
+"subject": "생명과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1_VfumW3Dr2aMQTPEGE-YKHlv3B5Z9aOr",
+"size": 350482,
+"title": "2025학년도 대학수학능력시험 생명과학2 해설.pdf"
 },
 {
 "exam": "sn",
@@ -62960,6 +67158,16 @@
 {
 "exam": "sn",
 "year": 2025,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "125KSA1IlUf22c0V9dW1zWenqCmN6Hn4F",
+"size": 134688,
+"title": "2025학년도 대학수학능력시험 생활과윤리 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
 "subject": "세계사",
 "group": "사회탐구",
 "kind": "문제",
@@ -62976,6 +67184,16 @@
 "id": "1wwJkNVle7MiwxtTe835d9ATvwDQblEA8",
 "size": 87609,
 "title": "2025학년도 대학수학능력시험 세계사 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
+"subject": "세계사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1kKEnTPOHeW7d-ALCVOrjIOdFapAwjit-",
+"size": 141261,
+"title": "2025학년도 대학수학능력시험 세계사 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63000,6 +67218,16 @@
 {
 "exam": "sn",
 "year": 2025,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1tdRUFRA8FbJ_y_TQJ7qDXtX6FsodATWH",
+"size": 149265,
+"title": "2025학년도 대학수학능력시험 세계지리 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
 "subject": "수학",
 "group": "수학",
 "kind": "문제",
@@ -63016,6 +67244,16 @@
 "id": "1kFnemoW8qoVZOTYGM32rhOOcQKra8GEE",
 "size": 296524,
 "title": "2025학년도 대학수학능력시험 수학 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "11oL1SICMcz7QbrwftAucPy6EdsSPgjKu",
+"size": 220755,
+"title": "2025학년도 대학수학능력시험 수학 해설(기하).pdf"
 },
 {
 "exam": "sn",
@@ -63070,6 +67308,16 @@
 {
 "exam": "sn",
 "year": 2025,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "해설",
+"id": "19UeIIOZ9PKOuO3qrGv0BySeQ6DMWzvB9",
+"size": 152812,
+"title": "2025학년도 대학수학능력시험 윤리와사상 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
 "subject": "정치와법",
 "group": "사회탐구",
 "kind": "문제",
@@ -63086,6 +67334,16 @@
 "id": "1VNVeVZi2IVZ4MLEw4Fs4kRz3Ui2_cHM2",
 "size": 88932,
 "title": "2025학년도 대학수학능력시험 정치와법 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
+"subject": "정치와법",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1NwoeWKhT_jXVoV1ZuTY6KRHsOwUenBzI",
+"size": 124563,
+"title": "2025학년도 대학수학능력시험 정치와법 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63110,6 +67368,16 @@
 {
 "exam": "sn",
 "year": 2025,
+"subject": "지구과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "13q2SArNEz_XIkNIoXKVC3ikxeiFmBr9L",
+"size": 180590,
+"title": "2025학년도 대학수학능력시험 지구과학1 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
 "subject": "지구과학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -63126,6 +67394,16 @@
 "id": "1v-g3VFml9H8vDjc4hsMsuT8iicm-9xdL",
 "size": 88387,
 "title": "2025학년도 대학수학능력시험 지구과학2 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
+"subject": "지구과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "10few_geABIexmhRByvPOFETVQsVvi-Jm",
+"size": 152228,
+"title": "2025학년도 대학수학능력시험 지구과학2 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63170,6 +67448,16 @@
 {
 "exam": "sn",
 "year": 2025,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1ZtVfg-HI-nh7SuA6AIpfhoYjMaNjWLPn",
+"size": 133201,
+"title": "2025학년도 대학수학능력시험 한국지리 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
 "subject": "화학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -63190,6 +67478,16 @@
 {
 "exam": "sn",
 "year": 2025,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1iAIAwwtOh52VwfNBAap_-uQyGRb4jBMo",
+"size": 159111,
+"title": "2025학년도 대학수학능력시험 화학1 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
 "subject": "화학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -63206,6 +67504,16 @@
 "id": "1Fb7JX6XwB5sNS02GUoDTq2gdPm0L4SRI",
 "size": 87336,
 "title": "2025학년도 대학수학능력시험 화학2 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2025,
+"subject": "화학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1ngNKb42lMGG4nIDIYMxmMbePeNpEZ_6n",
+"size": 203900,
+"title": "2025학년도 대학수학능력시험 화학2 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63230,6 +67538,16 @@
 {
 "exam": "sn",
 "year": 2026,
+"subject": "경제",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1pDQStbm1JhEEFKkLQVHPZqESGLHkAqJb",
+"size": 148939,
+"title": "2026학년도 대학수학능력시험 경제 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
 "subject": "국어",
 "group": "국어",
 "kind": "문제",
@@ -63246,6 +67564,16 @@
 "id": "1Zmkjvj_i3x4n7SUbrB9L09jOzYI1Qjs2",
 "size": 80931,
 "title": "2026학년도 대학수학능력시험 국어 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1zbko3tp-FzIObxiixa8FRVTFLQBK0YZ-",
+"size": 319344,
+"title": "2026학년도 대학수학능력시험 국어 해설(언어와매체).pdf"
 },
 {
 "exam": "sn",
@@ -63270,6 +67598,16 @@
 {
 "exam": "sn",
 "year": 2026,
+"subject": "동아시아사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1gcY5VdS2pZLG1JD_w8J2H7O5htDgC1AP",
+"size": 156614,
+"title": "2026학년도 대학수학능력시험 동아시아사 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
 "subject": "물리학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -63286,6 +67624,16 @@
 "id": "1UqK2jia6Cvfcv7b_4psTNuKJSVKtxf8z",
 "size": 41250,
 "title": "2026학년도 대학수학능력시험 물리학1 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1uOQFyPWQDVbt-nJWU6rk92NnZEgk1DHB",
+"size": 302543,
+"title": "2026학년도 대학수학능력시험 물리학1 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63310,6 +67658,16 @@
 {
 "exam": "sn",
 "year": 2026,
+"subject": "물리학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1wz2GvBWm6Ux9dNad6BvwlheGN0XftJUy",
+"size": 237244,
+"title": "2026학년도 대학수학능력시험 물리학2 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
 "subject": "사회문화",
 "group": "사회탐구",
 "kind": "문제",
@@ -63326,6 +67684,16 @@
 "id": "12A7D0B8VrHhnJhjNPNqcKxbeIKZrmC3-",
 "size": 41354,
 "title": "2026학년도 대학수학능력시험 사회문화 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
+"subject": "사회문화",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1BnyrGPSt5gLiu47UvSCjMy3DjYZG1Bu4",
+"size": 145359,
+"title": "2026학년도 대학수학능력시험 사회문화 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63350,6 +67718,16 @@
 {
 "exam": "sn",
 "year": 2026,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1tk3tYL3-X1eGloGDAK3ELrINL1i-nJjJ",
+"size": 217637,
+"title": "2026학년도 대학수학능력시험 생명과학1 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
 "subject": "생명과학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -63366,6 +67744,16 @@
 "id": "1a4Z3yAc7oby6ZNuo6MFyk5bj0nIp4tk-",
 "size": 41273,
 "title": "2026학년도 대학수학능력시험 생명과학2 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
+"subject": "생명과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1gXcM4ZsDrdt5NmzRCJksuS-qzwHF2Lcv",
+"size": 231196,
+"title": "2026학년도 대학수학능력시험 생명과학2 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63390,6 +67778,16 @@
 {
 "exam": "sn",
 "year": 2026,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1__sa-eNb4taejSYQ7sZoOaMZgD8RloRk",
+"size": 139991,
+"title": "2026학년도 대학수학능력시험 생활과윤리 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
 "subject": "세계사",
 "group": "사회탐구",
 "kind": "문제",
@@ -63406,6 +67804,16 @@
 "id": "1WiDKYMCOZprWGW5swKJ0Qoh1YC01cuHg",
 "size": 41499,
 "title": "2026학년도 대학수학능력시험 세계사 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
+"subject": "세계사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "13Ztyi2olAQTlM1D4YwRSKjhS7kKAVFoY",
+"size": 151497,
+"title": "2026학년도 대학수학능력시험 세계사 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63430,6 +67838,16 @@
 {
 "exam": "sn",
 "year": 2026,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1ygTIboZF2Zb_XCRbU8_1-fqfs8shnvNs",
+"size": 145756,
+"title": "2026학년도 대학수학능력시험 세계지리 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
 "subject": "수학",
 "group": "수학",
 "kind": "문제",
@@ -63446,6 +67864,16 @@
 "id": "1O1hmX88YbnAPYs7jiFbDMv8qQUGI2mYJ",
 "size": 78878,
 "title": "2026학년도 대학수학능력시험 수학 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "17zdF-tGGVnvukV-xj1A5EtWKvaG37Vw1",
+"size": 424344,
+"title": "2026학년도 대학수학능력시험 수학 해설(기하).pdf"
 },
 {
 "exam": "sn",
@@ -63480,6 +67908,16 @@
 {
 "exam": "sn",
 "year": 2026,
+"subject": "영어",
+"group": "영어",
+"kind": "해설",
+"id": "17U0H_2JezS34pVEpt6V-5gsUdhc6NzhG",
+"size": 292775,
+"title": "2026학년도 대학수학능력시험 영어 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
 "subject": "윤리와사상",
 "group": "사회탐구",
 "kind": "문제",
@@ -63496,6 +67934,16 @@
 "id": "1fEjoiV43lmnGjp1PqK5L9Qrk1KxiQq_v",
 "size": 41865,
 "title": "2026학년도 대학수학능력시험 윤리와사상 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1GaxCaTPXi-PC9Zn1T6yIjPhPeWUjp8RB",
+"size": 133697,
+"title": "2026학년도 대학수학능력시험 윤리와사상 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63520,6 +67968,16 @@
 {
 "exam": "sn",
 "year": 2026,
+"subject": "정치와법",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1Bw4qySdbEOluq1jn0orD3TVM49StM3R2",
+"size": 137679,
+"title": "2026학년도 대학수학능력시험 정치와법 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
 "subject": "지구과학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -63536,6 +67994,16 @@
 "id": "1ogC4To9OqRLG8Y2Ngn7hERb-qjNZtWG3",
 "size": 40892,
 "title": "2026학년도 대학수학능력시험 지구과학1 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
+"subject": "지구과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1hEwkHcSHRDMbbcr-uKErSWnmlnvis82G",
+"size": 151923,
+"title": "2026학년도 대학수학능력시험 지구과학1 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63560,6 +68028,16 @@
 {
 "exam": "sn",
 "year": 2026,
+"subject": "지구과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "11KT8sHVIoymDMsHEutaijDWN25a_SqgI",
+"size": 150070,
+"title": "2026학년도 대학수학능력시험 지구과학2 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
 "subject": "한국사",
 "group": "한국사",
 "kind": "문제",
@@ -63576,6 +68054,16 @@
 "id": "1ey46nAFxLzoNupvLLOv_w_5wlv4CdgA0",
 "size": 73609,
 "title": "2026학년도 대학수학능력시험 한국사 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
+"subject": "한국사",
+"group": "한국사",
+"kind": "해설",
+"id": "1-Pm9h0RQYC1X7gX5cgLM-LAf7OScXw-Z",
+"size": 143514,
+"title": "2026학년도 대학수학능력시험 한국사 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63600,6 +68088,16 @@
 {
 "exam": "sn",
 "year": 2026,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "156ymuRvQoi15Sl61wsqQIELm3VLYap-N",
+"size": 145553,
+"title": "2026학년도 대학수학능력시험 한국지리 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
 "subject": "화학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -63620,6 +68118,16 @@
 {
 "exam": "sn",
 "year": 2026,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1Jj0baZGpo-3MdHHFIryWwvSwn8jj3XyL",
+"size": 188668,
+"title": "2026학년도 대학수학능력시험 화학1 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
 "subject": "화학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -63636,6 +68144,16 @@
 "id": "1xe6ypt9EM7rWpAA6Hvim1ldWlCOUW-AB",
 "size": 41023,
 "title": "2026학년도 대학수학능력시험 화학2 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2026,
+"subject": "화학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1Hv9hXyF3befmomZHnKZ7WDggNx_aMSSn",
+"size": 162092,
+"title": "2026학년도 대학수학능력시험 화학2 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63660,6 +68178,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "경제",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1vWdH_OFw9sAEIcish8B-Y4h4JTV2SFmm",
+"size": 197565,
+"title": "2027학년도 수능 경제 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "공업 일반",
 "group": "직업탐구",
 "kind": "문제",
@@ -63676,6 +68204,16 @@
 "id": "1Z9-I-hy6ugL7A7TgAsDiWv6X2a3zjdW1",
 "size": 41773,
 "title": "2027학년도 수능 공업 일반 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
+"subject": "공업 일반",
+"group": "직업탐구",
+"kind": "해설",
+"id": "1_7SGz9ABQlGRiSyknVIzjkCusJx5s0Wj",
+"size": 185055,
+"title": "2027학년도 수능 공업 일반 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63700,6 +68238,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "국어",
+"group": "국어",
+"kind": "해설",
+"id": "1imDUE1_TRyMNxyC-VdtsZTCkDBl25uaS",
+"size": 292884,
+"title": "2027학년도 수능 국어 해설(언어와매체).pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "농업 기초 기술",
 "group": "직업탐구",
 "kind": "문제",
@@ -63716,6 +68264,16 @@
 "id": "1QxaVyxt8VCOS9gr7tN4HQj95ofuHwcP1",
 "size": 41969,
 "title": "2027학년도 수능 농업 기초 기술 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
+"subject": "농업 기초 기술",
+"group": "직업탐구",
+"kind": "해설",
+"id": "1_bIfrZEKxG30uv7xJdjsyHRRc3uqaxvO",
+"size": 163888,
+"title": "2027학년도 수능 농업 기초 기술 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63740,6 +68298,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "독일어Ⅰ",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1FSMDsFRNc2DofVpg_BLz5BCJ49WS3Fdr",
+"size": 198913,
+"title": "2027학년도 수능 독일어Ⅰ 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "동아시아사",
 "group": "사회탐구",
 "kind": "문제",
@@ -63756,6 +68324,16 @@
 "id": "1i_8WedGyAYOwb0LSK0xvlmgQ6wFt8ln0",
 "size": 41445,
 "title": "2027학년도 수능 동아시아사 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
+"subject": "동아시아사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1SbZgN_RUBUD4ZzQqdWBeyA_xfA559RxQ",
+"size": 194160,
+"title": "2027학년도 수능 동아시아사 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63780,6 +68358,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "러시아어Ⅰ",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1Hq1vSDGg6OdXd66YoPPpuIgSwELXWWOR",
+"size": 188843,
+"title": "2027학년도 수능 러시아어Ⅰ 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "물리학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -63796,6 +68384,16 @@
 "id": "1hFVMurkNwo7Y2OmbcylbuI8DqCYUHmU_",
 "size": 41254,
 "title": "2027학년도 수능 물리학Ⅰ 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
+"subject": "물리학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1AoFXzC3I8EwOszLMymKvIRH2Z0P6fHKC",
+"size": 284892,
+"title": "2027학년도 수능 물리학Ⅰ 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63820,6 +68418,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "물리학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "11ALrD96Zz9fDTwuH1EiHdgjkJ6qvnO6N",
+"size": 187352,
+"title": "2027학년도 수능 물리학Ⅱ 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "베트남어Ⅰ",
 "group": "제2외국어·한문",
 "kind": "문제",
@@ -63836,6 +68444,16 @@
 "id": "1Fcl59sIIKksuxFIl6hwsfn8DXRHZqgF8",
 "size": 41993,
 "title": "2027학년도 수능 베트남어Ⅰ 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
+"subject": "베트남어Ⅰ",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1daXrg5IvDdoHZYuPJ1va-aa-WsL3mRqw",
+"size": 181929,
+"title": "2027학년도 수능 베트남어Ⅰ 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63860,6 +68478,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "사회문화",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1b_BlfDZo6YxQRQ-ZyVU9sozRDK-jOur6",
+"size": 225978,
+"title": "2027학년도 수능 사회·문화 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "상업 경제",
 "group": "직업탐구",
 "kind": "문제",
@@ -63876,6 +68504,16 @@
 "id": "1mdVsmYtmYgbXgQ80bh9NPLN65W2WN0HP",
 "size": 41739,
 "title": "2027학년도 수능 상업 경제 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
+"subject": "상업 경제",
+"group": "직업탐구",
+"kind": "해설",
+"id": "1pqPwefOmsSn47Gxu6CX_ym39196jAykC",
+"size": 184552,
+"title": "2027학년도 수능 상업 경제 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63900,6 +68538,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "생명과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1UKIrCi49MjItxwxvTZr9G-wsYRc28W4b",
+"size": 203539,
+"title": "2027학년도 수능 생명과학Ⅰ 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "생명과학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -63916,6 +68564,16 @@
 "id": "1iCzLfawCfkVDjQ71KenMkvAspwZJGFF3",
 "size": 43984,
 "title": "2027학년도 수능 생명과학Ⅱ 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
+"subject": "생명과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1zkwpbonmSNeB4QuJohgs2BoyNOKzzD34",
+"size": 186360,
+"title": "2027학년도 수능 생명과학Ⅱ 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63940,6 +68598,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1b6qP99hRC20O8cLD83c3Ej4hRY-zwI20",
+"size": 197200,
+"title": "2027학년도 수능 생활과 윤리 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "성공적인 직업생활",
 "group": "직업탐구",
 "kind": "문제",
@@ -63956,6 +68624,16 @@
 "id": "12ooecIbY5YvIVBEzA8JwpmltbcPILbOW",
 "size": 42547,
 "title": "2027학년도 수능 성공적인 직업생활 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
+"subject": "성공적인 직업생활",
+"group": "직업탐구",
+"kind": "해설",
+"id": "1C2jSS-ygfv2BxKinZCIeu5Pmeb2KmWnu",
+"size": 219412,
+"title": "2027학년도 수능 성공적인 직업생활 해설.pdf"
 },
 {
 "exam": "sn",
@@ -63980,6 +68658,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "세계사",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1qmTtCFVdVUMXfataTR1BdfSVTtluYeHT",
+"size": 149715,
+"title": "2027학년도 수능 세계사 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "세계지리",
 "group": "사회탐구",
 "kind": "문제",
@@ -63996,6 +68684,16 @@
 "id": "1Y7JA-G7FjScbesRa43rmsNVMc-B8_1B2",
 "size": 41853,
 "title": "2027학년도 수능 세계지리 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
+"subject": "세계지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1OsEfb_SdV3TCPpRR2hE6H8cjX3Y9Hqju",
+"size": 197054,
+"title": "2027학년도 수능 세계지리 해설.pdf"
 },
 {
 "exam": "sn",
@@ -64020,6 +68718,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "수산·해운 산업 기초",
+"group": "직업탐구",
+"kind": "해설",
+"id": "1LZkDhvMpv5L4a93MFTssBQf7bG4G8Jxf",
+"size": 140424,
+"title": "2027학년도 수능 수산·해운 산업 기초 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "수학",
 "group": "수학",
 "kind": "문제",
@@ -64036,6 +68744,16 @@
 "id": "18E9L2zkd5rN7eusSxu6oGlYcli4uEGL0",
 "size": 77385,
 "title": "2027학년도 수능 수학 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
+"subject": "수학",
+"group": "수학",
+"kind": "해설",
+"id": "1w4FzXFH8IOAYzO5O0JorvRDAsEJ36JUY",
+"size": 457192,
+"title": "2027학년도 수능 수학 해설(기하).pdf"
 },
 {
 "exam": "sn",
@@ -64060,6 +68778,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "스페인어Ⅰ",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1yeWgGRaMF7ruWn0-uV2q474iy-jU_gC4",
+"size": 175624,
+"title": "2027학년도 수능 스페인어Ⅰ 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "아랍어Ⅰ",
 "group": "제2외국어·한문",
 "kind": "문제",
@@ -64076,6 +68804,16 @@
 "id": "1f84Y5135xXHT7yVBJwoP20cLERo6HAF9",
 "size": 41825,
 "title": "2027학년도 수능 아랍어Ⅰ 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
+"subject": "아랍어Ⅰ",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1h4uK0Zf1_NdIU5p_SI5bz0zeFdn5entt",
+"size": 456494,
+"title": "2027학년도 수능 아랍어Ⅰ 해설.pdf"
 },
 {
 "exam": "sn",
@@ -64140,6 +68878,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "윤리와사상",
+"group": "사회탐구",
+"kind": "해설",
+"id": "12N94EHk7Upw957iR73nb19lfLSLXQSA8",
+"size": 222959,
+"title": "2027학년도 수능 윤리와 사상 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "인간 발달",
 "group": "직업탐구",
 "kind": "문제",
@@ -64156,6 +68904,16 @@
 "id": "1RbsSZZjlzMNohQVWWR73fKxCRfLYmSSY",
 "size": 42031,
 "title": "2027학년도 수능 인간 발달 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
+"subject": "인간 발달",
+"group": "직업탐구",
+"kind": "해설",
+"id": "1RzsmsYYM2lvYAJ2uygPeF1IUWCCktKnL",
+"size": 212687,
+"title": "2027학년도 수능 인간 발달 해설.pdf"
 },
 {
 "exam": "sn",
@@ -64180,6 +68938,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "일본어Ⅰ",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "19hme7BXQ01xey3KMj_bk4gc-tsRW8XMq",
+"size": 262128,
+"title": "2027학년도 수능 일본어Ⅰ 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "정치와법",
 "group": "사회탐구",
 "kind": "문제",
@@ -64196,6 +68964,16 @@
 "id": "1k9piuBBXAhrfjmU73izMZzMUbpOtvKLh",
 "size": 41713,
 "title": "2027학년도 수능 정치와 법 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
+"subject": "정치와법",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1PXU7MRmO1UUgoxdNQ1GK7E8J3IPezxB5",
+"size": 169644,
+"title": "2027학년도 수능 정치와 법 해설.pdf"
 },
 {
 "exam": "sn",
@@ -64220,6 +68998,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "중국어Ⅰ",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1xyNDmZ5zZcRvAuBmbZGM19FOarYO87F2",
+"size": 286853,
+"title": "2027학년도 수능 중국어Ⅰ 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "지구과학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -64236,6 +69024,16 @@
 "id": "19-u373Qgqym5D955w8m1Two1FIPVGDU-",
 "size": 40901,
 "title": "2027학년도 수능 지구과학Ⅰ 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
+"subject": "지구과학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1gRUgfTb_imIpJi-ROaOCCZv8c5A7lzgi",
+"size": 209123,
+"title": "2027학년도 수능 지구과학Ⅰ 해설.pdf"
 },
 {
 "exam": "sn",
@@ -64260,6 +69058,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "지구과학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1FpYy_vMqbbAZ8Kn8P09DOR8RVPCp8cKA",
+"size": 195361,
+"title": "2027학년도 수능 지구과학Ⅱ 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "프랑스어Ⅰ",
 "group": "제2외국어·한문",
 "kind": "문제",
@@ -64276,6 +69084,16 @@
 "id": "1Z_6hm5PLWPZWeKIowe1DT6Novs9VB60c",
 "size": 42109,
 "title": "2027학년도 수능 프랑스어Ⅰ 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
+"subject": "프랑스어Ⅰ",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1Yl19-nPfIidQ__-TfkIxAMonRrAPYAL7",
+"size": 203308,
+"title": "2027학년도 수능 프랑스어Ⅰ 해설.pdf"
 },
 {
 "exam": "sn",
@@ -64300,6 +69118,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "한국사",
+"group": "한국사",
+"kind": "해설",
+"id": "1TU7JLxy7A28MUQS7KxveOAkMps8mcGCp",
+"size": 176862,
+"title": "2027학년도 수능 한국사 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "한국지리",
 "group": "사회탐구",
 "kind": "문제",
@@ -64316,6 +69144,16 @@
 "id": "1A73SMMuDyT18GKKCyC40XoYnzuP9lb3h",
 "size": 41824,
 "title": "2027학년도 수능 한국지리 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
+"subject": "한국지리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1ZZWB4Xj2bcrP1GEYD4cFMS6ZTge4Gewr",
+"size": 206975,
+"title": "2027학년도 수능 한국지리 해설.pdf"
 },
 {
 "exam": "sn",
@@ -64340,6 +69178,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "한문Ⅰ",
+"group": "제2외국어·한문",
+"kind": "해설",
+"id": "1puuiu96jrogubO01pffi26qH3CxN2Nry",
+"size": 215232,
+"title": "2027학년도 수능 한문Ⅰ 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "화학1",
 "group": "과학탐구",
 "kind": "문제",
@@ -64360,6 +69208,16 @@
 {
 "exam": "sn",
 "year": 2027,
+"subject": "화학1",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1NUy3UG56mw_RrF-P4XzHZDArHTianZLm",
+"size": 182182,
+"title": "2027학년도 수능 화학Ⅰ 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
 "subject": "화학2",
 "group": "과학탐구",
 "kind": "문제",
@@ -64376,5 +69234,15 @@
 "id": "1sQUrFz3_u5CgOOAhxVb1ELKkDHglscov",
 "size": 43734,
 "title": "2027학년도 수능 화학Ⅱ 정답.pdf"
+},
+{
+"exam": "sn",
+"year": 2027,
+"subject": "화학2",
+"group": "과학탐구",
+"kind": "해설",
+"id": "1kVIFRsPtCzozekwF227arkf9fmTYxAgW",
+"size": 261192,
+"title": "2027학년도 수능 화학Ⅱ 해설.pdf"
 }
 ]
