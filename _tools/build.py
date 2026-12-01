@@ -1151,7 +1151,7 @@ RQ_CSS = ('<style>.rq-in{margin:12px 0 0}.rq-in .rqb{min-height:60px;padding:10p
 # 첫 화면 큰 띠 (2026-12-01 원장님: 블로그 첫 화면처럼 코코스 로고 색 띠를 화면 양 끝까지 + 오른쪽에 바로 가기 버튼 3개: 내 자료함 · 알림 받기 · 공지사항)
 HB_CSS = ('<style>body{overflow-x:hidden;overflow-x:clip}'
           '.hband{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;align-items:center;margin:-20px 0 14px;padding:34px 0}'
-          '.hband::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:linear-gradient(105deg,#0074b5 0%,#0086cb 48%,#01a0e9 100%)}'
+          '.hband::before{content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);background:linear-gradient(105deg,#14233a 0%,#182c44 48%,#22426c 100%)}'
           '.hband>*{position:relative}'
           '.hb-chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 14px}.hb-chips span{padding:6px 13px;border-radius:999px;background:#ffe103;color:#10243f;font-size:.86rem;font-weight:700}'
           '.hb-chips span+span{background:rgba(255,255,255,.18);color:#fff;font-weight:600}'
