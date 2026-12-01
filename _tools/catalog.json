@@ -11008,12 +11008,12 @@
 "year": 2017,
 "grade": 3,
 "month": 9,
-"subject": "농업기초",
+"subject": "농업기초기술",
 "group": "직업탐구",
 "kind": "문제",
 "id": "1yeRT1jaZUlfwM0_TBtUl78QzcQhnsKFN",
 "size": 1184363,
-"title": "2017학년도 고3 9월 대수능 모의평가 직업탐구_ 농업기초 문제.pdf"
+"title": "2017학년도 고3 9월 대수능 모의평가 직업탐구_ 농업기초기술 문제.pdf"
 },
 {
 "exam": "moe",
@@ -63158,6 +63158,16 @@
 {
 "exam": "sn",
 "year": 2017,
+"subject": "생활과윤리",
+"group": "사회탐구",
+"kind": "해설",
+"id": "1eozC6KofatfTED--cKzPyGD7zssikTOT",
+"size": 329220,
+"title": "2017학년도 대학수학능력시험(수능) 사회탐구 - 생활과윤리 정답 및 해설.pdf"
+},
+{
+"exam": "sn",
+"year": 2017,
 "subject": "세계사",
 "group": "사회탐구",
 "kind": "문제",
@@ -63194,16 +63204,6 @@
 "id": "19JZ2VbgZ8VNkjxBE2T0goTqNMIlWOAhf",
 "size": 341194,
 "title": "2017학년도 대학수학능력시험(수능) 사회탐구 - 세계지리 정답 및 해설.pdf"
-},
-{
-"exam": "sn",
-"year": 2017,
-"subject": "수학",
-"group": "수학",
-"kind": "해설",
-"id": "1eozC6KofatfTED--cKzPyGD7zssikTOT",
-"size": 329220,
-"title": "2017학년도 대학수학능력시험(수능) 사회탐구 - 생화과윤리 정답 및 해설.pdf"
 },
 {
 "exam": "sn",
@@ -64964,16 +64964,6 @@
 "id": "1nRG2o2P_XTk1h2Ozvzi2VTfUF1boNIud",
 "size": 164460,
 "title": "2021학년도 대학수학능력시험 세계지리 해설.pdf"
-},
-{
-"exam": "sn",
-"year": 2021,
-"subject": "수학",
-"group": "수학",
-"kind": "해설",
-"id": "142RBQYtQFK5plIf03JEi5m2M85ZDLu-y",
-"size": 332671,
-"title": "2021학년도-대학수학능력시험-사회탐구-답지.pdf"
 },
 {
 "exam": "sn",
