@@ -5,7 +5,7 @@ import { createClient } from 'npm:@supabase/supabase-js@2';
 
 const LINK_HOURS = 24;
 const LIMIT: Record<string, number> = { moe: 1, book: 1, wb: 1, acad: 1 }; // 하루에 받을 수 있는 개수 (lib.js NOTE_LIMIT·WB_LIMIT 와 같게)
-const LIMIT_MSG: Record<string, string> = { moe: '모의고사 분석노트는 하루 1개', book: '부교재 분석노트는 하루 1개', wb: '워크북은 문법·어휘 각각 하루 1개', acad: '학원문법자료는 하루 1개' }; // 워크북은 문법 2개 · 어휘 2개를 따로 셈 (2026-11-30 원장님)
+const LIMIT_MSG: Record<string, string> = { moe: '모의고사 분석노트는 하루 1개', book: '부교재 분석노트는 하루 1개', wb: '워크북은 문법·어휘 각각 하루 1개', acad: '학원문법자료는 하루 1개' }; // 워크북은 문법 1개 · 어휘 1개를 따로 셈 (2026-12-01 원장님, 학원문법자료 1개와 합쳐 하루 3개)
 // 문법 워크북 (2026-11-29 원장님): 드라이브 비공개 '기타자료/문법 워크북' 폴더의 '<이름>_워크북.pdf' 를 찾아 24시간 링크로 카톡 발송
 // 자료실 페이지 /workbook/<slug>/ 의 data-wb 값 = 파일 이름에서 '_워크북.pdf' 를 뺀 부분 (build.py _tools/workbooks/*.json 의 stem)
 const WB_FOLDER = '문법 워크북';
