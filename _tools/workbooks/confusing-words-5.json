@@ -1,0 +1,233 @@
+{
+  "no": 105,
+  "cat": "vocab",
+  "slug": "confusing-words-5",
+  "stem": "어휘_헷갈리는_어휘_5",
+  "date": "2026-12-02",
+  "name": "헷갈리는 어휘 ⑤ expand·expend 등 8쌍",
+  "level": "중·고등 어휘",
+  "tags": [
+    "혼동 어휘",
+    "어휘",
+    "수능 어휘"
+  ],
+  "title": "혼동 어휘 워크북 PDF – expand expend, access assess, principal principle 차이와 연습문제 20문항",
+  "h1": "혼동 어휘 워크북 PDF – expand expend, access assess 차이와 연습문제 20문항",
+  "sub": "한두 글자로 갈리는 동사 짝 + 철자가 닮은 명사 짝 — 구별 요령 + 연습문제 + 정답·해설",
+  "desc": "expand/expend, acquire/inquire, assume/resume, access/assess, principal/principle, moral/morale, quality/quantity, statue/status 8쌍의 뜻 차이와 구별 요령, 모의고사 어휘 문항 형식의 연습문제 20문항과 정답·해설을 담은 수업용 혼동 어휘 워크북 PDF. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "혼동 어휘 워크북",
+    "혼동 어휘 pdf",
+    "expand expend 차이",
+    "acquire inquire 차이",
+    "assume resume 차이",
+    "access assess 차이",
+    "principal principle 차이",
+    "moral morale 차이",
+    "quality quantity 차이",
+    "statue status 차이"
+  ],
+  "pack_short": "A4 4쪽 · 8쌍 · 20문항",
+  "pack": [
+    "어휘 정리 1쪽 (헷갈리는 8쌍 · 뜻 · 예문 · 구별 요령)",
+    "연습문제 20문항: 알맞은 말 고르기 8 · 쓰임이 틀린 낱말 고치기 5 · 빈칸 채우기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "동사 짝은 <b>바뀐 한두 글자</b>(exp<b>a</b>nd·exp<b>e</b>nd, a<b>cc</b>ess·a<b>ss</b>ess)를, 명사 짝은 <b>끝부분(-al·-le, -ity)</b>을 보세요.",
+  "sections": [
+    {
+      "h": "① 한두 글자로 갈리는 동사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "expand",
+          "넓히다, 확장하다",
+          {
+            "en": "The city plans to <b class=\"k\">expand</b> the park.",
+            "ko": "시는 공원을 넓힐 계획이다."
+          }
+        ],
+        [
+          "expend",
+          "(시간·돈·힘을) 쓰다",
+          {
+            "en": "Don't <b class=\"k\">expend</b> all your energy at once.",
+            "ko": "힘을 한꺼번에 다 쓰지 마라."
+          }
+        ],
+        [
+          "acquire",
+          "얻다, 습득하다",
+          {
+            "en": "Children <b class=\"k\">acquire</b> language quickly.",
+            "ko": "아이들은 언어를 빨리 습득한다."
+          }
+        ],
+        [
+          "inquire",
+          "묻다, 문의하다",
+          {
+            "en": "I called to <b class=\"k\">inquire</b> about the price.",
+            "ko": "나는 가격을 문의하려고 전화했다."
+          }
+        ],
+        [
+          "assume",
+          "가정하다, 짐작하다",
+          {
+            "en": "I <b class=\"k\">assumed</b> he was at home.",
+            "ko": "나는 그가 집에 있다고 짐작했다."
+          }
+        ],
+        [
+          "resume",
+          "다시 시작하다",
+          {
+            "en": "The game will <b class=\"k\">resume</b> after lunch.",
+            "ko": "경기는 점심 뒤에 다시 시작된다."
+          }
+        ],
+        [
+          "access",
+          "접근하다, 이용하다",
+          {
+            "en": "You can <b class=\"k\">access</b> the files online.",
+            "ko": "그 파일은 온라인으로 이용할 수 있다."
+          }
+        ],
+        [
+          "assess",
+          "평가하다",
+          {
+            "en": "Teachers <b class=\"k\">assess</b> students' progress.",
+            "ko": "교사는 학생의 향상 정도를 평가한다."
+          }
+        ]
+      ],
+      "tips": [
+        "expand 넓히다(a) / expend 쓰다·소비하다(e)",
+        "acquire 얻다 / inquire 묻다 (inquire about)",
+        "assume 가정하다 / resume 다시 시작하다 (re- = 다시)",
+        "access 접근하다 / assess 평가하다"
+      ]
+    },
+    {
+      "h": "② 철자가 닮은 명사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "principal",
+          "교장; 주요한",
+          {
+            "en": "The <b class=\"k\">principal</b> gave a short speech.",
+            "ko": "교장 선생님이 짧게 연설하셨다."
+          }
+        ],
+        [
+          "principle",
+          "원리, 원칙",
+          {
+            "en": "Honesty is my first <b class=\"k\">principle</b>.",
+            "ko": "정직이 나의 첫째 원칙이다."
+          }
+        ],
+        [
+          "moral",
+          "교훈; 도덕의",
+          {
+            "en": "The <b class=\"k\">moral</b> of the story is clear.",
+            "ko": "그 이야기의 교훈은 분명하다."
+          }
+        ],
+        [
+          "morale",
+          "사기, 의욕",
+          {
+            "en": "The win raised the team's <b class=\"k\">morale</b>.",
+            "ko": "그 승리로 팀의 사기가 올랐다."
+          }
+        ],
+        [
+          "quality",
+          "질, 품질",
+          {
+            "en": "This shop sells bread of high <b class=\"k\">quality</b>.",
+            "ko": "이 가게는 질 좋은 빵을 판다."
+          }
+        ],
+        [
+          "quantity",
+          "양, 수량",
+          {
+            "en": "We need a large <b class=\"k\">quantity</b> of water.",
+            "ko": "우리는 많은 양의 물이 필요하다."
+          }
+        ],
+        [
+          "statue",
+          "조각상",
+          {
+            "en": "A <b class=\"k\">statue</b> stands in the square.",
+            "ko": "광장에 조각상이 서 있다."
+          }
+        ],
+        [
+          "status",
+          "지위, 상태",
+          {
+            "en": "Check the <b class=\"k\">status</b> of your order.",
+            "ko": "주문 상태를 확인하세요."
+          }
+        ]
+      ],
+      "tips": [
+        "principal 교장·주요한 / principle 원리·원칙",
+        "moral 교훈·도덕의 / morale 사기·의욕",
+        "quality 질 / quantity 양",
+        "statue 조각상 / status 지위·상태"
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "She (expanded / expended) a lot of time and effort on the report.",
+      "a": "<b>expended</b> — 시간과 노력을 '쓰다'"
+    },
+    {
+      "q": "Classes will (assume / resume) after the winter break.",
+      "a": "<b>resume</b> — 방학 뒤에 '다시 시작되다'"
+    },
+    {
+      "q": "쓰임 고치기: The doctor will <u>access</u> your condition.",
+      "a": "<b>access → assess</b> — 상태를 '평가하다'"
+    },
+    {
+      "q": "쓰임 고치기: It was against his <u>principals</u>.",
+      "a": "<b>principals → principles</b> — 자신의 '원칙'"
+    }
+  ],
+  "tip": "학생들이 가장 많이 틀리는 건 <b>access와 assess</b>예요. 둘 다 동사로 쓰이고 철자가 c와 s만 달라요. '접근하다'는 a<b>cc</b>ess, '평가하다'는 a<b>ss</b>ess — 평가(assessment)의 s로 기억하세요.",
+  "faq": [
+    {
+      "q": "expand와 expend는 어떻게 구별하나요?",
+      "a": "한 글자 차이예요. expand(a)는 '넓히다, 확장하다', expend(e)는 '(시간·돈·힘을) 쓰다'예요. expend는 명사 expense(비용)와 함께 떠올리면 쉽고, expend A on B(A를 B에 쓰다)로 자주 나와요."
+    },
+    {
+      "q": "principal과 principle은 어떻게 구별하나요?",
+      "a": "principal은 '교장' 또는 '주요한', principle은 '원리, 원칙'이에요. 원칙은 규칙(rule)처럼 -le로 끝난다고 기억하세요."
+    },
+    {
+      "q": "워크북은 어떻게 받나요?",
+      "a": "자료실 페이지에서 카카오로 로그인한 뒤 [워크북 PDF 받기]를 누르면 카톡 '나와의 채팅'으로 A4 PDF를 보내 드려요. 문법 워크북 하루 1개, 어휘 워크북 하루 1개를 따로 받을 수 있어요."
+    }
+  ]
+}

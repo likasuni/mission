@@ -1,0 +1,233 @@
+{
+  "no": 106,
+  "cat": "vocab",
+  "slug": "confusing-words-6",
+  "stem": "어휘_헷갈리는_어휘_6",
+  "date": "2026-12-02",
+  "name": "헷갈리는 어휘 ⑥ social·sociable 등 8쌍",
+  "level": "중·고등 어휘",
+  "tags": [
+    "혼동 어휘",
+    "어휘",
+    "수능 어휘"
+  ],
+  "title": "혼동 어휘 워크북 PDF – social sociable, confident confidential, objective subjective 차이와 연습문제 20문항",
+  "h1": "혼동 어휘 워크북 PDF – social sociable, objective subjective 차이와 연습문제 20문항",
+  "sub": "끝부분으로 갈리는 형용사 짝 + 앞부분으로 뜻이 반대가 되는 형용사 짝 — 구별 요령 + 연습문제 + 정답·해설",
+  "desc": "social/sociable, confident/confidential, childish/childlike, regretful/regrettable, objective/subjective, explicit/implicit, interior/exterior, superior/inferior 8쌍의 뜻 차이와 구별 요령, 모의고사 어휘 문항 형식의 연습문제 20문항과 정답·해설을 담은 수업용 혼동 어휘 워크북 PDF. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "혼동 어휘 워크북",
+    "혼동 어휘 pdf",
+    "social sociable 차이",
+    "confident confidential 차이",
+    "childish childlike 차이",
+    "regretful regrettable 차이",
+    "objective subjective 차이",
+    "explicit implicit 차이",
+    "interior exterior 차이",
+    "superior inferior 차이"
+  ],
+  "pack_short": "A4 4쪽 · 8쌍 · 20문항",
+  "pack": [
+    "어휘 정리 1쪽 (헷갈리는 8쌍 · 뜻 · 예문 · 구별 요령)",
+    "연습문제 20문항: 알맞은 말 고르기 8 · 쓰임이 틀린 낱말 고치기 5 · 빈칸 채우기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "끝부분 짝은 <b>-able·-ial·-like</b>가 붙으며 뜻이 달라지고, 반대말 짝은 <b>앞부분(ob-·sub-, ex-·im-, super-·infer-)</b>이 뜻을 뒤집어요.",
+  "sections": [
+    {
+      "h": "① 끝부분으로 갈리는 형용사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "social",
+          "사회의, 사회적인",
+          {
+            "en": "Loneliness is a <b class=\"k\">social</b> problem.",
+            "ko": "외로움은 사회 문제이다."
+          }
+        ],
+        [
+          "sociable",
+          "사교적인",
+          {
+            "en": "Mina is <b class=\"k\">sociable</b> and makes friends easily.",
+            "ko": "미나는 사교적이라 친구를 쉽게 사귄다."
+          }
+        ],
+        [
+          "confident",
+          "자신감 있는, 확신하는",
+          {
+            "en": "She felt <b class=\"k\">confident</b> before the test.",
+            "ko": "그녀는 시험 전에 자신감을 느꼈다."
+          }
+        ],
+        [
+          "confidential",
+          "비밀의, 기밀의",
+          {
+            "en": "This report is strictly <b class=\"k\">confidential</b>.",
+            "ko": "이 보고서는 엄격한 기밀이다."
+          }
+        ],
+        [
+          "childish",
+          "유치한 (부정적)",
+          {
+            "en": "Stop that <b class=\"k\">childish</b> behavior.",
+            "ko": "그 유치한 행동을 그만둬라."
+          }
+        ],
+        [
+          "childlike",
+          "아이같이 순수한 (긍정적)",
+          {
+            "en": "He has a <b class=\"k\">childlike</b> curiosity.",
+            "ko": "그는 아이 같은 순수한 호기심이 있다."
+          }
+        ],
+        [
+          "regretful",
+          "(사람이) 후회하는",
+          {
+            "en": "He was <b class=\"k\">regretful</b> about his words.",
+            "ko": "그는 자기가 한 말을 후회했다."
+          }
+        ],
+        [
+          "regrettable",
+          "(일이) 유감스러운",
+          {
+            "en": "It was a <b class=\"k\">regrettable</b> mistake.",
+            "ko": "그것은 유감스러운 실수였다."
+          }
+        ]
+      ],
+      "tips": [
+        "social 사회의 / sociable 사교적인(사람 성격)",
+        "confident 자신감 있는 / confidential 비밀의",
+        "childish 유치한(부정) / childlike 순수한(긍정)",
+        "regretful 후회하는(사람) / regrettable 유감스러운(일)"
+      ]
+    },
+    {
+      "h": "② 앞부분으로 뜻이 반대가 되는 형용사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "objective",
+          "객관적인",
+          {
+            "en": "A judge must be <b class=\"k\">objective</b>.",
+            "ko": "판사는 객관적이어야 한다."
+          }
+        ],
+        [
+          "subjective",
+          "주관적인",
+          {
+            "en": "Taste in music is <b class=\"k\">subjective</b>.",
+            "ko": "음악 취향은 주관적이다."
+          }
+        ],
+        [
+          "explicit",
+          "분명한, 명시적인",
+          {
+            "en": "She gave <b class=\"k\">explicit</b> directions.",
+            "ko": "그녀는 분명한 지시를 내렸다."
+          }
+        ],
+        [
+          "implicit",
+          "암시된, 내포된",
+          {
+            "en": "His silence was an <b class=\"k\">implicit</b> yes.",
+            "ko": "그의 침묵은 암묵적인 동의였다."
+          }
+        ],
+        [
+          "interior",
+          "내부의",
+          {
+            "en": "The <b class=\"k\">interior</b> walls are white.",
+            "ko": "안쪽 벽은 흰색이다."
+          }
+        ],
+        [
+          "exterior",
+          "외부의",
+          {
+            "en": "The <b class=\"k\">exterior</b> paint is peeling.",
+            "ko": "바깥쪽 페인트가 벗겨지고 있다."
+          }
+        ],
+        [
+          "superior (to)",
+          "(~보다) 더 뛰어난",
+          {
+            "en": "This phone is <b class=\"k\">superior</b> to that one.",
+            "ko": "이 전화기가 저것보다 뛰어나다."
+          }
+        ],
+        [
+          "inferior (to)",
+          "(~보다) 더 못한",
+          {
+            "en": "He felt <b class=\"k\">inferior</b> to his brother.",
+            "ko": "그는 형보다 못하다고 느꼈다."
+          }
+        ]
+      ],
+      "tips": [
+        "objective 객관적인 / subjective 주관적인",
+        "explicit 분명히 드러난(ex- 밖) / implicit 암시된(im- 안)",
+        "interior 내부의 / exterior 외부의",
+        "superior to 더 뛰어난 / inferior to 더 못한 (than 아님)"
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "My aunt is very (social / sociable); she loves meeting new people.",
+      "a": "<b>sociable</b> — 사람 성격이 '사교적인'"
+    },
+    {
+      "q": "Please keep this information (confident / confidential).",
+      "a": "<b>confidential</b> — '비밀의' 정보"
+    },
+    {
+      "q": "쓰임 고치기: She was <u>regrettable</u> that she had not studied harder.",
+      "a": "<b>regrettable → regretful</b> — 사람이 '후회하는'"
+    },
+    {
+      "q": "쓰임 고치기: The new model is <u>inferior</u> to the old one, so it sells much better.",
+      "a": "<b>inferior → superior</b> — 더 잘 팔리니 '뛰어난'"
+    }
+  ],
+  "tip": "학생들이 가장 많이 틀리는 건 <b>regretful과 regrettable</b>이에요. 사람이 후회하면 regretful, 일이 유감스러우면 regrettable — 주어가 사람인지 일인지만 보면 돼요. 반대말 짝(objective·subjective 등)은 모의고사 '문맥상 적절하지 않은 낱말' 문항에서 서로 바꿔 놓는 방식으로 자주 나와요.",
+  "faq": [
+    {
+      "q": "social과 sociable은 어떻게 구별하나요?",
+      "a": "social은 '사회의, 사회적인'(social problem 사회 문제), sociable은 사람 성격이 '사교적인'이에요. 사람이 남과 잘 어울린다는 뜻이면 sociable을 써요."
+    },
+    {
+      "q": "childish와 childlike는 어떻게 구별하나요?",
+      "a": "둘 다 '아이 같은'이지만 느낌이 반대예요. childish는 '유치한'(부정적), childlike는 '아이처럼 순수한'(긍정적)이에요. 문장이 칭찬인지 비판인지를 보세요."
+    },
+    {
+      "q": "워크북은 어떻게 받나요?",
+      "a": "자료실 페이지에서 카카오로 로그인한 뒤 [워크북 PDF 받기]를 누르면 카톡 '나와의 채팅'으로 A4 PDF를 보내 드려요. 문법 워크북 하루 1개, 어휘 워크북 하루 1개를 따로 받을 수 있어요."
+    }
+  ]
+}
