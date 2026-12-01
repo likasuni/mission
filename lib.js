@@ -29,6 +29,7 @@ if (location.pathname.startsWith('/notes') && location.hash === '#etc-req') loca
   renderAuth(user);
   noteRequest(user);
   wbRequest(user);
+  acadRequest(user);
   wbAsk(user);
   readyBanner(user);
   myPage(user);
@@ -431,6 +432,7 @@ async function myPage(user) {
   m.ready = m.ready.concat(wbDone.map(w => ({ kind: 'wb', label: (/^어휘_/.test(w.query.wb) ? '어휘 워크북 · ' : '문법 워크북 · ') + WB[w.query.wb].n, href: `/workbook/${WB[w.query.wb].s}/#wb-req` })));
   const again = o => {
     if (o.kind === 'wb') { const w = WB[o.query && o.query.wb]; return w ? `<a class="btn btn-line btn-sm" href="/workbook/${w.s || w}/#wb-req">워크북 다시 받기</a>` : ''; }
+    if (o.kind === 'acad') return `<a class="btn btn-line btn-sm" href="/academy/#${esc((o.query && o.query.mat) || '')}">다시 받기</a>`;
     if (o.kind === 'moe' || o.kind === 'book') return `<button type="button" class="btn btn-line btn-sm" data-get='${esc(JSON.stringify({ kind: o.kind, ...(o.query || {}), auto: undefined }))}'>다시 받기</button>`;
     return '';
   };
@@ -444,7 +446,7 @@ async function myPage(user) {
       : '<p class="muted">만드는 중인 자료가 없어요. <a href="/notes/#note-req">새 자료 요청하기 →</a></p>') + '</section>' +
     `<section class="my-sec"><h2>받은 자료 <small>최근 30일 · ${got.length}개</small></h2>` +
     (got.length ? `<ul class="my-list">${got.map(o => `<li><span>${o.kind === 'wb' && WB[o.query && o.query.wb] && WB[o.query.wb].n ? esc((/^어휘_/.test(o.query.wb) ? '어휘 워크북 · ' : '문법 워크북 · ') + WB[o.query.wb].n) : short(o.label)} <span class="meta">${day(o.created_at)}</span></span><span class="my-go">${noteLinks(o.kind, o.query, eb)} ${again(o)}</span></li>`).join('')}</ul>
-      <p class="meta">카톡 링크는 24시간이 지나면 닫혀요. 다시 필요하면 [다시 받기]를 눌러요 (오늘 받을 수 있는 개수에 들어가요: 분석노트 모의고사 1개·부교재 1개, 워크북 문법 2개·어휘 2개).</p>`
+      <p class="meta">카톡 링크는 24시간이 지나면 닫혀요. 다시 필요하면 [다시 받기]를 눌러요 (오늘 받을 수 있는 개수에 들어가요: 분석노트 모의고사 1개·부교재 1개, 워크북 문법 2개·어휘 2개, 학원문법자료 1개).</p>`
       : '<p class="muted">최근 30일 동안 받은 자료가 없어요.</p>') + '</section>' +
     `<p class="mt"><a class="btn btn-navy btn-sm" href="/notes/#note-req">분석노트 요청하기</a> <a class="btn btn-line btn-sm" href="/workbook/">문법 워크북</a> <a class="btn btn-line btn-sm" href="/vocab/">어휘 워크북</a></p>`;
   box.querySelectorAll('button[data-get]').forEach(b => b.onclick = () => {
@@ -791,6 +793,64 @@ async function wbRequest(user) {
   }
   go.onclick = () => send(false);
   try { if (sessionStorage.getItem('wb-pending') === stem) { sessionStorage.removeItem('wb-pending'); send(true); } } catch (e) { /* 무시 */ }
+}
+
+/* ---------- 학원문법자료 받기 (/academy/ 목록의 [카톡으로 받기], 2026-12-01 원장님) ----------
+   카카오 회원 하루 1개 (워크북·분석노트 한도와 따로). 자료 1개 = 시험지·정답 PDF 여러 개.
+   함수 note-request kind 'acad' 가 24시간 /get/?t= 링크들을 카톡 '나와의 채팅'으로 보내요. 하루 1개는 서버(함수 + DB 트리거)가 막고, 화면은 안내만 */
+async function acadRequest(user) {
+  const box = document.getElementById('ac-box');
+  if (!box) return;
+  const note = document.getElementById('ac-login');
+  const isKakao = user && ((user.app_metadata?.providers || [user.app_metadata?.provider]).includes('kakao'));
+  if (!isKakao) { note.innerHTML = `카카오로 로그인한 회원만 받을 수 있어요.${loginButtons()}`; return; }
+  note.innerHTML = '받은 자료는 <a href="/my/"><b>내 자료함</b></a>에 남아요.';
+  async function send(li, retried) {
+    const go = li.querySelector('.ac-go'), out = li.querySelector('.ac-out'), mat = li.dataset.mat;
+    if (!getRole(user.id)) { // 분석노트·워크북과 같은 회원 구분 (회원당 한 번)
+      const { data: mr } = await sb.from('member_roles').select('role').eq('user_id', user.id).maybeSingle();
+      if (mr && mr.role) setRole(user.id, mr.role);
+      else {
+        out.innerHTML = `<div class="info-box"><b>처음 한 번만 알려 주세요. 어떤 분이세요?</b>
+          <div class="row mt" style="gap:8px;flex-wrap:wrap">${Object.entries(ROLE_NAMES).map(([k, v]) => `<button type="button" class="btn btn-navy btn-sm" data-role="${k}">${v}</button>`).join('')}</div>
+          <p class="meta mt">골라 주셔야 자료를 보내 드려요. 다음부터는 묻지 않아요.</p></div>`;
+        out.querySelectorAll('button[data-role]').forEach(x => x.onclick = async () => {
+          out.innerHTML = '저장하는 중...';
+          const { error } = await sb.from('member_roles').insert({ user_id: user.id, role: x.dataset.role });
+          if (error && error.code !== '23505') { out.innerHTML = '<span style="color:var(--danger)">저장하지 못했어요. 잠시 후 다시 눌러 주세요.</span>'; return; }
+          setRole(user.id, x.dataset.role); out.innerHTML = ''; send(li, false);
+        });
+        return;
+      }
+    }
+    go.disabled = true; go.textContent = '보내는 중...';
+    const { data: { session } } = await sb.auth.getSession();
+    if (!session.provider_token && !retried) { // 카톡 발송 권한을 받으러 다녀오면 이어서 받기
+      try { sessionStorage.setItem('acad-pending', mat); } catch (e) { /* 무시 */ }
+      return login('kakao', 'talk_message');
+    }
+    let r = {};
+    try {
+      const res = await fetch(`${SUPABASE_URL}/functions/v1/note-request`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', apikey: SUPABASE_KEY, Authorization: `Bearer ${session.access_token}` },
+        body: JSON.stringify({ kind: 'acad', mat, kakao_token: session.provider_token || '' })
+      });
+      r = await res.json();
+    } catch (e) { r = { error: '요청 중 오류가 났어요. 잠시 후 다시 시도해 주세요.' }; }
+    go.disabled = false; go.textContent = '카톡으로 받기';
+    if (r.error) { out.innerHTML = `<p style="color:var(--danger);margin:4px 0 0">${esc(r.error)}</p>`; return; }
+    try { gtag('event', 'acad_get', { mat }); } catch (e) { /* 무시 */ }
+    out.innerHTML = `<div class="info-box"><b>${esc(r.label)}</b> — ${r.kakao ? '카카오톡 <b>\'나와의 채팅\'</b>으로 보냈어요!' : '준비됐어요. (카톡 발송이 안 돼서 아래 버튼으로 바로 열어 주세요)'}
+      <br><span class="meta">링크는 ${fmtDate(r.expires_at)}까지(24시간) 열려요. 학원문법자료는 하루 1개예요.</span>
+      <p class="mt">${(r.links || []).map(x => `<a class="btn btn-gold btn-sm" href="${esc(x.link)}" target="_blank" rel="noopener">${esc(x.part)} 열기</a>`).join(' ')}</p></div>` + pushAsk('새 학원문법자료가 올라오면 알려 드릴까요?');
+  }
+  box.querySelectorAll('li[data-mat]').forEach(li => { const b = li.querySelector('.ac-go'); b.disabled = false; b.onclick = () => send(li, false); });
+  try {
+    const p = sessionStorage.getItem('acad-pending');
+    const li = p && box.querySelector(`li[data-mat="${CSS.escape(p)}"]`);
+    if (li) { sessionStorage.removeItem('acad-pending'); li.scrollIntoView({ block: 'center' }); send(li, true); }
+  } catch (e) { /* 무시 */ }
 }
 
 /* ---------- 워크북 만들어 주세요 (/workbook/·/vocab/ 의 #wb-ask, 2026-11-30 원장님) ----------

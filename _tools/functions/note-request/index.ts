@@ -1,11 +1,11 @@
-// 분석노트 요청: 카카오 로그인 회원, 하루 모의고사 1개 · 부교재 1개 (한국 시간 기준) + 문법 워크북 하루 2개 (kind 'wb', 2026-11-29~)
+// 분석노트 요청: 카카오 로그인 회원, 하루 모의고사 1개 · 부교재 1개 (한국 시간 기준) + 문법 워크북 하루 2개 (kind 'wb', 2026-11-29~) + 학원문법자료 하루 1개 (kind 'acad', 2026-12-01~)
 // 구글드라이브 분석노트 폴더에서 파일을 찾아 24시간짜리 링크를 만들고 카카오톡 '나에게 보내기'로 전송
 // 파일이 없으면 'missing'으로 기록 → 관리자 페이지에 알림
 import { createClient } from 'npm:@supabase/supabase-js@2';
 
 const LINK_HOURS = 24;
-const LIMIT: Record<string, number> = { moe: 1, book: 1, wb: 2 }; // 하루에 받을 수 있는 개수 (lib.js NOTE_LIMIT·WB_LIMIT 와 같게)
-const LIMIT_MSG: Record<string, string> = { moe: '모의고사 분석노트는 하루 1개', book: '부교재 분석노트는 하루 1개', wb: '워크북은 하루 2개' }; // 워크북은 문법 2개 · 어휘 2개를 따로 셈 (2026-11-30 원장님)
+const LIMIT: Record<string, number> = { moe: 1, book: 1, wb: 2, acad: 1 }; // 하루에 받을 수 있는 개수 (lib.js NOTE_LIMIT·WB_LIMIT 와 같게)
+const LIMIT_MSG: Record<string, string> = { moe: '모의고사 분석노트는 하루 1개', book: '부교재 분석노트는 하루 1개', wb: '워크북은 하루 2개', acad: '학원문법자료는 하루 1개' }; // 워크북은 문법 2개 · 어휘 2개를 따로 셈 (2026-11-30 원장님)
 // 문법 워크북 (2026-11-29 원장님): 드라이브 비공개 '기타자료/문법 워크북' 폴더의 '<이름>_워크북.pdf' 를 찾아 24시간 링크로 카톡 발송
 // 자료실 페이지 /workbook/<slug>/ 의 data-wb 값 = 파일 이름에서 '_워크북.pdf' 를 뺀 부분 (build.py _tools/workbooks/*.json 의 stem)
 const WB_FOLDER = '문법 워크북';
@@ -152,7 +152,7 @@ function dayStartIso() {
 async function todayCounts(db: any, uid: string) {
   const dayStart = dayStartIso();
   const { data } = await db.from('note_orders').select('kind').eq('user_id', uid).eq('status', 'sent').gte('created_at', dayStart);
-  const c: Record<string, number> = { moe: 0, book: 0, wb: 0 };
+  const c: Record<string, number> = { moe: 0, book: 0, wb: 0, acad: 0 };
   for (const r of data || []) c[r.kind] = (c[r.kind] || 0) + 1;
   return c;
 }
@@ -200,6 +200,69 @@ async function workbook(req: Request, db: any, user: any, name: string, b: any) 
   const used = labels.has(label) ? labels.size : labels.size + 1;
   return reply(req, 200, { ok: true, label, link, left: { wb: Math.max(0, LIMIT.wb - used) }, expires_at: expires.toISOString(), kakao,
     kakao_scope: kakaoError.includes('insufficient') || kakaoError.includes('-402') });
+}
+
+// 학원문법자료 받기 (2026-12-01 원장님, 자료실 /academy/): 카카오 회원 하루 1개. 자료 1개 = PDF 여러 개(시험지·정답)
+// 목록은 자료실이 공개하는 /academy/list.json (빌드가 _tools/academy/materials.json 에서 만듦, 파일 이름만 — 드라이브 id 는 없음)
+// PDF 는 드라이브 비공개 '기타자료/학원문법자료' 폴더에서 이름으로 찾음 (워크북과 같은 Apps Script list&scope=etc 통로)
+// 하루 1개는 여기서 먼저 확인하고, 동시에 눌러도 뚫리지 않게 DB 트리거 note_orders_acad_daily 가 insert 를 최종으로 막음
+const ACAD_FOLDER = '학원문법자료';
+let acadCache: { at: number; list: any[] } | null = null;
+async function academy(req: Request, db: any, user: any, name: string, b: any) {
+  const mat = String(b.mat || '').trim();
+  if (!/^[a-z0-9-]{2,60}$/.test(mat)) return reply(req, 400, { error: '자료를 확인해 주세요.' });
+  if (!acadCache || Date.now() - acadCache.at > 5 * 60e3) {
+    const j = await (await fetch('https://data.likasuni.com/academy/list.json', { cache: 'no-store' })).json().catch(() => null);
+    if (Array.isArray(j)) acadCache = { at: Date.now(), list: j };
+  }
+  const m = (acadCache?.list || []).find((x: any) => x.id === mat);
+  if (!m || !Array.isArray(m.files) || !m.files.length) return reply(req, 404, { error: '이 자료는 아직 준비 중이에요. 조금 뒤에 다시 눌러 주세요.' });
+  const label = `학원문법자료 ${String(m.name).slice(0, 40)}`;
+  // 오늘(한국 시간) 이미 다른 자료를 받았으면 막음. 같은 자료를 다시 받는 건 세지 않음
+  const { data: got } = await db.from('note_orders').select('query').eq('user_id', user.id).eq('kind', 'acad').eq('status', 'sent').gte('created_at', dayStartIso());
+  const mats = new Set((got || []).map((r: any) => r.query?.mat).filter(Boolean));
+  if (!mats.has(mat) && mats.size >= LIMIT.acad) return reply(req, 429, { error: `학원문법자료는 하루 ${LIMIT.acad}개까지 받을 수 있어요. 오늘 받은 자료는 다시 받을 수 있고, 새 자료는 내일 받아 주세요.` });
+  const { data: g } = await db.from('private_config').select('k,v').in('k', ['gas_url', 'gas_key']);
+  const url = g?.find((x: any) => x.k === 'gas_url')?.v, key = g?.find((x: any) => x.k === 'gas_key')?.v;
+  if (!url || !key) return reply(req, 503, { error: '자료 연결 준비 중이에요. 잠시 후 다시 시도해 주세요.' });
+  const j = await (await fetch(`${url}?action=list&scope=etc&key=${encodeURIComponent(key)}`)).json().catch(() => null);
+  const inFolder = (x: any) => (x.path || []).some((p: string) => String(p).normalize('NFC') === ACAD_FOLDER);
+  const found = m.files.map((f: any) => ({ part: String(f.part).slice(0, 10), drive: (j?.files || []).find((x: any) => String(x.name).normalize('NFC') === String(f.file).normalize('NFC') && inFolder(x)) }));
+  if (found.some((f: any) => !f.drive)) return reply(req, 404, { error: '이 자료 파일은 아직 준비 중이에요. 조금 뒤에 다시 눌러 주세요.' });
+
+  const expires = new Date(Date.now() + LINK_HOURS * 3600e3);
+  const rows = found.map((f: any) => {
+    const token = Array.from(crypto.getRandomValues(new Uint8Array(16))).map((x) => x.toString(16).padStart(2, '0')).join('');
+    return { part: f.part, link: `https://data.likasuni.com/get/?t=${token}`, row: {
+      user_id: user.id, author_name: name, kind: 'acad', label: `${label} (${f.part})`, query: { mat, part: f.part }, status: 'sent',
+      drive_id: f.drive.id, file_name: [...(f.drive.path || []), f.drive.name].join('/'), link_token: token, expires_at: expires.toISOString(), kakao_sent: false } };
+  });
+  // 먼저 기록 (트리거가 하루 1개를 최종 확인) → 통과한 뒤에만 카톡 발송
+  const { error: insErr } = await db.from('note_orders').insert(rows.map((r: any) => r.row));
+  if (insErr) {
+    if (String(insErr.message || '').includes('acad_daily_limit')) return reply(req, 429, { error: `학원문법자료는 하루 ${LIMIT.acad}개까지 받을 수 있어요. 새 자료는 내일 받아 주세요.` });
+    console.log('acad insert fail', insErr.message);
+    return reply(req, 500, { error: '요청 중 오류가 났어요. 잠시 후 다시 시도해 주세요.' });
+  }
+  let kakao = false, kakaoError = '';
+  if (b.kakao_token) {
+    const until = new Date(expires.getTime() + 9 * 3600e3).toISOString().slice(5, 16).replace('-', '/').replace('T', ' ');
+    // 카톡 본문은 200자 이내라 파일(시험지·정답)마다 한 통씩. 링크 주소를 글자로도 넣음 (버튼이 안 보이는 휴대폰, 2026-11-30)
+    kakao = true;
+    for (const r of rows) {
+      const template = { object_type: 'text', text: `[리카수니 자료실]\n${r.row.label}\n\n👉 ${r.link}\n링크는 ${until}까지(24시간) 열 수 있어요.`.slice(0, 200),
+        link: { web_url: r.link, mobile_web_url: r.link }, button_title: `${r.part} 받기` };
+      const k = await fetch('https://kapi.kakao.com/v2/api/talk/memo/default/send', {
+        method: 'POST',
+        headers: { Authorization: `Bearer ${b.kakao_token}`, 'Content-Type': 'application/x-www-form-urlencoded;charset=utf-8' },
+        body: new URLSearchParams({ template_object: JSON.stringify(template) }),
+      });
+      if (k.ok) await db.from('note_orders').update({ kakao_sent: true }).eq('link_token', r.row.link_token);
+      else { kakao = false; kakaoError = await k.text(); console.log('kakao send fail (acad)', k.status, kakaoError); break; }
+    }
+  }
+  return reply(req, 200, { ok: true, label, links: rows.map((r: any) => ({ part: r.part, link: r.link })), left: { acad: mats.has(mat) || mats.size ? 0 : LIMIT.acad - 1 },
+    expires_at: expires.toISOString(), kakao, kakao_scope: kakaoError.includes('insufficient') || kakaoError.includes('-402') });
 }
 
 // 워크북 만들어 주세요 요청 (2026-11-30 원장님): 회원이 원하는 문법·단어를 쓰면 note_orders(kind 'wb', status missing, query {req, cat, topic})로 남김
@@ -301,6 +364,7 @@ Deno.serve(async (req) => {
 
   if (b.kind === 'wb') return await workbook(req, db, user, name, b);
   if (b.kind === 'wbreq') return await wbAsk(req, db, user, name, b);
+  if (b.kind === 'acad') return await academy(req, db, user, name, b);
 
   const n = Number(b.n);
   if (!(n >= (b.kind === 'book' ? 0 : 1) && n <= 60)) return reply(req, 400, { error: '문항 번호를 확인해 주세요.' });

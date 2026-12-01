@@ -259,7 +259,7 @@ def bysubj(rs):
 # '자료 요청'은 머리글 파란 버튼(hdr-cta)과 겹쳐 메뉴에서 뺌, 휴대폰에선 '홈'도 숨김(로고가 홈) → 메뉴가 한 줄에 다 보임 (2026-11-30)
 NAV = [('/', '홈'), ('moe', '모의고사'), ('/books/', '부교재'), ('wb', '워크북'), ('/books/news/', '신간 소개'), ('https://www.cocosedu.co.kr/', '코코스학원')]  # 코코스학원 = 학원 홈페이지로 바로 (2026-11-23 원장님, 블로그 메뉴와 같게). 내신 분석·학원 소식(/naesin/)은 첫 화면 띠·바닥 안내로
 LIM_NOTE = '<p class="lim-note"><b>하루 최대 2개</b><span class="lim-pair"><span class="lim-k">모의고사 1개</span>+<span class="lim-k">부교재 1개</span></span><small>각각 1개씩만 돼요. 모의고사 2개, 부교재 2개는 안 돼요. (요청·받기 모두, 한국 시간 자정에 다시 채워져요)</small></p>'  # 2026-11-27 원장님, lib.js LIM_NOTE 와 같게
-WB_NAV = [('/workbook/', '문법 워크북'), ('/vocab/', '어휘 워크북')]  # '워크북▾' 한 메뉴로 묶음 (2026-11-30 원장님: 메뉴 줄이기) — 워크북 페이지들에선 아래 줄이 탭 역할
+WB_NAV = [('/workbook/', '문법 워크북'), ('/vocab/', '어휘 워크북'), ('/academy/', '학원문법자료')]  # 학원문법자료 탭 추가 (2026-12-01 원장님) · '워크북▾' 한 메뉴로 묶음 (2026-11-30 원장님: 메뉴 줄이기) — 워크북 페이지들에선 아래 줄이 탭 역할
 MOE_NAV = [('/english/', '자료받기'), ('/variants/', '변형문제'), ('/words/', '단어'), ('/posts/', '전자책'), ('/exams/', '전과목 기출')]  # 2026-12-01 원장님: 변형문제·단어를 아래 줄에 넣고 이름을 짧게(휴대폰 한 줄). 페이지 제목은 그대로
 #  # /posts/ = 전자책 + 문항별 해설 (옛 '수업자료')
 
@@ -398,7 +398,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
 /* 로그인·댓글 기능은 필요할 때만 불러옴: 로그인했던 회원 / 댓글 영역 근처까지 스크롤 / 로그인 버튼 클릭 */
 (function () {{
   if (location.pathname.indexOf('/notes') === 0 && location.hash === '#etc-req') {{ location.replace('/#talk'); return; }}  /* 옛 기타 자료 요청 → 자료 문의 (2026-11-14) */
-  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=6', '/lib.js?v=64'];
+  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=6', '/lib.js?v=65'];
   function next(i) {{ if (i >= srcs.length) {{ if (after) after(); return; }} var s = document.createElement('script'); s.src = srcs[i]; s.onload = function () {{ next(i + 1); }}; document.body.appendChild(s); }}
   function go() {{ if (!done) {{ done = true; next(0); }} }}
   window.lazyLogin = function () {{ after = function () {{ showLogin(); }}; if (done) {{ if (window.showLogin) showLogin(); }} else go(); }};
@@ -406,7 +406,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
   addEventListener('load', function () {{ setTimeout(function () {{ if (window.adsbygoogle && window.adsbygoogle.loaded) return; document.querySelectorAll('.ad-slot').forEach(function (d) {{ d.style.display = 'none'; }}); }}, 8000); }});
   var had = false; try {{ had = !!localStorage.getItem('sb-iiyhmskvdjgstoikonwu-auth-token'); }} catch (e) {{}}
   if (had || location.hash.indexOf('access_token') > -1) {{ go(); return; }}
-  var els = ['note-req', 'wb-req', 'comments', 'recent-cmt', 'talk', 'ns-member', 'my-box', 'wb-ask'].map(function (id) {{ return document.getElementById(id); }}).filter(Boolean);
+  var els = ['note-req', 'wb-req', 'comments', 'recent-cmt', 'talk', 'ns-member', 'my-box', 'wb-ask', 'ac-box'].map(function (id) {{ return document.getElementById(id); }}).filter(Boolean);
   if (els.length && 'IntersectionObserver' in window) {{
     var io = new IntersectionObserver(function (es) {{ if (es.some(function (x) {{ return x.isIntersecting; }})) {{ io.disconnect(); go(); }} }}, {{ rootMargin: '600px' }});
     els.forEach(function (el) {{ io.observe(el); }});
@@ -1695,6 +1695,41 @@ page('/vocab/', '어휘 워크북 PDF – 헷갈리는 영어 단어(혼동 어�
         if WB_V else '<div class="card"><p class="muted">곧 첫 어휘 워크북이 올라와요.</p></div>'),
      [('/', '홈'), ('/vocab/', '어휘 워크북')], '/vocab/')
 
+# ---------- 학원문법자료 /academy/ (2026-12-01 원장님: 워크북 메뉴 세 번째 탭) ----------
+# 목록은 _tools/academy/materials.json 한 파일 ([{id, date, name, sub, level, tags, desc, files:[{part, file}]}], date 가 미래면 그날 공개).
+# PDF 는 드라이브 비공개 '기타자료/학원문법자료/<file>' (Apps Script 가 매시간 비공개로 맞춤). 받기는 카카오 회원 하루 1개:
+# lib.js acadRequest → 함수 note-request kind 'acad' → /academy/list.json 에서 파일 이름을 읽어 드라이브에서 찾고 24시간 /get/?t= 링크를 카톡으로.
+# 하루 1개는 함수 + DB 트리거(_tools/sql/2026-12-01_note_orders_kind_acad.sql)가 막아요. 드라이브 파일 id 는 공개 파일에 쓰지 않아요.
+_acf = os.path.join(ROOT, '_tools', 'academy', 'materials.json')
+ACAD = sorted([m for m in (json.load(open(_acf, encoding='utf-8')) if os.path.exists(_acf) else []) if m['date'] <= TODAY], key=lambda m: (m['date'], m['id']), reverse=True)
+os.makedirs(os.path.join(ROOT, 'academy'), exist_ok=True)
+open(os.path.join(ROOT, 'academy', 'list.json'), 'w', encoding='utf-8').write(json.dumps(
+    [{'id': m['id'], 'name': m['name'], 'files': [{'part': f['part'], 'file': f['file']} for f in m['files']]} for m in ACAD], ensure_ascii=False))
+AC_CSS = _re.sub(r'\s+', ' ', """
+.ac-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}
+.ac-list>li{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:16px 4px;border-bottom:1px solid var(--line);scroll-margin-top:80px}
+.ac-list .tx{flex:1 1 320px;min-width:0} .ac-list b.nm{display:block;color:var(--navy-d);font-size:1.06rem}
+.ac-list .sb{display:block;color:#475569;font-size:.9rem;margin-top:2px} .ac-list p{margin:6px 0 0;color:var(--muted);font-size:.88rem;line-height:1.55}
+.ac-list .pt{display:flex;flex-wrap:wrap;gap:4px;margin-top:6px} .ac-list .pt i{font-style:normal;font-size:.74rem;font-weight:700;padding:2px 8px;border-radius:999px;background:#e9f5fc;color:#0074b5}
+.ac-list .go{flex:none} .ac-out{flex:1 1 100%}
+.ac-lim{background:#eef4ff;border:1px solid #c9d6f5;border-radius:12px;padding:12px 16px;margin:0 0 14px;font-size:.92rem}
+""").strip()
+def ac_row(m):
+    return (f'<li id="{e(m["id"])}" data-mat="{e(m["id"])}" data-name="{e(m["name"])}"><div class="tx"><small class="meta">{m["date"][5:].replace("-", ".")} · {e(m["level"])}</small>'
+            f'<b class="nm">{e(m["name"])}</b><span class="sb">{e(m["sub"])}</span><p>{e(m["desc"])}</p>'
+            '<span class="pt">' + ''.join(f'<i>{e(f["part"])} PDF</i>' for f in m['files']) + '</span></div>'
+            '<div class="go"><button type="button" class="btn btn-gold btn-sm ac-go" disabled>카톡으로 받기</button></div><div class="ac-out"></div></li>')
+page('/academy/', '학원문법자료 PDF – 리카수니 원장이 학원 수업에서 쓰는 영어 문법 시험지·정답 | 리카수니 자료실',
+     '이매동 코코스학원 리카수니 원장이 수업에서 실제로 쓰는 영어 문법 자료 PDF(시험지·정답). 중등 불규칙동사 테스트 등. 카카오 로그인 후 하루 1개 카톡으로 받아요.',
+     f'<style>{MEMO_CSS}{WB_CSS}{AC_CSS}</style><section class="hero"><h1>학원문법자료</h1><p>리카수니 원장이 학원 수업에서 실제로 쓰는 문법 시험지와 정답이에요. '
+     '카카오로 로그인하면 PDF를 <b>카카오톡 \'나와의 채팅\'</b>으로 보내 드려요 (<b>하루 1개</b>, 워크북·분석노트 한도와 따로).</p></section>'
+     + ('<div class="card mm" id="ac-box"><div class="ac-lim"><b>하루 1개</b> · 자료 1개에 시험지와 정답이 함께 와요. 같은 자료는 그날 다시 받아도 세지 않아요. 한국 시간 자정에 다시 채워져요.</div>'
+        + f'<p class="meta" style="margin:0 0 6px">전체 {len(ACAD)}개</p><ul class="ac-list">' + ''.join(ac_row(m) for m in ACAD) + '</ul>'
+        + '<p class="muted" id="ac-login" style="margin:14px 0 0">불러오는 중...</p></div>'
+        if ACAD else '<div class="card"><p class="muted">곧 첫 학원문법자료가 올라와요.</p></div>')
+     + '<p class="mt"><a href="/workbook/"><b>문법 워크북</b></a> · <a href="/vocab/"><b>어휘 워크북</b></a>도 함께 보세요.</p>',
+     [('/', '홈'), ('/academy/', '학원문법자료')], '/academy/')
+
 # ---------- 📦 내 자료함 /my/ (2026-11-30 원장님): 로그인한 학생이 요청·받은 자료를 한곳에서 (내용은 lib.js myPage 가 그림, 검색엔진 제외) ----------
 _WBMAP = json.dumps({w['stem']: {'s': w['slug'], 'n': w['name']} for w in WBS}, ensure_ascii=False)  # 워크북 파일 이름 → 주소·자료실 제목
 page('/my/', '내 자료함 | 리카수니 자료실', '내가 요청한 분석노트·워크북과 받은 자료를 한곳에서 확인해요.',
@@ -1718,7 +1753,7 @@ def _sm_rank(p):
     q = p.strip('/').split('/')
     if p == '/': return 0
     if q[0] == 'naesin': return 1
-    if p in ('/english/', '/posts/', '/books/', '/variants/', '/words/', '/exams/', '/notes/', '/memo/', '/news/', '/workbook/', '/vocab/'): return 2
+    if p in ('/english/', '/posts/', '/books/', '/variants/', '/words/', '/exams/', '/notes/', '/memo/', '/news/', '/workbook/', '/vocab/', '/academy/'): return 2
     if q[0] == 'workbook': return 3  # 문법 워크북
     if q[0] == 'news': return 3  # 학원 소식
     if p == '/books/news/': return 2  # 신간 소개 목록

@@ -67,6 +67,14 @@
 - **PDF 미리보기**: `_tools/workbooks/img/<slug>-p1.webp`·`-p2.webp`(1쪽 개념 정리·2쪽 연습문제, 폭 640, 아래 '미리보기' 띠 — 정답 쪽은 안 보여 줌)가 있으면 페이지 '워크북 구성' 상자에 썸네일 2개(누르면 크게).
 - 새 워크북: PDF 를 드라이브 폴더에 올리고 → json 1개 추가 → 빌드·배포. 예문은 모두 새로 쓴 문장(교재 예문 금지), '예비초·예비중·예비고·선행' 단어 금지('선행사'도 '앞 명사').
 
+## 학원문법자료 (자료실 `/academy/`, 2026-12-01 원장님)
+
+- 메뉴 '워크북▾' 아래 줄 세 번째 탭 [문법 워크북][어휘 워크북][**학원문법자료**] (`build.py` `WB_NAV`). 원장님이 학원 수업에서 쓰는 문법 시험지·정답 PDF 목록. 이모티콘 없이.
+- **목록**: `_tools/academy/materials.json` 한 파일 — `[{id, date, name, sub, level, tags, desc, files:[{part, file}]}]` (date 가 미래면 그날 공개). 빌드가 `/academy/` 페이지와 `/academy/list.json`(id·name·파일 이름만)을 만들어요. **드라이브 파일 id 는 공개 파일에 쓰지 않아요** (쓰면 하루 1개 제한을 건너뛸 수 있음).
+- **PDF**: 드라이브 비공개 **'기타자료/학원문법자료'** 폴더에 `files[].file` 이름 그대로 (Apps Script 가 매시간 비공개로 맞춤). 학원 이름이 빠진 공용 버전만 올려요.
+- **받기 = 카카오 회원 하루 1개** (워크북·분석노트 한도와 따로, 같은 자료를 그날 다시 받는 건 안 셈): lib.js `acadRequest` → 함수 `note-request` `kind:'acad'` (`academy()`) → 파일마다 note_orders 한 줄(kind `acad`, query `{mat, part}`, status sent) + 24시간 `/get/?t=` 링크를 파일마다 카톡 한 통씩(본문 200자 제한). 하루 1개는 함수가 먼저 보고, **DB 트리거 `note_orders_acad_daily`** 가 insert 때 최종으로 막아요(동시에 눌러도). SQL `_tools/sql/2026-12-01_note_orders_kind_acad.sql`.
+- 새 자료: PDF 를 '기타자료/학원문법자료' 에 올리고 → materials.json 에 한 덩어리 추가 → 빌드·배포 (함수 다시 배포 필요 없음, 함수는 /academy/list.json 을 5분마다 다시 읽음).
+
 ## 문항별 해설 (자료실 메뉴 '전자책 보기', 옛 이름 '수업자료')
 
 - 파일: `_tools/posts/<시험>-eng-<번호>.json`. 시험 키는 `sn-2022`(수능, 학년도 기준) 또는 `moe-<학년>-<연도>-<월>`.
