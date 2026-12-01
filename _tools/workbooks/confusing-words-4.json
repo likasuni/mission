@@ -1,0 +1,233 @@
+{
+  "no": 104,
+  "cat": "vocab",
+  "slug": "confusing-words-4",
+  "stem": "어휘_헷갈리는_어휘_4",
+  "date": "2026-12-01",
+  "name": "헷갈리는 어휘 ④ inhabit·inhibit 등 8쌍",
+  "level": "중·고등 어휘",
+  "tags": [
+    "혼동 어휘",
+    "어휘",
+    "수능 어휘"
+  ],
+  "title": "혼동 어휘 워크북 PDF – inhabit inhibit, confirm conform, various variable 차이와 연습문제 20문항",
+  "h1": "혼동 어휘 워크북 PDF – inhabit inhibit, confirm conform 차이와 연습문제 20문항",
+  "sub": "한두 글자로 갈리는 동사 짝 + 끝부분으로 갈리는 형용사 짝 — 구별 요령 + 연습문제 + 정답·해설",
+  "desc": "inhabit/inhibit, confirm/conform, persecute/prosecute, attribute/contribute, intelligent/intelligible, variable/various, alternate/alternative, favorable/favorite 8쌍의 뜻 차이와 구별 요령, 모의고사 어휘 문항 형식의 연습문제 20문항과 정답·해설을 담은 수업용 혼동 어휘 워크북 PDF. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "혼동 어휘 워크북",
+    "혼동 어휘 pdf",
+    "inhabit inhibit 차이",
+    "confirm conform 차이",
+    "persecute prosecute 차이",
+    "attribute contribute 차이",
+    "intelligent intelligible 차이",
+    "variable various 차이",
+    "alternate alternative 차이",
+    "favorable favorite 차이"
+  ],
+  "pack_short": "A4 4쪽 · 8쌍 · 20문항",
+  "pack": [
+    "어휘 정리 1쪽 (헷갈리는 8쌍 · 뜻 · 예문 · 구별 요령)",
+    "연습문제 20문항: 알맞은 말 고르기 8 · 쓰임이 틀린 낱말 고치기 5 · 빈칸 채우기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "동사 짝은 <b>바뀐 한두 글자와 뒤의 전치사</b>(conform <b>to</b>, attribute A <b>to</b> B, contribute <b>to</b>)를, 형용사 짝은 <b>끝부분(-ent·-ible, -able·-ous)</b>을 보세요.",
+  "sections": [
+    {
+      "h": "① 한두 글자로 갈리는 동사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "inhabit",
+          "~에 살다, 거주하다",
+          {
+            "en": "Polar bears <b class=\"k\">inhabit</b> the Arctic.",
+            "ko": "북극곰은 북극에 산다."
+          }
+        ],
+        [
+          "inhibit",
+          "억제하다, 막다",
+          {
+            "en": "Fear can <b class=\"k\">inhibit</b> learning.",
+            "ko": "두려움은 배움을 막을 수 있다."
+          }
+        ],
+        [
+          "confirm",
+          "확인하다, 사실임을 보여 주다",
+          {
+            "en": "Please <b class=\"k\">confirm</b> your seat.",
+            "ko": "좌석을 확인해 주세요."
+          }
+        ],
+        [
+          "conform (to)",
+          "(규칙에) 따르다, 순응하다",
+          {
+            "en": "All toys must <b class=\"k\">conform</b> to safety rules.",
+            "ko": "모든 장난감은 안전 규칙을 따라야 한다."
+          }
+        ],
+        [
+          "persecute",
+          "박해하다, 괴롭히다",
+          {
+            "en": "They were <b class=\"k\">persecuted</b> for their beliefs.",
+            "ko": "그들은 신념 때문에 박해받았다."
+          }
+        ],
+        [
+          "prosecute",
+          "기소하다",
+          {
+            "en": "The man was <b class=\"k\">prosecuted</b> for theft.",
+            "ko": "그 남자는 절도로 기소되었다."
+          }
+        ],
+        [
+          "attribute A to B",
+          "A를 B의 덕(탓)으로 돌리다",
+          {
+            "en": "She <b class=\"k\">attributes</b> her success to hard work.",
+            "ko": "그녀는 성공을 노력 덕분으로 본다."
+          }
+        ],
+        [
+          "contribute (to)",
+          "기여하다; 기부하다",
+          {
+            "en": "Everyone <b class=\"k\">contributed</b> to the project.",
+            "ko": "모두가 그 프로젝트에 기여했다."
+          }
+        ]
+      ],
+      "tips": [
+        "inhabit 살다 / inhibit 억제하다 (a↔i 한 글자)",
+        "confirm 확인하다 / conform to 따르다",
+        "persecute 박해하다 / prosecute 기소하다(법정)",
+        "attribute A to B 탓으로 돌리다 / contribute to 기여하다"
+      ]
+    },
+    {
+      "h": "② 끝부분으로 갈리는 형용사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "intelligent",
+          "똑똑한, 지능이 높은",
+          {
+            "en": "Dolphins are <b class=\"k\">intelligent</b> animals.",
+            "ko": "돌고래는 똑똑한 동물이다."
+          }
+        ],
+        [
+          "intelligible",
+          "이해할 수 있는",
+          {
+            "en": "His speech was barely <b class=\"k\">intelligible</b>.",
+            "ko": "그의 말은 거의 알아들을 수 없었다."
+          }
+        ],
+        [
+          "variable",
+          "변하기 쉬운",
+          {
+            "en": "The weather is <b class=\"k\">variable</b> in spring.",
+            "ko": "봄에는 날씨가 변덕스럽다."
+          }
+        ],
+        [
+          "various",
+          "다양한, 여러 가지의",
+          {
+            "en": "The store sells <b class=\"k\">various</b> fruits.",
+            "ko": "그 가게는 다양한 과일을 판다."
+          }
+        ],
+        [
+          "alternate",
+          "번갈아 하는, 하나 걸러",
+          {
+            "en": "We meet on <b class=\"k\">alternate</b> Fridays.",
+            "ko": "우리는 격주 금요일에 만난다."
+          }
+        ],
+        [
+          "alternative",
+          "대안이 되는, 대체의",
+          {
+            "en": "Solar power is an <b class=\"k\">alternative</b> energy.",
+            "ko": "태양열은 대체 에너지다."
+          }
+        ],
+        [
+          "favorable",
+          "호의적인, 유리한",
+          {
+            "en": "The movie got <b class=\"k\">favorable</b> reviews.",
+            "ko": "그 영화는 호평을 받았다."
+          }
+        ],
+        [
+          "favorite",
+          "가장 좋아하는",
+          {
+            "en": "Pizza is my <b class=\"k\">favorite</b> food.",
+            "ko": "피자는 내가 가장 좋아하는 음식이다."
+          }
+        ]
+      ],
+      "tips": [
+        "intelligent 똑똑한(사람·동물) / intelligible 이해할 수 있는(말·글)",
+        "variable 변하기 쉬운 / various 다양한",
+        "alternate 번갈아 / alternative 대안의",
+        "favorable 호의적인·유리한 / favorite 가장 좋아하는"
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "Cold weather can (inhabit / inhibit) the growth of plants.",
+      "a": "<b>inhibit</b> — 성장을 '억제하다'"
+    },
+    {
+      "q": "Students must (confirm / conform) to the school rules.",
+      "a": "<b>conform</b> — 규칙을 '따르다' → conform to"
+    },
+    {
+      "q": "쓰임 고치기: The old letter was hardly <u>intelligent</u>.",
+      "a": "<b>intelligent → intelligible</b> — 글을 '알아볼 수 있는'"
+    },
+    {
+      "q": "쓰임 고치기: Prices are <u>various</u> these days.",
+      "a": "<b>various → variable</b> — 자주 바뀌는 '변하기 쉬운' 가격"
+    }
+  ],
+  "tip": "학생들이 가장 많이 틀리는 건 <b>inhabit</b>이에요. '살다'라서 live처럼 in을 붙이기 쉽지만 inhabit은 목적어를 바로 써요(inhabit the island). 어법·어휘 문항에서 함께 나와요.",
+  "faq": [
+    {
+      "q": "inhabit과 inhibit은 어떻게 구별하나요?",
+      "a": "한 글자 차이예요. inhabit(a)은 '~에 살다', inhibit(i)은 '억제하다, 막다'예요. inhabit은 in 없이 목적어를 바로 쓰고, inhibit은 inhibit A from -ing(A가 ~하지 못하게 하다)로 자주 나와요."
+    },
+    {
+      "q": "confirm과 conform은 어떻게 구별하나요?",
+      "a": "confirm은 '확인하다', conform은 '(규칙·기준에) 따르다'예요. conform은 거의 항상 to와 함께 써요: conform to the rules."
+    },
+    {
+      "q": "워크북은 어떻게 받나요?",
+      "a": "자료실 페이지에서 카카오로 로그인한 뒤 [워크북 PDF 받기]를 누르면 카톡 '나와의 채팅'으로 A4 PDF를 보내 드려요. 문법 워크북 하루 2개, 어휘 워크북 하루 2개까지 따로 받을 수 있어요."
+    }
+  ]
+}
