@@ -1227,6 +1227,8 @@ def _blog_home():
     ws = sorted([w for w in ws if w['date'] <= TODAY], key=lambda w: (w['date'], w.get('no', 0)), reverse=True)
     wl = lambda vocab: [[f'/workbook/{w["slug"]}/', w['name']] for w in ws if (w.get('cat') == 'vocab') == vocab][:3]
     d = {'moe': [[subj_url(k, '영어'), s_name(k)] for k in sorted(en_sess, key=lambda k: (-s_year(k), -k[3], k[1]))[:6]], 'g': wl(False), 'v': wl(True)}
+    _af = os.path.join(ROOT, '_tools', 'academy', 'materials.json')  # 학원문법자료 (2026-12-01 원장님: 블로그 첫 화면 워크북 칸에도 세 번째 버튼)
+    d['a'] = [[f'/academy/#{m["id"]}', m['name']] for m in sorted([m for m in (json.load(open(_af, encoding='utf-8')) if os.path.exists(_af) else []) if m['date'] <= TODAY], key=lambda m: (m['date'], m['id']), reverse=True)[:3]]
     t = open(os.path.join(ROOT, '_tools', 'blog', 'home.tpl.js'), encoding='utf-8').read()
     i, j = t.index('/*DATA*/'), t.index('/*END*/')
     open(os.path.join(ROOT, 'blog-home.js'), 'w', encoding='utf-8').write(t[:i] + json.dumps(d, ensure_ascii=False) + t[j + 7:])
