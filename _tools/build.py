@@ -1125,7 +1125,9 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' 2단 (2026-11-30 원장님)
            '.wa-cats{display:flex;gap:6px;margin:6px 0 10px}.wa-cats button{border:1.5px solid #c9d6f5;background:#fff;border-radius:999px;padding:6px 14px;font-weight:700;cursor:pointer;color:var(--navy-d)}.wa-cats button.on{background:var(--navy);border-color:var(--navy);color:#fff}</style>')
     return (f'<section class="card mm-home" id="workbooks"><style>{MEMO_CSS}</style>{css}<h2 style="margin:0 0 2px;font-size:1.05rem">워크북 PDF '
             '<small class="muted" style="font-size:.8rem;font-weight:600">하루 문법 2개 · 어휘 2개, 카톡으로 받기</small></h2>'
-            '<div class="wbh-cols">' + col('문법 워크북', g, '/workbook/', '문법 검색 (예: used to, 관계대명사)', '문법 워크북')
+            '<div class="wbh-cols">' + col('문법 워크북', g, '/workbook/', '문법 검색 (예: used to, 관계대명사)', '문법 워크북',
+                    'used to·would, make·let·have처럼 <b>헷갈리는 문법을 한 주제씩</b> 개념·연습문제로 정리했어요. 원하는 주제는 요청하면 만들어 드려요.')  # 문법 칸 소개 줄 (2026-12-01 원장님: 어휘 칸처럼)
+            
             + col('어휘 워크북', v, '/vocab/', '단어 검색 (예: adapt, lie)', '어휘 워크북',
                     'adapt·adopt, rise·raise처럼 <b>헷갈리는 어휘를 짝으로</b> 뜻 비교·연습문제로 정리했어요. 원하는 단어는 요청하면 만들어 드려요.') + '</div>'  # 어휘 칸 소개 줄 (2026-12-01 원장님)
             # 원하는 워크북 요청 칸 (2026-11-30 원장님: 첫 화면에도) — [문법][어휘] 골라서 요청, lib.js wbAsk
