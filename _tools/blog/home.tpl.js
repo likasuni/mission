@@ -42,7 +42,7 @@
       var m = /^(\d{4})(?:년|학년도)\s*(\d+월|수능)?\s*(고\d)?/.exec(x[1]) || [];
       var big = m[2] ? m[2] + (m[3] ? ' ' + m[3] : '') : x[1], sub = m[1] ? m[1] + (m[2] === '수능' ? '학년도' : '년') + ' · 영어' : '';
       return '<a href="' + S + esc(x[0]) + '"><b>' + esc(big) + '</b>' + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</a>';
-    }).join('') + '</div></div>';
+    }).join('') + '</div><p style="margin:12px 0 0;font-size:15px"><a href="' + S + '/exams/" style="color:#0074b5;font-weight:600;text-decoration:none">전과목 기출문제 찾기 (국어·수학·영어·탐구) \u203a</a></p></div>';  // 기출 고르기 화면 입구 (2026-12-01)
   // 워크북 칸: 자료실 첫 화면처럼 [문법 워크북][어휘 워크북][학원문법자료] 버튼 3개, 누른 칸만 보임 (2026-12-01 원장님)
   var WT = [['g', '문법 워크북', '/workbook/'], ['v', '어휘 워크북', '/vocab/'], ['a', '학원문법자료', '/academy/']].filter(function (t) { return (D[t[0]] || []).length; });
   if (WT.length) h += '<div class="sec"><div class="sec-hd"><b>워크북 PDF 받기</b><span>하루 문법 1개 · 어휘 1개 · 학원문법자료 1개, 카톡으로 받기</span></div>'
