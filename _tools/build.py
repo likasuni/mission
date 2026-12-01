@@ -1102,7 +1102,7 @@ def memo_mini(m):  # 첫 화면: 그림 없이 제목 한 줄 (2026-11-15 원장
     return (f'<li><a href="/memo/{m["slug"]}/" style="padding:7px 0"><small>{m["date"][5:].replace("-", ".")} · {e(m["book"])} {e(m["where"])}</small> '
             f'<b style="font-size:.95rem">{e(m["h1"])}</b></a></li>')
 # 첫 화면 '원장님 노트' 자리 → '문법 워크북' (2026-11-29 원장님). 원장님 노트는 /memo/ 에 그대로 있어요
-def _wb_home():  # 첫 화면 '워크북 PDF 받기' 2단 (2026-11-30 원장님): 왼쪽 문법 · 오른쪽 어휘, 칸마다 검색 → 신간교재 요청 게시판 바로 위
+def _wb_home():  # 첫 화면 '워크북 PDF 받기' (2026-12-01 원장님: 2단 → 워크북 메뉴처럼 [문법 워크북][어휘 워크북][학원문법자료] 버튼 3개, 누른 칸만 보임), 칸마다 검색 → 신간교재 요청 게시판 바로 위
     ws = []
     for f in _glob.glob(os.path.join(ROOT, '_tools', 'workbooks', '*.json')):
         w = json.load(open(f, encoding='utf-8'))
@@ -1124,15 +1124,37 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' 2단 (2026-11-30 원장님)
            '.wb-ask-home{margin-top:18px;padding:16px 18px;border:2px dashed #c9d6f5;border-radius:14px}.wb-ask-home h2{margin:0 0 4px;font-size:1.05rem}'
            '.wb-ask-home .row{display:flex;gap:8px;flex-wrap:wrap}.wb-ask-home input{flex:1 1 220px;min-width:0;font-size:1rem;padding:11px 14px;border:1.5px solid #c9d6f5;border-radius:10px}'
            '.wa-cats{display:flex;gap:6px;margin:6px 0 10px}.wa-cats button{border:1.5px solid #c9d6f5;background:#fff;border-radius:999px;padding:6px 14px;font-weight:700;cursor:pointer;color:var(--navy-d)}.wa-cats button.on{background:var(--navy);border-color:var(--navy);color:#fff}</style>')
-    return (f'<section class="card mm-home bx" id="workbooks"><style>{MEMO_CSS}</style>{css}<h2 class="bx-h">워크북 PDF '
-            '<small>하루 문법 1개 · 어휘 1개, 카톡으로 받기</small></h2>'
-            '<div class="bx-b"><div class="wbh-cols">' + col('문법 워크북', g, '/workbook/', '문법 검색 (예: used to, 관계대명사)', '문법 워크북',
-                    'used to·would, make·let·have처럼 <b>헷갈리는 문법을 한 주제씩</b> 개념·연습문제로 정리했어요. 원하는 주제는 요청하면 만들어 드려요.')  # 문법 칸 소개 줄 (2026-12-01 원장님: 어휘 칸처럼)
-            
-            + col('어휘 워크북', v, '/vocab/', '단어 검색 (예: adapt, lie)', '어휘 워크북',
-                    'adapt·adopt, rise·raise처럼 <b>헷갈리는 어휘를 짝으로</b> 뜻 비교·연습문제로 정리했어요. 원하는 단어는 요청하면 만들어 드려요.') + '</div>'  # 어휘 칸 소개 줄 (2026-12-01 원장님)
-            # 원하는 워크북 요청 칸 (2026-11-30 원장님: 첫 화면에도) — [문법][어휘] 골라서 요청, lib.js wbAsk
-            '<p style="margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line)">원하는 주제가 없나요? <a href="/workbook/#wb-ask"><b>문법 워크북 요청</b></a> · <a href="/vocab/#wb-ask"><b>어휘 워크북 요청</b></a> — 만들어서 카톡으로 보내 드려요.</p></div></section>')
+    # 학원문법자료 (2026-12-01 원장님: 첫 화면 칸도 워크북 메뉴처럼 [문법][어휘][학원문법자료] 버튼으로) — 목록은 _tools/academy/materials.json
+    _af = os.path.join(ROOT, '_tools', 'academy', 'materials.json')
+    ac = sorted([m for m in (json.load(open(_af, encoding='utf-8')) if os.path.exists(_af) else []) if m['date'] <= TODAY], key=lambda m: (m['date'], m['id']), reverse=True)
+    ac_li = ''.join(f'<li><a href="/academy/#{e(m["id"])}" style="padding:7px 0"><small>{m["date"][5:].replace("-", ".")}</small> '
+                    f'<b style="font-size:.95rem">{e(m["name"])}</b></a></li>' for m in ac[:3])
+    ac_col = (f'<div class="wbh-c"><h3>학원문법자료 <small>{len(ac)}종</small></h3>'
+              '<p class="wbh-i">리카수니 원장이 <b>학원 수업에서 실제로 쓰는 문법 시험지와 정답</b>이에요. 자료 1개에 시험지·정답 PDF가 함께 와요.</p>'
+              + (f'<ul class="mm-list">{ac_li}</ul>' if ac_li else '<p class="muted">곧 첫 자료가 올라와요.</p>')
+              + '<p style="margin:6px 0 0"><a href="/academy/">학원문법자료 전체 보기 →</a></p></div>')
+    tabs = [('g', '문법 워크북'), ('v', '어휘 워크북'), ('a', '학원문법자료')]
+    tab_css = ('<style>.wbh-tabs{display:flex;gap:6px;margin:2px 0 12px;flex-wrap:wrap}'
+               '.wbh-tabs button{font:inherit;padding:7px 14px;border-radius:6px;background:#fff;border:1px solid var(--line);font-size:.9rem;font-weight:700;color:var(--navy-d);cursor:pointer}'
+               '.wbh-tabs button.on{background:var(--navy-d);border-color:var(--navy-d);color:#fff}'
+               '.wbh-p{display:none}.wbh-p.on{display:block}.wbh-p .wbh-c h3{display:none}'
+               '@media(max-width:480px){.wbh-tabs{gap:4px}.wbh-tabs button{flex:1;padding:7px 4px;font-size:.82rem}}</style>')
+    tab_js = ('<script>(function(){var b=document.getElementById("workbooks");if(!b)return;var bs=b.querySelectorAll(".wbh-tabs button"),ps=b.querySelectorAll(".wbh-p");'
+              'function go(t){bs.forEach(function(x){var on=x.dataset.t===t;x.classList.toggle("on",on);x.setAttribute("aria-selected",on)});ps.forEach(function(p){p.classList.toggle("on",p.dataset.t===t)})}'
+              'bs.forEach(function(x){x.onclick=function(){go(x.dataset.t);try{gtag("event","wb_home_tab",{tab:x.dataset.t})}catch(e){}}})})();</script>')
+    panels = {'g': col('문법 워크북', g, '/workbook/', '문법 검색 (예: used to, 관계대명사)', '문법 워크북',
+                       'used to·would, make·let·have처럼 <b>헷갈리는 문법을 한 주제씩</b> 개념·연습문제로 정리했어요. 원하는 주제는 요청하면 만들어 드려요.'),
+              'v': col('어휘 워크북', v, '/vocab/', '단어 검색 (예: adapt, lie)', '어휘 워크북',
+                       'adapt·adopt, rise·raise처럼 <b>헷갈리는 어휘를 짝으로</b> 뜻 비교·연습문제로 정리했어요. 원하는 단어는 요청하면 만들어 드려요.'),
+              'a': ac_col}
+    return (f'<section class="card mm-home bx" id="workbooks"><style>{MEMO_CSS}</style>{css}{tab_css}<h2 class="bx-h">워크북 PDF '
+            '<small>하루 문법 1개 · 어휘 1개 · 학원문법자료 1개, 카톡으로 받기</small></h2>'
+            '<div class="bx-b"><div class="wbh-tabs" role="tablist">'
+            + ''.join(f'<button type="button" role="tab" data-t="{k}" aria-selected="{"true" if k == "g" else "false"}"{" class=on" if k == "g" else ""}>{n}</button>' for k, n in tabs)
+            + '</div>' + ''.join(f'<div class="wbh-p{" on" if k == "g" else ""}" data-t="{k}" role="tabpanel">{panels[k]}</div>' for k, _ in tabs)
+            # 원하는 워크북 요청 칸 (2026-11-30 원장님: 첫 화면에도)
+            + '<p style="margin:14px 0 0;padding-top:12px;border-top:1px dashed var(--line)">원하는 주제가 없나요? <a href="/workbook/#wb-ask"><b>문법 워크북 요청</b></a> · <a href="/vocab/#wb-ask"><b>어휘 워크북 요청</b></a> — 만들어서 카톡으로 보내 드려요.</p></div>'
+            + tab_js + '</section>')
 memo_home = _wb_home()
 
 var_files = sum(len(dict(VAR[k])) for k in var_sess)
