@@ -66,7 +66,7 @@ function loginButtons(withGoogle = false) {
   return `
     <div class="login-btns">
       <button class="btn btn-kakao" onclick="login('kakao', 'talk_message')">
-        <span class="ico">💬</span> 카카오로 시작하기
+        카카오로 시작하기
       </button>
       ${withGoogle ? `<button class="btn btn-google" onclick="login('google')">
         <span class="ico g">G</span> 구글로 시작하기
@@ -112,7 +112,7 @@ function renderAuth(user) {
   el.innerHTML = `
     ${pic ? `<img class="avatar" src="${esc(pic)}" alt="">` : ''}
     <span class="name">${esc(displayName(user))}</span>
-    ${location.pathname.startsWith('/admin') ? '' : '<a class="btn btn-gold btn-sm my-btn" href="/my/" title="내 자료함" aria-label="내 자료함">📦<span class="t"> 내 자료함</span></a>'}
+    ${location.pathname.startsWith('/admin') ? '' : '<a class="btn btn-gold btn-sm my-btn" href="/my/" title="내 자료함" aria-label="내 자료함"><span class="i">📦</span><span class="t">내 자료함</span></a>'}
     <button class="btn btn-line btn-sm" onclick="logout()">로그아웃</button>`;  // 내 자료함 (2026-11-30)
   adminLink(user, el);
 }

@@ -30,7 +30,7 @@
 <header class="top"><div class="top-in"><a class="brand" href="/">리카수니 <b>자료실</b></a><div class="top-r"><a class="hdr-cta" href="/notes/">자료 요청</a></div></div></header>
 <main class="wrap">
 <div class="card gt-card">
-<h2 id="ttl">📘 분석노트가 도착했어요</h2>
+<h2 id="ttl">분석노트가 도착했어요</h2>
 <p class="gt-label" id="lbl"></p>
 <p><a class="btn btn-gold gt-open" id="go" href="#">PDF 열기</a></p>
 <p class="muted" id="msg"></p>
@@ -38,16 +38,16 @@
 </div>
 
 <div class="card gt-next" id="next" style="display:none">
-<h3>📚 이어서 공부하기</h3>
+<h3>이어서 공부하기</h3>
 <p class="meta" id="next-sub">받은 자료와 같이 보면 좋아요.</p>
 <div class="gt-links" id="links"></div>
 </div>
 
 
 <div class="card">
-<h3>🔎 다른 자료도 둘러보기</h3>
+<h3>다른 자료도 둘러보기</h3>
 <div class="gt-more">
-<a class="btn btn-line" href="/posts/" data-go="ebooks">📘 분석노트 전자책</a>
+<a class="btn btn-line" href="/posts/" data-go="ebooks">분석노트 전자책</a>
 <a class="btn btn-line" href="/memo/" data-go="memo">원장님 노트</a>
 <a class="btn btn-line" href="/english/" data-go="english">영어 PDF 자료받기</a>
 <a class="btn btn-line" href="/notes/" data-go="notes">자료 요청하기</a>
@@ -98,13 +98,13 @@
       var name = q.y + '년 ' + q.m + '월 고' + q.g;
       fetch('/notes/view/list.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (eb) {
         var e = eb['moe-g' + q.g + '-' + q.y + '-' + q.m + '-' + q.n];
-        if (e) html += btn('btn-navy', e, '📘 ' + q.n + '번 전자책 보기 (화면으로 바로)', 'ebook') + btn('btn-line', e.replace('#ebook', ''), q.n + '번 문항 해설 보기', 'post');
+        if (e) html += btn('btn-navy', e, '' + q.n + '번 전자책 보기 (화면으로 바로)', 'ebook') + btn('btn-line', e.replace('#ebook', ''), q.n + '번 문항 해설 보기', 'post');
         html += btn('btn-line', round, name + ' 영어 회차 자료 보기', 'round');
         html += btn('btn-line', '/notes/?g=' + q.g + '&y=' + q.y + '&m=' + q.m, '같은 회차 다른 번호 받기', 'more');
         show(html, name + ' 영어 ' + q.n + '번을 받았어요. 같은 회차 자료를 이어서 볼 수 있어요.');
       });
     } else if (info.kind === 'wb') { // 문법 워크북 (2026-11-29~)
-      html += btn('btn-navy', '/workbook/', '📗 다른 문법 워크북 보기', 'workbook');
+      html += btn('btn-navy', '/workbook/', '다른 문법 워크북 보기', 'workbook');
       html += btn('btn-line', '/notes/', '분석노트 요청하기', 'more');
       show(html, '문법 워크북은 하루 2개까지 받을 수 있어요.');
     } else if (info.kind === 'book') {
@@ -133,8 +133,8 @@
     if (!info.ok) { stop(ERR.notfound); return; }
     if (info.expired) { stop(ERR.expired); return; }
     document.getElementById('lbl').textContent = info.label;
-    if (info.kind === 'etc') document.getElementById('ttl').textContent = '📦 요청하신 자료가 도착했어요';
-    if (info.kind === 'wb') document.getElementById('ttl').textContent = '📗 문법 워크북이 도착했어요';
+    if (info.kind === 'etc') document.getElementById('ttl').textContent = '요청하신 자료가 도착했어요';
+    if (info.kind === 'wb') document.getElementById('ttl').textContent = '문법 워크북이 도착했어요';
     msg.textContent = until(info.expires_at) + '까지 열 수 있어요.';
     nextLinks(info);
   }).catch(function () {
