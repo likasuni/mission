@@ -386,7 +386,7 @@ a.nb:hover { filter: brightness(1.12); }
 
 /* 최근 댓글 (첫 화면) — 눈에 띄게 */
 #recent-cmt { margin: 26px 0; border-radius: 16px; overflow: hidden; border: 2px solid #1e3a8a; background: #fff; box-shadow: 0 8px 24px rgba(30, 58, 138, .12); }
-#recent-cmt .rc-head { display: flex; align-items: center; gap: 10px; padding: 16px 20px; background: linear-gradient(135deg, #172554, #1e3a8a); color: #fff; }
+#recent-cmt .rc-head { display: flex; align-items: center; gap: 10px; padding: 16px 20px; background: linear-gradient(105deg, #0074b5 0%, #0086cb 48%, #01a0e9 100%); color: #fff; }
 #recent-cmt .rc-title { margin: 0; color: #fff; font-size: 1.12rem; font-weight: 800; }
 /* 자동광고가 머리 줄 안에 들어와도 제목을 밀지 않게: 광고는 맨 위 한 줄을 따로 차지 */
 #recent-cmt .rc-head { flex-wrap: wrap; }
@@ -717,9 +717,9 @@ a.nb:hover { filter: brightness(1.12); }
    2026-11-13 원장님 확정 — 아래 규칙이 위쪽 색·모양을 덮어써요. 글꼴은 맨 위 @import.
    ========================================= */
 :root {
-  --navy: #2456c7;      /* 학원 홈페이지 파란 포인트 (버튼·링크) */
+  --navy: #0074b5;      /* 코코스 로고 파랑 (버튼·링크·메뉴, 2026-12-01 원장님: 첫 화면 띠와 색 맞추기. 옛 #2456c7) */
   --navy-d: #182c44;    /* 학원 홈페이지 제목 남색 */
-  --gold: #2456c7;      /* 금색 밑줄·강조도 파란색 하나로 */
+  --gold: #0074b5;      /* 금색 밑줄·강조도 파란색 하나로 */
   --bg: #f5f7fa;
   --text: #272733;
   --muted: #536471;
@@ -732,7 +732,7 @@ body { font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSy
 .brand { color: var(--navy-d); font-weight: 800; letter-spacing: -.02em; }
 .brand b { color: var(--navy); }
 .hdr-cta { background: var(--navy); color: #fff; border-radius: 6px; padding: 8px 14px; }
-.hdr-cta:hover { background: #1b45a6; }
+.hdr-cta:hover { background: #005f96; }
 .btn { border-radius: 6px; }
 .btn-gold { background: var(--navy); color: #fff; }
 .auth .btn-gold { background: #fff; color: var(--navy-d); border: 1px solid #c9d2e3; }   /* 로그인은 테두리 버튼 (학원 홈페이지 '무료 레벨테스트 안내'처럼) */
@@ -786,7 +786,7 @@ body { font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSy
 
 /* 자료 요청 · 소통하기 머리 */
 #recent-cmt { border: 1px solid var(--line); border-radius: 12px; box-shadow: none; }
-#recent-cmt .rc-head, #talk .rc-head { background: var(--navy-d); }
+#recent-cmt .rc-head, #talk .rc-head { background: linear-gradient(105deg, #0074b5 0%, #0086cb 48%, #01a0e9 100%); } /* 2026-12-01: 남색 → 첫 화면 큰 띠와 같은 하늘색 */
 
 /* 칩·태그·다운로드 버튼 */
 .chip { border-radius: 6px; border-width: 1px; color: var(--navy-d); }
@@ -873,3 +873,10 @@ textarea:focus, input:focus { outline-color: var(--navy); }
 .hm-links a b { color: #0074b5; }
 .hm-links a:hover { border-color: #01a0e9; background: #e6f4fc; }
 @media (max-width: 640px) { .hm-links { gap: 6px; } .hm-links a { flex: 1 1 calc(50% - 6px); justify-content: center; padding: 6px 8px; font-size: .84rem; } }
+
+/* 첫 화면 상자 제목 띠 (2026-12-01 원장님: 상자마다 띠 — 모의고사·워크북은 연한 하늘색, 요청 게시판만 진한 띠) */
+.card.bx { padding: 0; overflow: hidden; }
+.card.bx > .bx-h { margin: 0; padding: 12px 20px; background: #e9f5fc; color: #0074b5; border-bottom: 1px solid #cfe6f5; font-size: 1.05rem; font-weight: 700; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; }
+.card.bx > .bx-h small { font-size: .8rem; font-weight: 500; color: #3b7fa8; }
+.card.bx > .bx-b { padding: 16px 20px 18px; }
+@media (max-width: 640px) { .card.bx > .bx-h { padding: 11px 16px; } .card.bx > .bx-b { padding: 14px 16px 16px; } }
