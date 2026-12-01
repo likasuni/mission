@@ -864,3 +864,10 @@ textarea:focus, input:focus { outline-color: var(--navy); }
 
 /* 공지사항: 휴대폰에선 내용을 한 줄로 줄여 첫 화면을 덜 차지하게 (2026-11-30) */
 @media (max-width: 640px) { #push-news a { padding: 7px 0; } #push-news .pn-b { flex: 1 1 100%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; } }
+
+/* 첫 화면 '최근 영어 모의고사' 아래 자료 링크 한 줄 (2026-12-01: 큰 카드 4개 대신) */
+.hm-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+.hm-links a { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 6px 14px; border: 1px solid #cfe6f5; border-radius: 999px; background: #f3f9fd; color: #475569; font-size: .88rem; text-decoration: none; }
+.hm-links a b { color: #0074b5; }
+.hm-links a:hover { border-color: #01a0e9; background: #e6f4fc; }
+@media (max-width: 640px) { .hm-links { gap: 6px; } .hm-links a { flex: 1 1 calc(50% - 6px); justify-content: center; padding: 6px 8px; font-size: .84rem; } }
