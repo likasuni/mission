@@ -1288,8 +1288,68 @@ page('/english/', '영어 모의고사 분석노트·변형문제·단어 PDF | 
      [('/', '홈'), ('/english/', '영어 모의고사')], '/english/')
 
 # ---------- 기출문제 허브 ----------
-ebody = f'''<h1 class="page-h1">모의고사·수능 기출문제 전과목 PDF</h1>
-<p class="lead">학년을 고르면 연도·월별 회차가 나와요. 회차마다 전과목 문제지·정답·해설과 등급컷을 볼 수 있어요. 총 {len(sessions)}개 회차, {len(R):,}개 파일.</p>''' + tiles + recent + ad()
+# 기출 고르기 화면 (2026-12-01 원장님: 학년·연도·월·과목을 한 화면에서 고르고 결과 표를 바로 — 세 번 누르던 것을 한 화면으로). 줄은 모두 HTML 에 있고(검색 로봇도 읽음) 스크립트는 가리기만 해요
+def _ex_grp(r):
+    g = r['group']
+    return {'사회탐구': '사회', '사회': '사회', '과학탐구': '과학', '과학': '과학'}.get(g, g if g in ('국어', '수학', '영어', '한국사') else '기타')
+EX_SUBS = ['국어', '수학', '영어', '한국사', '사회', '과학', '기타']
+def _ex_row(k):
+    ex, g, y, m = k
+    rs = sessions[k]; subs = bysubj(rs)
+    grp = {sj: _ex_grp(v[0]) for sj, v in subs.items()}
+    chips = ''.join(f'<a data-r="{grp[sj]}" href="{subj_url(k, sj)}">{e(sj)}</a>' for sj in subs)
+    gl = '수능' if ex == 'sn' else f'고{g}'
+    yl = f'{y}학년도' if ex == 'sn' else f'{s_year(k)}년'
+    ml = '수능' if ex == 'sn' else f'{m}월'
+    org = '평가원' if (ex == 'sn' or (g == 3 and m in (6, 9))) else '교육청'
+    return (f'<li data-g="{"sn" if ex == "sn" else g}" data-y="{y if ex == "sn" else s_year(k)}" data-m="{11 if ex == "sn" else m}" data-s="{" ".join(sorted(set(grp.values())))}">'
+            f'<a class="ex-t" href="{s_url(k)}"><b>{gl}</b><span>{yl}</span><span>{ml}</span><small>{org}</small></a>'
+            f'<div class="ex-c">{chips}</div><span class="ex-n">{len(rs)}개</span><a class="ex-go" href="{s_url(k)}">전과목 보기</a></li>')
+_ex_keys = sorted(sessions, key=lambda k: (-(k[2] if k[0] == 'sn' else s_year(k)), -(11.5 if k[0] == 'sn' else k[3]), k[1]))
+_ex_years = sorted({k[2] if k[0] == 'sn' else s_year(k) for k in sessions}, reverse=True)
+_ex_months = sorted({k[3] for k in sessions if k[0] == 'moe'} | {11})
+def _ex_f(name, key, opts):
+    return (f'<div class="ex-f" data-k="{key}"><b>{name}</b><div>' + ''.join(f'<button type="button" data-v="{v}">{l}</button>' for v, l in opts) + '</div></div>')
+EX_CSS = ('<style>.ex-box{padding:6px 20px 14px}.ex-f{display:grid;grid-template-columns:52px minmax(0,1fr);gap:10px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line)}'
+          '.ex-f>b{padding-top:7px;font-size:.9rem;color:var(--navy-d)}.ex-f>div{display:flex;flex-wrap:wrap;gap:6px}'
+          '.ex-f button{min-height:36px;padding:5px 13px;border:1px solid var(--line);border-radius:999px;background:#f6f8fb;color:var(--navy-d);font:inherit;font-size:.88rem;font-weight:600;cursor:pointer}'
+          '.ex-f button:hover{border-color:var(--navy)}.ex-f button.on{background:var(--navy);border-color:var(--navy);color:#fff}'
+          '.ex-bar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding-top:12px}.ex-bar p{margin:0;flex:1 1 auto;font-size:.92rem}.ex-bar p b{color:var(--navy)}'
+          '.ex-bar button{min-height:38px;padding:6px 16px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--navy-d);font:inherit;font-size:.88rem;font-weight:700;cursor:pointer}'
+          '.ex-list{list-style:none;margin:14px 0 0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}'
+          '.ex-list li{display:grid;grid-template-columns:250px minmax(0,1fr) 56px 104px;gap:12px;align-items:center;padding:11px 18px;border-top:1px solid var(--line)}.ex-list li:first-child{border-top:0}'
+          '.ex-list li[hidden]{display:none}.ex-list li:hover{background:#f8fafd}'
+          '.ex-t{display:flex;align-items:baseline;gap:8px;color:var(--navy-d);text-decoration:none;white-space:nowrap}.ex-t b{min-width:2.4em;color:var(--navy)}.ex-t span{font-weight:700}.ex-t small{color:var(--muted);font-size:.78rem}'
+          '.ex-c{display:flex;flex-wrap:wrap;gap:5px}.ex-c a{padding:4px 9px;border:1px solid var(--line);border-radius:6px;background:#fff;color:var(--navy-d);font-size:.82rem;font-weight:600;text-decoration:none}'
+          '.ex-c a:hover{border-color:var(--navy);color:var(--navy)}.ex-c a[data-r="사회"],.ex-c a[data-r="과학"],.ex-c a[data-r="기타"]{display:none}'
+          '.ex-list[data-s="사회"] .ex-c a,.ex-list[data-s="과학"] .ex-c a,.ex-list[data-s="기타"] .ex-c a,.ex-list[data-s="국어"] .ex-c a,.ex-list[data-s="수학"] .ex-c a,.ex-list[data-s="영어"] .ex-c a,.ex-list[data-s="한국사"] .ex-c a{display:none}'
+          + ''.join(f'.ex-list[data-s="{x}"] .ex-c a[data-r="{x}"]{{display:inline-block}}' for x in EX_SUBS) +
+          '.ex-n{color:var(--muted);font-size:.82rem;text-align:right}.ex-go{padding:7px 0;border-radius:8px;background:var(--navy);color:#fff;font-size:.84rem;font-weight:700;text-align:center;text-decoration:none}'
+          '.ex-more{display:block;width:100%;margin:12px 0 0;min-height:44px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--navy-d);font:inherit;font-weight:700;cursor:pointer}'
+          '.ex-more[hidden],.ex-none[hidden],.ex-list[hidden]{display:none}.ex-none{margin:14px 0 0;padding:22px;border:1px dashed var(--line);border-radius:12px;text-align:center;color:var(--muted)}'
+          '@media(max-width:760px){.ex-box{padding:4px 14px 12px}.ex-f{grid-template-columns:40px minmax(0,1fr);gap:8px}.ex-f button{padding:5px 11px}.ex-f>div{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-14px;padding-right:14px}.ex-f>div::-webkit-scrollbar{display:none}.ex-f button{flex:none}'
+          '.ex-list li{grid-template-columns:minmax(0,1fr) auto;gap:8px 10px;padding:12px 14px}.ex-c{grid-column:1/-1;order:3}.ex-n{display:none}.ex-go{padding:7px 12px}}</style>')
+EX_JS = ('<script>(function(){var L=document.getElementById("ex-list");if(!L)return;var li=[].slice.call(L.children),F={g:"",y:"",m:"",s:""},P=new URLSearchParams(location.search),STEP=30,lim=STEP,'
+         'cnt=document.getElementById("ex-cnt"),more=document.getElementById("ex-more"),none=document.getElementById("ex-none");'
+         '["g","y","m","s"].forEach(function(k){if(P.get(k))F[k]=P.get(k)});'
+         'function draw(){var n=0;li.forEach(function(x){var ok=(!F.g||x.dataset.g==F.g)&&(!F.y||x.dataset.y==F.y)&&(!F.m||x.dataset.m==F.m)&&(!F.s||(" "+x.dataset.s+" ").indexOf(" "+F.s+" ")>-1);if(ok)n++;x.hidden=!ok||n>lim});'
+         'cnt.textContent=n;L.dataset.s=F.s;L.hidden=!n;none.hidden=!!n;more.hidden=n<=lim;if(n>lim)more.textContent="더 보기 ("+(n-lim)+"개 남음)";'
+         '[].forEach.call(document.querySelectorAll(".ex-f"),function(f){[].forEach.call(f.querySelectorAll("button"),function(b){var on=F[f.dataset.k]==b.dataset.v;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)})});'
+         'var q=["g","y","m","s"].filter(function(k){return F[k]}).map(function(k){return k+"="+encodeURIComponent(F[k])}).join("&");try{history.replaceState(null,"",location.pathname+(q?"?"+q:""))}catch(e){}}'
+         'document.addEventListener("click",function(ev){var b=ev.target.closest&&ev.target.closest(".ex-f button");if(b){var k=b.parentNode.parentNode.dataset.k;F[k]=F[k]==b.dataset.v?"":b.dataset.v;lim=STEP;draw();return}'
+         'if(ev.target.id=="ex-reset"){F={g:"",y:"",m:"",s:""};lim=STEP;draw()}if(ev.target.id=="ex-more"){lim+=STEP;draw()}});draw()})();</script>')
+ebody = (f'''<h1 class="page-h1">모의고사·수능 기출문제 전과목 PDF</h1>
+<p class="lead">학년·연도·월·과목을 고르면 아래에 바로 나와요. 회차마다 전과목 문제지·정답·해설과 등급컷을 볼 수 있어요. 총 {len(sessions)}개 회차, {len(R):,}개 파일.</p>{EX_CSS}
+<section class="card bx"><h2 class="bx-h">기출문제 찾기 <small>고르지 않은 항목은 전체로 찾아요</small></h2><div class="ex-box">'''
+         + _ex_f('학년', 'g', [(1, '고1'), (2, '고2'), (3, '고3'), ('sn', '수능')])
+         + _ex_f('연도', 'y', [(y, f'{y}년') for y in _ex_years])
+         + _ex_f('월', 'm', [(m, f'{m}월') for m in _ex_months])
+         + _ex_f('과목', 's', [(x, x) for x in EX_SUBS])
+         + f'''<div class="ex-bar"><p>검색 결과 <b id="ex-cnt">{len(sessions)}</b>개 회차</p><button type="button" id="ex-reset">고른 것 지우기</button></div></div></section>
+<ul class="ex-list" id="ex-list">''' + ''.join(_ex_row(k) for k in _ex_keys) + '''</ul>
+<p class="ex-none" id="ex-none" hidden>고른 조건에 맞는 회차가 없어요. 항목을 하나 빼 보세요.</p>
+<button type="button" class="ex-more" id="ex-more" hidden>더 보기</button>''' + EX_JS
+         + '<h2 class="sec-h">학년별로 보기</h2>' + tiles + ad())
 page('/exams/', '모의고사·수능 기출문제 전과목 PDF | 리카수니 자료실', '고1·고2·고3 모의고사와 수능 기출문제 전과목 문제지·정답·해설 PDF를 학년·연도·월별로 무료 다운로드.',
      ebody, [('/', '홈'), ('/exams/', '기출문제')], '/exams/')
 
