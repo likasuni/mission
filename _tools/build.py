@@ -1323,7 +1323,7 @@ body = f'''{HB_CSS}<section class="hband"><div class="hb-t"><p class="hb-chips">
 <a class="rqb r3" href="#talk"><b>신간교재 요청</b><small>목록에 없는 자료 문의</small></a></div>
 <p class="rc-tip"><b>하루 모의고사 1개 + 부교재 1개</b> 무료 (각각 1개씩, 자정에 다시 채워져요). <b>카카오로 로그인</b>해서 요청하면 카톡 <b>'나와의 채팅'</b>으로 보내 드려요 — 로그인할 때 <b>카톡 메시지 받기</b>에 동의해 주세요.<button type="button" class="rc-login" onclick="showLogin()">카카오로 로그인</button><br><a href="https://contents.premium.naver.com/likasuni/cocos/category" rel="noopener">부교재 강 단위 구매</a> · <a href="https://drive.google.com/open?id=105f20gSuhZvR44gCK6oW5mxn2-ZFG12J" target="_blank" rel="noopener">분석노트 샘플 보기</a></p>
 <div class="rc-list"><p class="muted">불러오는 중...</p></div>
-''' + home_sale() + '''
+''' + home_sale() + ad(True).replace('class="ad-slot"', 'class="ad-slot rc-ad"') + '''
 <div id="talk" class="tk-in"><div class="tk-h"><b>신간교재 요청</b><span>"이 신간 교재 자료도 받을 수 있나요?" 원장님께 물어보세요 · 목록에 없는 자료 문의도 여기에</span></div>
 <div class="tk-form"></div><div class="tk-list"><p class="muted">불러오는 중...</p></div></div></div></section>
 <!--NSBAN-->''' + f'''
