@@ -1009,9 +1009,9 @@ SALE_CSS = '''
 .sl-fast{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 16px}
 .sl-fast>div{padding:14px 16px;border-radius:12px;border:1px solid #d6e6f2;background:#f5fafd}
 .sl-fast>div.on{border:2px solid #0074b5;background:#e9f5fc}
-.sl-fast b{display:block;margin-bottom:4px;color:#182c44;font-size:1rem}
+.sl-fast>div>b{display:block;margin-bottom:4px;color:#182c44;font-size:1rem}
 .sl-fast p{margin:0;font-size:.9rem;line-height:1.65;color:#475569}
-.sl-fast .on b{color:#0074b5}
+.sl-fast .on>b{color:#0074b5}
 .sl-fast-h{grid-column:1/-1;margin:0;font-weight:800;color:#182c44}
 @media(max-width:640px){.sl-fast{grid-template-columns:1fr}}
 .sl-note{font-size:.86rem;color:var(--muted);line-height:1.7;margin:0 0 8px}
