@@ -74,6 +74,7 @@
       + '#lks *{box-sizing:border-box;min-width:0}#lks a{text-decoration:none!important}'
       + '#lks .hd{display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;padding:14px 18px;border-bottom:1px solid #e8ecf3}'
       + '#lks .hd b{font-size:17px;font-weight:800;color:#0074b5}#lks .hd span{font-size:13.5px;color:#66748a}#lks .hd a{margin-left:auto;font-size:14px;font-weight:700;color:#0074b5!important}'
+      + '#lks .fs{margin:0!important;padding:10px 18px!important;background:#f5fafd;border-bottom:1px solid #e8ecf3;font-size:14px;color:#475569;line-height:1.6}#lks .fs b{color:#0074b5;margin-right:8px}'
       + '#lks .it{display:grid;grid-template-columns:170px minmax(0,1fr) auto;gap:16px 22px;align-items:center;padding:18px}'
       + '#lks .it+.it{border-top:1px solid #eef1f6}'
       + '#lks .th img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid #e5e7eb;margin:0!important;padding:0!important;box-shadow:none!important}'
@@ -91,6 +92,7 @@
     document.head.appendChild(sst);
     var won = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); };
     var sh = '<div class="hd"><b>판매교재</b><span>리카수니 모의고사 영어 분석노트 PDF</span><a href="' + S + '/sale/">모두 보기 →</a></div>'
+      + '<p class="fs"><b>기다리지 않고 바로</b>무료 분석노트는 자료실에서 카톡으로 하루 1개씩, 판매교재는 한 회차 전 문항을 결제 후 한 파일로 바로 받아요.</p>'
       + D.sale.map(function (x) {
         return '<div class="it"><a class="th" href="' + S + '/sale/#' + esc(x.id) + '"><img src="' + S + esc(x.thumb) + '" alt="' + esc(x.title) + ' PDF" loading="lazy" width="720" height="720"></a>'
           + '<div><span class="tg">' + esc(x.tag) + '</span><h3>' + esc(x.title) + '</h3><p class="sp">' + esc(x.spec) + '</p>'

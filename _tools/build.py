@@ -266,7 +266,7 @@ def sale_line(x):  # 영어 회차 페이지 맨 위 작은 안내 한 줄 → /
     if not x: return ''
     return (f'<a class="sale-line" href="/sale/#{e(x["id"])}" style="display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:0 0 14px;padding:10px 14px;'
             'border:1px solid #f3d38a;border-radius:10px;background:#fffaf0;color:#7c2d12;text-decoration:none;font-size:.92rem;line-height:1.5">'
-            f'<b style="color:#b42318">판매교재</b><span>{e(x["title"])} PDF ({e(x["spec"])}) 보기 →</span></a>\n')
+            f'<b style="color:#b42318">기다리지 않고 바로</b><span>{e(x["title"])} 전 문항 PDF ({e(x["spec"])}) — 판매교재 보기 →</span></a>\n')
 LIM_NOTE = '<p class="lim-note"><b>하루 최대 2개</b><span class="lim-pair"><span class="lim-k">모의고사 1개</span>+<span class="lim-k">부교재 1개</span></span><small>각각 1개씩만 돼요. 모의고사 2개, 부교재 2개는 안 돼요. (요청·받기 모두, 한국 시간 자정에 다시 채워져요)</small></p>'  # 2026-11-27 원장님, lib.js LIM_NOTE 와 같게
 WB_NAV = [('/workbook/', '문법 워크북'), ('/vocab/', '어휘 워크북'), ('/academy/', '학원문법자료')]  # 학원문법자료 탭 추가 (2026-12-01 원장님) · '워크북▾' 한 메뉴로 묶음 (2026-11-30 원장님: 메뉴 줄이기) — 워크북 페이지들에선 아래 줄이 탭 역할
 MOE_NAV = [('/english/', '자료받기'), ('/variants/', '변형문제'), ('/words/', '단어'), ('/posts/', '전자책'), ('/exams/', '전과목 기출')]  # 2026-12-01 원장님: 변형문제·단어를 아래 줄에 넣고 이름을 짧게(휴대폰 한 줄). 페이지 제목은 그대로
@@ -1006,9 +1006,20 @@ SALE_CSS = '''
 .sl-card details{grid-column:1/-1;border-top:1px dashed #d0d7e2;padding-top:10px}
 .sl-card summary{cursor:pointer;font-weight:700;color:#0074b5}
 .sl-card details img{display:block;width:100%;max-width:640px;height:auto;margin:10px auto 0;border:1px solid #e5e7eb;border-radius:8px}
+.sl-fast{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 16px}
+.sl-fast>div{padding:14px 16px;border-radius:12px;border:1px solid #d6e6f2;background:#f5fafd}
+.sl-fast>div.on{border:2px solid #0074b5;background:#e9f5fc}
+.sl-fast b{display:block;margin-bottom:4px;color:#182c44;font-size:1rem}
+.sl-fast p{margin:0;font-size:.9rem;line-height:1.65;color:#475569}
+.sl-fast .on b{color:#0074b5}
+.sl-fast-h{grid-column:1/-1;margin:0;font-weight:800;color:#182c44}
+@media(max-width:640px){.sl-fast{grid-template-columns:1fr}}
 .sl-note{font-size:.86rem;color:var(--muted);line-height:1.7;margin:0 0 8px}
 @media(max-width:640px){.sl-card{grid-template-columns:1fr;padding:14px}.sl-card .th{max-width:300px}.sl-bt a{flex:1 1 100%}.sl-head{padding:18px 16px}.sl-head h1{font-size:1.35rem}}
 '''
+SALE_FAST = ('<div class="sl-fast"><p class="sl-fast-h">무료 자료와 판매교재, 이렇게 달라요</p>'
+             '<div><b>무료 분석노트</b><p>자료실에서 번호를 골라 요청하면 <b>카톡으로 하루 1개씩</b> 받아요. 아직 없는 번호는 만들어질 때까지 기다려야 해요. <a href="/notes/">무료로 요청하기</a></p></div>'
+             '<div class="on"><b>판매교재 — 기다리지 않고 바로</b><p>한 회차 <b>18~45번 전 문항</b>을 결제 후 <b>한 파일로 바로</b> 받아요. 시험 직전 빠르게 복습하거나, 수업 준비가 급할 때 좋아요.</p></div></div>')
 SALE_WARN = ('<div class="sl-warn" role="note"><b class="h">구매 전 꼭 확인해 주세요</b><ul>'
              '<li>모든 판매교재는 <b>PDF 파일(디지털 콘텐츠)</b>이에요. 구성과 미리보기를 확인하신 뒤 <b>신중하게 구매</b>해 주세요.</li>'
              '<li>디지털 콘텐츠 특성상 <b>결제 후에는 환불이 불가</b>해요.</li>'
@@ -1032,9 +1043,9 @@ page('/sale/', '판매교재 – 모의고사 영어 분석노트 PDF (끊어읽
      f'<style>{SALE_CSS}</style>'
      '<section class="sl-head">'  # 로고는 뺌 (2026-12-02 원장님)
      '<div><h1>리카수니 판매교재</h1><p>모의고사 영어 분석노트를 <b>회차별 PDF</b>로 판매해요. 끊어읽기 · 해석 · 단어 뜻 · 구문 · 정답 근거를 한 권에 담았어요.</p></div></section>'
+     + SALE_FAST
      + SALE_WARN
      + (''.join(sale_card(x) for x in SALE) if SALE else '<div class="card"><p class="muted">곧 첫 판매교재가 올라와요.</p></div>')
-     + '<p class="sl-note">분석노트 문항 하나만 필요하면 자료실의 무료 <a href="/notes/">분석노트 요청</a>(카톡으로 하루 1개)도 그대로 이용할 수 있어요. 판매교재는 한 회차 전 문항을 한 파일로 묶은 정리본이에요.</p>'
      + '<script>document.querySelectorAll("[data-sale]").forEach(function(a){a.addEventListener("click",function(){try{gtag("event","sale_click",{item:a.dataset.sale})}catch(e){}})})</script>',
      [('/', '홈'), ('/sale/', '판매교재')], '/sale/',
      extra_ld=[{"@context": "https://schema.org", "@type": "ItemList", "name": "리카수니 판매교재 — 모의고사 영어 분석노트 PDF",
