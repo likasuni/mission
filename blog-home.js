@@ -104,6 +104,7 @@
       var k = document.getElementById('lkh'); if (!k) return false;
       var box = document.createElement('section'); box.id = 'lks'; box.setAttribute('aria-label', '판매교재'); box.innerHTML = sh;
       k.parentNode.insertBefore(box, k);
+      var wt = k.closest ? k.closest('.widget') : null; wt = wt && wt.querySelector('.widget-title'); if (wt && !wt.contains(k)) wt.style.display = 'none';  // 가젯 제목 '신간 소개' 숨김
       box.addEventListener('click', function (e) { var a = e.target.closest ? e.target.closest('a') : null; if (a && window.gtag) try { gtag('event', 'blog_sale', { to: a.getAttribute('href') }); } catch (x) {} });
       return true;
     };
