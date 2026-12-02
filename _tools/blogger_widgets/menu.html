@@ -1,6 +1,6 @@
-<!-- ================= 리카수니 블로그 상단 메뉴 v7 (2026-12-02 · 판매교재 추가) =================
-     자료실 / 코코스학원 / 학원 찾기(성남학원찾기) / 판매교재(https://www.likasuni.com/p/sale.html)
-     판매교재는 주황(#e8621f)으로 구분. 첫 화면 위젯(home-hub.html)에는 아직 판매교재가 없음(blog-home.js 쪽에서 별도 추가 필요).
+<!-- ================= 리카수니 블로그 상단 메뉴 v7.1 (2026-12-02 · 판매교재 → 자료실 /sale/) =================
+     자료실 / 코코스학원 / 학원 찾기(성남학원찾기) / 판매교재(https://data.likasuni.com/sale/ — 자료실 판매교재 페이지)
+     판매교재는 주황(#e8621f)으로 구분. 같은 창에서 자료실 /sale/ 로 이동 (블로그에는 판매교재 페이지를 만들지 않음). 첫 화면 위젯(home-hub.html)에는 아직 판매교재가 없음(blog-home.js 쪽에서 별도 추가 필요).
      디자인은 코코스학원 홈페이지·자료실과 같게 (남색 #182c44 · 파랑 #2456c7 · 프리텐다드).
      기존 li 메뉴 전체를 이 코드로 교체하세요. <style>, <li>, <script> 를 모두 복사해야 합니다.
      이전 v5(모의고사 펼침 메뉴)는 git 기록에 있어요. 주의: 따옴표는 반드시 곧은 따옴표(")를 쓰세요.
@@ -23,7 +23,7 @@ li.cgm-item::before,li.cgm-item::after{content:none!important;display:none!impor
 <li class="cgm-item"><a class="cgm-direct" href="https://data.likasuni.com/">자료실</a></li>
 <li class="cgm-item"><a class="cgm-direct" href="https://www.cocosedu.co.kr/">코코스학원</a></li>
 <li class="cgm-item"><a class="cgm-direct" href="https://snhw.co.kr/">학원 찾기</a></li>
-<li class="cgm-item"><a class="cgm-direct cgm-sale" href="https://www.likasuni.com/p/sale.html">판매교재</a></li>
+<li class="cgm-item"><a class="cgm-direct cgm-sale" href="https://data.likasuni.com/sale/">판매교재</a></li>
 
 <script>
 /* 수능특강 라이트 글 하단 이전/다음 버튼 주소 자동 보정 (기존 글을 위해 유지합니다) */

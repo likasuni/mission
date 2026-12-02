@@ -257,7 +257,16 @@ def bysubj(rs):
 # 쿠팡 링크는 신간 소개(교재 소식) 글 안에만 (2026-11-14 원장님: 회차·해설·기출 페이지 쿠팡 상자, /shop/, /books/kit/ 뺌)
 # '모의고사'는 누르면 아래 줄(nav-sub)이 펼쳐짐 — 묶음 페이지(PDF 자료받기·전자책·기출시험지)에선 처음부터 펼쳐져 탭 줄 역할
 # '자료 요청'은 머리글 파란 버튼(hdr-cta)과 겹쳐 메뉴에서 뺌, 휴대폰에선 '홈'도 숨김(로고가 홈) → 메뉴가 한 줄에 다 보임 (2026-11-30)
-NAV = [('/', '홈'), ('moe', '모의고사'), ('/books/', '부교재'), ('wb', '워크북'), ('/books/news/', '신간 소개'), ('https://www.cocosedu.co.kr/', '코코스학원')]  # 코코스학원 = 학원 홈페이지로 바로 (2026-11-23 원장님, 블로그 메뉴와 같게). 내신 분석·학원 소식(/naesin/)은 첫 화면 띠·바닥 안내로
+NAV = [('/', '홈'), ('moe', '모의고사'), ('/books/', '부교재'), ('wb', '워크북'), ('/books/news/', '신간 소개'), ('/sale/', '판매교재'), ('https://www.cocosedu.co.kr/', '코코스학원')]  # 코코스학원 = 학원 홈페이지로 바로 (2026-11-23 원장님, 블로그 메뉴와 같게). 내신 분석·학원 소식(/naesin/)은 첫 화면 띠·바닥 안내로
+# 판매교재 (2026-12-02 원장님): 회차별 분석노트 PDF 단건 판매. 결제·다운로드는 네이버 프리미엄콘텐츠에서만 (자료실에 PDF 를 올리지 않음)
+#   상품은 _tools/sale.json 에 한 줄씩 추가 (그림은 sale/img/). eng_url 이 있으면 그 영어 회차 페이지에 안내 한 줄
+SALE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sale.json'), encoding='utf-8'))
+SALE_BY_ENG = {x['eng_url']: x for x in SALE if x.get('eng_url')}
+def sale_line(x):  # 영어 회차 페이지 맨 위 작은 안내 한 줄 → /sale/ 그 상품 (2026-12-02)
+    if not x: return ''
+    return (f'<a class="sale-line" href="/sale/#{e(x["id"])}" style="display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:0 0 14px;padding:10px 14px;'
+            'border:1px solid #f3d38a;border-radius:10px;background:#fffaf0;color:#7c2d12;text-decoration:none;font-size:.92rem;line-height:1.5">'
+            f'<b style="color:#b42318">판매교재</b><span>{e(x["title"])} PDF ({e(x["spec"])}) 보기 →</span></a>\n')
 LIM_NOTE = '<p class="lim-note"><b>하루 최대 2개</b><span class="lim-pair"><span class="lim-k">모의고사 1개</span>+<span class="lim-k">부교재 1개</span></span><small>각각 1개씩만 돼요. 모의고사 2개, 부교재 2개는 안 돼요. (요청·받기 모두, 한국 시간 자정에 다시 채워져요)</small></p>'  # 2026-11-27 원장님, lib.js LIM_NOTE 와 같게
 WB_NAV = [('/workbook/', '문법 워크북'), ('/vocab/', '어휘 워크북'), ('/academy/', '학원문법자료')]  # 학원문법자료 탭 추가 (2026-12-01 원장님) · '워크북▾' 한 메뉴로 묶음 (2026-11-30 원장님: 메뉴 줄이기) — 워크북 페이지들에선 아래 줄이 탭 역할
 MOE_NAV = [('/english/', '자료받기'), ('/variants/', '변형문제'), ('/words/', '단어'), ('/posts/', '전자책'), ('/exams/', '전과목 기출')]  # 2026-12-01 원장님: 변형문제·단어를 아래 줄에 넣고 이름을 짧게(휴대폰 한 줄). 페이지 제목은 그대로
@@ -566,7 +575,7 @@ for idx, k in enumerate(keys_sorted):
         if en_top:
             body = f'''<h1 class="page-h1">{e(full)} {"문제·정답·해설·분석노트" if k[0] == "sn" else "분석노트·변형문제·단어"}</h1>
 <p class="lead">{e(s_when(k))} · 리카수니 원장이 직접 만든 영어 자료와 기출 원본(문제지·정답표·듣기대본)을 한곳에 모았어요.</p>
-{en_top}
+{sale_line(SALE_BY_ENG.get(subj_url(k, s)))}{en_top}
 {extra}
 {ad()}
 <div class="card" id="orig"><h2>{e(full)} 기출 원본</h2>{files}</div>
@@ -970,6 +979,66 @@ page('/books/news/', '신간 소개 – 고등 영어 부교재 신간 · 개정
      + '<div class="ask-box ask-band"><b>원하는 신간 교재가 있나요?</b><p>새로 나온 교재의 분석노트·단어 시험지·변형문제가 필요하면 <b>신간교재 요청</b>에 남겨 주세요. 원장님이 답글로 알려 드리고, 가능한 자료는 요청 목록에 추가해요.</p><a class="btn btn-navy" href="/#talk">신간교재 요청 남기기</a></div>'  # 2026-11-23 원장님
      + (f'<div class="card">{book_tabs(BOOKNEWS)}{book_groups(BOOKNEWS, one=True)}</div>' if BOOKNEWS else '<div class="card"><p class="muted">곧 첫 소식이 올라와요.</p></div>'),
      [('/', '홈'), ('/books/news/', '신간 소개')], '/books/news/')
+# ---------- 판매교재 /sale/ (2026-12-02 원장님) ----------
+# 회차별 분석노트 PDF 단건 판매. 구매 버튼은 네이버 프리미엄콘텐츠(새 창)로만. 구매 전 안내(신중한 구매·환불 불가·개인 학습용)는 꼭 보이게
+SALE_CSS = '''
+.sl-head{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;padding:22px 20px;margin:6px 0 16px;border:1px solid var(--line,#e5e7eb);border-radius:16px;background:#fff}
+.sl-head img{width:220px;max-width:60%;height:auto;display:block}
+.sl-head div{flex:1 1 300px;min-width:0}
+.sl-head h1{margin:0 0 6px;font-size:1.55rem;color:var(--navy-d);line-height:1.35}
+.sl-head p{margin:0;color:var(--muted);line-height:1.65}
+.sl-warn{border:2px solid #d92d20;border-radius:12px;background:#fff6f5;padding:14px 18px;margin:0 0 16px}
+.sl-warn b.h{display:block;color:#b42318;font-size:1.02rem;margin-bottom:6px}
+.sl-warn ul{margin:0;padding-left:18px;line-height:1.75;color:#3b1d1a}
+.sl-card{display:grid;grid-template-columns:240px 1fr;gap:18px 22px;padding:18px;border:1px solid var(--line,#e5e7eb);border-radius:14px;background:#fff;margin:0 0 16px;scroll-margin-top:70px}
+.sl-card .th img{width:100%;height:auto;border-radius:10px;display:block;border:1px solid #e5e7eb}
+.sl-card .tag{display:inline-block;font-size:.82rem;font-weight:700;color:#0074b5;background:#e9f5fc;border-radius:999px;padding:3px 10px}
+.sl-card h2{margin:8px 0 4px;font-size:1.25rem;color:var(--navy-d);line-height:1.4}
+.sl-card .spec{margin:0 0 10px;font-weight:700;color:#334155}
+.sl-card ul{margin:0 0 10px;padding-left:18px;line-height:1.7;font-size:.95rem}
+.sl-card .its{margin:0 0 12px;font-size:.86rem;color:var(--muted);line-height:1.65}
+.sl-bt{display:flex;flex-wrap:wrap;gap:8px}
+.sl-bt a{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:10px 18px;border-radius:10px;font-weight:800;text-decoration:none}
+.sl-bt a.buy{background:#03c75a;color:#fff}
+.sl-bt a.pv{background:#fff;color:#0074b5;border:1px solid #0074b5}
+.sl-card details{grid-column:1/-1;border-top:1px dashed #d0d7e2;padding-top:10px}
+.sl-card summary{cursor:pointer;font-weight:700;color:#0074b5}
+.sl-card details img{display:block;width:100%;max-width:640px;height:auto;margin:10px auto 0;border:1px solid #e5e7eb;border-radius:8px}
+.sl-note{font-size:.86rem;color:var(--muted);line-height:1.7;margin:0 0 8px}
+@media(max-width:640px){.sl-card{grid-template-columns:1fr;padding:14px}.sl-card .th{max-width:300px}.sl-bt a{flex:1 1 100%}.sl-head{padding:18px 16px}.sl-head img{width:150px}.sl-head h1{font-size:1.35rem}}
+'''
+SALE_WARN = ('<div class="sl-warn" role="note"><b class="h">구매 전 꼭 확인해 주세요</b><ul>'
+             '<li>모든 판매교재는 <b>PDF 파일(디지털 콘텐츠)</b>이에요. 구성과 미리보기를 확인하신 뒤 <b>신중하게 구매</b>해 주세요.</li>'
+             '<li>디지털 콘텐츠 특성상 <b>결제 후에는 환불이 불가</b>해요.</li>'
+             '<li><b>구매자 개인 학습용</b>이에요. 파일 공유·재판매·온라인 게시 등 재배포는 금지돼요.</li>'
+             '<li>결제와 다운로드는 <b>네이버 프리미엄콘텐츠</b>에서 진행돼요. 자료실에서는 판매 PDF를 내려받을 수 없어요.</li></ul></div>')
+def sale_card(x):
+    pv = (f'<details><summary>{e(x.get("preview_cap", "미리보기"))} 펼쳐 보기</summary>'
+          f'<img src="{e(x["preview"])}" alt="{e(x["title"])} 미리보기" loading="lazy" width="989" height="1400"></details>') if x.get('preview') else ''
+    return (f'<article class="sl-card" id="{e(x["id"])}"><div class="th"><img src="{e(x["thumb"])}" alt="{e(x["title"])} PDF 표지" loading="lazy" width="720" height="720"></div>'
+            f'<div><span class="tag">{e(x["tag"])}</span><h2>{e(x["title"])}</h2><p class="spec">{e(x["spec"])}</p>'
+            + ('<ul>' + ''.join(f'<li>{e(t)}</li>' for t in x.get('points', [])) + '</ul>' if x.get('points') else '')
+            + (f'<p class="its"><b>수록 문항</b> {e(x["items"])}</p>' if x.get('items') else '')
+            + f'<div class="sl-bt"><a class="buy" href="{e(x["buy"])}" target="_blank" rel="noopener" data-sale="{e(x["id"])}">구매하기 (네이버 프리미엄콘텐츠)</a>'
+            + (f'<a class="pv" href="{e(x["eng_url"])}">이 회차 무료 자료 보기</a>' if x.get('eng_url') else '')
+            + f'</div></div>{pv}</article>')
+_sale_names = ', '.join(x['title'] for x in SALE)
+page('/sale/', '판매교재 – 모의고사 영어 분석노트 PDF (끊어읽기·해석·구문) | 리카수니 자료실',
+     (f'리카수니 원장이 만든 모의고사 영어 분석노트를 회차별 PDF로 판매해요. {SALE[0]["title"]} PDF({SALE[0]["spec"]}) — 끊어읽기·해석·단어 뜻·구문·정답 근거. 결제는 네이버 프리미엄콘텐츠.'
+      if SALE else '리카수니 원장이 만든 모의고사 영어 분석노트를 회차별 PDF로 판매해요. 끊어읽기·해석·단어 뜻·구문·정답 근거.'),
+     f'<style>{SALE_CSS}</style>'
+     '<section class="sl-head"><img src="/sale/img/cocos-logo.png" alt="코코스학원" width="700" height="148">'
+     '<div><h1>리카수니 판매교재</h1><p>모의고사 영어 분석노트를 <b>회차별 PDF</b>로 판매해요. 끊어읽기 · 해석 · 단어 뜻 · 구문 · 정답 근거를 한 권에 담았어요.</p></div></section>'
+     + SALE_WARN
+     + (''.join(sale_card(x) for x in SALE) if SALE else '<div class="card"><p class="muted">곧 첫 판매교재가 올라와요.</p></div>')
+     + '<p class="sl-note">분석노트 문항 하나만 필요하면 자료실의 무료 <a href="/notes/">분석노트 요청</a>(카톡으로 하루 1개)도 그대로 이용할 수 있어요. 판매교재는 한 회차 전 문항을 한 파일로 묶은 정리본이에요.</p>'
+     + '<script>document.querySelectorAll("[data-sale]").forEach(function(a){a.addEventListener("click",function(){try{gtag("event","sale_click",{item:a.dataset.sale})}catch(e){}})})</script>',
+     [('/', '홈'), ('/sale/', '판매교재')], '/sale/',
+     extra_ld=[{"@context": "https://schema.org", "@type": "ItemList", "name": "리카수니 판매교재 — 모의고사 영어 분석노트 PDF",
+                "keywords": ', '.join([_sale_names, '모의고사 영어 분석노트', '분석노트 PDF', '끊어읽기', '모의고사 해석', '리카수니', '코코스학원']),
+                "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f'{x["title"]} PDF', "url": f'{SITE}/sale/#{x["id"]}',
+                                     "image": SITE + x['thumb']} for i, x in enumerate(SALE)]}],
+     og_image=(SITE + SALE[0]['thumb']) if SALE else None)
 # 옛 쿠팡 모음 페이지 (/books/kit/ 수험생 준비물, /shop/ 쇼핑) → 신간 소개로 넘김 (2026-11-14 원장님: 쿠팡은 신간 소개 글 안에만)
 for _old in ('books/kit', 'shop'):
     os.makedirs(os.path.join(ROOT, _old), exist_ok=True)
@@ -1840,7 +1909,7 @@ def _sm_rank(p):
     if p in ('/english/', '/posts/', '/books/', '/variants/', '/words/', '/exams/', '/notes/', '/memo/', '/news/', '/workbook/', '/vocab/', '/academy/'): return 2
     if q[0] == 'workbook': return 3  # 문법 워크북
     if q[0] == 'news': return 3  # 학원 소식
-    if p == '/books/news/': return 2  # 신간 소개 목록
+    if p in ('/books/news/', '/sale/'): return 2  # 신간 소개 목록 · 판매교재
     if q[0] == 'books' and len(q) == 3 and q[1] == 'news': return 3  # 교재 소식
     if q[0] == 'books' and len(q) == 2 and q[1] not in ('news', 'kit'): return 2  # 부교재 해설 목록
     if q[0] == 'books' and len(q) == 4: return 3  # 부교재 문항별 해설
