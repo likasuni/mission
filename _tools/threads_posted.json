@@ -17,6 +17,15 @@
    "reply_text": "2026년 10월 고3 영어, 번호 골라 보기 👉 https://data.likasuni.com/moe/go3/2026-10/eng/?from=threads\n29번 어법 해설·전자책 👉 https://data.likasuni.com/moe/go3/2026-10/eng/29/?from=threads",
    "first": "2026년 10월 고3 영어｜문항별 해설·분석노트",
    "src": "queue:2026-12-02-go3-10.json"
+  },
+  {
+   "date": "2026-12-03",
+   "url": "/suneung/2027/eng/",
+   "post_id": "17959699287331152",
+   "reply_id": "18430573675155838",
+   "reply_text": "2027학년도 수능 영어 해설, 번호 골라 보기 👉 https://data.likasuni.com/suneung/2027/eng/?from=threads\n29번 어법 해설 👉 https://data.likasuni.com/suneung/2027/eng/29/?from=threads",
+   "first": "2027학년도 수능 영어｜문항별 해설·분석노트",
+   "src": "queue:2026-12-03-sn-2027.json"
   }
  ],
  "token_refreshed": "2026-12-01"

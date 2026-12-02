@@ -1,0 +1,233 @@
+{
+  "no": 107,
+  "cat": "vocab",
+  "slug": "confusing-words-7",
+  "stem": "어휘_헷갈리는_어휘_7",
+  "date": "2026-12-03",
+  "name": "헷갈리는 어휘 ⑦ evolve·involve 등 8쌍",
+  "level": "중·고등 어휘",
+  "tags": [
+    "혼동 어휘",
+    "어휘",
+    "수능 어휘"
+  ],
+  "title": "혼동 어휘 워크북 PDF – evolve involve, reserve preserve, attitude altitude 차이와 연습문제 20문항",
+  "h1": "혼동 어휘 워크북 PDF – evolve involve, attitude altitude 차이와 연습문제 20문항",
+  "sub": "한두 글자로 갈리는 동사 짝 + 철자가 닮은 명사 짝 — 구별 요령 + 연습문제 + 정답·해설",
+  "desc": "evolve/involve, reserve/preserve, stimulate/simulate, wander/wonder, attitude/altitude, vacation/vocation, cooperation/corporation, contact/contract 8쌍의 뜻 차이와 구별 요령, 모의고사 어휘 문항 형식의 연습문제 20문항과 정답·해설을 담은 수업용 혼동 어휘 워크북 PDF. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "혼동 어휘 워크북",
+    "혼동 어휘 pdf",
+    "evolve involve 차이",
+    "reserve preserve 차이",
+    "stimulate simulate 차이",
+    "wander wonder 차이",
+    "attitude altitude 차이",
+    "vacation vocation 차이",
+    "cooperation corporation 차이",
+    "contact contract 차이"
+  ],
+  "pack_short": "A4 4쪽 · 8쌍 · 20문항",
+  "pack": [
+    "어휘 정리 1쪽 (헷갈리는 8쌍 · 뜻 · 예문 · 구별 요령)",
+    "연습문제 20문항: 알맞은 말 고르기 8 · 쓰임이 틀린 낱말 고치기 5 · 빈칸 채우기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "동사 짝은 <b>앞부분(e-·in-, re-·pre-)</b>과 <b>글자 하나(stimulate·simulate, wander·wonder)</b>로, 명사 짝은 <b>가운데 한두 글자</b>로 뜻이 완전히 달라져요.",
+  "sections": [
+    {
+      "h": "① 한두 글자로 갈리는 동사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "evolve",
+          "진화하다, 발전하다",
+          {
+            "en": "Languages <b class=\"k\">evolve</b> over time.",
+            "ko": "언어는 시간이 흐르며 진화한다."
+          }
+        ],
+        [
+          "involve",
+          "포함하다, 관련시키다",
+          {
+            "en": "The job <b class=\"k\">involves</b> a lot of travel.",
+            "ko": "그 일에는 출장이 많이 따른다."
+          }
+        ],
+        [
+          "reserve",
+          "예약하다, 남겨 두다",
+          {
+            "en": "I <b class=\"k\">reserved</b> a table for six.",
+            "ko": "나는 6명 자리를 예약했다."
+          }
+        ],
+        [
+          "preserve",
+          "보존하다, 지키다",
+          {
+            "en": "We must <b class=\"k\">preserve</b> old forests.",
+            "ko": "우리는 오래된 숲을 보존해야 한다."
+          }
+        ],
+        [
+          "stimulate",
+          "자극하다, 활발하게 하다",
+          {
+            "en": "Good books <b class=\"k\">stimulate</b> the mind.",
+            "ko": "좋은 책은 정신을 자극한다."
+          }
+        ],
+        [
+          "simulate",
+          "모의 실험하다, 흉내 내다",
+          {
+            "en": "The program <b class=\"k\">simulates</b> a real flight.",
+            "ko": "그 프로그램은 실제 비행을 흉내 낸다."
+          }
+        ],
+        [
+          "wander",
+          "돌아다니다, 헤매다",
+          {
+            "en": "We <b class=\"k\">wandered</b> around the market.",
+            "ko": "우리는 시장을 돌아다녔다."
+          }
+        ],
+        [
+          "wonder",
+          "궁금해하다",
+          {
+            "en": "I <b class=\"k\">wonder</b> why he left early.",
+            "ko": "나는 그가 왜 일찍 떠났는지 궁금하다."
+          }
+        ]
+      ],
+      "tips": [
+        "evolve 진화하다(e- 밖으로 펼쳐짐) / involve 포함하다(in- 안으로 끌어들임)",
+        "reserve 예약하다·남겨 두다 / preserve 보존하다(pre- 미리 지킴)",
+        "stimulate 자극하다 / simulate 흉내 내다(similar 와 같은 뿌리)",
+        "wander 돌아다니다(발) / wonder 궁금해하다(머리)"
+      ]
+    },
+    {
+      "h": "② 철자가 닮은 명사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "attitude",
+          "태도",
+          {
+            "en": "She has a positive <b class=\"k\">attitude</b>.",
+            "ko": "그녀는 긍정적인 태도를 지녔다."
+          }
+        ],
+        [
+          "altitude",
+          "고도, 높이",
+          {
+            "en": "The plane flew at a high <b class=\"k\">altitude</b>.",
+            "ko": "비행기는 높은 고도로 날았다."
+          }
+        ],
+        [
+          "vacation",
+          "휴가, 방학",
+          {
+            "en": "We took a <b class=\"k\">vacation</b> in July.",
+            "ko": "우리는 7월에 휴가를 갔다."
+          }
+        ],
+        [
+          "vocation",
+          "천직, 직업",
+          {
+            "en": "Teaching is her true <b class=\"k\">vocation</b>.",
+            "ko": "가르치는 일은 그녀의 진정한 천직이다."
+          }
+        ],
+        [
+          "cooperation",
+          "협력",
+          {
+            "en": "The project needs close <b class=\"k\">cooperation</b>.",
+            "ko": "그 과제에는 긴밀한 협력이 필요하다."
+          }
+        ],
+        [
+          "corporation",
+          "기업, 법인",
+          {
+            "en": "He works for a large <b class=\"k\">corporation</b>.",
+            "ko": "그는 큰 기업에서 일한다."
+          }
+        ],
+        [
+          "contact",
+          "연락, 접촉",
+          {
+            "en": "I lost <b class=\"k\">contact</b> with him.",
+            "ko": "나는 그와 연락이 끊겼다."
+          }
+        ],
+        [
+          "contract",
+          "계약(서)",
+          {
+            "en": "She signed a two-year <b class=\"k\">contract</b>.",
+            "ko": "그녀는 2년 계약서에 서명했다."
+          }
+        ]
+      ],
+      "tips": [
+        "attitude 태도 / altitude 고도(alt- 높은)",
+        "vacation 휴가 / vocation 천직(voc- 부르다: 부름받은 일)",
+        "cooperation 협력(co- 함께 + operate 일하다) / corporation 기업",
+        "contact 연락·접촉 / contract 계약(r 이 하나 더)"
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "I called the restaurant to (reserve / preserve) a table for Friday night.",
+      "a": "<b>reserve</b> — 자리를 '예약하다'"
+    },
+    {
+      "q": "Breathing gets harder at a high (attitude / altitude).",
+      "a": "<b>altitude</b> — 높은 '고도'"
+    },
+    {
+      "q": "쓰임 고치기: The teacher asked interesting questions to <u>simulate</u> the students' curiosity.",
+      "a": "<b>simulate → stimulate</b> — 호기심을 '자극하다'"
+    },
+    {
+      "q": "쓰임 고치기: She felt that helping sick people was her <u>vacation</u>.",
+      "a": "<b>vacation → vocation</b> — 자신의 '천직'"
+    }
+  ],
+  "tip": "학생들이 가장 많이 틀리는 건 <b>stimulate와 simulate</b>예요. 호기심·성장·경제처럼 '더 활발하게 만드는' 대상이 오면 stimulate, 비행·상황·날씨처럼 '가짜로 만들어 보는' 대상이 오면 simulate — 뒤에 오는 목적어를 보면 돼요. evolve·involve 는 모의고사 '문맥상 적절하지 않은 낱말' 문항에서 서로 바꿔 놓기 쉬운 짝이에요.",
+  "faq": [
+    {
+      "q": "evolve와 involve는 어떻게 구별하나요?",
+      "a": "evolve는 '진화하다, 점점 발전하다'로 주로 목적어 없이 쓰고, involve는 '포함하다, 관련시키다'로 뒤에 목적어가 와요. 뒤에 사람·일이 목적어로 오면 involve를 떠올리세요."
+    },
+    {
+      "q": "attitude와 altitude는 어떻게 구별하나요?",
+      "a": "attitude는 '태도', altitude는 '고도, 높이'예요. altitude의 alt-는 '높은'이라는 뜻이라 산·비행기 이야기에 나오고, 사람의 생각이나 자세 이야기면 attitude예요."
+    },
+    {
+      "q": "워크북은 어떻게 받나요?",
+      "a": "자료실 페이지에서 카카오로 로그인한 뒤 [워크북 PDF 받기]를 누르면 카톡 '나와의 채팅'으로 A4 PDF를 보내 드려요. 문법 워크북 하루 1개, 어휘 워크북 하루 1개를 따로 받을 수 있어요."
+    }
+  ]
+}
