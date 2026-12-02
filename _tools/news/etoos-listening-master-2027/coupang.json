@@ -1,0 +1,42 @@
+[
+  {
+    "key": "basic",
+    "name": "Listening Master 베이직 30",
+    "query": "Listening Master 수능 영어듣기 모의고사 베이직 30 이투스북",
+    "must": [
+      "Listening",
+      "베이직",
+      "30"
+    ],
+    "not": [
+      "실전 20",
+      "중학",
+      "세트",
+      "2025"
+    ],
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0931331&pageKey=9798381143&itemId=29339593159&vendorItemId=96264470317&traceid=V0-153-d9d756a7f3b97d14&requestid=20261203080238139038055986&token=31850C%7CMIXED&pt=0&slot=6",
+    "product": "NSB9791138939744-새책-스테이책터 [Listening Master 수능 영어듣기 모의고사 베이직 30 (2027년)]---이투스북-강소엽 2026-10-28 244쪽",
+    "image": "https://ads-partners.coupang.com/image1/6PoqS9x48GfNDi1Q6E9-Hn5q5-k4mtXDZ4HmBpjKSYp20XhyK5MR7rlLMl7nMH5EOUSASr2DPrDqkikb8grlyGAfMfsf_3KSLtiL9N1hFtJtq5nrLiA-ZDx0_mstVOOFDxx9jiiar7TDzgFKY_FHu5rlFnxHBpPu0RsW3akc3yATOpfux_bYCYdHnHO6TrZmagcQWRzWplnBMqbBt6IW4B01W-I_ToK0eKvK0KZZpszFIOks1rckjA7Qx8j-lXleunumUof0OnfyW1wZjY4dRTI8WpO8Q_wsuKmicQJCc2xSN71RFiSsGRMXMuYnOUrolf4F3FUlEBR7d3WNFfEJ1T4vizwVU1mk0ASHoNOrDGriLfRFtZO-A43KfNbXcLKiSYPHQJZ6BMzsVds9tNLvhMqccgbuwOXHY1KE3bRrQo6Ef6miEHuRUxNuSEdQIuGJHW9o50YKPIxS8yioc40ADtF5wKwensBRP_JuBzPay3PQ757NUH7COyqRtJXDYK0tzB3aalAkse4txFARinz9ANhj0uDVKzSSkbHi_4z-HzySxw==",
+    "checked": "2026-12-03"
+  },
+  {
+    "key": "real",
+    "name": "Listening Master 실전 20",
+    "query": "Listening Master 수능 영어듣기 모의고사 실전 20 이투스북",
+    "must": [
+      "Listening",
+      "실전",
+      "20"
+    ],
+    "not": [
+      "베이직",
+      "중학",
+      "세트",
+      "2025"
+    ],
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0931331&pageKey=9830970241&itemId=29445794744&vendorItemId=96355153614&traceid=V0-153-eeabf363ca91cefd&requestid=20261203080241462144432070&token=31850C%7CMIXED&pt=0&slot=6",
+    "product": "2027년 Listening Master 수능 영어듣기 모의고사 실전 20 [쁘띠수첩+당근볼펜]",
+    "image": "https://ads-partners.coupang.com/image1/YfqGOG5zH10yRwRBYeHIJN7TGoaowovjfNCbqQPPoF2hnkLLIRhuvnb6rIWx8gBZsN-2fJfHkzdPgXPVCfhnYoc8irNGnoQHF9rlHbvhoNJGHGceJvm_xN8tBq9azlydiWBB-XrLAKdRaxrJkOysWuXCV0b8PyIPN7XJWjGLP0xmnpYr1Q33-kGX1kM4DTXymjiAR8AMGqsEoA_rAngRWT-xKgUsDKPH6DqgGS6M7LGphJAD8WOOW5SdvJXWw8O_Cd0lF0BVSANt0GmMQU-8YZU3XdJdaRNVa6GWPuPoO2rAv2dsy1TDQu5dgwZVBLUqsrLqaIs8XeQ7HBb81EkYRFLZab6WyMnGtKUYVSDsehmG8A3t2aGHmWWaisduZhZ97scdNkKtr4dQKo8wQAMzTrTqYquN1Bn3TZz4y9Bpq8XrD6WQw6I-JktE6WsR9QmUUhqFcIFYxaIVP1oukUmUY9yhgK6ntyMqHN4XoI6Rr6v-6liRxg0aAQh2hhmjNxmyjEx5udST7dJucFVgPrLeGczZDpQ6miVxPKkNyeSPscTfEAXg",
+    "checked": "2026-12-03"
+  }
+]
