@@ -1,0 +1,189 @@
+{
+  "no": 22,
+  "slug": "passive-prepositions-other-than-by",
+  "stem": "수동태_by_이외의_전치사",
+  "date": "2026-12-04",
+  "name": "수동태 by 이외의 전치사",
+  "level": "중·고등 어법",
+  "tags": [
+    "수동태",
+    "전치사",
+    "숙어"
+  ],
+  "title": "수동태 by 이외의 전치사 워크북 PDF – be interested in, be covered with, be made of/from, be known for, 연습문제 20문항",
+  "h1": "수동태 by 이외의 전치사 워크북 PDF – 감정·상태 표현과 연습문제 20문항",
+  "sub": "be interested in, be filled with, be made of/from, be known to/for/as — 짝 전치사를 표로 정리",
+  "desc": "by 대신 in·at·with·about·of·from·to·for·as를 쓰는 수동태 표현(be interested in, be surprised at, be covered with, be made of/from, be known to/for/as)을 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "수동태 by 이외의 전치사",
+    "be interested in",
+    "be made of from 차이",
+    "be known for as to 차이",
+    "be covered with",
+    "수동태 전치사 문제 pdf"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 수동태로 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "수동태는 보통 <b>by + 행위자</b>지만, 감정·상태를 나타내는 표현은 <b>짝이 되는 전치사</b>를 써요. be interested <b>in</b>, be surprised <b>at</b>, be covered <b>with</b>, be made <b>of</b>(형태 그대로)/<b>from</b>(성질 변화)처럼 덩어리로 외워요.",
+  "sections": [
+    {
+      "h": "① 감정을 나타내는 수동태",
+      "body": "감정 동사(interest, surprise, satisfy, worry)는 사람이 주어일 때 수동태로 쓰고, 정해진 전치사와 함께 써요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "be interested in",
+          "~에 관심이 있다",
+          {
+            "en": "My sister <b class=\"k\">is interested in</b> painting.",
+            "ko": "우리 언니는 그림 그리기에 관심이 있다."
+          }
+        ],
+        [
+          "be surprised at",
+          "~에 놀라다",
+          {
+            "en": "We <b class=\"k\">were surprised at</b> the news.",
+            "ko": "우리는 그 소식에 놀랐다."
+          }
+        ],
+        [
+          "be satisfied with",
+          "~에 만족하다",
+          {
+            "en": "He <b class=\"k\">is satisfied with</b> his new phone.",
+            "ko": "그는 새 휴대폰에 만족한다."
+          }
+        ],
+        [
+          "be worried about",
+          "~을 걱정하다",
+          {
+            "en": "Mom <b class=\"k\">is worried about</b> my health.",
+            "ko": "엄마는 내 건강을 걱정하신다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 상태·재료를 나타내는 수동태",
+      "body": "덮여 있거나 채워진 상태는 with, 재료는 형태가 남으면 of, 성질이 바뀌면 from이에요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "be covered with",
+          "~로 덮여 있다",
+          {
+            "en": "The mountain <b class=\"k\">was covered with</b> snow.",
+            "ko": "산은 눈으로 덮여 있었다."
+          }
+        ],
+        [
+          "be filled with",
+          "~로 가득 차 있다",
+          {
+            "en": "The box <b class=\"k\">is filled with</b> old toys.",
+            "ko": "그 상자는 낡은 장난감으로 가득 차 있다."
+          }
+        ],
+        [
+          "be made of",
+          "~로 만들어지다 (형태 그대로)",
+          {
+            "en": "This table <b class=\"k\">is made of</b> wood.",
+            "ko": "이 탁자는 나무로 만들어졌다."
+          }
+        ],
+        [
+          "be made from",
+          "~로 만들어지다 (성질 변화)",
+          {
+            "en": "Cheese <b class=\"k\">is made from</b> milk.",
+            "ko": "치즈는 우유로 만들어진다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ be known to / for / as 구별하기",
+      "body": "같은 be known이라도 뒤에 오는 말의 역할에 따라 전치사가 달라요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "be known to + 대상",
+          "~에게 알려져 있다",
+          {
+            "en": "His name <b class=\"k\">is known to</b> everyone in town.",
+            "ko": "그의 이름은 마을 모든 사람에게 알려져 있다."
+          }
+        ],
+        [
+          "be known for + 이유",
+          "~로 유명하다",
+          {
+            "en": "Jeonju <b class=\"k\">is known for</b> its bibimbap.",
+            "ko": "전주는 비빔밥으로 유명하다."
+          }
+        ],
+        [
+          "be known as + 자격",
+          "~로서 알려져 있다",
+          {
+            "en": "She <b class=\"k\">is known as</b> a great singer.",
+            "ko": "그녀는 훌륭한 가수로 알려져 있다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "I am interested (in / at) science.",
+      "a": "<b>in</b> — be interested in"
+    },
+    {
+      "q": "Wine is made (of / from) grapes.",
+      "a": "<b>from</b> — 포도의 성질이 바뀜"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: The bus was crowded by students.",
+      "a": "<b>by → with</b> — be crowded with"
+    },
+    {
+      "q": "The city is known (for / as) its old temples.",
+      "a": "<b>for</b> — 유명한 이유"
+    }
+  ],
+  "tip": "<b>be made of와 be made from</b>을 가장 많이 헷갈려요. 재료의 모양이 그대로 보이면 of, 녹이거나 발효해서 성질이 바뀌면 from이에요.",
+  "faq": [
+    {
+      "q": "수동태에서 by 대신 다른 전치사를 쓰는 경우는 언제인가요?",
+      "a": "감정(be interested in, be surprised at, be satisfied with)이나 상태(be covered with, be filled with, be made of)를 나타낼 때는 행위자보다 대상·재료가 중요해서 짝이 되는 전치사를 써요."
+    },
+    {
+      "q": "be made of와 be made from은 어떻게 다른가요?",
+      "a": "재료의 형태가 그대로 남아 있으면 be made of(나무 탁자), 재료의 성질이 바뀌어 원래 모습을 알기 어려우면 be made from(우유로 만든 치즈)을 써요."
+    },
+    {
+      "q": "수동태 by 이외의 전치사 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

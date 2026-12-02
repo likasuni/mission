@@ -1,0 +1,183 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 27,
+  "type": "내용 불일치",
+  "points": 2,
+  "answer": 3,
+  "topic": "Ashwood Dunes 재조림 행사 안내문 (나무를 심은 그루 수에 따른 보상)",
+  "date": "2026-12-03",
+  "keywords": [
+    "2026년 9월 고2 모의고사 영어 27번",
+    "2026 9월 고2 영어 27번 해설",
+    "고2 9월 모의고사 27번 정답",
+    "2026 고2 9모 영어 27번",
+    "고2 모의고사 안내문 불일치",
+    "Ashwood Dunes Reforestation Event",
+    "feel free to 동사원형"
+  ],
+  "lead": "2026년 9월 고2 모의고사 영어 27번은 Ashwood Dunes 재조림(나무 심기) 행사 안내문의 내용 불일치 문항이에요. 보상 칸을 보면 나무 5그루를 심으면 재사용 물병, 10그루 이상이어야 티셔츠를 받아요. 그래서 '다섯 그루를 심으면 티셔츠'라고 한 ③이 정답이에요.",
+  "flow": [
+    [
+      "행사 소개",
+      "매년 열리는 Ashwood Dunes 재조림 행사. 자원봉사자들이 토종 나무 묘목을 심어 지역 환경 복원을 돕고, 특별한 기술은 필요 없다."
+    ],
+    [
+      "일시·장소",
+      "2026년 9월 5일 오전 8시~11시, Ashwood Dunes 황야. 참가비 무료."
+    ],
+    [
+      "보상",
+      "모든 참가자에게 기념 배지. 5그루를 심으면 재사용 물병, 10그루 이상이면 티셔츠."
+    ],
+    [
+      "등록·안내",
+      "온라인 등록을 권장하지만 당일 현장 등록도 된다. 모자와 장갑을 가져오고(삽과 물은 준비됨), 직원의 안내를 따른다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Plant 5 trees: Receive a reusable water bottle",
+      "ko": "나무 5그루 심기: 재사용 가능한 물병 받기",
+      "note": "정답 근거. 5그루의 보상은 티셔츠가 아니라 물병이에요."
+    },
+    {
+      "en": "Plant 10 or more trees: Receive a T-shirt",
+      "ko": "나무 10그루 이상 심기: 티셔츠 받기",
+      "note": "티셔츠는 10그루 이상일 때예요. 숫자와 보상을 짝지어 읽어야 해요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① 매년 개최되는 행사이다.",
+      "ko": "일치",
+      "why": "the annual Ashwood Dunes Reforestation — annual(매년의)."
+    },
+    {
+      "en": "② 행사는 3시간 동안 진행된다.",
+      "ko": "일치",
+      "why": "8 a.m.-11 a.m. 으로 3시간이에요."
+    },
+    {
+      "en": "③ 나무 다섯 그루를 심으면 티셔츠를 받는다.",
+      "ko": "불일치 (정답)",
+      "why": "5그루는 재사용 물병, 티셔츠는 10그루 이상이에요."
+    },
+    {
+      "en": "④ 당일 현장에서 등록할 수 있다.",
+      "ko": "일치",
+      "why": "on-site sign-ups will be available on the day of the event."
+    },
+    {
+      "en": "⑤ 모자와 장갑을 가져와야 한다.",
+      "ko": "일치",
+      "why": "Bring a hat and gloves; 삽과 물은 행사 쪽에서 준비해요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "help + (to) 동사원형",
+      "ex": "Volunteers will plant native tree seedlings to help restore the local environment.",
+      "d": "help 뒤에는 동사원형이나 to부정사가 와요. to help 는 '돕기 위해'(목적)."
+    },
+    {
+      "t": "생략: 수동태 be동사·접속사",
+      "ex": "No special skills required, feel free to join us.",
+      "d": "원래는 No special skills are required, so feel free to join us. 안내문이라 are 와 so 가 빠졌어요."
+    },
+    {
+      "t": "feel free to + 동사원형",
+      "ex": "feel free to join us",
+      "d": "'마음 편히 ~하세요'. feel free joining 은 틀려요."
+    },
+    {
+      "t": "수동태 미래 / 조동사",
+      "ex": "on-site sign-ups will be available on the day of the event; shovels and water will be prepared.",
+      "d": "will be + 형용사/과거분사. 준비물(삽·물)은 행사 쪽에서 준비된다는 뜻이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "reforestation",
+      "재조림"
+    ],
+    [
+      "annual",
+      "매년의"
+    ],
+    [
+      "native",
+      "토종의"
+    ],
+    [
+      "seedling",
+      "묘목"
+    ],
+    [
+      "restore",
+      "복원하다"
+    ],
+    [
+      "wilderness",
+      "황야"
+    ],
+    [
+      "participation",
+      "참가"
+    ],
+    [
+      "reward",
+      "보상"
+    ],
+    [
+      "commemorative",
+      "기념의"
+    ],
+    [
+      "reusable",
+      "재사용 가능한"
+    ],
+    [
+      "registration",
+      "등록"
+    ],
+    [
+      "encourage",
+      "권장하다"
+    ],
+    [
+      "on-site",
+      "현장의"
+    ],
+    [
+      "sign-up",
+      "등록"
+    ],
+    [
+      "shovel",
+      "삽"
+    ]
+  ],
+  "summary": {
+    "en": "At the annual Ashwood Dunes Reforestation, volunteers plant native seedlings for free; planting 5 trees earns a water bottle and 10 or more earns a T-shirt.",
+    "ko": "매년 열리는 Ashwood Dunes 재조림 행사에서 자원봉사자는 무료로 토종 묘목을 심고, 5그루를 심으면 물병, 10그루 이상이면 티셔츠를 받는다."
+  },
+  "writing": {
+    "en": "Volunteers will plant native tree seedlings to help restore the local environment.",
+    "ko": "자원봉사자들은 지역 환경을 복원하는 것을 돕기 위해 토종 나무 묘목을 심을 것이다."
+  },
+  "tip": "안내문 불일치 문제는 선택지에 숫자(5그루·3시간)가 나오면 본문의 숫자와 짝을 맞춰 보세요. 이 문항은 '5그루'와 '티셔츠'가 각각 본문에 있지만 서로 짝이 아니에요. 단어만 보고 고르지 말고 줄 단위로 맞춰 보는 게 핵심이에요.",
+  "faq": [
+    [
+      "2026년 9월 고2 모의고사 영어 27번 정답은?",
+      "③ '나무 다섯 그루를 심으면 티셔츠를 받는다'예요. 본문에서 5그루는 재사용 물병, 티셔츠는 10그루 이상을 심었을 때 받아요."
+    ],
+    [
+      "2026 9월 고2 27번은 어떤 유형인가요?",
+      "안내문을 읽고 내용과 일치하지 않는 것을 고르는 내용 불일치 유형(2점)이에요."
+    ],
+    [
+      "No special skills required 는 왜 동사가 없나요?",
+      "안내문이라 be동사가 생략됐어요. 원래는 No special skills are required, so feel free to join us. 예요."
+    ]
+  ]
+}

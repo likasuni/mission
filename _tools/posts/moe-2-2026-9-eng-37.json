@@ -1,0 +1,201 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 37,
+  "type": "글의 순서",
+  "points": 3,
+  "answer": 5,
+  "topic": "언어는 문화의 표현 (개인주의 문화의 직접적 말하기와 집단주의 문화의 간접적 말하기)",
+  "date": "2026-12-03",
+  "keywords": [
+    "2026년 9월 고2 모의고사 영어 37번",
+    "2026 9월 고2 영어 37번 해설",
+    "고2 9월 모의고사 37번 정답",
+    "2026 고2 9모 영어 37번",
+    "고2 모의고사 글의 순서",
+    "Language is a manifestation of culture",
+    "not A; rather B"
+  ],
+  "lead": "2026년 9월 고2 모의고사 영어 37번은 '언어는 문화의 표현'이라는 글의 순서 문항(3점)이에요. 주어진 글의 children 을 (C) They 가 받아 개인주의 문화의 직접적인 단어를 소개하고, (B) By contrast 로 집단주의의 모호한 단어와 대문자 I 이야기가 나온 뒤, (A) This phenomenon 이 그 대문자 I 를 받아요. 정답은 ⑤ (C)-(B)-(A)예요.",
+  "flow": [
+    [
+      "주어진 글",
+      "언어는 문화의 표현이다. 아이들은 언어 그 자체가 아니라, 여러 상황에서 유능한 의사소통자가 되게 해 주는 상호작용의 패턴과 방식을 배운다."
+    ],
+    [
+      "(C)",
+      "그들(아이들)은 문화 특유의 소통 방식을 익힌다. 개인주의 문화에서는 직접적·명시적, 집단주의 문화에서는 간접적·암시적이다. 직접적 방식의 예: absolutely, certainly, positively 같은 단정적인 단어."
+    ],
+    [
+      "(B)",
+      "대조적으로, 상호 의존과 화합을 중시하는 집단주의자들은 maybe, perhaps, probably 같은 모호한 단어를 쓴다. 영어는 I 를 대문자로 쓰는 세계 유일의 언어다."
+    ],
+    [
+      "(A)",
+      "이 현상(대문자 I)은 개인주의의 뿌리가 잉글랜드에 있음을 반영할 수 있다. 일본어에는 영어 I 에 해당하는 말이 없고, 상황·성별·나이 등에 따라 다른 말로 자신을 가리킨다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "They develop a culture-specific communication style that is, for example, direct and explicit in individualistic cultures or indirect and implicit in collectivistic cultures.",
+      "ko": "그들은 문화 특유의 의사소통 방식을 발달시키는데, 예를 들어 개인주의 문화에서는 직접적이고 명시적이며, 집단주의 문화에서는 간접적이고 암시적이다.",
+      "note": "순서 근거 1. They = 주어진 글의 children. 주어진 글 바로 뒤는 (C)예요."
+    },
+    {
+      "en": "By contrast, the cultural assumptions of interdependence and harmony require that collectivists limit themselves to implicit and even ambiguous use of words, using terms like maybe, perhaps, or probably.",
+      "ko": "대조적으로, 상호 의존과 화합이라는 문화적 전제는 집단주의자들이 maybe, perhaps, probably 같은 말을 쓰며 암시적이고 모호한 단어 사용으로 스스로를 제한하도록 요구한다.",
+      "note": "순서 근거 2. By contrast 는 (C) 끝의 '직접적 단어(absolutely, certainly)'와 대조돼요. (C) → (B)."
+    },
+    {
+      "en": "This phenomenon may reflect the fact that the roots of individualism are in England.",
+      "ko": "이 현상은 개인주의의 뿌리가 잉글랜드에 있다는 사실을 반영하는 것일 수도 있다.",
+      "note": "순서 근거 3. This phenomenon = (B) 마지막의 '영어만 I 를 대문자로 쓴다'. (B) → (A)."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① (A) - (C) - (B)",
+      "ko": "오답",
+      "why": "(A) This phenomenon 이 가리킬 현상(대문자 I)이 주어진 글에 없어요."
+    },
+    {
+      "en": "② (B) - (A) - (C)",
+      "ko": "오답",
+      "why": "(B) By contrast 는 앞에 '직접적 방식'이 먼저 나와야 써요. 주어진 글 바로 뒤에 올 수 없어요."
+    },
+    {
+      "en": "③ (B) - (C) - (A)",
+      "ko": "오답",
+      "why": "(B)가 맨 앞에 올 수 없고, (C) 뒤에 (A)가 오면 This phenomenon 이 가리킬 것이 없어요."
+    },
+    {
+      "en": "④ (C) - (A) - (B)",
+      "ko": "오답",
+      "why": "(C) 뒤에 (A)가 오면 This phenomenon(대문자 I)이 아직 나오지 않은 상태예요."
+    },
+    {
+      "en": "⑤ (C) - (B) - (A)",
+      "ko": "정답",
+      "why": "children → They(C), 직접적 단어 ↔ By contrast 모호한 단어(B), 대문자 I → This phenomenon(A)."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "not A; rather B",
+      "ex": "children do not learn language per se; rather they learn the various patterns and styles of language interaction",
+      "d": "'A가 아니라 오히려 B'. 글쓴이의 주장은 rather 뒤에 있어요."
+    },
+    {
+      "t": "enable + 목적어 + to부정사",
+      "ex": "that enable them to function as competent communicators",
+      "d": "enable A to V = A가 ~할 수 있게 하다. that 은 patterns and styles 를 꾸미는 주격 관계대명사라 동사 enable 은 복수형."
+    },
+    {
+      "t": "주격 관계대명사 that / 과거분사 후치 수식",
+      "ex": "a culture-specific communication style that is ~ / Examples of words linked with the direct style are categorical words",
+      "d": "linked with 는 words 를 뒤에서 꾸미는 과거분사예요. 주어 Examples 가 복수라 동사는 are."
+    },
+    {
+      "t": "요구 동사 require + that + 주어 + (should) 동사원형",
+      "ex": "require that collectivists limit themselves to implicit ~ use of words",
+      "d": "require that 뒤에는 (should) 동사원형이라 limits 가 아니라 limit 예요. 어법 문제에 잘 나와요."
+    },
+    {
+      "t": "재귀대명사 / depending on",
+      "ex": "limit themselves to ~ / depending on the social situation",
+      "d": "주어 collectivists 와 목적어가 같아 themselves. depending on = ~에 따라."
+    }
+  ],
+  "vocab": [
+    [
+      "manifestation",
+      "표현, 나타남"
+    ],
+    [
+      "acquisition",
+      "습득"
+    ],
+    [
+      "per se",
+      "그 자체로"
+    ],
+    [
+      "competent",
+      "유능한"
+    ],
+    [
+      "situational",
+      "상황의"
+    ],
+    [
+      "culture-specific",
+      "문화 특유의"
+    ],
+    [
+      "explicit",
+      "명시적인"
+    ],
+    [
+      "implicit",
+      "암시적인"
+    ],
+    [
+      "individualistic",
+      "개인주의의"
+    ],
+    [
+      "collectivistic",
+      "집단주의의"
+    ],
+    [
+      "categorical",
+      "단정적인"
+    ],
+    [
+      "assumption",
+      "전제, 가정"
+    ],
+    [
+      "interdependence",
+      "상호 의존"
+    ],
+    [
+      "harmony",
+      "화합"
+    ],
+    [
+      "ambiguous",
+      "모호한"
+    ],
+    [
+      "equivalent",
+      "상응하는 것"
+    ],
+    [
+      "attribute",
+      "속성"
+    ]
+  ],
+  "summary": {
+    "en": "Children learn culture-specific communication styles: individualistic cultures use direct, categorical words, while collectivistic cultures prefer implicit, ambiguous ones.",
+    "ko": "아이들은 문화 특유의 소통 방식을 배운다. 개인주의 문화는 직접적이고 단정적인 단어를, 집단주의 문화는 암시적이고 모호한 단어를 쓴다."
+  },
+  "writing": {
+    "en": "The English language is the only language in the world that spells I with a capital letter.",
+    "ko": "영어는 세계에서 I 를 대문자로 쓰는 유일한 언어이다."
+  },
+  "tip": "글의 순서는 대명사·연결어·지시어부터 보세요. They(→ children), By contrast(→ 앞에 반대 내용), This phenomenon(→ 바로 앞 문장의 현상) 세 개만 짝지으면 (C)-(B)-(A)가 나와요. (B) 끝 문장(대문자 I)과 (A) 첫 문장(This phenomenon)의 연결이 결정적이에요.",
+  "faq": [
+    [
+      "2026년 9월 고2 모의고사 영어 37번 정답은?",
+      "⑤ (C)-(B)-(A)예요. They 가 주어진 글의 children 을 받고, By contrast 가 직접적 단어와 모호한 단어를 대조하며, This phenomenon 이 '영어만 I 를 대문자로 쓴다'를 받아요."
+    ],
+    [
+      "2026 9월 고2 37번은 어떤 유형인가요?",
+      "주어진 글 다음에 이어질 (A)(B)(C)의 순서를 고르는 글의 순서 유형(3점)이에요."
+    ],
+    [
+      "categorical words 는 무슨 뜻인가요?",
+      "absolutely, certainly, positively 처럼 100% 확신하듯 딱 잘라 말하는 '단정적인' 단어예요. 반대말은 tentative(잠정적인), vague(모호한)예요."
+    ]
+  ]
+}
