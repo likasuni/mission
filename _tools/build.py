@@ -983,7 +983,6 @@ page('/books/news/', '신간 소개 – 고등 영어 부교재 신간 · 개정
 # 회차별 분석노트 PDF 단건 판매. 구매 버튼은 네이버 프리미엄콘텐츠(새 창)로만. 구매 전 안내(신중한 구매·환불 불가·개인 학습용)는 꼭 보이게
 SALE_CSS = '''
 .sl-head{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;padding:22px 20px;margin:6px 0 16px;border:1px solid var(--line,#e5e7eb);border-radius:16px;background:#fff}
-.sl-head img{width:220px;max-width:60%;height:auto;display:block}
 .sl-head div{flex:1 1 300px;min-width:0}
 .sl-head h1{margin:0 0 6px;font-size:1.55rem;color:var(--navy-d);line-height:1.35}
 .sl-head p{margin:0;color:var(--muted);line-height:1.65}
@@ -1005,7 +1004,7 @@ SALE_CSS = '''
 .sl-card summary{cursor:pointer;font-weight:700;color:#0074b5}
 .sl-card details img{display:block;width:100%;max-width:640px;height:auto;margin:10px auto 0;border:1px solid #e5e7eb;border-radius:8px}
 .sl-note{font-size:.86rem;color:var(--muted);line-height:1.7;margin:0 0 8px}
-@media(max-width:640px){.sl-card{grid-template-columns:1fr;padding:14px}.sl-card .th{max-width:300px}.sl-bt a{flex:1 1 100%}.sl-head{padding:18px 16px}.sl-head img{width:150px}.sl-head h1{font-size:1.35rem}}
+@media(max-width:640px){.sl-card{grid-template-columns:1fr;padding:14px}.sl-card .th{max-width:300px}.sl-bt a{flex:1 1 100%}.sl-head{padding:18px 16px}.sl-head h1{font-size:1.35rem}}
 '''
 SALE_WARN = ('<div class="sl-warn" role="note"><b class="h">구매 전 꼭 확인해 주세요</b><ul>'
              '<li>모든 판매교재는 <b>PDF 파일(디지털 콘텐츠)</b>이에요. 구성과 미리보기를 확인하신 뒤 <b>신중하게 구매</b>해 주세요.</li>'
@@ -1027,7 +1026,7 @@ page('/sale/', '판매교재 – 모의고사 영어 분석노트 PDF (끊어읽
      (f'리카수니 원장이 만든 모의고사 영어 분석노트를 회차별 PDF로 판매해요. {SALE[0]["title"]} PDF({SALE[0]["spec"]}) — 끊어읽기·해석·단어 뜻·구문·정답 근거. 결제는 네이버 프리미엄콘텐츠.'
       if SALE else '리카수니 원장이 만든 모의고사 영어 분석노트를 회차별 PDF로 판매해요. 끊어읽기·해석·단어 뜻·구문·정답 근거.'),
      f'<style>{SALE_CSS}</style>'
-     '<section class="sl-head"><img src="/sale/img/cocos-logo.png" alt="코코스학원" width="700" height="148">'
+     '<section class="sl-head">'  # 로고는 뺌 (2026-12-02 원장님)
      '<div><h1>리카수니 판매교재</h1><p>모의고사 영어 분석노트를 <b>회차별 PDF</b>로 판매해요. 끊어읽기 · 해석 · 단어 뜻 · 구문 · 정답 근거를 한 권에 담았어요.</p></div></section>'
      + SALE_WARN
      + (''.join(sale_card(x) for x in SALE) if SALE else '<div class="card"><p class="muted">곧 첫 판매교재가 올라와요.</p></div>')
