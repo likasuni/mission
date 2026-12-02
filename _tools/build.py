@@ -991,6 +991,9 @@ SALE_CSS = '''
 .sl-warn ul{margin:0;padding-left:18px;line-height:1.75;color:#3b1d1a}
 .sl-card{display:grid;grid-template-columns:240px 1fr;gap:18px 22px;padding:18px;border:1px solid var(--line,#e5e7eb);border-radius:14px;background:#fff;margin:0 0 16px;scroll-margin-top:70px}
 .sl-card .th img{width:100%;height:auto;border-radius:10px;display:block;border:1px solid #e5e7eb}
+.sl-card .pr{display:flex;align-items:center;justify-content:center;gap:10px;margin:12px 0 0;padding:12px 10px;border:2px solid #d92d20;border-radius:12px;background:#fff6f5}
+.sl-card .pr span{display:inline-block;padding:3px 10px;border-radius:999px;background:#d92d20;color:#fff;font-weight:800;font-size:.9rem}
+.sl-card .pr b{font-size:1.7rem;font-weight:900;color:#b42318;letter-spacing:-.02em}
 .sl-card .tag{display:inline-block;font-size:.82rem;font-weight:700;color:#0074b5;background:#e9f5fc;border-radius:999px;padding:3px 10px}
 .sl-card h2{margin:8px 0 4px;font-size:1.25rem;color:var(--navy-d);line-height:1.4}
 .sl-card .spec{margin:0 0 10px;font-weight:700;color:#334155}
@@ -1014,7 +1017,8 @@ SALE_WARN = ('<div class="sl-warn" role="note"><b class="h">구매 전 꼭 확�
 def sale_card(x):
     pv = (f'<details><summary>{e(x.get("preview_cap", "미리보기"))} 펼쳐 보기</summary>'
           f'<img src="{e(x["preview"])}" alt="{e(x["title"])} 미리보기" loading="lazy" width="989" height="1400"></details>') if x.get('preview') else ''
-    return (f'<article class="sl-card" id="{e(x["id"])}"><div class="th"><img src="{e(x["thumb"])}" alt="{e(x["title"])} PDF 표지" loading="lazy" width="720" height="720"></div>'
+    return (f'<article class="sl-card" id="{e(x["id"])}"><div class="th"><img src="{e(x["thumb"])}" alt="{e(x["title"])} PDF 표지" loading="lazy" width="720" height="720">'
+            + (f'<p class="pr"><span>{e(x.get("price_label", "판매가"))}</span><b>{x["price"]:,}원</b></p>' if x.get('price') else '') + '</div>'
             f'<div><span class="tag">{e(x["tag"])}</span><h2>{e(x["title"])}</h2><p class="spec">{e(x["spec"])}</p>'
             + ('<ul>' + ''.join(f'<li>{e(t)}</li>' for t in x.get('points', [])) + '</ul>' if x.get('points') else '')
             + (f'<p class="its"><b>수록 문항</b> {e(x["items"])}</p>' if x.get('items') else '')
@@ -1035,8 +1039,9 @@ page('/sale/', '판매교재 – 모의고사 영어 분석노트 PDF (끊어읽
      [('/', '홈'), ('/sale/', '판매교재')], '/sale/',
      extra_ld=[{"@context": "https://schema.org", "@type": "ItemList", "name": "리카수니 판매교재 — 모의고사 영어 분석노트 PDF",
                 "keywords": ', '.join([_sale_names, '모의고사 영어 분석노트', '분석노트 PDF', '끊어읽기', '모의고사 해석', '리카수니', '코코스학원']),
-                "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": f'{x["title"]} PDF', "url": f'{SITE}/sale/#{x["id"]}',
-                                     "image": SITE + x['thumb']} for i, x in enumerate(SALE)]}],
+                "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": f'{x["title"]} PDF', "url": f'{SITE}/sale/#{x["id"]}',
+                                     "image": SITE + x['thumb'], "description": f'{x["title"]} PDF ({x["spec"]})', "brand": {"@type": "Brand", "name": "리카수니"}}
+                                     | ({"offers": {"@type": "Offer", "price": x['price'], "priceCurrency": "KRW", "availability": "https://schema.org/InStock", "url": x['buy']}} if x.get('price') else {})} for i, x in enumerate(SALE)]}],
      og_image=(SITE + SALE[0]['thumb']) if SALE else None)
 # 옛 쿠팡 모음 페이지 (/books/kit/ 수험생 준비물, /shop/ 쇼핑) → 신간 소개로 넘김 (2026-11-14 원장님: 쿠팡은 신간 소개 글 안에만)
 for _old in ('books/kit', 'shop'):
