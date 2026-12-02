@@ -262,6 +262,31 @@ NAV = [('/', '홈'), ('moe', '모의고사'), ('/books/', '부교재'), ('wb', '
 #   상품은 _tools/sale.json 에 한 줄씩 추가 (그림은 sale/img/). eng_url 이 있으면 그 영어 회차 페이지에 안내 한 줄
 SALE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sale.json'), encoding='utf-8'))
 SALE_BY_ENG = {x['eng_url']: x for x in SALE if x.get('eng_url')}
+def home_sale():  # 자료실 첫 화면 요청 게시판 안, 신간교재 요청 바로 위 판매교재 칸 (2026-12-02 원장님: 직접 광고 .rc-ad 자리를 이 칸으로 바꿈)
+    if not SALE: return ''
+    css = ('<style>.hs{margin:14px 0 4px;border:1px solid #d6e6f2;border-radius:14px;background:#fff;overflow:hidden}'
+           '.hs-h{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:11px 16px;background:#e9f5fc;border-bottom:1px solid #d6e6f2}'
+           '.hs-h b{color:#0074b5;font-size:1rem}.hs-h span{font-size:.86rem;color:#475569}.hs-h a{margin-left:auto;font-size:.88rem;font-weight:700;color:#0074b5;text-decoration:none}'
+           '.hs-it{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:12px 16px;align-items:center;padding:14px 16px}.hs-it+.hs-it{border-top:1px solid #eef1f6}'
+           '.hs-it img{display:block;width:96px;height:96px;border-radius:8px;border:1px solid #e5e7eb}'
+           '.hs-it strong{display:block;font-size:1.02rem;color:#182c44;line-height:1.4}.hs-it small{display:block;margin-top:2px;font-size:.84rem;color:#64748b}'
+           '.hs-bx{display:flex;flex-wrap:wrap;align-items:center;justify-content:flex-end;gap:8px}'
+           '.hs-pr{display:inline-flex;align-items:center;gap:6px;padding:6px 10px;border:2px solid #d92d20;border-radius:10px;background:#fff6f5;white-space:nowrap}'
+           '.hs-pr i{font-style:normal;padding:1px 7px;border-radius:999px;background:#d92d20;color:#fff;font-size:.76rem;font-weight:800}.hs-pr b{font-size:1.15rem;font-weight:900;color:#b42318}'
+           '.hs-bx a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:6px 14px;border-radius:10px;font-weight:800;font-size:.92rem;text-decoration:none;white-space:nowrap}'
+           '.hs-bx a.b1{background:#03c75a;color:#fff}.hs-bx a.b2{background:#fff;color:#0074b5;border:1px solid #0074b5}'
+           '.hs-nt{margin:0;padding:8px 16px;background:#fff6f5;border-top:1px solid #f6d5d1;font-size:.82rem;color:#7a271a}'
+           '@media(max-width:640px){.hs-it{grid-template-columns:72px minmax(0,1fr)}.hs-it img{width:72px;height:72px}.hs-bx{grid-column:1/-1;justify-content:stretch}.hs-bx>*{flex:1 1 30%;justify-content:center}.hs-h a{margin-left:0}}</style>')
+    its = ''.join(
+        f'<div class="hs-it"><a href="/sale/#{e(x["id"])}"><img src="{e(x["thumb"])}" alt="{e(x["title"])} PDF" loading="lazy" width="96" height="96"></a>'
+        f'<div><strong>{e(x["title"])}</strong><small>{e(x["spec"])} · 결제 후 한 파일로 바로</small></div><div class="hs-bx">'
+        + (f'<span class="hs-pr"><i>{e(x.get("price_label", "판매가"))}</i><b>{x["price"]:,}원</b></span>' if x.get('price') else '')
+        + f'<a class="b1" href="{e(x["buy"])}" target="_blank" rel="noopener" data-sale="{e(x["id"])}">구매하기</a><a class="b2" href="/sale/#{e(x["id"])}">미리보기</a></div></div>'
+        for x in SALE)
+    return (css + '<div class="hs" aria-label="판매교재"><div class="hs-h"><b>판매교재 — 기다리지 않고 바로</b>'
+            '<span>무료 분석노트는 카톡으로 하루 1개씩, 판매교재는 한 회차 전 문항을 한 번에</span><a href="/sale/">모두 보기 →</a></div>'
+            + its + '<p class="hs-nt">PDF(디지털 콘텐츠)라 결제 후 환불이 불가해요. 미리보기를 확인하고 신중하게 구매해 주세요. 결제는 네이버 프리미엄콘텐츠에서 진행돼요.</p>'
+            '<script>document.querySelectorAll(".hs [data-sale]").forEach(function(a){a.addEventListener("click",function(){try{gtag("event","sale_click",{item:a.dataset.sale,from:"home"})}catch(e){}})})</script></div>')
 def sale_line(x):  # 영어 회차 페이지 맨 위 작은 안내 한 줄 → /sale/ 그 상품 (2026-12-02)
     if not x: return ''
     return (f'<a class="sale-line" href="/sale/#{e(x["id"])}" style="display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:0 0 14px;padding:10px 14px;'
@@ -1298,7 +1323,7 @@ body = f'''{HB_CSS}<section class="hband"><div class="hb-t"><p class="hb-chips">
 <a class="rqb r3" href="#talk"><b>신간교재 요청</b><small>목록에 없는 자료 문의</small></a></div>
 <p class="rc-tip"><b>하루 모의고사 1개 + 부교재 1개</b> 무료 (각각 1개씩, 자정에 다시 채워져요). <b>카카오로 로그인</b>해서 요청하면 카톡 <b>'나와의 채팅'</b>으로 보내 드려요 — 로그인할 때 <b>카톡 메시지 받기</b>에 동의해 주세요.<button type="button" class="rc-login" onclick="showLogin()">카카오로 로그인</button><br><a href="https://contents.premium.naver.com/likasuni/cocos/category" rel="noopener">부교재 강 단위 구매</a> · <a href="https://drive.google.com/open?id=105f20gSuhZvR44gCK6oW5mxn2-ZFG12J" target="_blank" rel="noopener">분석노트 샘플 보기</a></p>
 <div class="rc-list"><p class="muted">불러오는 중...</p></div>
-''' + ad(True).replace('class="ad-slot"', 'class="ad-slot rc-ad"') + '''
+''' + home_sale() + '''
 <div id="talk" class="tk-in"><div class="tk-h"><b>신간교재 요청</b><span>"이 신간 교재 자료도 받을 수 있나요?" 원장님께 물어보세요 · 목록에 없는 자료 문의도 여기에</span></div>
 <div class="tk-form"></div><div class="tk-list"><p class="muted">불러오는 중...</p></div></div></div></section>
 <!--NSBAN-->''' + f'''
