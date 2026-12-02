@@ -88,17 +88,33 @@
       + '#lks .bx a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:8px 14px;border-radius:10px;font-size:15px;font-weight:800}'
       + '#lks .bx a.b1{background:#03c75a;color:#fff!important}#lks .bx a.b2{background:#fff;color:#0074b5!important;border:1px solid #0074b5}'
       + '#lks .nt{margin:0!important;padding:11px 18px!important;background:#fff6f5;border-top:1px solid #f6d5d1;font-size:13.5px;color:#7a271a;line-height:1.6}'
+      + '#lks .tb{display:flex;gap:6px;padding:10px 12px 0;border-bottom:1px solid #d6e6f2}'
+      + '#lks .tb button{flex:1 1 0;min-height:46px;padding:8px 10px;border:1px solid #cfdbe8;border-bottom:0;border-radius:10px 10px 0 0;background:#f3f7fb;color:#475569;font:inherit;font-weight:800;font-size:15px;cursor:pointer;margin-bottom:-1px}'
+      + '#lks .tb button[aria-selected=true]{background:#fff;color:#0074b5;border-color:#0074b5;box-shadow:inset 0 3px 0 #0074b5}'
+      + '#lks .tb button i{font-style:normal;margin-left:6px;padding:0 7px;border-radius:999px;background:#e2e8f0;color:#475569;font-size:12px}#lks .tb button[aria-selected=true] i{background:#0074b5;color:#fff}#lks [data-sp][hidden]{display:none!important}'
       + '@media(max-width:760px){#lks .it{grid-template-columns:110px minmax(0,1fr);padding:14px}#lks .bx{grid-column:1/-1;min-width:0}#lks h3{font-size:18px!important}#lks ul{display:none}}';
     document.head.appendChild(sst);
     var won = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); };
-    var sh = '<div class="hd"><b>판매교재</b><span>리카수니 모의고사 영어 분석노트 PDF</span><a href="' + S + '/sale/">모두 보기 →</a></div>'
-      + '<p class="fs"><b>기다리지 않고 바로</b>무료 분석노트는 자료실에서 카톡으로 하루 1개씩, 판매교재는 한 회차 전 문항을 결제 후 한 파일로 바로 받아요.</p>'
-      + D.sale.map(function (x) {
-        return '<div class="it"><a class="th" href="' + S + '/sale/#' + esc(x.id) + '"><img src="' + S + esc(x.thumb) + '" alt="' + esc(x.title) + ' PDF" loading="lazy" width="720" height="720"></a>'
-          + '<div><span class="tg">' + esc(x.tag) + '</span><h3>' + esc(x.title) + '</h3><p class="sp">' + esc(x.spec) + '</p>'
-          + '<ul>' + (x.points || []).slice(0, 3).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></div>'
-          + '<div class="bx">' + (x.price ? '<p class="pr"><span>' + esc(x.price_label || '판매가') + '</span><b>' + won(x.price) + '원</b></p>' : '')
-          + '<a class="b1" href="' + esc(x.buy) + '" target="_blank" rel="noopener">구매하기</a><a class="b2" href="' + S + '/sale/#' + esc(x.id) + '">미리보기 · 자세히</a></div></div>';
+    var K = D.saleKinds || [['note', '모의고사 분석노트', '']];
+    var row = function (x) {
+      var bs = (x.buys && x.buys.length) ? x.buys.map(function (b) { return [b.label ? b.label + ' 구매' : '구매하기', b.url]; }) : [['구매하기', x.buy]];
+      return '<div class="it"><a class="th" href="' + S + '/sale/#' + esc(x.id) + '"><img src="' + S + esc(x.thumb) + '" alt="' + esc(x.title) + ' PDF" loading="lazy" width="720" height="720"></a>'
+        + '<div><span class="tg">' + esc(x.tag) + '</span><h3>' + esc(x.title) + '</h3><p class="sp">' + esc(x.spec) + '</p>'
+        + '<ul>' + (x.points || []).slice(0, 3).map(function (t) { return '<li>' + esc(t) + '</li>'; }).join('') + '</ul></div>'
+        + '<div class="bx">' + (x.price ? '<p class="pr"><span>' + esc(x.price_label || '판매가') + '</span><b>' + won(x.price) + '원</b></p>' : '')
+        + bs.map(function (b) { return '<a class="b1" href="' + esc(b[1]) + '" target="_blank" rel="noopener">' + esc(b[0]) + '</a>'; }).join('')
+        + '<a class="b2" href="' + S + '/sale/#' + esc(x.id) + '">미리보기 · 자세히</a></div></div>';
+    };
+    // 탭: [모의고사 분석노트] [수능문법 교재] (2026-12-02 원장님) — 처음엔 분석노트
+    var sh = '<div class="hd"><b>판매교재</b><span>기다리지 않고 바로 받는 리카수니 PDF</span><a href="' + S + '/sale/">모두 보기 →</a></div>'
+      + '<div class="tb" role="tablist">' + K.map(function (k, i) {
+        var n = D.sale.filter(function (x) { return (x.kind || 'note') === k[0]; }).length;
+        return '<button type="button" role="tab" data-st="' + k[0] + '" aria-selected="' + (i === 0) + '">' + esc(k[1]) + '<i>' + n + '</i></button>';
+      }).join('') + '</div>'
+      + K.map(function (k, i) {
+        var xs = D.sale.filter(function (x) { return (x.kind || 'note') === k[0]; });
+        return '<div data-sp="' + k[0] + '"' + (i ? ' hidden' : '') + '><p class="fs"><b>' + esc(k[1]) + '</b>' + esc(k[2] || '') + '</p>'
+          + (xs.map(row).join('') || '<p class="fs">곧 올라와요.</p>') + '</div>';
       }).join('')
       + '<p class="nt"><b>구매 전 확인</b> · PDF 파일(디지털 콘텐츠)이라 결제 후 환불이 불가해요. 미리보기를 확인하고 신중하게 구매해 주세요. 결제는 네이버 프리미엄콘텐츠에서 진행돼요.</p>';
     var put = function () {
@@ -107,6 +123,11 @@
       var box = document.createElement('section'); box.id = 'lks'; box.setAttribute('aria-label', '판매교재'); box.innerHTML = sh;
       k.parentNode.insertBefore(box, k);
       var wt = k.closest ? k.closest('.widget') : null; wt = wt && wt.querySelector('.widget-title'); if (wt && !wt.contains(k)) wt.style.display = 'none';  // 가젯 제목 '신간 소개' 숨김
+      box.querySelectorAll('.tb button').forEach(function (b) { b.addEventListener('click', function () {
+        box.querySelectorAll('.tb button').forEach(function (c) { c.setAttribute('aria-selected', c === b); });
+        box.querySelectorAll('[data-sp]').forEach(function (p) { p.hidden = p.getAttribute('data-sp') !== b.getAttribute('data-st'); });
+        if (window.gtag) try { gtag('event', 'blog_sale_tab', { tab: b.getAttribute('data-st') }); } catch (x) {}
+      }); });
       box.addEventListener('click', function (e) { var a = e.target.closest ? e.target.closest('a') : null; if (a && window.gtag) try { gtag('event', 'blog_sale', { to: a.getAttribute('href') }); } catch (x) {} });
       return true;
     };

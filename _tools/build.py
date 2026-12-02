@@ -262,11 +262,33 @@ NAV = [('/', '홈'), ('moe', '모의고사'), ('/books/', '부교재'), ('wb', '
 #   상품은 _tools/sale.json 에 한 줄씩 추가 (그림은 sale/img/). eng_url 이 있으면 그 영어 회차 페이지에 안내 한 줄
 SALE = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'sale.json'), encoding='utf-8'))
 SALE_BY_ENG = {x['eng_url']: x for x in SALE if x.get('eng_url')}
-def home_sale():  # 자료실 첫 화면 요청 게시판 안, 신간교재 요청 바로 위 판매교재 칸 (2026-12-02 원장님: 직접 광고 .rc-ad 자리를 이 칸으로 바꿈)
+# 판매교재 탭 (2026-12-02 원장님): [모의고사 분석노트] [수능문법 교재] 두 탭. 첫 화면·/sale/·블로그 홈 모두 같은 탭. 처음엔 분석노트 탭
+#   문법교재는 학년당 한 줄에 [학생용 구매][교사용 구매] (sale.json 의 buys). 분석노트는 최신 회차가 위, 문법교재는 고1→고3
+SALE_KINDS = [('note', '모의고사 분석노트', '무료 분석노트는 카톡으로 하루 1개씩, 판매교재는 한 회차 전 문항을 한 번에'),
+              ('grammar', '수능문법 교재', '모의고사 기출 어법을 문법별로 — 학년별 한 권 (학생용 · 교사용)')]
+def sale_of(kind):
+    xs = [x for x in SALE if x.get('kind', 'note') == kind]
+    return sorted(xs, key=lambda x: x['id']) if kind == 'grammar' else xs
+def sale_buys(x):  # [(버튼 글자, 주소)]
+    return [((f'{b["label"]} 구매' if b.get('label') else '구매하기'), b['url']) for b in x.get('buys', [])] or [('구매하기', x['buy'])]
+SALE_TAB_CSS = ('.stb{display:flex;gap:6px;padding:10px 12px 0;border-bottom:1px solid #d6e6f2;background:#fff}'
+                '.stb button{flex:1 1 0;min-height:44px;padding:8px 10px;border:1px solid #cfdbe8;border-bottom:0;border-radius:10px 10px 0 0;background:#f3f7fb;color:#475569;font:inherit;font-weight:800;font-size:.95rem;cursor:pointer;margin-bottom:-1px}'
+                '.stb button[aria-selected=true]{background:#fff;color:#0074b5;border-color:#0074b5;box-shadow:inset 0 3px 0 #0074b5}'
+                '.stb button i{font-style:normal;margin-left:6px;padding:0 7px;border-radius:999px;background:#e2e8f0;color:#475569;font-size:.78rem}'
+                '.stb button[aria-selected=true] i{background:#0074b5;color:#fff}[data-sp][hidden]{display:none!important}')
+def sale_tab_js(scope):  # scope 안의 .stb 버튼 ↔ [data-sp] 칸. 주소 #note / #grammar / #상품id 로 그 탭을 열어요
+    return ('<script>(function(){var r=document.querySelector("' + scope + '");if(!r)return;var bs=r.querySelectorAll(".stb button"),ps=r.querySelectorAll("[data-sp]");'
+            'function go(k){bs.forEach(function(b){b.setAttribute("aria-selected",b.dataset.st===k)});ps.forEach(function(p){p.hidden=p.dataset.sp!==k})}'
+            'bs.forEach(function(b){b.addEventListener("click",function(){go(b.dataset.st);try{gtag("event","sale_tab",{tab:b.dataset.st})}catch(e){}})});'
+            'var h=decodeURIComponent(location.hash.slice(1)),k="note";if(h){if(r.querySelector("[data-sp=\'"+h+"\']"))k=h;else ps.forEach(function(p){if(p.querySelector("[id=\'"+h+"\']")||(h.indexOf("grammar-")==0&&p.dataset.sp=="grammar"))k=p.dataset.sp})}go(k)})()</script>')
+def sale_tabs():
+    return '<div class="stb" role="tablist">' + ''.join(f'<button type="button" role="tab" data-st="{k}" aria-selected="{"true" if k == "note" else "false"}">{e(n)}<i>{len(sale_of(k))}</i></button>' for k, n, _ in SALE_KINDS) + '</div>'
+def home_sale():  # 자료실 첫 화면 요청 게시판 안 판매교재 칸 (2026-12-02 원장님)
     if not SALE: return ''
     css = ('<style>.hs{margin:14px 0 4px;border:1px solid #d6e6f2;border-radius:14px;background:#fff;overflow:hidden}'
-           '.hs-h{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:11px 16px;background:#e9f5fc;border-bottom:1px solid #d6e6f2}'
-           '.hs-h b{color:#0074b5;font-size:1rem}.hs-h span{font-size:.86rem;color:#475569}.hs-h a{margin-left:auto;font-size:.88rem;font-weight:700;color:#0074b5;text-decoration:none}'
+           '.hs-h{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;padding:11px 16px;background:#e9f5fc}'
+           '.hs-h b{color:#0074b5;font-size:1rem}.hs-h a{margin-left:auto;font-size:.88rem;font-weight:700;color:#0074b5;text-decoration:none}'
+           '.hs-sub{margin:0;padding:9px 16px;font-size:.86rem;color:#475569;background:#f8fbfd;border-bottom:1px solid #eef1f6}'
            '.hs-it{display:grid;grid-template-columns:96px minmax(0,1fr) auto;gap:12px 16px;align-items:center;padding:14px 16px}.hs-it+.hs-it{border-top:1px solid #eef1f6}'
            '.hs-it img{display:block;width:96px;height:96px;border-radius:8px;border:1px solid #e5e7eb}'
            '.hs-it strong{display:block;font-size:1.02rem;color:#182c44;line-height:1.4}.hs-it small{display:block;margin-top:2px;font-size:.84rem;color:#64748b}'
@@ -276,17 +298,19 @@ def home_sale():  # 자료실 첫 화면 요청 게시판 안, 신간교재 요�
            '.hs-bx a{display:inline-flex;align-items:center;justify-content:center;min-height:40px;padding:6px 14px;border-radius:10px;font-weight:800;font-size:.92rem;text-decoration:none;white-space:nowrap}'
            '.hs-bx a.b1{background:#03c75a;color:#fff}.hs-bx a.b2{background:#fff;color:#0074b5;border:1px solid #0074b5}'
            '.hs-nt{margin:0;padding:8px 16px;background:#fff6f5;border-top:1px solid #f6d5d1;font-size:.82rem;color:#7a271a}'
-           '@media(max-width:640px){.hs-it{grid-template-columns:72px minmax(0,1fr)}.hs-it img{width:72px;height:72px}.hs-bx{grid-column:1/-1;justify-content:stretch}.hs-bx>*{flex:1 1 30%;justify-content:center}.hs-h a{margin-left:0}}</style>')
-    its = ''.join(
-        f'<div class="hs-it"><a href="/sale/#{e(x["id"])}"><img src="{e(x["thumb"])}" alt="{e(x["title"])} PDF" loading="lazy" width="96" height="96"></a>'
-        f'<div><strong>{e(x["title"])}</strong><small>{e(x["spec"])} · 결제 후 한 파일로 바로</small></div><div class="hs-bx">'
-        + (f'<span class="hs-pr"><i>{e(x.get("price_label", "판매가"))}</i><b>{x["price"]:,}원</b></span>' if x.get('price') else '')
-        + f'<a class="b1" href="{e(x["buy"])}" target="_blank" rel="noopener" data-sale="{e(x["id"])}">구매하기</a><a class="b2" href="/sale/#{e(x["id"])}">미리보기</a></div></div>'
-        for x in SALE)
-    return (css + '<div class="hs" aria-label="판매교재"><div class="hs-h"><b>판매교재 — 기다리지 않고 바로</b>'
-            '<span>무료 분석노트는 카톡으로 하루 1개씩, 판매교재는 한 회차 전 문항을 한 번에</span><a href="/sale/">모두 보기 →</a></div>'
-            + its + '<p class="hs-nt">PDF(디지털 콘텐츠)라 결제 후 환불이 불가해요. 미리보기를 확인하고 신중하게 구매해 주세요. 결제는 네이버 프리미엄콘텐츠에서 진행돼요.</p>'
-            '<script>document.querySelectorAll(".hs [data-sale]").forEach(function(a){a.addEventListener("click",function(){try{gtag("event","sale_click",{item:a.dataset.sale,from:"home"})}catch(e){}})})</script></div>')
+           + SALE_TAB_CSS +
+           '@media(max-width:640px){.hs-it{grid-template-columns:72px minmax(0,1fr)}.hs-it img{width:72px;height:72px}.hs-bx{grid-column:1/-1;justify-content:stretch}.hs-bx>*{flex:1 1 30%;justify-content:center}.hs-h a{margin-left:0}.stb button{font-size:.88rem;padding:8px 6px}}</style>')
+    def row(x):
+        return (f'<div class="hs-it"><a href="/sale/#{e(x["id"])}"><img src="{e(x["thumb"])}" alt="{e(x["title"])} PDF" loading="lazy" width="96" height="96"></a>'
+                f'<div><strong>{e(x["title"])}</strong><small>{e(x["spec"])} · 결제 후 바로</small></div><div class="hs-bx">'
+                + (f'<span class="hs-pr"><i>{e(x.get("price_label", "판매가"))}</i><b>{x["price"]:,}원</b></span>' if x.get('price') else '')
+                + ''.join(f'<a class="b1" href="{e(u)}" target="_blank" rel="noopener" data-sale="{e(x["id"])}">{e(t)}</a>' for t, u in sale_buys(x))
+                + f'<a class="b2" href="/sale/#{e(x["id"])}">미리보기</a></div></div>')
+    panes = ''.join(f'<div data-sp="{k}"{"" if k == "note" else " hidden"}><p class="hs-sub">{e(sub)}</p>' + (''.join(row(x) for x in sale_of(k)) or '<p class="hs-sub">곧 올라와요.</p>') + '</div>' for k, _, sub in SALE_KINDS)
+    return (css + '<div class="hs" id="hs" aria-label="판매교재"><div class="hs-h"><b>판매교재 — 기다리지 않고 바로</b><a href="/sale/">모두 보기 →</a></div>'
+            + sale_tabs() + panes + '<p class="hs-nt">PDF(디지털 콘텐츠)라 결제 후 환불이 불가해요. 미리보기를 확인하고 신중하게 구매해 주세요. 결제는 네이버 프리미엄콘텐츠에서 진행돼요.</p>'
+            '<script>document.querySelectorAll(".hs [data-sale]").forEach(function(a){a.addEventListener("click",function(){try{gtag("event","sale_click",{item:a.dataset.sale,from:"home"})}catch(e){}})})</script>'
+            + sale_tab_js('#hs').replace('var h=decodeURIComponent(location.hash.slice(1))', 'var h=""') + '</div>')
 def sale_line(x):  # 영어 회차 페이지 맨 위 작은 안내 한 줄 → /sale/ 그 상품 (2026-12-02)
     if not x: return ''
     return (f'<a class="sale-line" href="/sale/#{e(x["id"])}" style="display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:0 0 14px;padding:10px 14px;'
@@ -1052,14 +1076,14 @@ SALE_WARN = ('<div class="sl-warn" role="note"><b class="h">구매 전 꼭 확�
              '<li>열람·다운로드는 <b>구매 화면에 표시된 이용 기간</b> 동안만 돼요. 기간 안에 PDF를 꼭 내려받아 주세요.</li>'
              '<li>결제와 다운로드는 <b>네이버 프리미엄콘텐츠</b>에서 진행돼요. 자료실에서는 판매 PDF를 내려받을 수 없어요.</li></ul></div>')
 def sale_card(x):
-    pv = (f'<details><summary>{e(x.get("preview_cap", "미리보기"))} 펼쳐 보기</summary>'
-          f'<img src="{e(x["preview"])}" alt="{e(x["title"])} 미리보기" loading="lazy" width="989" height="1400"></details>') if x.get('preview') else ''
+    pvs = x.get('previews') or ([{'cap': x.get('preview_cap', '미리보기'), 'img': x['preview']}] if x.get('preview') else [])
+    pv = ''.join(f'<details><summary>{e(v["cap"])} 펼쳐 보기</summary><img src="{e(v["img"])}" alt="{e(x["title"])} {e(v["cap"])}" loading="lazy" width="989" height="1400"></details>' for v in pvs)
     return (f'<article class="sl-card" id="{e(x["id"])}"><div class="th"><img src="{e(x["thumb"])}" alt="{e(x["title"])} PDF 표지" loading="lazy" width="720" height="720">'
             + (f'<p class="pr"><span>{e(x.get("price_label", "판매가"))}</span><b>{x["price"]:,}원</b></p>' if x.get('price') else '') + '</div>'
             f'<div><span class="tag">{e(x["tag"])}</span><h2>{e(x["title"])}</h2><p class="spec">{e(x["spec"])}</p>'
             + ('<ul>' + ''.join(f'<li>{e(t)}</li>' for t in x.get('points', [])) + '</ul>' if x.get('points') else '')
-            + (f'<p class="its"><b>수록 문항</b> {e(x["items"])}</p>' if x.get('items') else '')
-            + f'<div class="sl-bt"><a class="buy" href="{e(x["buy"])}" target="_blank" rel="noopener" data-sale="{e(x["id"])}">구매하기 (네이버 프리미엄콘텐츠)</a>'
+            + (f'<p class="its"><b>{"챕터별 문항 수" if x.get("kind") == "grammar" else "수록 문항"}</b> {e(x["items"])}</p>' if x.get('items') else '')
+            + '<div class="sl-bt">' + ''.join(f'<a class="buy" href="{e(u)}" target="_blank" rel="noopener" data-sale="{e(x["id"])}">{e(t)} (네이버 프리미엄콘텐츠)</a>' for t, u in sale_buys(x))
             + (f'<a class="pv" href="{e(x["eng_url"])}">이 회차 무료 자료 보기</a>' if x.get('eng_url') else '')
             + f'</div></div>{pv}</article>')
 _sale_names = ', '.join(x['title'] for x in SALE)
@@ -1069,16 +1093,17 @@ page('/sale/', '판매교재 – 모의고사 영어 분석노트 · 수능문�
      f'<style>{SALE_CSS}</style>'
      '<section class="sl-head">'  # 로고는 뺌 (2026-12-02 원장님)
      '<div><h1>리카수니 판매교재</h1><p>모의고사 영어 분석노트를 <b>회차별 PDF</b>로, 모의고사 기출 어법을 문법별로 묶은 <b>수능문법 실전문제</b>를 학년별 PDF(학생용·교사용)로 판매해요.</p></div></section>'
-     + SALE_FAST
      + SALE_WARN
-     + (''.join(sale_card(x) for x in SALE) if SALE else '<div class="card"><p class="muted">곧 첫 판매교재가 올라와요.</p></div>')
+     + '<div id="sl-tabs"><style>' + SALE_TAB_CSS + '.sl-tabs-wrap .stb{background:transparent;padding:0;margin:0 0 14px}</style><div class="sl-tabs-wrap">' + sale_tabs() + '</div>'
+     + ''.join(f'<div data-sp="{k}"{"" if k == "note" else " hidden"}>' + (SALE_FAST if k == 'note' else '') + (''.join(sale_card(x) for x in sale_of(k)) or '<div class="card"><p class="muted">곧 올라와요.</p></div>') + '</div>' for k, _, _ in SALE_KINDS)
+     + sale_tab_js('#sl-tabs') + '<script>(function(){var h=location.hash.slice(1);if(h.indexOf("grammar-")==0&&!document.getElementById(h)){var m=h.match(/^(grammar-g\\d)/);if(m)h=m[1]}var t=h&&document.getElementById(h);if(t)setTimeout(function(){t.scrollIntoView()},50)})()</script></div>'
      + '<script>document.querySelectorAll("[data-sale]").forEach(function(a){a.addEventListener("click",function(){try{gtag("event","sale_click",{item:a.dataset.sale})}catch(e){}})})</script>',
      [('/', '홈'), ('/sale/', '판매교재')], '/sale/',
      extra_ld=[{"@context": "https://schema.org", "@type": "ItemList", "name": "리카수니 판매교재 — 모의고사 영어 분석노트 · 수능문법 실전문제 PDF",
                 "keywords": ', '.join([_sale_names, '모의고사 영어 분석노트', '분석노트 PDF', '수능문법', '어법 기출', '문법교재 PDF', '끊어읽기', '모의고사 해석', '리카수니', '코코스학원']),
                 "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": f'{x["title"]} PDF', "url": f'{SITE}/sale/#{x["id"]}',
                                      "image": SITE + x['thumb'], "description": f'{x["title"]} PDF ({x["spec"]})', "brand": {"@type": "Brand", "name": "리카수니"}}
-                                     | ({"offers": {"@type": "Offer", "price": x['price'], "priceCurrency": "KRW", "availability": "https://schema.org/InStock", "url": x['buy']}} if x.get('price') else {})} for i, x in enumerate(SALE)]}],
+                                     | ({"offers": [{"@type": "Offer", "name": t, "price": x['price'], "priceCurrency": "KRW", "availability": "https://schema.org/InStock", "url": u} for t, u in sale_buys(x)]} if x.get('price') else {})} for i, x in enumerate(SALE)]}],
      og_image=(SITE + SALE[0]['thumb']) if SALE else None)
 # 옛 쿠팡 모음 페이지 (/books/kit/ 수험생 준비물, /shop/ 쇼핑) → 신간 소개로 넘김 (2026-11-14 원장님: 쿠팡은 신간 소개 글 안에만)
 for _old in ('books/kit', 'shop'):
@@ -1340,7 +1365,8 @@ def _blog_home():
     _af = os.path.join(ROOT, '_tools', 'academy', 'materials.json')  # 학원문법자료 (2026-12-01 원장님: 블로그 첫 화면 워크북 칸에도 세 번째 버튼)
     d['a'] = [[f'/academy/#{m["id"]}', m['name']] for m in sorted([m for m in (json.load(open(_af, encoding='utf-8')) if os.path.exists(_af) else []) if m['date'] <= TODAY], key=lambda m: (m['date'], m['id']), reverse=True)[:3]]
     # 블로그 첫 화면 '신간 소개' 칸 자리 → 판매교재 홍보 칸 (2026-12-02 원장님)
-    d['sale'] = [{k: x[k] for k in ('id', 'title', 'tag', 'spec', 'price', 'price_label', 'thumb', 'buy', 'points') if k in x} for x in SALE]
+    d['sale'] = [{k: x[k] for k in ('id', 'kind', 'title', 'tag', 'spec', 'price', 'price_label', 'thumb', 'buy', 'buys', 'points') if k in x} for kk, _, _ in SALE_KINDS for x in sale_of(kk)]
+    d['saleKinds'] = [[k, n, sub] for k, n, sub in SALE_KINDS]  # 블로그 홈 칸도 같은 탭 (2026-12-02 원장님)
     t = open(os.path.join(ROOT, '_tools', 'blog', 'home.tpl.js'), encoding='utf-8').read()
     i, j = t.index('/*DATA*/'), t.index('/*END*/')
     open(os.path.join(ROOT, 'blog-home.js'), 'w', encoding='utf-8').write(t[:i] + json.dumps(d, ensure_ascii=False) + t[j + 7:])
