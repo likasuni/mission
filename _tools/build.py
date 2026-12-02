@@ -1048,7 +1048,8 @@ SALE_FAST = ('<div class="sl-fast"><p class="sl-fast-h">무료 자료와 판매�
 SALE_WARN = ('<div class="sl-warn" role="note"><b class="h">구매 전 꼭 확인해 주세요</b><ul>'
              '<li>모든 판매교재는 <b>PDF 파일(디지털 콘텐츠)</b>이에요. 구성과 미리보기를 확인하신 뒤 <b>신중하게 구매</b>해 주세요.</li>'
              '<li>디지털 콘텐츠 특성상 <b>결제 후에는 환불이 불가</b>해요.</li>'
-             '<li><b>구매자 개인 학습용</b>이에요. 파일 공유·재판매·온라인 게시 등 재배포는 금지돼요.</li>'
+             '<li>분석노트·학생용은 <b>구매자 개인 학습용</b>, 교사용은 <b>구매한 선생님 본인 수업용</b>(담당 학생용 인쇄 가능)이에요. 파일 공유·재판매·온라인 게시 등 재배포는 금지돼요.</li>'  # 교사용 이용 범위 (2026-12-02 원장님)
+             '<li>열람·다운로드는 <b>구매 화면에 표시된 이용 기간</b> 동안만 돼요. 기간 안에 PDF를 꼭 내려받아 주세요.</li>'
              '<li>결제와 다운로드는 <b>네이버 프리미엄콘텐츠</b>에서 진행돼요. 자료실에서는 판매 PDF를 내려받을 수 없어요.</li></ul></div>')
 def sale_card(x):
     pv = (f'<details><summary>{e(x.get("preview_cap", "미리보기"))} 펼쳐 보기</summary>'
@@ -1062,19 +1063,19 @@ def sale_card(x):
             + (f'<a class="pv" href="{e(x["eng_url"])}">이 회차 무료 자료 보기</a>' if x.get('eng_url') else '')
             + f'</div></div>{pv}</article>')
 _sale_names = ', '.join(x['title'] for x in SALE)
-page('/sale/', '판매교재 – 모의고사 영어 분석노트 PDF (끊어읽기·해석·구문) | 리카수니 자료실',
-     (f'리카수니 원장이 만든 모의고사 영어 분석노트를 회차별 PDF로 판매해요. {SALE[0]["title"]} PDF({SALE[0]["spec"]}) — 끊어읽기·해석·단어 뜻·구문·정답 근거. 결제는 네이버 프리미엄콘텐츠.'
+page('/sale/', '판매교재 – 모의고사 영어 분석노트 · 수능문법 실전문제 PDF | 리카수니 자료실',
+     ('리카수니 원장이 만든 모의고사 영어 분석노트(회차별)와 수능문법 실전문제(모의고사 기출 어법, 학생용·교사용)를 PDF로 판매해요. 결제는 네이버 프리미엄콘텐츠.'
       if SALE else '리카수니 원장이 만든 모의고사 영어 분석노트를 회차별 PDF로 판매해요. 끊어읽기·해석·단어 뜻·구문·정답 근거.'),
      f'<style>{SALE_CSS}</style>'
      '<section class="sl-head">'  # 로고는 뺌 (2026-12-02 원장님)
-     '<div><h1>리카수니 판매교재</h1><p>모의고사 영어 분석노트를 <b>회차별 PDF</b>로 판매해요. 끊어읽기 · 해석 · 단어 뜻 · 구문 · 정답 근거를 한 권에 담았어요.</p></div></section>'
+     '<div><h1>리카수니 판매교재</h1><p>모의고사 영어 분석노트를 <b>회차별 PDF</b>로, 모의고사 기출 어법을 문법별로 묶은 <b>수능문법 실전문제</b>를 학년별 PDF(학생용·교사용)로 판매해요.</p></div></section>'
      + SALE_FAST
      + SALE_WARN
      + (''.join(sale_card(x) for x in SALE) if SALE else '<div class="card"><p class="muted">곧 첫 판매교재가 올라와요.</p></div>')
      + '<script>document.querySelectorAll("[data-sale]").forEach(function(a){a.addEventListener("click",function(){try{gtag("event","sale_click",{item:a.dataset.sale})}catch(e){}})})</script>',
      [('/', '홈'), ('/sale/', '판매교재')], '/sale/',
-     extra_ld=[{"@context": "https://schema.org", "@type": "ItemList", "name": "리카수니 판매교재 — 모의고사 영어 분석노트 PDF",
-                "keywords": ', '.join([_sale_names, '모의고사 영어 분석노트', '분석노트 PDF', '끊어읽기', '모의고사 해석', '리카수니', '코코스학원']),
+     extra_ld=[{"@context": "https://schema.org", "@type": "ItemList", "name": "리카수니 판매교재 — 모의고사 영어 분석노트 · 수능문법 실전문제 PDF",
+                "keywords": ', '.join([_sale_names, '모의고사 영어 분석노트', '분석노트 PDF', '수능문법', '어법 기출', '문법교재 PDF', '끊어읽기', '모의고사 해석', '리카수니', '코코스학원']),
                 "itemListElement": [{"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": f'{x["title"]} PDF', "url": f'{SITE}/sale/#{x["id"]}',
                                      "image": SITE + x['thumb'], "description": f'{x["title"]} PDF ({x["spec"]})', "brand": {"@type": "Brand", "name": "리카수니"}}
                                      | ({"offers": {"@type": "Offer", "price": x['price'], "priceCurrency": "KRW", "availability": "https://schema.org/InStock", "url": x['buy']}} if x.get('price') else {})} for i, x in enumerate(SALE)]}],
