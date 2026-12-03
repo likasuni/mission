@@ -16,6 +16,44 @@
     st.textContent = 'html body,body h1,body h2,body h3,body h4,body h5,body p,body li,body a,body button,body input,body textarea,body select,body label,body td,body th,body blockquote,body strong,body b,body em,body small,body div:not([class*="icon"]),body span:not([class*="icon"]){font-family:' + PF + '!important}body{letter-spacing:-.01em}';
     document.head.appendChild(st);
   })();
+  // 학습관리 글 버튼 줄 (2026-12-03 원장님): 첫 화면 'LEARNING IN PRACTICE' 칸의 버튼(단어시험·듣기시험·서술형·논술형·모의고사·어법강의)과
+  // VOCA Writing 글에 들어가면, 본문 위·아래에 같은 버튼 줄을 그려 글끼리 바로 오가게 해요. 지금 보는 글은 남색으로 표시.
+  // 버튼을 더하거나 바꾸려면 아래 REC 한 줄만 고치고 main·deploy.sh (원장님이 붙여 넣을 필요 없음).
+  (function () {
+    var REC = [
+      ['VOCA Writing', '/2026/07/voca-writing.html'],
+      ['단어시험', '/2026/07/1_0969302791.html'],
+      ['듣기시험', '/2026/07/1_02052474834.html'],
+      ['서술형·논술형', '/2026/02/blog-post_10.html'],
+      ['모의고사', '/2026/10/blog-post_886.html'],
+      ['리카수니 어법강의', 'https://www.youtube.com/playlist?list=PLQ-BbH7phea_tR2WCozQAPsw1g9FkPciT']
+    ];
+    var here = location.pathname;
+    if (!REC.some(function (r) { return r[1] === here; })) return;
+    function bar(pos) {
+      var d = document.createElement('nav');
+      d.className = 'cocos-recbar'; d.setAttribute('aria-label', '코코스 학습관리 바로 가기');
+      d.style.cssText = 'box-sizing:border-box;max-width:100%;margin:' + (pos === 'top' ? '4px 0 26px' : '30px 0 8px') + ';padding:14px 16px;background:#f5f7fb;border:1px solid #dfe3ec;border-radius:12px;';
+      var h = '<div style="font-size:13px;font-weight:700;color:#5b6475;margin:0 0 10px;letter-spacing:.02em;">코코스 학습관리 · 다른 기록 보기</div><div style="display:flex;flex-wrap:wrap;gap:8px;">';
+      REC.forEach(function (r) {
+        var on = r[1] === here, ext = r[1].indexOf('http') === 0;
+        h += '<a href="' + r[1] + '"' + (ext ? ' target="_blank" rel="noopener"' : '') + (on ? ' aria-current="page"' : '') +
+          ' style="box-sizing:border-box;flex:1 1 calc(33.333% - 6px);min-width:132px;text-align:center;padding:12px 10px;font-size:15.5px;font-weight:' + (on ? '800' : '600') +
+          ';text-decoration:none;border:1px solid ' + (on ? '#1B2A4A' : '#cdd5e3') + ';background:' + (on ? '#1B2A4A' : '#fff') + ';color:' + (on ? '#fff' : '#1F2430') + ';">' +
+          r[0] + (ext ? ' ↗' : '') + '</a>';
+      });
+      d.innerHTML = h + '</div>';
+      return d;
+    }
+    function put() {
+      var body = document.querySelector('.post-body') || document.querySelector('article .entry-content') || document.querySelector('article');
+      if (!body || document.querySelector('.cocos-recbar')) return !!body;
+      body.insertBefore(bar('top'), body.firstChild);
+      body.appendChild(bar('bottom'));
+      return true;
+    }
+    if (!put()) document.addEventListener('DOMContentLoaded', put);
+  })();
   var box = document.getElementById('cocos-schools');
   if (!box) return;
   var path = location.pathname;
