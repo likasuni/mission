@@ -1,0 +1,180 @@
+{
+  "no": 24,
+  "slug": "passive-causative-perception-verbs",
+  "stem": "5형식_수동태",
+  "date": "2026-12-05",
+  "name": "5형식 수동태",
+  "level": "중·고등 어법",
+  "tags": [
+    "수동태",
+    "5형식",
+    "지각동사·사역동사"
+  ],
+  "title": "5형식 수동태 워크북 PDF – 지각동사·사역동사 수동태 be seen to V, be made to V, 연습문제 20문항",
+  "h1": "5형식 수동태 워크북 PDF – 지각·사역동사 수동태와 연습문제 20문항",
+  "sub": "목적격보어는 그대로, 동사원형 보어는 to V로 — let은 be allowed to까지",
+  "desc": "5형식 문장의 수동태(be called, be elected, be told to V), 지각동사 수동태(be seen to V / -ing), 사역동사 수동태(be made to V, let → be allowed to)를 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "5형식 수동태",
+    "지각동사 수동태",
+    "사역동사 수동태",
+    "be made to",
+    "5형식 수동태 문제 pdf"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 수동태로 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "5형식 수동태는 목적어를 주어로 올리고 <b>목적격보어는 be p.p. 뒤에 그대로</b> 둬요. 단, 지각동사·사역동사(make)의 <b>동사원형 보어는 to V</b>로 바꾸고, let은 <b>be allowed to</b>로 써요.",
+  "sections": [
+    {
+      "h": "① 5형식 수동태는 어떻게 만드나요?",
+      "body": "목적어가 주어 자리로 오고, 명사·형용사·to V 보어는 be p.p. 뒤에 그대로 남아요.",
+      "head": [
+        "보어",
+        "규칙",
+        "예문"
+      ],
+      "rows": [
+        [
+          "명사 보어",
+          "be p.p. 뒤에 그대로",
+          {
+            "en": "The puppy <b class=\"k\">is called</b> Coco.",
+            "ko": "그 강아지는 코코라고 불린다."
+          }
+        ],
+        [
+          "형용사 보어",
+          "be p.p. 뒤에 그대로",
+          {
+            "en": "The room <b class=\"k\">was kept</b> warm by the heater.",
+            "ko": "방은 난로 덕분에 따뜻하게 유지되었다."
+          }
+        ],
+        [
+          "to V 보어",
+          "be p.p. 뒤에 그대로",
+          {
+            "en": "I <b class=\"k\">was told to</b> wait outside.",
+            "ko": "나는 밖에서 기다리라는 말을 들었다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 지각동사 수동태는 어떻게 쓰나요?",
+      "body": "see·hear·watch의 동사원형 보어는 수동태에서 to V가 되고, -ing 보어는 그대로 남아요.",
+      "head": [
+        "능동태",
+        "수동태",
+        "예문"
+      ],
+      "rows": [
+        [
+          "see + O + 동사원형",
+          "be seen to V",
+          {
+            "en": "He <b class=\"k\">was seen to enter</b> the library.",
+            "ko": "그가 도서관에 들어가는 것이 목격되었다."
+          }
+        ],
+        [
+          "hear + O + -ing",
+          "be heard -ing",
+          {
+            "en": "She <b class=\"k\">was heard singing</b> in her room.",
+            "ko": "그녀가 방에서 노래하는 소리가 들렸다."
+          }
+        ],
+        [
+          "원형 그대로 쓰면",
+          "틀림 — to 필요",
+          {
+            "en": "He was seen enter the library. (X)",
+            "ko": "be seen 뒤에 동사원형은 쓸 수 없다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 사역동사 수동태는 어떻게 쓰나요?",
+      "body": "make는 be made to V, let은 be allowed to V로 쓰고, have는 보통 수동태로 쓰지 않아요.",
+      "head": [
+        "능동태",
+        "수동태",
+        "예문"
+      ],
+      "rows": [
+        [
+          "make + O + 동사원형",
+          "be made to V",
+          {
+            "en": "We <b class=\"k\">were made to</b> clean the classroom.",
+            "ko": "우리는 교실을 청소하게 되었다(억지로)."
+          }
+        ],
+        [
+          "let + O + 동사원형",
+          "be allowed to V",
+          {
+            "en": "I <b class=\"k\">was allowed to</b> use the phone.",
+            "ko": "나는 전화를 써도 된다고 허락받았다."
+          }
+        ],
+        [
+          "help + O + (to) V",
+          "be helped to V",
+          {
+            "en": "She <b class=\"k\">was helped to</b> carry the box.",
+            "ko": "그녀는 상자 나르는 것을 도움받았다."
+          }
+        ],
+        [
+          "have + O + 동사원형",
+          "보통 수동태로 안 씀",
+          {
+            "en": "We <b class=\"k\">were asked to</b> read aloud.",
+            "ko": "우리는 소리 내어 읽으라는 요청을 받았다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "He was seen (cross / to cross) the street.",
+      "a": "<b>to cross</b> — 지각동사 수동태는 to V"
+    },
+    {
+      "q": "We were made (clean / to clean) the gym.",
+      "a": "<b>to clean</b> — be made to V"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: I was let to stay up late.",
+      "a": "<b>was let → was allowed</b> — let은 be allowed to"
+    },
+    {
+      "q": "The baby was heard (cry / crying) at night.",
+      "a": "<b>crying</b> — be heard -ing"
+    }
+  ],
+  "tip": "<b>be made / be seen 뒤에 동사원형을 그대로 쓰는 실수</b>가 가장 많아요. 능동태의 원형 보어는 수동태에서 반드시 to V가 된다고 기억하세요.",
+  "faq": [
+    {
+      "q": "지각동사 수동태에서 왜 to가 생기나요?",
+      "a": "능동태에서는 지각동사 뒤에 동사원형을 쓰지만, 수동태 be seen·be heard 뒤에는 동사원형을 바로 쓸 수 없어서 to V로 바꿔요. -ing 보어는 수동태에서도 그대로 써요."
+    },
+    {
+      "q": "let과 have는 수동태로 어떻게 쓰나요?",
+      "a": "let은 수동태로 쓰지 않고 be allowed to V로 바꿔 써요. have + 목적어 + 동사원형도 보통 수동태로 쓰지 않고, 뜻에 따라 be asked to V 같은 표현으로 바꿔요."
+    },
+    {
+      "q": "5형식 수동태 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

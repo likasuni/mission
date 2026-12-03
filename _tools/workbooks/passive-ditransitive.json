@@ -1,0 +1,180 @@
+{
+  "no": 23,
+  "slug": "passive-ditransitive",
+  "stem": "4형식_수동태",
+  "date": "2026-12-05",
+  "name": "4형식 수동태",
+  "level": "중·고등 어법",
+  "tags": [
+    "수동태",
+    "4형식",
+    "간접목적어"
+  ],
+  "title": "4형식 수동태 워크북 PDF – 간접목적어·직접목적어 주어, to/for/of 전치사, 연습문제 20문항",
+  "h1": "4형식 수동태 워크북 PDF – 수동태 두 가지와 전치사 to/for/of 연습문제 20문항",
+  "sub": "사람 주어 수동태와 사물 주어 수동태 — give는 to, make·buy는 for, ask는 of까지",
+  "desc": "4형식 문장(give, send, show, teach, make, buy, ask)을 수동태로 바꾸는 두 가지 방법, 직접목적어가 주어일 때 쓰는 전치사 to/for/of, 사람을 주어로 쓸 수 없는 동사를 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "4형식 수동태",
+    "4형식 수동태 전치사",
+    "수동태 to for of",
+    "간접목적어 수동태",
+    "4형식 수동태 문제 pdf"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 수동태로 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "4형식은 목적어가 두 개라서 수동태도 <b>두 가지</b>예요. 사람(간접목적어)이 주어면 <b>be p.p. + 사물</b>, 사물(직접목적어)이 주어면 <b>be p.p. + to/for/of + 사람</b>이에요. make·buy·cook·get은 <b>사물 주어 수동태만</b> 써요.",
+  "sections": [
+    {
+      "h": "① 4형식 수동태는 두 가지로 만들 수 있나요?",
+      "body": "give·send·show·teach·tell은 사람과 사물 중 어느 쪽을 주어로 해도 수동태를 만들 수 있어요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "사람(간접목적어) 주어",
+          "be p.p. + 사물",
+          {
+            "en": "I <b class=\"k\">was given</b> a new bag by my aunt.",
+            "ko": "나는 이모에게 새 가방을 받았다."
+          }
+        ],
+        [
+          "사물(직접목적어) 주어",
+          "be p.p. + to + 사람",
+          {
+            "en": "A new bag <b class=\"k\">was given to</b> me by my aunt.",
+            "ko": "새 가방이 이모에 의해 나에게 주어졌다."
+          }
+        ],
+        [
+          "남은 목적어는 그대로",
+          "be p.p. 뒤에 명사",
+          {
+            "en": "We <b class=\"k\">were taught</b> history by Mr. Han.",
+            "ko": "우리는 한 선생님께 역사를 배웠다."
+          }
+        ],
+        [
+          "by 행위자 생략",
+          "누가 했는지 불분명할 때",
+          {
+            "en": "Each student <b class=\"k\">was given</b> a name card.",
+            "ko": "학생마다 이름표가 주어졌다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 사물이 주어일 때 전치사는 무엇을 쓰나요?",
+      "body": "동사에 따라 to, for, of가 정해져 있어요. 능동태 3형식으로 바꿀 때 쓰는 전치사와 같아요.",
+      "head": [
+        "동사",
+        "전치사",
+        "예문"
+      ],
+      "rows": [
+        [
+          "give, send, show, teach, tell",
+          "to (~에게)",
+          {
+            "en": "The letter <b class=\"k\">was sent to</b> him yesterday.",
+            "ko": "그 편지는 어제 그에게 보내졌다."
+          }
+        ],
+        [
+          "make, buy, cook, get",
+          "for (~을 위해)",
+          {
+            "en": "A cake <b class=\"k\">was made for</b> us by Dad.",
+            "ko": "케이크가 아빠에 의해 우리를 위해 만들어졌다."
+          }
+        ],
+        [
+          "ask",
+          "of (~에게)",
+          {
+            "en": "A hard question <b class=\"k\">was asked of</b> the guide.",
+            "ko": "어려운 질문 하나가 그 안내원에게 던져졌다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 사람을 주어로 쓸 수 없는 동사가 있나요?",
+      "body": "make·buy·cook·get처럼 for를 쓰는 동사는 사물(직접목적어)만 주어로 써요.",
+      "head": [
+        "동사",
+        "규칙",
+        "예문"
+      ],
+      "rows": [
+        [
+          "make, buy, cook, get",
+          "사물 주어만 가능",
+          {
+            "en": "A cap <b class=\"k\">was bought for</b> me. (I was bought a cap. X)",
+            "ko": "모자 하나가 나를 위해 구입되었다."
+          }
+        ],
+        [
+          "give, show, tell 등",
+          "사람·사물 주어 둘 다 가능",
+          {
+            "en": "She <b class=\"k\">was shown</b> the photo. / The photo <b class=\"k\">was shown to</b> her.",
+            "ko": "그녀는 그 사진을 보았다. / 그 사진이 그녀에게 보여졌다."
+          }
+        ],
+        [
+          "전치사 고르는 법",
+          "to 이동 · for 위해 · of 질문",
+          {
+            "en": "Lunch <b class=\"k\">was cooked for</b> the kids.",
+            "ko": "점심이 아이들을 위해 요리되었다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "A gift card was given (to / for) the winner.",
+      "a": "<b>to</b> — give는 to"
+    },
+    {
+      "q": "This sweater was made (to / for) me by Grandma.",
+      "a": "<b>for</b> — make는 for"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: A cookie was bought to me by my brother.",
+      "a": "<b>to → for</b> — buy는 for"
+    },
+    {
+      "q": "A strange question was asked (of / to) the guide.",
+      "a": "<b>of</b> — ask는 of"
+    }
+  ],
+  "tip": "<b>make·buy를 사람 주어 수동태로 쓰는 실수</b>(I was made a sandwich)가 가장 많아요. for를 쓰는 동사는 사물만 주어로 쓴다고 기억하세요.",
+  "faq": [
+    {
+      "q": "4형식 수동태는 왜 두 가지인가요?",
+      "a": "4형식에는 간접목적어(사람)와 직접목적어(사물)가 둘 다 있어서, 둘 중 하나를 주어로 올려 수동태를 만들 수 있어요. 사람이 주어면 사물은 be p.p. 뒤에 그대로 남고, 사물이 주어면 사람 앞에 to/for/of를 붙여요."
+    },
+    {
+      "q": "4형식 수동태에서 to, for, of는 어떻게 고르나요?",
+      "a": "give·send·show·teach·tell은 to, make·buy·cook·get은 for, ask는 of를 써요. 특히 for를 쓰는 동사는 사람을 주어로 한 수동태를 만들지 않아요."
+    },
+    {
+      "q": "4형식 수동태 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}
