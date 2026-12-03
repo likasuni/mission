@@ -1,0 +1,233 @@
+{
+  "no": 110,
+  "cat": "vocab",
+  "slug": "confusing-words-10",
+  "stem": "어휘_헷갈리는_어휘_10",
+  "date": "2026-12-04",
+  "name": "헷갈리는 어휘 ⑩ moderate·modest 등 8쌍",
+  "level": "중·고등 어휘",
+  "tags": [
+    "혼동 어휘",
+    "어휘",
+    "수능 어휘"
+  ],
+  "title": "혼동 어휘 워크북 PDF – responsible responsive, competent competitive, moderate modest 차이와 연습문제 20문항",
+  "h1": "혼동 어휘 워크북 PDF – responsible responsive, moderate modest 차이와 연습문제 20문항",
+  "sub": "끝부분으로 갈리는 형용사 짝 + 철자가 닮은 형용사 짝 — 구별 요령 + 연습문제 + 정답·해설",
+  "desc": "responsible/responsive, competent/competitive, terrible/terrific, comparable/comparative, moderate/modest, primary/primitive, prominent/permanent, formal/former 8쌍의 뜻 차이와 구별 요령, 모의고사 어휘 문항 형식의 연습문제 20문항과 정답·해설을 담은 수업용 혼동 어휘 워크북 PDF. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "혼동 어휘 워크북",
+    "혼동 어휘 pdf",
+    "responsible responsive 차이",
+    "competent competitive 차이",
+    "terrible terrific 차이",
+    "comparable comparative 차이",
+    "moderate modest 차이",
+    "primary primitive 차이",
+    "prominent permanent 차이",
+    "formal former 차이"
+  ],
+  "pack_short": "A4 4쪽 · 8쌍 · 20문항",
+  "pack": [
+    "어휘 정리 1쪽 (헷갈리는 8쌍 · 뜻 · 예문 · 구별 요령)",
+    "연습문제 20문항: 알맞은 말 고르기 8 · 쓰임이 틀린 낱말 고치기 5 · 빈칸 채우기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "같은 뿌리에서 나온 형용사는 <b>끝부분(-ible·-ive, -ent·-itive, -able·-ative)</b>으로, 철자가 닮은 형용사는 <b>가운데·끝의 한두 글자</b>로 뜻이 달라져요.",
+  "sections": [
+    {
+      "h": "① 끝부분으로 갈리는 형용사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "responsible",
+          "책임이 있는, 책임감 있는",
+          {
+            "en": "Who is <b class=\"k\">responsible</b> for this mess?",
+            "ko": "이 엉망인 상태는 누구 책임인가요?"
+          }
+        ],
+        [
+          "responsive",
+          "반응이 빠른, 잘 반응하는",
+          {
+            "en": "The staff were <b class=\"k\">responsive</b> to our needs.",
+            "ko": "직원들은 우리의 요구에 바로 반응했다."
+          }
+        ],
+        [
+          "competent",
+          "유능한, 능숙한",
+          {
+            "en": "She is a <b class=\"k\">competent</b> doctor.",
+            "ko": "그녀는 유능한 의사이다."
+          }
+        ],
+        [
+          "competitive",
+          "경쟁하는, 경쟁력 있는",
+          {
+            "en": "The job market is very <b class=\"k\">competitive</b>.",
+            "ko": "취업 시장은 경쟁이 매우 심하다."
+          }
+        ],
+        [
+          "terrible",
+          "끔찍한, 형편없는",
+          {
+            "en": "The weather was <b class=\"k\">terrible</b> all week.",
+            "ko": "일주일 내내 날씨가 끔찍했다."
+          }
+        ],
+        [
+          "terrific",
+          "아주 좋은, 훌륭한",
+          {
+            "en": "You did a <b class=\"k\">terrific</b> job!",
+            "ko": "정말 훌륭하게 해냈구나!"
+          }
+        ],
+        [
+          "comparable",
+          "비슷한, 견줄 만한",
+          {
+            "en": "The two cities are <b class=\"k\">comparable</b> in size.",
+            "ko": "두 도시는 크기가 비슷하다."
+          }
+        ],
+        [
+          "comparative",
+          "비교의, 상대적인",
+          {
+            "en": "He did a <b class=\"k\">comparative</b> study of two cities.",
+            "ko": "그는 두 도시를 비교하는 연구를 했다."
+          }
+        ]
+      ],
+      "tips": [
+        "responsible 책임이 있는(for) / responsive 잘 반응하는(to: respond 반응하다)",
+        "competent 유능한(능력) / competitive 경쟁하는(compete 경쟁하다)",
+        "terrible 끔찍한(나쁜 뜻) / terrific 아주 좋은(좋은 뜻)",
+        "comparable 견줄 만한(to·with) / comparative 비교의(비교하는 방식)"
+      ]
+    },
+    {
+      "h": "② 철자가 닮은 형용사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "moderate",
+          "적당한, 중간 정도의",
+          {
+            "en": "We walked at a <b class=\"k\">moderate</b> speed.",
+            "ko": "우리는 적당한 속도로 걸었다."
+          }
+        ],
+        [
+          "modest",
+          "겸손한, 그리 크지 않은",
+          {
+            "en": "She is <b class=\"k\">modest</b> about her success.",
+            "ko": "그녀는 자신의 성공에 대해 겸손하다."
+          }
+        ],
+        [
+          "primary",
+          "주된, 첫째의",
+          {
+            "en": "Safety is our <b class=\"k\">primary</b> concern.",
+            "ko": "안전이 우리의 가장 큰 관심사이다."
+          }
+        ],
+        [
+          "primitive",
+          "원시의, 원시적인",
+          {
+            "en": "<b class=\"k\">Primitive</b> people used stone tools.",
+            "ko": "원시인들은 돌 도구를 썼다."
+          }
+        ],
+        [
+          "prominent",
+          "눈에 띄는, 저명한",
+          {
+            "en": "He is a <b class=\"k\">prominent</b> scientist.",
+            "ko": "그는 저명한 과학자이다."
+          }
+        ],
+        [
+          "permanent",
+          "영구적인, 오래가는",
+          {
+            "en": "She finally found a <b class=\"k\">permanent</b> job.",
+            "ko": "그녀는 마침내 정규직을 구했다."
+          }
+        ],
+        [
+          "formal",
+          "격식 있는, 공식적인",
+          {
+            "en": "Wear <b class=\"k\">formal</b> clothes to the interview.",
+            "ko": "면접에는 격식 있는 옷을 입으세요."
+          }
+        ],
+        [
+          "former",
+          "이전의, 전임의",
+          {
+            "en": "The <b class=\"k\">former</b> mayor attended the event.",
+            "ko": "전 시장이 그 행사에 참석했다."
+          }
+        ]
+      ],
+      "tips": [
+        "moderate 적당한(양·정도) / modest 겸손한(사람의 태도)",
+        "primary 주된·첫째의(prime 첫째) / primitive 원시의(아주 옛날)",
+        "prominent 눈에 띄는·저명한 / permanent 영구적인(반대말 temporary)",
+        "formal 격식 있는(form 형식) / former 이전의(before 와 같은 방향)"
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "Parents are (responsible / responsive) for their children's safety.",
+      "a": "<b>responsible</b> — '책임이 있는' (responsible for)"
+    },
+    {
+      "q": "Our prices are (competent / competitive), so many customers choose us.",
+      "a": "<b>competitive</b> — 가격이 '경쟁력 있는'"
+    },
+    {
+      "q": "쓰임 고치기: In <u>primary</u> times, people lived in caves and hunted animals.",
+      "a": "<b>primary → primitive</b> — 동굴에 살던 '원시' 시대"
+    },
+    {
+      "q": "쓰임 고치기: You should use <u>former</u> language when you write to your teacher.",
+      "a": "<b>former → formal</b> — '격식 있는' 말"
+    }
+  ],
+  "tip": "학생들이 가장 많이 틀리는 건 <b>competent와 competitive</b>예요. 사람의 <b>능력</b>을 말하면 competent, <b>경쟁</b>(시장·가격·시험·승부욕)을 말하면 competitive — 뒤 문장이 '잘 해낸다'인지 '이기려 한다'인지 보면 돼요. terrible·terrific 은 뜻이 정반대라 모의고사 '문맥상 적절하지 않은 낱말' 문항처럼 바꿔 놓으면 글의 흐름이 뒤집혀요.",
+  "faq": [
+    {
+      "q": "responsible과 responsive는 어떻게 구별하나요?",
+      "a": "responsible은 '책임이 있는'으로 뒤에 for가, responsive는 '잘 반응하는'으로 뒤에 to가 자주 와요. responsive는 respond(반응하다)에서 왔다고 기억하면 쉬워요."
+    },
+    {
+      "q": "competent와 competitive는 어떻게 구별하나요?",
+      "a": "competent는 '유능한'으로 사람의 능력을 말하고, competitive는 '경쟁하는, 경쟁력 있는'으로 compete(경쟁하다)에서 왔어요. 시장·가격·시험 이야기면 competitive, 일을 잘하는 사람 이야기면 competent예요."
+    },
+    {
+      "q": "워크북은 어떻게 받나요?",
+      "a": "자료실 페이지에서 카카오로 로그인한 뒤 [워크북 PDF 받기]를 누르면 카톡 '나와의 채팅'으로 A4 PDF를 보내 드려요. 문법 워크북 하루 1개, 어휘 워크북 하루 1개를 따로 받을 수 있어요."
+    }
+  ]
+}
