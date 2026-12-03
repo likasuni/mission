@@ -1,0 +1,37 @@
+{
+  "school": "hatap-ms",
+  "exam": "2026-2-fin-g1",
+  "date": "2026-12-03",
+  "n": "18",
+  "type": "어법 (that 생략)",
+  "points": "4점",
+  "answer": "①",
+  "title": "모양은 같은 that, 역할이 다르다",
+  "keywords": [
+    "하탑중 1학년 영어 내신",
+    "하탑중 2학기 기말고사 영어",
+    "하탑중 영어 기출",
+    "하탑중 영어 that 생략",
+    "중1 영어 접속사 that 대명사 that"
+  ],
+  "lead": "하탑중 2026학년도 2학기 2차 정기시험(1학년 영어) 18번은 밑줄 친 that 중 생략할 수 없는 것을 고르는 4점 문항이에요. ①의 that은 '그것'이라는 대명사라 생략할 수 없어서 정답은 ①이에요.",
+  "sections": [
+    [
+      "보기 판단",
+      "① We believed <b>that</b> was not true. — that이 was의 주어(그것)라 생략 불가 ✗ / ② Who guessed that John liked her? ③ I want to say that you are special. ④ Kate thought that English was fun. ⑤ We heard that Kate would get married. — 모두 목적어 자리 명사절을 이끄는 접속사 that이라 생략 가능 ○"
+    ],
+    [
+      "핵심 원리",
+      "동사 뒤에서 '~라는 것'을 이끄는 <b>접속사 that</b>은 생략할 수 있어요. that 뒤에 주어 + 동사가 다 있으면 접속사예요. that 뒤에 바로 동사가 오면 that 자체가 주어(대명사)라서 빼면 문장이 무너져요."
+    ],
+    [
+      "함정 포인트",
+      "다섯 문장이 모두 '동사 + that' 모양이라 겉모습으로는 구별이 안 돼요. that을 빼고 읽어 보면 ①만 'We believed was not true'로 주어가 없어져요."
+    ],
+    [
+      "다음 시험 대비법",
+      "that이 나오면 '빼고 읽어도 문장이 되나?'를 확인하는 습관을 들여요. 접속사·대명사·지시형용사 that을 예문으로 한 번씩 써 봐요."
+    ]
+  ],
+  "tip": "that 바로 뒤에 동사가 오면 그 that은 빼면 안 돼요."
+}
