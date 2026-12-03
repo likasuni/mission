@@ -37,6 +37,9 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function li(a) { return a.map(function (x) { return '<li><a href="' + S + esc(x[0]) + '">' + esc(x[1]) + '</a></li>'; }).join(''); }
   var h = HERO;
+  // 직접 광고: 세 사이트 입구 아래 · 최근 영어 모의고사 위 (2026-12-03 원장님). 블로그(likasuni.com)에서만, 슬롯은 요청 게시판과 같은 8157681795
+  var ON_BLOG = /(^|\.)likasuni\.com$/.test(location.hostname) && location.hostname !== 'data.likasuni.com';
+  if (ON_BLOG) h += '<div class="lk-ad" style="box-sizing:border-box;width:100%;max-width:100%;overflow:hidden;margin-top:14px;text-align:center"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3951386769813957" data-ad-slot="8157681795" data-ad-format="auto" data-full-width-responsive="true"></ins></div>';
   if (D.moe.length) h += '<div class="sec"><div class="sec-hd"><b>최근 영어 모의고사</b><span>해설 · 분석노트 · 변형문제 · 단어</span><a href="' + S + '/english/">전체 회차 \u203a</a></div><div class="moe">'
     + D.moe.map(function (x) {
       var m = /^(\d{4})(?:년|학년도)\s*(\d+월|수능)?\s*(고\d)?/.exec(x[1]) || [];
@@ -55,6 +58,10 @@
     + WT.map(function (t, i) { return '<div data-t="' + t[0] + '"' + (i ? '' : ' class="on"') + '><h3>' + t[1] + '</h3><ul>' + li(D[t[0]]) + '</ul><a class="all" href="' + S + t[2] + '">' + t[1] + ' 전체 보기 →</a></div>'; }).join('')
     + '</div><p class="sec-ft">원하는 주제가 없으면 <a href="' + S + '/workbook/#wb-ask">워크북 요청하기</a> — 만들어서 카톡으로 보내 드려요.</p></div>';
   root.innerHTML = h;
+  if (root.querySelector('.lk-ad ins')) {
+    if (!document.querySelector('script[src*="adsbygoogle.js"]')) { var ld = document.createElement('script'); ld.async = true; ld.crossOrigin = 'anonymous'; ld.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3951386769813957'; document.head.appendChild(ld); }
+    try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+  }
   [].forEach.call(root.querySelectorAll('.wbt button'), function (b) { b.onclick = function () { var t = b.getAttribute('data-t');
     [].forEach.call(root.querySelectorAll('.wbt button, .wb>div'), function (x) { x.classList.toggle('on', x.getAttribute('data-t') === t); }); }; });
   // 큰 띠를 화면 양 끝까지: 블로그 본문 폭 밖으로 띠만 넓히고, 안쪽 글은 본문 폭에 맞춰요
