@@ -40,6 +40,46 @@
     ]
   },
   {
+    "id": "grammar-g2",
+    "kind": "grammar",
+    "date": "2026-12-04",
+    "title": "수능문법 실전문제 고2 · 챕터별",
+    "tag": "고2 · 문법교재 · 학생용 / 교사용",
+    "spec": "고2 모의고사 기출 어법 151제 · 11개 챕터 · PDF 204쪽",
+    "price": 9900,
+    "price_label": "판매가",
+    "points": [
+      "고2 모의고사 기출 어법 151제(2020~2026년 고2 학력평가)를 출제 문법별 11개 챕터로 묶었어요",
+      "챕터마다 핵심 문법 규칙과 ○/× 기출 예문, 문항마다 문법 정리 노트",
+      "책 뒤에 전 문항 정답 및 해설(해설·해석·어휘)",
+      "교사용: 문항마다 정답 표시와 선택지별 모범 답안(구문 분석·해석), 지문 단어 뜻",
+      "학생용은 개인 학습용, 교사용은 구매한 선생님 본인 수업용(담당 학생용 인쇄 가능)"
+    ],
+    "items": "01 주어-동사 수일치 21 · 02 문장의 동사 vs 준동사 18 · 03 병렬 구조 9 · 04 능동 vs 수동 / 분사 21 · 05 to부정사 · 동명사 7 · 06 보어와 수식어 4 · 07 what vs that 7 · 08 관계대명사 vs 관계부사 18 · 09 접속사 · 전치사 11 · 10 대명사 · 재귀대명사 · 대동사 7 · 11 실전 종합(네모 어법) 28",
+    "thumb": "/sale/img/grammar-g2-s.jpg",
+    "previews": [
+      {
+        "cap": "학생용 미리보기 — 첫 문항 쪽",
+        "img": "/sale/img/grammar-g2-s-preview.jpg"
+      },
+      {
+        "cap": "교사용 미리보기 — 첫 문항 모범 답안 쪽",
+        "img": "/sale/img/grammar-g2-t-preview.jpg"
+      }
+    ],
+    "buy": "https://contents.premium.naver.com/likasuni/cocos/contents/261204072241895ys",
+    "buys": [
+      {
+        "label": "학생용",
+        "url": "https://contents.premium.naver.com/likasuni/cocos/contents/261204072241895ys"
+      },
+      {
+        "label": "교사용",
+        "url": "https://contents.premium.naver.com/likasuni/cocos/contents/261204074202126vs"
+      }
+    ]
+  },
+  {
     "kind": "note",
     "id": "2026-10-go2",
     "date": "2026-12-02",
