@@ -338,6 +338,9 @@ def run(dry=False, force=False):
             log('발행 시간(08:25~20:00)이 아니라 쉬어요'); return 0
     if not dry:
         git('pull', '--no-rebase', '-q')
+    if os.path.exists(os.path.join(QUEUE, 'PAUSED')):      # 멈춤 표시 파일이 있으면 아무것도 올리지 않아요
+        log('멈춤 상태예요 (_tools/threads_queue/PAUSED). 다시 켜려면 이 파일을 지워요.')
+        return 0
     st = load_state()
 
     # 1) 답글만 빠진 글이 있으면 답글부터
