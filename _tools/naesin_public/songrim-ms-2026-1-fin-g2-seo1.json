@@ -1,0 +1,43 @@
+{
+  "school": "songrim-ms",
+  "exam": "2026-1-fin-g2",
+  "date": "2026-12-03",
+  "n": "seo1",
+  "label": "서술형 1",
+  "type": "서술형 (자유 영작 · 조건 4개)",
+  "points": "배점 미공개",
+  "answer": "예시 답안: Messi is a great player who never gave up on his dream. His story is remembered by many people because he achieved success through effort and patience.",
+  "title": "25단어 이상 + 관계대명사 + 수동태 + 지정 어휘 2개",
+  "keywords": [
+    "송림중 2학년 영어 내신",
+    "송림중 1학기 기말고사 영어",
+    "송림중 영어 기출",
+    "YBM 박준언 중2 3과",
+    "중2 영어 서술형 자유 영작",
+    "관계대명사 수동태 영작"
+  ],
+  "lead": "송림중 2026학년도 1학기 기말고사(2학년 영어) 서술형은 학교 프린트 메시 글을 읽고 느낀 점을 조건에 맞게 영어로 쓰는 자유 영작이에요. 분량·문장 수·문법·어휘 조건 네 가지를 동시에 지켜야 해요.",
+  "sections": [
+    [
+      "조건",
+      [
+        "25단어 이상, 문장 2개 이상",
+        "관계대명사와 수동태를 각각 1개 이상",
+        "overcome, difficulty, inspire, success, achieve, effort, patience, self-belief, challenge, opportunity 중 2개 이상(필요하면 변형)"
+      ]
+    ],
+    [
+      "쓰는 순서",
+      "① 하고 싶은 말을 우리말 두 문장으로 정해요 → ② 한 문장에 <b>who/which</b>, 다른 문장에 <b>be p.p.</b>를 넣어요 → ③ 지정 어휘 2개를 넣고 → ④ 단어 수를 세요."
+    ],
+    [
+      "감점 포인트",
+      "시제(overcame처럼 과거형), 3인칭 단수, 수동태의 be동사 빠뜨리기, 25단어 미만. 내용이 좋아도 조건 하나가 빠지면 감점돼요."
+    ],
+    [
+      "다음 시험 대비법",
+      "단원 문법 두 개를 넣어 <b>3~4문장 짧은 글</b>을 쓰는 연습을 해 보고, 조건 체크리스트로 스스로 점검해요."
+    ]
+  ],
+  "tip": "다 쓰고 나서 조건마다 밑줄을 그어 확인하면 빠뜨린 조건이 바로 보여요."
+}
