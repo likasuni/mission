@@ -63,7 +63,7 @@
       var cap = proof.querySelector('figcaption small') || proof.querySelector('figcaption');
       var eye = proof.querySelector('.cx-eyebrow'), h3 = proof.querySelector('h3'), para = h3 && h3.nextElementSibling, link = proof.querySelector('.cx-textlink');
       // 처음 모습(VOCA Writing)을 그대로 기억해 두었다가 VOCA 탭에서 되돌림
-      TAB['/2026/07/voca-writing.html'] = [eye ? eye.innerHTML : '', h3 ? h3.innerHTML : '', para ? para.innerHTML : '', link ? link.textContent : '', img.getAttribute('src'), cap ? cap.textContent : ''];
+      TAB['/2026/07/voca-writing.html'] = [eye ? eye.innerHTML : '', h3 ? h3.innerHTML : '', para ? para.innerHTML : '', link ? link.textContent : '', img.currentSrc || img.getAttribute('src'), cap ? cap.textContent : ''];
       var tabs = [].filter.call(box.querySelectorAll('a'), function (a) { return TAB[a.pathname]; });
       function show(a) {
         var t = TAB[a.pathname];
