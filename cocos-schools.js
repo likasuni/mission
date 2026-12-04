@@ -26,9 +26,24 @@
       ['듣기시험', '/2026/07/1_02052474834.html'],
       ['서술형·논술형', '/2026/02/blog-post_10.html'],
       ['모의고사', '/2026/10/blog-post_886.html'],
+      ['월말평가', '/2026/12/1-grammar-1-25.html'],
       ['리카수니 어법강의', 'https://www.youtube.com/playlist?list=PLQ-BbH7phea_tR2WCozQAPsw1g9FkPciT']
     ];
     var here = location.pathname;
+    // 첫 화면 'LEARNING IN PRACTICE' 버튼(테마 .cx-records)에 테마에 없는 버튼을 어법강의 앞에 더함 (2026-12-04 월말평가)
+    function addFront() {
+      var box = document.querySelector('.cx-records');
+      if (!box) return false;
+      var lec = document.getElementById('cocos-lecture');
+      REC.forEach(function (r) {
+        if (r[1].indexOf('http') === 0 || r[0] === 'VOCA Writing') return;
+        if ([].some.call(box.querySelectorAll('a'), function (x) { return x.getAttribute('href').indexOf(r[1]) >= 0; })) return;
+        var a = document.createElement('a'); a.className = ''; a.href = r[1]; a.textContent = r[0];
+        box.insertBefore(a, lec && lec.parentNode === box ? lec : null);
+      });
+      return true;
+    }
+    if (here === '/' || here === '/index.html') { if (!addFront()) document.addEventListener('DOMContentLoaded', addFront); return; }
     if (!REC.some(function (r) { return r[1] === here; })) return;
     function bar(pos) {
       var d = document.createElement('nav');
