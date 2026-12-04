@@ -16,6 +16,42 @@
     st.textContent = 'html body,body h1,body h2,body h3,body h4,body h5,body p,body li,body a,body button,body input,body textarea,body select,body label,body td,body th,body blockquote,body strong,body b,body em,body small,body div:not([class*="icon"]),body span:not([class*="icon"]){font-family:' + PF + '!important}body{letter-spacing:-.01em}';
     document.head.appendChild(st);
   })();
+  // 메뉴·선생님 소개 보강 (2026-12-05 원장님, 홈페이지 점검 추천안):
+  // ① 메뉴 '학교별 내신 > 영어 내신'에 빠진 학교(하탑중·야탑중·송림중·판교고·야탑고) 태그 페이지를 같은 모양으로 더해요.
+  // ② 교육청 선행교육 광고 점검 규칙(2026-11-15)에 맞게 첫 화면 선생님 칸의 '선행'·'예비중1' 표현을 실제 학년으로 바꿔요.
+  //    (테마 원문은 그대로라 원장님이 테마를 고치시면 이 부분은 할 일이 없어져요)
+  (function () {
+    var L = '/search/label/';
+    var ADD = [['하탑중', '중등 · 기출 문항 분석', '매송중'], ['야탑중', '중등 · 기출 문항 분석', '매송중'], ['송림중', '중등 · 기출 문항 분석', '매송중'],
+               ['판교고', '고등 · 기출 문항 분석', '송림고'], ['야탑고', '고등 · 내신 분석', '송림고']];
+    var WORD = [['고등 선행', '고등 준비'], ['예비중1 ~ 중3', '초6 ~ 중3'], ['예비중1', '초6'], ['예비고1', '중3']];
+    function menu() {
+      var grids = document.querySelectorAll('.cgm-grid');
+      [].forEach.call(grids, function (g) {
+        var links = [].slice.call(g.querySelectorAll('a'));
+        if (!links.some(function (a) { return /%EC%98%81%EC%96%B4%EB%82%B4%EC%8B%A0|영어내신/.test(a.getAttribute('href') || ''); })) return;
+        ADD.slice().reverse().forEach(function (r) {
+          var href = 'https://www.cocosedu.co.kr' + L + encodeURIComponent(r[0] + ' 영어내신');
+          if (g.querySelector('a[href="' + href + '"]')) return;
+          var after = links.filter(function (a) { return a.textContent.indexOf(r[2] + ' 영어') === 0; })[0];
+          var a = document.createElement('a'); a.href = href;
+          a.innerHTML = '<b>' + r[0] + ' 영어 내신</b><small>' + r[1] + '</small>';
+          if (after && after.nextSibling) g.insertBefore(a, after.nextSibling); else g.appendChild(a);
+        });
+      });
+    }
+    function words() {
+      [].forEach.call(document.querySelectorAll('#cocos-teachers p, #cocos-teachers small, #cocos-teachers span'), function (e) {
+        if (e.children.length) return;
+        var t = e.textContent, n = t;
+        WORD.forEach(function (w) { n = n.split(w[0]).join(w[1]); });
+        if (n !== t) e.textContent = n;
+      });
+    }
+    function run() { menu(); words(); }
+    run();
+    if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
+  })();
   // 학습관리 글 버튼 줄 (2026-12-03 원장님): 첫 화면 'LEARNING IN PRACTICE' 칸의 버튼(단어시험·듣기시험·서술형·논술형·모의고사·어법강의)과
   // VOCA Writing 글에 들어가면, 본문 위·아래에 같은 버튼 줄을 그려 글끼리 바로 오가게 해요. 지금 보는 글은 남색으로 표시.
   // 버튼을 더하거나 바꾸려면 아래 REC 한 줄만 고치고 main·deploy.sh (원장님이 붙여 넣을 필요 없음).
@@ -43,8 +79,8 @@
         G + 'b/R29vZ2xl/AVvXsEidsXl2ulG4XVRwXQIeCC9tMAGlOV3bdTwM9YWK8_nNX5db_yqm4bF6dO6R-y4utYJkzvVR66tEcfMiQZ6yB6fwH2L7pEBQdEnT0mgozGA4YxwNMo1sC5vrL3jFN3nlUxeST76_eAZ13yDT61hZcPL_pxJ6ok2ajOsaJ3XsPEytF079v_DalfcYPkUG7EIH/s1200-rw/writing.jpeg', '코코스학원 서술형 첨삭 노트'],
       '/2026/10/blog-post_886.html': ['ENGLISH / MOCK EXAM', '시험 한 번을,<br>다음 공부의 기준으로.', '정해진 시간 안에 풀고 OMR까지 작성합니다. 매회 결과를 기록해 반복되는 오답 유형을 찾고 다음 수업에 반영합니다.', '모의고사 관리 사례 보기',
         G + 'b/R29vZ2xl/AVvXsEjHFy3IEJTy6XdAMZTXmOpp4-x01Ab0AZcreItJ95_3iMTjqaOmEo2z1LVo2YU2JvveZfuDfFk58JldpYYo3gwAt7mRGahe0XlXGzQp_AiEh4SVZ34AZez2HEKunIxu1Gk2lUcFTUe4AZlIOuzaIFP_hvKY4FLnfaEiNWrggoveL_gFUTlvCMRpOhiB1Hzq/s1200-rw/mock-exam.jpeg', '코코스학원 모의고사 시간'],
-      '/2026/12/1-grammar-1-25.html': ['ENGLISH / GRAMMAR TEST', '배운 문법을,<br>시험지 위에서 정확하게.', '예비중1 반은 천일문 중등 GRAMMAR 1을 마칠 때마다 25문항 월말평가를 봅니다. 서술형은 철자·마침표까지 채점합니다.', '월말평가 관리 사례 보기',
-        'https://data.likasuni.com/img/cocos/2026-12-monthly-test-class.jpg', '코코스학원 예비중1 월말평가 시간']
+      '/2026/12/1-grammar-1-25.html': ['ENGLISH / GRAMMAR TEST', '배운 문법을,<br>시험지 위에서 정확하게.', '초6 반은 천일문 중등 GRAMMAR 1을 마칠 때마다 25문항 월말평가를 봅니다. 서술형은 철자·마침표까지 채점합니다.', '월말평가 관리 사례 보기',
+        'https://data.likasuni.com/img/cocos/2026-12-monthly-test-class.jpg', '코코스학원 초6 월말평가 시간']
     };
     function addFront() {
       var box = document.querySelector('.cx-records');
