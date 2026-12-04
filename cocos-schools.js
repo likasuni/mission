@@ -44,7 +44,7 @@
       '/2026/10/blog-post_886.html': ['ENGLISH / MOCK EXAM', '시험 한 번을,<br>다음 공부의 기준으로.', '정해진 시간 안에 풀고 OMR까지 작성합니다. 매회 결과를 기록해 반복되는 오답 유형을 찾고 다음 수업에 반영합니다.', '모의고사 관리 사례 보기',
         G + 'b/R29vZ2xl/AVvXsEjHFy3IEJTy6XdAMZTXmOpp4-x01Ab0AZcreItJ95_3iMTjqaOmEo2z1LVo2YU2JvveZfuDfFk58JldpYYo3gwAt7mRGahe0XlXGzQp_AiEh4SVZ34AZez2HEKunIxu1Gk2lUcFTUe4AZlIOuzaIFP_hvKY4FLnfaEiNWrggoveL_gFUTlvCMRpOhiB1Hzq/s1200-rw/mock-exam.jpeg', '코코스학원 모의고사 시간'],
       '/2026/12/1-grammar-1-25.html': ['ENGLISH / GRAMMAR TEST', '배운 문법을,<br>시험지 위에서 정확하게.', '예비중1 반은 천일문 중등 GRAMMAR 1을 마칠 때마다 25문항 월말평가를 봅니다. 서술형은 철자·마침표까지 채점합니다.', '월말평가 관리 사례 보기',
-        'https://data.likasuni.com/img/cocos/2026-12-monthly-test-class.jpg', '코코스학원 예비중1 월말평가 시간 (얼굴 흐림)']
+        'https://data.likasuni.com/img/cocos/2026-12-monthly-test-class.jpg', '코코스학원 예비중1 월말평가 시간']
     };
     function addFront() {
       var box = document.querySelector('.cx-records');
@@ -86,6 +86,9 @@
         a.addEventListener('click', function (e) {
           if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
           e.preventDefault(); show(a);
+          // 휴대폰처럼 사진이 화면 위로 지나가 있으면 사진이 보이게 올려 줌
+          var r = img.getBoundingClientRect();
+          if (r.top < 60 || r.bottom > innerHeight) img.scrollIntoView({ behavior: 'smooth', block: 'center' });
         });
       });
       var first = tabs.filter(function (a) { return a.pathname === '/2026/07/voca-writing.html'; })[0];
