@@ -30,17 +30,68 @@
       ['리카수니 어법강의', 'https://www.youtube.com/playlist?list=PLQ-BbH7phea_tR2WCozQAPsw1g9FkPciT']
     ];
     var here = location.pathname;
-    // 첫 화면 'LEARNING IN PRACTICE' 버튼(테마 .cx-records)에 테마에 없는 버튼을 어법강의 앞에 더함 (2026-12-04 월말평가)
+    // 첫 화면 'LEARNING IN PRACTICE' 칸(테마 .cx-proof): 버튼을 탭처럼 — 누르면 왼쪽 사진·오른쪽 글·사례 링크가 그 기록으로 바뀜
+    // (2026-12-04 원장님). 사진은 각 글의 실제 수업 사진(듣기는 영상 캡처라 대표 그림). 페이지 이동은 아래 '… 사례 보기' 링크로.
+    // ⌘/Ctrl·가운데 클릭은 그대로 새 창 이동. 탭을 더하려면 TAB 에 한 줄 + REC 에 한 줄.
+    var G = 'https://blogger.googleusercontent.com/img/';
+    var TAB = {
+      '/2026/07/1_0969302791.html': ['ENGLISH / WORD TEST', '집에서 쓰고, 학원에서 시험 보고,<br>틀린 단어는 다시.', '매일 VOCA Writing 과제로 익힌 단어를 등원하자마자 시험 봅니다. 기준 점수에 못 미치면 복습 후 재시험을 보고 귀가합니다.', '단어시험 관리 사례 보기',
+        G + 'b/R29vZ2xl/AVvXsEhve9DU2gk3s2lrRHGfWJRKW5VSt8-QaaePtB6GwXrH2tfRxKv78G_gFE0xZ4uuqyGp-MYK1QL6ex0bl5obEtcjcgCzsRmlH1RiO94U1MepevvUIZ_seJd4fgAYpZ_EIQx6Oxv3y4niPvv0DdS9WTsqLBGBjhoKB4MLy2Q1eMnhlorAshpvXZZ6_s0FXsRm/s1200-rw/word-test.png', '코코스학원 초6 단어시험 시간'],
+      '/2026/07/1_02052474834.html': ['ENGLISH / LISTENING', '점수보다 먼저,<br>틀린 이유를 찾습니다.', '듣기 시험 후 대본을 직접 해석하고 정답의 근거 문장을 찾습니다. 소리·단어·문장 이해 중 어디서 놓쳤는지 구분합니다.', '듣기시험 관리 사례 보기',
+        G + 'b/R29vZ2xl/AVvXsEhlgruefxN_h6cFM030rfuMNMZVO_ElaSlSHj5F5QsJ7pdPCMsDAstFlAsrapzWJ0reF-7TQFfOyWqmfMwM9XkjpNk2r5cu1d4bUFn5sHzkhZJmn1zv0rilo17PhoXD4nCX9TubLE-NiCzugjlMgCCJ5Yt3cP_DyfqizHFHQLzTTi_ubN17gaf0e9r8FBK8/s1200-rw/listening-test.png', '코코스학원 듣기 평가 오답 관리'],
+      '/2026/02/blog-post_10.html': ['ENGLISH / WRITING', '직접 쓰고,<br>고쳐 쓰며 완성하는 답안.', '문제의 조건을 읽고 스스로 문장을 쓴 뒤, 개별 첨삭을 받고 다시 고쳐 씁니다. 학교별 기출 조건에 맞춰 답안을 연습합니다.', '서술형·논술형 관리 사례 보기',
+        G + 'b/R29vZ2xl/AVvXsEidsXl2ulG4XVRwXQIeCC9tMAGlOV3bdTwM9YWK8_nNX5db_yqm4bF6dO6R-y4utYJkzvVR66tEcfMiQZ6yB6fwH2L7pEBQdEnT0mgozGA4YxwNMo1sC5vrL3jFN3nlUxeST76_eAZ13yDT61hZcPL_pxJ6ok2ajOsaJ3XsPEytF079v_DalfcYPkUG7EIH/s1200-rw/writing.jpeg', '코코스학원 서술형 첨삭 노트'],
+      '/2026/10/blog-post_886.html': ['ENGLISH / MOCK EXAM', '시험 한 번을,<br>다음 공부의 기준으로.', '정해진 시간 안에 풀고 OMR까지 작성합니다. 매회 결과를 기록해 반복되는 오답 유형을 찾고 다음 수업에 반영합니다.', '모의고사 관리 사례 보기',
+        G + 'b/R29vZ2xl/AVvXsEjHFy3IEJTy6XdAMZTXmOpp4-x01Ab0AZcreItJ95_3iMTjqaOmEo2z1LVo2YU2JvveZfuDfFk58JldpYYo3gwAt7mRGahe0XlXGzQp_AiEh4SVZ34AZez2HEKunIxu1Gk2lUcFTUe4AZlIOuzaIFP_hvKY4FLnfaEiNWrggoveL_gFUTlvCMRpOhiB1Hzq/s1200-rw/mock-exam.jpeg', '코코스학원 모의고사 시간'],
+      '/2026/12/1-grammar-1-25.html': ['ENGLISH / GRAMMAR TEST', '배운 문법을,<br>시험지 위에서 정확하게.', '예비중1 반은 천일문 중등 GRAMMAR 1을 마칠 때마다 25문항 월말평가를 봅니다. 서술형은 철자·마침표까지 채점합니다.', '월말평가 관리 사례 보기',
+        'https://data.likasuni.com/img/cocos/2026-12-monthly-test-class.jpg', '코코스학원 예비중1 월말평가 시간 (얼굴 흐림)']
+    };
     function addFront() {
       var box = document.querySelector('.cx-records');
       if (!box) return false;
       var lec = document.getElementById('cocos-lecture');
       REC.forEach(function (r) {
-        if (r[1].indexOf('http') === 0 || r[0] === 'VOCA Writing') return;
+        if (r[1].indexOf('http') === 0) return;
         if ([].some.call(box.querySelectorAll('a'), function (x) { return x.getAttribute('href').indexOf(r[1]) >= 0; })) return;
         var a = document.createElement('a'); a.className = ''; a.href = r[1]; a.textContent = r[0];
-        box.insertBefore(a, lec && lec.parentNode === box ? lec : null);
+        if (r[0] === 'VOCA Writing') box.insertBefore(a, box.firstChild);
+        else box.insertBefore(a, lec && lec.parentNode === box ? lec : null);
       });
+      var proof = box.closest('.cx-proof');
+      var img = proof && proof.querySelector('figure img');
+      if (!img) return true;
+      var cap = proof.querySelector('figcaption small') || proof.querySelector('figcaption');
+      var eye = proof.querySelector('.cx-eyebrow'), h3 = proof.querySelector('h3'), para = h3 && h3.nextElementSibling, link = proof.querySelector('.cx-textlink');
+      // 처음 모습(VOCA Writing)을 그대로 기억해 두었다가 VOCA 탭에서 되돌림
+      TAB['/2026/07/voca-writing.html'] = [eye ? eye.innerHTML : '', h3 ? h3.innerHTML : '', para ? para.innerHTML : '', link ? link.textContent : '', img.getAttribute('src'), cap ? cap.textContent : ''];
+      var tabs = [].filter.call(box.querySelectorAll('a'), function (a) { return TAB[a.pathname]; });
+      function show(a) {
+        var t = TAB[a.pathname];
+        tabs.forEach(function (x) {
+          var on = x === a;
+          x.setAttribute('aria-pressed', on ? 'true' : 'false');
+          x.style.background = on ? '#1B2A4A' : ''; x.style.color = on ? '#fff' : ''; x.style.borderColor = on ? '#1B2A4A' : '';
+        });
+        if (img.getAttribute('src') !== t[4]) { img.style.opacity = '.35'; img.onload = function () { img.style.opacity = ''; }; img.src = t[4]; img.removeAttribute('srcset'); }
+        img.alt = t[5];
+        if (cap) cap.textContent = t[5];
+        if (eye) eye.innerHTML = t[0];
+        if (h3) h3.innerHTML = t[1];
+        if (para) para.innerHTML = t[2];
+        if (link) { link.textContent = t[3]; link.href = a.href; }
+      }
+      img.style.transition = 'opacity .2s';
+      tabs.forEach(function (a) {
+        a.setAttribute('role', 'button');
+        a.addEventListener('click', function (e) {
+          if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+          e.preventDefault(); show(a);
+        });
+      });
+      var first = tabs.filter(function (a) { return a.pathname === '/2026/07/voca-writing.html'; })[0];
+      if (first) show(first);
+      // 사진 미리 받아 두기(바꿀 때 빈 화면 줄이기)
+      setTimeout(function () { Object.keys(TAB).forEach(function (k) { (new Image()).src = TAB[k][4]; }); }, 2500);
       return true;
     }
     if (here === '/' || here === '/index.html') { if (!addFront()) document.addEventListener('DOMContentLoaded', addFront); return; }
