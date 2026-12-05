@@ -94,8 +94,10 @@ if (location.pathname.startsWith('/notes') && location.hash === '#etc-req') loca
 const OWNER_IDS = ['6363d675-9fa4-4539-af39-0028444f80f0']; // 원장님 카카오 계정 (댓글에 '리카수니 원장'으로 표시)
 function maskName(n) {
   n = String(n || '회원').trim();
-  if (n === '리카수니' || n.length < 2) return n;
-  return n.length === 2 ? n[0] + '*' : n[0] + '*'.repeat(n.length - 2) + n[n.length - 1];
+  if (n === '리카수니') return n;
+  const a = Array.from(n);
+  if (a.length < 2) return n;
+  return a.length === 2 ? a[0] + '*' : a[0] + '*'.repeat(a.length - 2) + a[a.length - 1];
 }
 
 /* ---------- 상자 안 자동 광고 밖으로 ----------

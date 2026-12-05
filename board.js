@@ -46,7 +46,7 @@
   var shown = { pre: 4, rdy: 4, cmt: 1 }, cache = [], talk = [], gf = 'all'; // gf: 학년 필터 (all·1·2·3·b=부교재)
   function gradeOf(c) { if (c.content.indexOf('[자료 요청] 기타 ·') === 0) return 'e'; if (/\d학년도 수능 /.test(c.content)) return '3'; var m = c.content.match(/ 고(\d) /); return m ? m[1] : 'b'; } // e = 기타 자료 요청
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-  function mask(n) { n = String(n || '회원').trim(); if (n === '리카수니' || n.length < 2) return n; return n.length === 2 ? n[0] + '*' : n[0] + new Array(n.length - 1).join('*') + n[n.length - 1]; }
+  function mask(n) { n = String(n || '회원').trim(); if (n === '리카수니') return n; var a = Array.from(n); if (a.length < 2) return n; return a.length === 2 ? a[0] + '*' : a[0] + new Array(a.length - 1).join('*') + a[a.length - 1]; }
   function ago(t) {
     var m = Math.floor((Date.now() - new Date(t)) / 60000);
     if (m < 1) return '방금'; if (m < 60) return m + '분 전';
