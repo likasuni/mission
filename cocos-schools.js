@@ -48,7 +48,22 @@
         if (n !== t) e.textContent = n;
       });
     }
-    function run() { menu(); words(); }
+    // ③ 초등부 선생님 카드 (2026-12-05 원장님 확인: 홍희정·전민기 선생님 초등부 수업 중). 사진 대신 이름 그림.
+    var ELEM = [['영어', '홍희정 선생님', '초등부 · 미래엔영어', '미래엔영어', 'eng', '마야'], ['수학', '전민기 선생님', '초등부 · 미래엔수학', '미래엔수학', 'math', '마야']];
+    function teachers() {
+      var g = document.querySelector('#cocos-teachers .cx-teachers');
+      if (!g || g.querySelector('.cx-teacher-elem')) return;
+      var cards = [].slice.call(g.querySelectorAll('a.cx-teacher'));
+      var after = cards.filter(function (a) { return a.textContent.indexOf('마야') >= 0; })[0];
+      ELEM.slice().reverse().forEach(function (t) {
+        var a = document.createElement('a'); a.className = 'cx-teacher cx-teacher-elem';
+        a.href = 'https://www.cocosedu.co.kr/search/label/' + encodeURIComponent(t[3]);
+        a.innerHTML = '<img src="https://data.likasuni.com/img/cocos/teacher-elem-' + t[4] + '.jpg" alt="' + t[1] + ' 소개" loading="lazy" decoding="async" width="1254" height="836">' +
+          '<div class="cx-teacher-info"><span>' + t[0] + '</span><h3>' + t[1] + '</h3><p>' + t[2] + '</p><b>초등부 수업 보기 ↗</b></div>';
+        if (after && after.nextSibling) g.insertBefore(a, after.nextSibling); else g.appendChild(a);
+      });
+    }
+    function run() { menu(); words(); teachers(); }
     run();
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
   })();
