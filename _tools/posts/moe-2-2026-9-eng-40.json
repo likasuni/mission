@@ -1,0 +1,209 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 40,
+  "type": "요약문 완성",
+  "points": 2,
+  "answer": 1,
+  "topic": "선행을 떠올리면 더 베풀지만, 남에게 어떻게 보일지 신경 쓰면 덜 베푼다",
+  "date": "2026-12-06",
+  "keywords": [
+    "2026년 9월 고2 모의고사 영어 40번",
+    "2026 9월 고2 영어 40번 해설",
+    "고2 9월 모의고사 40번 정답",
+    "2026 고2 9모 영어 40번",
+    "고2 모의고사 요약문",
+    "evident conscious",
+    "perceive A as B"
+  ],
+  "lead": "2026년 9월 고2 모의고사 영어 40번은 착한 행동을 하려는 동기를 다룬 요약문 완성 문항이에요. 과거의 선행을 떠올린 사람은 나쁜 행동을 떠올린 사람보다 거의 두 배를 기부했고, 남에게 어떻게 보일지 신경 쓴 사람은 덜 기부했어요. 그래서 동기가 더 (A) evident(분명한) 하고, 겉모습을 강하게 (B) conscious(의식하는) 한 사람과 비교하는 ①이 정답이에요.",
+  "flow": [
+    [
+      "주장",
+      "성인의 뇌는 선하고 공정한 행동을 이어 가려는 선호를 유지한다. 자신을 선행하는 사람으로 인식하고 그에 맞게 행동하면 미래에 더 큰 선을 행하게 된다."
+    ],
+    [
+      "연구 1",
+      "과거 선행 목록을 쓴 학생들은 번 돈의 절반 이상을 기부했다. 나쁜 행동을 떠올린 학생들의 거의 두 배였다."
+    ],
+    [
+      "연구 2",
+      "친절했던 일뿐 아니라 사람들의 반응까지 공들여 묘사한 학생들은 행동 자체에만 집중한 학생들보다 훨씬 덜 기부했다."
+    ],
+    [
+      "정리",
+      "겉모습(선행이 미칠 영향)에 신경 쓰는 사람은 선행 자체를 위해 행하는 사람보다 덜 관대했다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Simply perceiving ourselves as people who do good deeds and behaving accordingly motivates us to do greater good in the future.",
+      "ko": "단순히 우리 자신을 선행하는 사람으로 인식하고 그에 맞게 행동하는 것만으로도 우리가 미래에 더 큰 선을 행하도록 동기를 부여한다.",
+      "note": "(A) 근거 1. 선행을 떠올리면 동기가 커져요(뚜렷해져요)."
+    },
+    {
+      "en": "gave, on average, over half the earnings they'd made from the study—almost twice as much as those who had been instructed to recall previous bad deeds.",
+      "ko": "평균적으로 연구에서 번 수익의 절반 이상을 기부했는데, 이는 이전의 나쁜 행동을 떠올리도록 지시받은 사람들의 거의 두 배였다.",
+      "note": "(A) 근거 2. 선행을 떠올린 쪽에서 동기가 더 분명히(evident) 나타나요."
+    },
+    {
+      "en": "people who seemed concerned about appearances (e.g., the impact of their good deed, as much as the deed itself) were less generous",
+      "ko": "겉모습(예: 선행 자체만큼이나 그 선행이 미칠 영향)에 신경 쓰는 것처럼 보이는 사람들은 덜 관대했다",
+      "note": "(B) 근거. concerned about appearances = 겉모습을 의식하는(conscious of)."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① evident …… conscious",
+      "ko": "분명한 …… 의식하는",
+      "why": "정답. 선행을 떠올린 쪽의 동기가 더 분명하고, 덜 기부한 쪽은 겉모습을 강하게 의식한 사람들이에요."
+    },
+    {
+      "en": "② lacking …… observant",
+      "ko": "부족한 …… 관찰력 있는",
+      "why": "(A)가 반대예요. 선행을 떠올린 쪽은 동기가 '더 많아요'."
+    },
+    {
+      "en": "③ noticeable …… ignorant",
+      "ko": "두드러진 …… 모르는",
+      "why": "(A)는 되지만 (B)가 반대예요. 겉모습을 모르는 게 아니라 신경 쓰는 사람들이에요."
+    },
+    {
+      "en": "④ suspended …… tolerant",
+      "ko": "중단된 …… 관대한",
+      "why": "동기가 중단된 게 아니라 커졌어요. tolerant 도 글과 관계없어요."
+    },
+    {
+      "en": "⑤ activated …… forgetful",
+      "ko": "활성화된 …… 잘 잊는",
+      "why": "(A)는 되지만 (B) forgetful(잊는)은 '신경 쓴다'와 반대예요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "동명사 주어 병렬 + 단수 동사",
+      "ex": "Simply perceiving ourselves as people who do good deeds and behaving accordingly motivates us to do greater good",
+      "d": "perceiving ~ and behaving ~ 이 한 덩어리 주어라 동사는 단수 motivates. motivate A to V = A가 ~하도록 동기를 부여하다."
+    },
+    {
+      "t": "perceive A as B",
+      "ex": "perceiving ourselves as people who do good deeds",
+      "d": "'A를 B로 인식하다'. 주어와 같은 대상이라 재귀대명사 ourselves."
+    },
+    {
+      "t": "배수 비교 / 과거완료",
+      "ex": "almost twice as much as those who had been instructed to recall previous bad deeds",
+      "d": "twice as much as ~ = ~의 두 배. 기부보다 먼저 지시받았으니 과거완료 수동태 had been instructed."
+    },
+    {
+      "t": "take pains to V / not only A but (also) B",
+      "ex": "subjects who'd taken pains to describe not only how they'd been nice to others but how people responded",
+      "d": "take pains to V = ~하려고 공들이다. not only A but B 로 간접의문문 두 개가 병렬이에요."
+    },
+    {
+      "t": "for its own sake",
+      "ex": "those who cared more about doing good for its own sake",
+      "d": "'그 자체를 위해'. 남에게 보이기 위해서가 아니라 선행 그 자체를 위해서라는 뜻이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "retain",
+      "유지하다"
+    ],
+    [
+      "preference",
+      "선호"
+    ],
+    [
+      "perpetuate",
+      "영속시키다"
+    ],
+    [
+      "deed",
+      "행동, 행위"
+    ],
+    [
+      "perceive A as B",
+      "A를 B로 인식하다"
+    ],
+    [
+      "accordingly",
+      "그에 맞게"
+    ],
+    [
+      "motivate",
+      "동기를 부여하다"
+    ],
+    [
+      "subject",
+      "피실험자"
+    ],
+    [
+      "donate",
+      "기부하다"
+    ],
+    [
+      "charity",
+      "자선 단체"
+    ],
+    [
+      "earnings",
+      "수입"
+    ],
+    [
+      "recall",
+      "떠올리다"
+    ],
+    [
+      "take pains to",
+      "~하려고 공들이다"
+    ],
+    [
+      "appearance",
+      "겉모습"
+    ],
+    [
+      "generous",
+      "관대한"
+    ],
+    [
+      "for its own sake",
+      "그 자체를 위해"
+    ],
+    [
+      "evident",
+      "분명한"
+    ],
+    [
+      "be conscious of",
+      "~을 의식하다"
+    ],
+    [
+      "virtue",
+      "미덕, 선행"
+    ]
+  ],
+  "summary": {
+    "en": "Recalling our good deeds motivates us to give more, but caring about how our deeds look makes us less generous.",
+    "ko": "우리의 선행을 떠올리면 더 많이 베풀게 되지만, 선행이 어떻게 보이는지 신경 쓰면 덜 너그러워진다."
+  },
+  "writing": {
+    "en": "Perceiving ourselves as people who do good deeds motivates us to do greater good in the future.",
+    "ko": "우리 자신을 선행을 하는 사람으로 인식하는 것은 우리가 미래에 더 큰 선행을 하도록 동기를 부여한다."
+  },
+  "tip": "요약문은 연구 결과를 두 줄로 나눠 짝을 맞추세요. 선행 회상 vs 나쁜 행동 회상 → 기부 거의 두 배 → (A)는 '더 분명한(evident)'. 행동 자체 집중 vs 겉모습 신경 → 덜 기부 → (B)는 concerned about 을 바꿔 말한 '의식하는(conscious)'.",
+  "faq": [
+    [
+      "2026년 9월 고2 모의고사 영어 40번 정답은?",
+      "① evident …… conscious 예요. 선행을 떠올린 사람에게서 동기가 더 분명하게 나타나고, 겉모습을 강하게 의식한 사람은 덜 기부했어요."
+    ],
+    [
+      "2026 9월 고2 40번은 어떤 유형인가요?",
+      "글의 내용을 한 문장으로 요약할 때 빈칸 (A)(B)에 들어갈 말을 고르는 요약문 완성 유형이에요."
+    ],
+    [
+      "(B)에 observant 는 왜 안 되나요?",
+      "observant 는 '관찰력 있는'이라는 뜻이에요. 본문의 concerned about appearances(겉모습을 신경 쓰는)와 같은 뜻은 conscious of 예요."
+    ]
+  ]
+}

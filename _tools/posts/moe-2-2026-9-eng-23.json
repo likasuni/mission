@@ -1,0 +1,201 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 23,
+  "type": "주제",
+  "points": 2,
+  "answer": 1,
+  "topic": "음악 진행에서 긴장의 역할 (긴장이 만들어지고 해소되며 곡을 이끈다)",
+  "date": "2026-12-06",
+  "keywords": [
+    "2026년 9월 고2 모의고사 영어 23번",
+    "2026 9월 고2 영어 23번 해설",
+    "고2 9월 모의고사 23번 정답",
+    "2026 고2 9모 영어 23번",
+    "고2 모의고사 주제 찾기",
+    "roles of tension in musical progression",
+    "measureless prelude 지문"
+  ],
+  "lead": "2026년 9월 고2 모의고사 영어 23번은 음악 속 '긴장(tension)'을 다룬 주제 문항이에요. 편안한 리듬만으로는 부족하고, 긴장을 만들고 해소하는 과정이 곡을 앞으로 이끌며 만족과 즐거움을 준다는 글이라 정답은 ① roles of tension in musical progression(음악 진행에서 긴장의 역할)이에요.",
+  "flow": [
+    [
+      "도입",
+      "음악은 편안한 리듬으로 우리를 이끌고 그 자체로 만족스러울 수 있다."
+    ],
+    [
+      "전환(however)",
+      "하지만 대부분은 그 이상을 원한다. 긴장을 만들고 특정한 곳을 향해 악장을 이끄는 과정이 필요하고, 그 과정의 흥분이 만족과 즐거움을 준다."
+    ],
+    [
+      "예시: 마디 없는 전주곡",
+      "전주곡에서는 리듬의 모호함이 긴장을 만들고, 그 긴장은 정해진 리듬의 다음 악장에서 해소된다."
+    ],
+    [
+      "확장",
+      "다음 악장에서는 리듬은 예측 가능하지만 예상치 못한 화음과 전조가 새로운 긴장과 곡의 전개를 만든다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "There needs to be a process that creates tension and drives the movement towards something in particular.",
+      "ko": "긴장을 만들어 내고 특정한 무언가를 향해 악장을 이끄는 과정이 있어야 한다.",
+      "note": "근거 1. however 뒤 주제문. 긴장이 곡을 앞으로 이끈다는 핵심이에요."
+    },
+    {
+      "en": "The excitement that arises in this process creates satisfaction and pleasure.",
+      "ko": "이 과정에서 생겨나는 흥분이 만족과 즐거움을 만들어 낸다.",
+      "note": "근거 2. 긴장이 하는 역할(만족·즐거움)을 말해요."
+    },
+    {
+      "en": "the fluid movement in the prelude usually creates a tension that can be released in the subsequent movement with a set rhythm.",
+      "ko": "전주곡의 유동적인 움직임은 보통 정해진 리듬이 있는 다음 악장에서 해소될 수 있는 긴장을 만든다.",
+      "note": "근거 3. 긴장이 만들어지고 해소되며 곡이 진행돼요(progression)."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① roles of tension in musical progression",
+      "ko": "음악 진행에서 긴장의 역할",
+      "why": "정답. 긴장이 곡을 이끌고(drives the movement) 해소되며 만족을 주는 과정이 글 전체예요."
+    },
+    {
+      "en": "② importance of rhythm and melody in playing music",
+      "ko": "음악 연주에서 리듬과 선율의 중요성",
+      "why": "리듬은 긴장을 만드는 수단으로만 나와요. 선율(melody)은 나오지 않아요."
+    },
+    {
+      "en": "③ problems of overly considering audience expectations",
+      "ko": "청중의 기대를 지나치게 고려하는 것의 문제",
+      "why": "청중의 기대를 따지는 문제점 이야기는 없어요."
+    },
+    {
+      "en": "④ relationship between tension and musicians' performance",
+      "ko": "긴장과 음악가의 연주 사이의 관계",
+      "why": "tension 은 맞지만 연주자가 느끼는 긴장이 아니라 곡 속의 긴장이에요."
+    },
+    {
+      "en": "⑤ necessity of comfortable rhythms in musical development",
+      "ko": "음악 전개에서 편안한 리듬의 필요성",
+      "why": "편안한 리듬은 however 앞, 글쓴이가 '그것만으로는 부족하다'고 한 내용이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "satisfying vs satisfied",
+      "ex": "it can be satisfying in and of itself.",
+      "d": "it(음악)이 만족을 '주는' 쪽이라 현재분사 satisfying. satisfied 는 만족을 '느끼는' 사람에게 써요."
+    },
+    {
+      "t": "want + 목적어 + to부정사",
+      "ex": "we want something more to happen.",
+      "d": "want A to V = A가 ~하기를 원하다. happen 은 자동사라 수동태가 안 돼요."
+    },
+    {
+      "t": "주격 관계대명사 that + 병렬",
+      "ex": "a process that creates tension and drives the movement towards something in particular",
+      "d": "that 뒤 동사 creates 와 drives 가 and 로 병렬, 선행사 a process 가 단수라 둘 다 -s."
+    },
+    {
+      "t": "주어 + 관계절 + 동사 (수 일치)",
+      "ex": "The excitement that arises in this process creates satisfaction and pleasure.",
+      "d": "주어 The excitement 의 동사는 creates. 사이에 낀 관계절(that arises ~)에 속지 마세요."
+    },
+    {
+      "t": "조동사 수동태",
+      "ex": "the tension might be caused by the ambiguity / a tension that can be released",
+      "d": "조동사 + be + p.p. 긴장은 '생겨나고(caused)' '해소되는(released)' 쪽이라 수동태예요."
+    }
+  ],
+  "vocab": [
+    [
+      "satisfying",
+      "만족스러운"
+    ],
+    [
+      "in and of itself",
+      "그 자체로"
+    ],
+    [
+      "tension",
+      "긴장"
+    ],
+    [
+      "drive",
+      "이끌다, 몰아가다"
+    ],
+    [
+      "movement",
+      "(음악) 악장, 움직임"
+    ],
+    [
+      "in particular",
+      "특정한, 특히"
+    ],
+    [
+      "arise",
+      "생겨나다"
+    ],
+    [
+      "measureless",
+      "마디가 없는"
+    ],
+    [
+      "prelude",
+      "전주곡"
+    ],
+    [
+      "ambiguity",
+      "모호함"
+    ],
+    [
+      "fluid",
+      "유동적인"
+    ],
+    [
+      "release",
+      "해소하다"
+    ],
+    [
+      "subsequent",
+      "뒤이은"
+    ],
+    [
+      "predictable",
+      "예측 가능한"
+    ],
+    [
+      "chord",
+      "화음"
+    ],
+    [
+      "modulation",
+      "(음악의) 전조"
+    ],
+    [
+      "progression",
+      "진행"
+    ]
+  ],
+  "summary": {
+    "en": "Tension in music, created and then released, drives the movement of the piece and gives listeners satisfaction.",
+    "ko": "음악 속 긴장은 만들어지고 해소되면서 곡의 움직임을 이끌고 청자에게 만족을 준다."
+  },
+  "writing": {
+    "en": "The excitement that arises in this process creates satisfaction and pleasure.",
+    "ko": "이 과정에서 생겨나는 흥분이 만족과 즐거움을 만들어 낸다."
+  },
+  "tip": "주제 문제는 however 뒤를 먼저 보세요. 이 글은 '편안한 리듬도 좋다' → however → '긴장을 만드는 과정이 필요하다'로 방향이 바뀌어요. 선택지에서 tension 이 든 ①·④ 중, 연주자가 아니라 곡의 진행(progression)을 말한 ①을 골라요.",
+  "faq": [
+    [
+      "2026년 9월 고2 모의고사 영어 23번 정답은?",
+      "① roles of tension in musical progression(음악 진행에서 긴장의 역할)이에요. 긴장을 만들고 해소하는 과정이 곡을 이끌고 만족과 즐거움을 준다는 글이에요."
+    ],
+    [
+      "2026 9월 고2 23번은 어떤 유형인가요?",
+      "글의 주제로 가장 적절한 것을 고르는 주제 찾기 유형(2점)이에요."
+    ],
+    [
+      "④번은 왜 틀렸나요?",
+      "tension 이 들어 있지만 '음악가의 연주'와의 관계가 아니라, 곡 안에서 긴장이 하는 역할을 다룬 글이라서 틀려요."
+    ]
+  ]
+}
