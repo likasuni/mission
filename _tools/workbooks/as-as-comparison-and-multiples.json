@@ -1,0 +1,180 @@
+{
+  "no": 27,
+  "slug": "as-as-comparison-and-multiples",
+  "stem": "as_as_원급비교와_배수표현",
+  "date": "2026-12-07",
+  "name": "원급 비교 as ~ as와 배수 표현",
+  "level": "중·고등 어법",
+  "tags": [
+    "비교",
+    "원급 비교",
+    "배수 표현"
+  ],
+  "title": "원급 비교 as ~ as와 배수 표현 워크북 PDF – as 원급 as, twice as ~ as, 배수 비교 연습문제 20문항",
+  "h1": "원급 비교 as ~ as와 배수 표현 워크북 PDF – 형태 정리와 연습문제 20문항",
+  "sub": "'~만큼 …한'은 as 원급 as, 배수는 첫 as 앞에 — not as ~ as, as ~ as possible까지",
+  "desc": "as 원급 as(~만큼 …한)와 not as(so) ~ as, as ~ as possible, as many/much + 명사 as, 배수 + as 원급 as와 배수 + 비교급 + than, half as ~ as, 비교 대상 맞추기(mine, yours)까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "as as 원급 비교",
+    "배수 표현 영어",
+    "twice as as",
+    "as ~ as possible",
+    "원급 비교 문제 pdf"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "<b>as 원급 as</b>는 '~만큼 …한'이에요. 배수 표현은 <b>배수 + as 원급 as</b> 또는 <b>배수 + 비교급 + than</b>으로 쓰고, 배수는 항상 첫 as 앞에 와요.",
+  "sections": [
+    {
+      "h": "① as ~ as는 어떤 뜻인가요?",
+      "body": "두 대상의 정도가 같을 때 as와 as 사이에 원급을 써요. 부정이면 '~만큼 …하지 않은'이에요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "as 원급 as",
+          "~만큼 …한",
+          {
+            "en": "My sister is <b class=\"k\">as tall as</b> my mom.",
+            "ko": "언니는 엄마만큼 키가 크다."
+          }
+        ],
+        [
+          "not as(so) 원급 as",
+          "~만큼 …하지 않은",
+          {
+            "en": "This test was <b class=\"k\">not as hard as</b> the last one.",
+            "ko": "이번 시험은 지난번만큼 어렵지 않았다."
+          }
+        ],
+        [
+          "as 원급 as possible",
+          "가능한 한 …하게",
+          {
+            "en": "Please call me <b class=\"k\">as soon as possible</b>.",
+            "ko": "가능한 한 빨리 전화해 주세요."
+          }
+        ],
+        [
+          "as many/much + 명사 as",
+          "~만큼 많은 …",
+          {
+            "en": "I have <b class=\"k\">as many comics as</b> you do.",
+            "ko": "나는 너만큼 많은 만화책을 갖고 있다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 배수 표현은 어떻게 쓰나요?",
+      "body": "'몇 배 ~한'은 배수를 첫 as 앞에 두거나, 배수 + 비교급 + than으로 써요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "twice as 원급 as",
+          "~보다 두 배 …한",
+          {
+            "en": "His bag is <b class=\"k\">twice as heavy as</b> mine.",
+            "ko": "그의 가방은 내 것보다 두 배 무겁다."
+          }
+        ],
+        [
+          "배수 + 비교급 + than",
+          "~보다 몇 배 …한",
+          {
+            "en": "This room is <b class=\"k\">three times larger than</b> mine.",
+            "ko": "이 방은 내 방보다 세 배 크다."
+          }
+        ],
+        [
+          "half as 원급 as",
+          "~의 절반만큼 …한",
+          {
+            "en": "My bag is <b class=\"k\">half as heavy as</b> his.",
+            "ko": "내 가방은 그의 것의 절반 무게다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 자주 틀리는 형태",
+      "body": "as 사이에 비교급을 쓰거나, 배수를 as 사이에 넣거나, 비교 대상의 형태를 맞추지 않는 실수가 많아요.",
+      "head": [
+        "틀린 형태",
+        "고친 형태",
+        "예문"
+      ],
+      "rows": [
+        [
+          "✗ as faster as",
+          "as + 원급 + as",
+          {
+            "en": "Jun runs <b class=\"k\">as fast as</b> Minho.",
+            "ko": "준은 민호만큼 빨리 달린다."
+          }
+        ],
+        [
+          "✗ as three times large as",
+          "배수는 첫 as 앞",
+          {
+            "en": "The lake is <b class=\"k\">three times as large as</b> the pond.",
+            "ko": "그 호수는 연못보다 세 배 크다."
+          }
+        ],
+        [
+          "✗ as new as you",
+          "비교 대상 맞추기",
+          {
+            "en": "My phone is as new as <b class=\"k\">yours</b>.",
+            "ko": "내 휴대폰은 네 것만큼 새것이다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "Mina is as (tall / taller) as her brother.",
+      "a": "<b>tall</b> — as와 as 사이는 원급"
+    },
+    {
+      "q": "This box is (twice as heavy / as twice heavy) as that one.",
+      "a": "<b>twice as heavy</b> — 배수는 첫 as 앞"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: My shoes are as cheap as you.",
+      "a": "<b>you → yours</b> — my shoes와 your shoes를 비교"
+    },
+    {
+      "q": "The new bridge is three times (longer / long) than the old one.",
+      "a": "<b>longer</b> — 배수 + 비교급 + than"
+    }
+  ],
+  "tip": "<b>as three times large as처럼 배수를 as 사이에 넣는 실수</b>가 가장 많아요. 배수는 항상 첫 as 앞에 두고, as와 as 사이에는 원급만 써요.",
+  "faq": [
+    {
+      "q": "as ~ as 원급 비교는 무슨 뜻인가요?",
+      "a": "'~만큼 …한'이라는 뜻이에요. as와 as 사이에는 형용사나 부사의 원급을 써요. 예: My sister is as tall as my mom.(언니는 엄마만큼 키가 크다)"
+    },
+    {
+      "q": "배수 표현은 어떻게 쓰나요?",
+      "a": "배수 + as 원급 as(three times as large as) 또는 배수 + 비교급 + than(three times larger than)으로 써요. 두 배는 twice, 절반은 half를 써요."
+    },
+    {
+      "q": "원급 비교 as ~ as와 배수 표현 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}
