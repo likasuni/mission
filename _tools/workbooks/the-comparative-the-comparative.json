@@ -1,0 +1,180 @@
+{
+  "no": 25,
+  "slug": "the-comparative-the-comparative",
+  "stem": "the_비교급_the_비교급",
+  "date": "2026-12-06",
+  "name": "the 비교급, the 비교급",
+  "level": "중·고등 어법",
+  "tags": [
+    "비교",
+    "비교급",
+    "상관 비교"
+  ],
+  "title": "the 비교급, the 비교급 워크북 PDF – ~할수록 더 ~하다 어순, The more careful you are, 연습문제 20문항",
+  "h1": "the 비교급, the 비교급 워크북 PDF – 어순 만들기와 연습문제 20문항",
+  "sub": "'~할수록 더 ~하다' — 두 부분 모두 the + 비교급, 형용사·명사는 비교급과 함께 맨 앞으로",
+  "desc": "the 비교급 + 주어 + 동사, the 비교급 + 주어 + 동사(~할수록 더 ~하다)의 뜻과 어순, The more careful you are처럼 형용사를 붙여 옮기는 법, the more + 명사, The sooner, the better 같은 생략형, As ~ 문장 바꿔 쓰기까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "the 비교급 the 비교급",
+    "~할수록 더 영어",
+    "the more the more 어순",
+    "The sooner the better",
+    "the 비교급 문제 pdf"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "<b>The 비교급 + 주어 + 동사, the 비교급 + 주어 + 동사</b>는 '~할수록 더 ~하다'예요. 비교급에 딸린 <b>형용사·명사는 비교급과 붙여서 함께 맨 앞</b>으로 옮겨요.",
+  "sections": [
+    {
+      "h": "① the 비교급, the 비교급은 어떤 뜻인가요?",
+      "body": "앞부분이 조건, 뒷부분이 결과예요. 두 부분 모두 the + 비교급으로 시작해요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "The 비교급 S V, the 비교급 S V",
+          "~할수록 더 ~하다",
+          {
+            "en": "<b class=\"k\">The harder</b> you try, <b class=\"k\">the stronger</b> you get.",
+            "ko": "열심히 할수록 더 강해진다."
+          }
+        ],
+        [
+          "The more S V, the 비교급 S V",
+          "더 많이 ~할수록 더 ~하다",
+          {
+            "en": "<b class=\"k\">The more</b> she smiled, <b class=\"k\">the calmer</b> we felt.",
+            "ko": "그녀가 더 많이 웃을수록 우리는 더 차분해졌다."
+          }
+        ],
+        [
+          "The 비교급, the 비교급",
+          "주어·동사 생략형",
+          {
+            "en": "<b class=\"k\">The sooner, the better</b>.",
+            "ko": "빠를수록 좋다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 어순은 어떻게 만드나요?",
+      "body": "원래 문장에서 비교급을 맨 앞으로 옮겨요. 비교급에 딸린 형용사나 명사는 떼지 않고 함께 옮겨요.",
+      "head": [
+        "형태",
+        "포인트",
+        "예문"
+      ],
+      "rows": [
+        [
+          "The more + 형용사 + S + be",
+          "more와 형용사를 붙여서",
+          {
+            "en": "<b class=\"k\">The more careful</b> you are, the safer you are.",
+            "ko": "조심할수록 더 안전하다."
+          }
+        ],
+        [
+          "The more + 명사 + S + V",
+          "more와 명사를 붙여서",
+          {
+            "en": "<b class=\"k\">The more books</b> you read, the wiser you become.",
+            "ko": "책을 많이 읽을수록 더 현명해진다."
+          }
+        ],
+        [
+          "The 비교급 부사 + S + V",
+          "부사 비교급도 맨 앞",
+          {
+            "en": "<b class=\"k\">The faster</b> he talks, the less we understand.",
+            "ko": "그가 빨리 말할수록 우리는 덜 이해한다."
+          }
+        ],
+        [
+          "✗ The more S be 형용사",
+          "형용사를 떼어 놓으면 틀림",
+          {
+            "en": "✗ The more you are careful, ...",
+            "ko": "→ The more careful you are, ..."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 자주 틀리는 형태",
+      "body": "the를 빠뜨리거나, 비교급 대신 원급을 쓰는 실수가 가장 많아요.",
+      "head": [
+        "틀린 형태",
+        "고친 형태",
+        "예문"
+      ],
+      "rows": [
+        [
+          "뒷부분 the 빠뜨림",
+          "the + 비교급",
+          {
+            "en": "The longer we waited, <b class=\"k\">the angrier</b> he got.",
+            "ko": "우리가 오래 기다릴수록 그는 더 화가 났다."
+          }
+        ],
+        [
+          "원급 사용 (The high ~)",
+          "비교급 (The higher ~)",
+          {
+            "en": "<b class=\"k\">The higher</b> you go, the colder it gets.",
+            "ko": "높이 올라갈수록 더 추워진다."
+          }
+        ],
+        [
+          "As ~ 비교급 문장",
+          "The 비교급 문장으로",
+          {
+            "en": "As it got darker, we walked faster. → <b class=\"k\">The darker it got, the faster we walked</b>.",
+            "ko": "날이 어두워질수록 우리는 더 빨리 걸었다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "The (more / most) you practice, the better you get.",
+      "a": "<b>more</b> — the 비교급, the 비교급"
+    },
+    {
+      "q": "The higher we climbed, the (cold / colder) it became.",
+      "a": "<b>colder</b> — 뒷부분도 비교급"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: The more you are patient, the more you will understand.",
+      "a": "<b>The more patient you are</b> — 형용사를 more와 함께 앞으로"
+    },
+    {
+      "q": "(The more / More) you read, the more you learn.",
+      "a": "<b>The more</b> — 앞부분도 the로 시작"
+    }
+  ],
+  "tip": "<b>The more you are careful처럼 형용사를 뒤에 남겨 두는 실수</b>가 가장 많아요. more와 형용사·명사는 한 덩어리로 함께 맨 앞으로 옮겨요.",
+  "faq": [
+    {
+      "q": "the 비교급, the 비교급은 무슨 뜻인가요?",
+      "a": "'~할수록 더 ~하다'라는 뜻이에요. 앞부분이 조건, 뒷부분이 결과예요. 예: The more you practice, the better you get.(연습할수록 더 잘하게 된다)"
+    },
+    {
+      "q": "The more you are careful은 왜 틀리나요?",
+      "a": "비교급 more에 딸린 형용사 careful을 떼어 놓았기 때문이에요. 형용사·명사는 비교급과 함께 앞으로 옮겨서 The more careful you are로 써야 해요."
+    },
+    {
+      "q": "the 비교급, the 비교급 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

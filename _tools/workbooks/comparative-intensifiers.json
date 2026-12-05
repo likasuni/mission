@@ -1,0 +1,180 @@
+{
+  "no": 26,
+  "slug": "comparative-intensifiers",
+  "stem": "비교급_강조_much_even_still_far",
+  "date": "2026-12-06",
+  "name": "비교급 강조 much, even, still, far",
+  "level": "중·고등 어법",
+  "tags": [
+    "비교",
+    "비교급 강조",
+    "부사"
+  ],
+  "title": "비교급 강조 much, even, still, far 워크북 PDF – very와 차이, much more vs many more, 연습문제 20문항",
+  "h1": "비교급 강조 much, even, still, far 워크북 PDF – very와 구별하는 연습문제 20문항",
+  "sub": "'훨씬 더'는 much·even·still·far·a lot + 비교급 — very는 원급만, 복수 명사 앞은 many more",
+  "desc": "비교급을 강조하는 much, even, still, far, a lot(훨씬 더 ~한)의 쓰임, very를 비교급 앞에 쓰면 틀리는 이유, much more + 셀 수 없는 명사와 many more + 복수 명사의 차이, 최상급 강조 by far·the very까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "비교급 강조",
+    "much even still far",
+    "비교급 강조 very",
+    "much more many more 차이",
+    "비교급 강조 문제 pdf"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 강조 문장으로 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "'훨씬 더 ~한'은 <b>much, even, still, far, a lot + 비교급</b>으로 써요. <b>very는 원급만</b> 꾸미고 비교급 앞에는 쓸 수 없어요.",
+  "sections": [
+    {
+      "h": "① 비교급은 무엇으로 강조하나요?",
+      "body": "비교급 바로 앞에 much, even, still, far, a lot을 붙이면 '훨씬 더'라는 뜻이 돼요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "much / a lot + 비교급",
+          "훨씬 더 ~한",
+          {
+            "en": "This bag is <b class=\"k\">much lighter</b> than mine.",
+            "ko": "이 가방은 내 것보다 훨씬 더 가볍다."
+          }
+        ],
+        [
+          "even / still + 비교급",
+          "훨씬(한층) 더 ~한",
+          {
+            "en": "Today is <b class=\"k\">even colder</b> than yesterday.",
+            "ko": "오늘은 어제보다 훨씬 더 춥다."
+          }
+        ],
+        [
+          "far + 비교급",
+          "훨씬 더 ~한",
+          {
+            "en": "The new plan is <b class=\"k\">far better</b> than the old one.",
+            "ko": "새 계획이 예전 것보다 훨씬 더 낫다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② very는 왜 비교급 앞에 못 쓰나요?",
+      "body": "very는 원급(형용사·부사 원래 모양)만 꾸며요. 비교급 앞에 very를 쓰면 틀려요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "very + 원급",
+          "매우 ~한",
+          {
+            "en": "The test was <b class=\"k\">very easy</b>.",
+            "ko": "그 시험은 매우 쉬웠다."
+          }
+        ],
+        [
+          "much + 비교급",
+          "훨씬 더 ~한",
+          {
+            "en": "The test was <b class=\"k\">much easier</b> than I expected.",
+            "ko": "그 시험은 예상보다 훨씬 더 쉬웠다."
+          }
+        ],
+        [
+          "✗ very + 비교급",
+          "틀린 형태",
+          {
+            "en": "✗ The test was very easier.",
+            "ko": "→ much / even / far easier"
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ much more vs many more, 최상급 강조",
+      "body": "more 뒤에 명사가 오면 명사 종류를 봐요. 셀 수 없는 명사면 much more, 복수 명사면 many more예요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "much more + 셀 수 없는 명사",
+          "훨씬 더 많은 (양)",
+          {
+            "en": "We need <b class=\"k\">much more time</b>.",
+            "ko": "우리는 훨씬 더 많은 시간이 필요하다."
+          }
+        ],
+        [
+          "many more + 복수 명사",
+          "훨씬 더 많은 (수)",
+          {
+            "en": "We need <b class=\"k\">many more chairs</b>.",
+            "ko": "우리는 훨씬 더 많은 의자가 필요하다."
+          }
+        ],
+        [
+          "by far + the 최상급",
+          "단연 가장 ~한",
+          {
+            "en": "She is <b class=\"k\">by far the best</b> player.",
+            "ko": "그녀는 단연 최고의 선수다."
+          }
+        ],
+        [
+          "the very + 최상급",
+          "바로 그 가장 ~한",
+          {
+            "en": "This is <b class=\"k\">the very best</b> choice.",
+            "ko": "이것이 바로 최고의 선택이다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "This bag is (very / much) lighter than mine.",
+      "a": "<b>much</b> — 비교급 강조"
+    },
+    {
+      "q": "The movie was (very / much) interesting.",
+      "a": "<b>very</b> — interesting은 원급"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: His room is very bigger than mine.",
+      "a": "<b>very → much</b> — very는 비교급을 꾸미지 못함"
+    },
+    {
+      "q": "We need (much / many) more chairs for the party.",
+      "a": "<b>many</b> — chairs는 복수 명사"
+    }
+  ],
+  "tip": "<b>비교급 앞에 very를 쓰는 실수</b>가 가장 많아요. 뒤에 -er이나 more가 보이면 very 대신 much·even·still·far·a lot이에요.",
+  "faq": [
+    {
+      "q": "비교급을 강조하는 말에는 무엇이 있나요?",
+      "a": "much, even, still, far, a lot이 비교급 앞에서 '훨씬 더'라는 뜻을 더해요. 예: much taller, even colder, far better. very는 비교급 앞에 쓸 수 없어요."
+    },
+    {
+      "q": "much more와 many more는 어떻게 다른가요?",
+      "a": "more 뒤 명사가 셀 수 없는 명사(time, water, money)면 much more, 복수 명사(books, chairs, students)면 many more를 써요."
+    },
+    {
+      "q": "비교급 강조 much, even, still, far 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}
