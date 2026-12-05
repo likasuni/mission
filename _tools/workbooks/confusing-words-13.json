@@ -1,0 +1,233 @@
+{
+  "no": 113,
+  "cat": "vocab",
+  "slug": "confusing-words-13",
+  "stem": "어휘_헷갈리는_어휘_13",
+  "date": "2026-12-06",
+  "name": "헷갈리는 어휘 ⑬ assist·insist 등 8쌍",
+  "level": "중·고등 어휘",
+  "tags": [
+    "혼동 어휘",
+    "어휘",
+    "수능 어휘"
+  ],
+  "title": "혼동 어휘 워크북 PDF – assist insist, release relieve, costume custom, staff stuff 차이와 연습문제 20문항",
+  "h1": "혼동 어휘 워크북 PDF – assist insist, release relieve 차이와 연습문제 20문항",
+  "sub": "철자가 비슷한 동사 짝 + 철자가 비슷한 명사 짝 — 구별 요령 + 연습문제 + 정답·해설",
+  "desc": "assist/insist, release/relieve, suspect/suspend, perceive/deceive, costume/custom, staff/stuff, sight/site, instinct/instance 8쌍의 뜻 차이와 구별 요령, 모의고사 어휘 문항 형식의 연습문제 20문항과 정답·해설을 담은 수업용 혼동 어휘 워크북 PDF. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "혼동 어휘 워크북",
+    "혼동 어휘 pdf",
+    "assist insist 차이",
+    "release relieve 차이",
+    "suspect suspend 차이",
+    "perceive deceive 차이",
+    "costume custom 차이",
+    "staff stuff 차이",
+    "sight site 차이",
+    "instinct instance 차이"
+  ],
+  "pack_short": "A4 4쪽 · 8쌍 · 20문항",
+  "pack": [
+    "어휘 정리 1쪽 (헷갈리는 8쌍 · 뜻 · 예문 · 구별 요령)",
+    "연습문제 20문항: 알맞은 말 고르기 8 · 쓰임이 틀린 낱말 고치기 5 · 빈칸 채우기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "철자가 비슷한 동사는 <b>뒤에 오는 말(목적어·that절)</b>로, 철자가 비슷한 명사는 <b>함께 쓰이는 동사</b>(wear a costume, follow a custom)로 구별해요.",
+  "sections": [
+    {
+      "h": "① 철자가 비슷한 동사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "assist",
+          "돕다, 보조하다",
+          {
+            "en": "A nurse <b class=\"k\">assisted</b> the doctor.",
+            "ko": "간호사가 의사를 도왔다."
+          }
+        ],
+        [
+          "insist",
+          "주장하다, 고집하다",
+          {
+            "en": "She <b class=\"k\">insisted</b> on paying for lunch.",
+            "ko": "그녀는 점심값을 내겠다고 고집했다."
+          }
+        ],
+        [
+          "release",
+          "풀어 주다, 출시하다",
+          {
+            "en": "They <b class=\"k\">released</b> the bird into the sky.",
+            "ko": "그들은 새를 하늘로 풀어 주었다."
+          }
+        ],
+        [
+          "relieve",
+          "(고통·걱정을) 덜어 주다",
+          {
+            "en": "This medicine <b class=\"k\">relieves</b> headaches.",
+            "ko": "이 약은 두통을 덜어 준다."
+          }
+        ],
+        [
+          "suspect",
+          "의심하다",
+          {
+            "en": "The police <b class=\"k\">suspect</b> him of lying.",
+            "ko": "경찰은 그가 거짓말한다고 의심한다."
+          }
+        ],
+        [
+          "suspend",
+          "중단하다, 매달다",
+          {
+            "en": "The game was <b class=\"k\">suspended</b> because of rain.",
+            "ko": "비 때문에 경기가 중단되었다."
+          }
+        ],
+        [
+          "perceive",
+          "인식하다, 알아차리다",
+          {
+            "en": "Dogs <b class=\"k\">perceive</b> sounds we cannot hear.",
+            "ko": "개는 우리가 못 듣는 소리를 알아차린다."
+          }
+        ],
+        [
+          "deceive",
+          "속이다",
+          {
+            "en": "He <b class=\"k\">deceived</b> us with a false story.",
+            "ko": "그는 거짓 이야기로 우리를 속였다."
+          }
+        ]
+      ],
+      "tips": [
+        "assist 돕다(= help) / insist 고집하다(insist on, insist that)",
+        "release 풀어 주다·출시하다(밖으로 내보냄) / relieve 덜어 주다(명사 relief 안도)",
+        "suspect 의심하다(~일 거라 생각) / suspend 중단하다·매달다(-pend 매달다)",
+        "perceive 인식하다(per- 완전히 받아들임) / deceive 속이다(de- 나쁘게)"
+      ]
+    },
+    {
+      "h": "② 철자가 비슷한 명사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "costume",
+          "의상, 복장",
+          {
+            "en": "She wore a witch <b class=\"k\">costume</b> to the party.",
+            "ko": "그녀는 파티에 마녀 의상을 입고 갔다."
+          }
+        ],
+        [
+          "custom",
+          "관습, 풍습",
+          {
+            "en": "Bowing is a <b class=\"k\">custom</b> in Korea.",
+            "ko": "허리 숙여 인사하는 것은 한국의 관습이다."
+          }
+        ],
+        [
+          "staff",
+          "직원 (전체)",
+          {
+            "en": "The hotel has a <b class=\"k\">staff</b> of fifty.",
+            "ko": "그 호텔에는 직원이 50명 있다."
+          }
+        ],
+        [
+          "stuff",
+          "물건, 것",
+          {
+            "en": "Put your <b class=\"k\">stuff</b> in the locker.",
+            "ko": "네 물건을 사물함에 넣어라."
+          }
+        ],
+        [
+          "sight",
+          "시력, 광경",
+          {
+            "en": "The sunset was a beautiful <b class=\"k\">sight</b>.",
+            "ko": "그 노을은 아름다운 광경이었다."
+          }
+        ],
+        [
+          "site",
+          "장소, 부지",
+          {
+            "en": "This is the <b class=\"k\">site</b> of the new library.",
+            "ko": "이곳이 새 도서관 부지이다."
+          }
+        ],
+        [
+          "instinct",
+          "본능",
+          {
+            "en": "Birds fly south by <b class=\"k\">instinct</b>.",
+            "ko": "새들은 본능으로 남쪽으로 날아간다."
+          }
+        ],
+        [
+          "instance",
+          "사례, 경우",
+          {
+            "en": "This is a rare <b class=\"k\">instance</b> of success.",
+            "ko": "이것은 드문 성공 사례이다."
+          }
+        ]
+      ],
+      "tips": [
+        "costume 의상(입는 것) / custom 관습(오래 따르는 것)",
+        "staff 직원(사람) / stuff 물건(사물)",
+        "sight 시력·광경(see) / site 장소·부지(website 의 site)",
+        "instinct 본능(타고난 것) / instance 사례(for instance = for example)"
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "My parents (assist / insist) that I come home before ten every night.",
+      "a": "<b>insist</b> — 열 시 전에 오라고 '고집하다'"
+    },
+    {
+      "q": "A warm bath can (release / relieve) the pain in your tired muscles.",
+      "a": "<b>relieve</b> — 통증을 '덜어 주다'"
+    },
+    {
+      "q": "쓰임 고치기: The salesman <u>perceived</u> the old man by selling him a fake watch.",
+      "a": "<b>perceived → deceived</b> — 가짜 시계를 팔아 '속였다'"
+    },
+    {
+      "q": "쓰임 고치기: He packed all his <u>staff</u> into two boxes and moved to a new apartment.",
+      "a": "<b>staff → stuff</b> — 상자에 담는 '물건'"
+    }
+  ],
+  "tip": "학생들이 가장 많이 틀리는 건 <b>release와 relieve</b>예요. <b>가두거나 쥐고 있던 것을 내보내면</b> release(새·신제품·소식), <b>아프고 무거운 것을 가볍게 하면</b> relieve(통증·스트레스·걱정) — 목적어를 보면 바로 갈려요. staff·stuff, costume·custom 은 뜻은 쉬운데 철자를 서로 바꿔 쓰는 실수가 많으니, 서술형에서는 모음 한 글자를 꼭 확인하세요.",
+  "faq": [
+    {
+      "q": "assist와 insist는 어떻게 구별하나요?",
+      "a": "assist는 '돕다'로 뒤에 도움을 받는 사람이 바로 오고(assist the doctor), insist는 '주장하다, 고집하다'로 뒤에 on 이나 that절이 와요(insist on going, insist that he go). 뒤 구조를 보면 쉽게 구별돼요."
+    },
+    {
+      "q": "release와 relieve는 어떻게 구별하나요?",
+      "a": "release는 '풀어 주다, 출시하다'로 가두거나 가지고 있던 것을 밖으로 내보낸다는 뜻이고, relieve는 '덜어 주다'로 통증·걱정·스트레스를 가볍게 한다는 뜻이에요. release a new album, relieve pain 처럼 목적어와 묶어 외우세요."
+    },
+    {
+      "q": "워크북은 어떻게 받나요?",
+      "a": "자료실 페이지에서 카카오로 로그인한 뒤 [워크북 PDF 받기]를 누르면 카톡 '나와의 채팅'으로 A4 PDF를 보내 드려요. 문법 워크북 하루 1개, 어휘 워크북 하루 1개를 따로 받을 수 있어요."
+    }
+  ]
+}

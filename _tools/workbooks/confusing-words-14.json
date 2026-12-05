@@ -1,0 +1,233 @@
+{
+  "no": 114,
+  "cat": "vocab",
+  "slug": "confusing-words-14",
+  "stem": "어휘_헷갈리는_어휘_14",
+  "date": "2026-12-06",
+  "name": "헷갈리는 어휘 ⑭ generous·genuine 등 8쌍",
+  "level": "중·고등 어휘",
+  "tags": [
+    "혼동 어휘",
+    "어휘",
+    "수능 어휘"
+  ],
+  "title": "혼동 어휘 워크북 PDF – generous genuine, hostile hospitable, hard hardly, late lately 차이와 연습문제 20문항",
+  "h1": "혼동 어휘 워크북 PDF – generous genuine, hard hardly 차이와 연습문제 20문항",
+  "sub": "철자가 비슷한 형용사 짝 + -ly가 붙으면 뜻이 달라지는 짝 — 구별 요령 + 연습문제 + 정답·해설",
+  "desc": "generous/genuine, hostile/hospitable, virtual/visual, noble/novel, hard/hardly, late/lately, high/highly, near/nearly 8쌍의 뜻 차이와 구별 요령, 모의고사 어휘 문항 형식의 연습문제 20문항과 정답·해설을 담은 수업용 혼동 어휘 워크북 PDF. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "혼동 어휘 워크북",
+    "혼동 어휘 pdf",
+    "generous genuine 차이",
+    "hostile hospitable 차이",
+    "virtual visual 차이",
+    "noble novel 차이",
+    "hard hardly 차이",
+    "late lately 차이",
+    "high highly 차이",
+    "near nearly 차이"
+  ],
+  "pack_short": "A4 4쪽 · 8쌍 · 20문항",
+  "pack": [
+    "어휘 정리 1쪽 (헷갈리는 8쌍 · 뜻 · 예문 · 구별 요령)",
+    "연습문제 20문항: 알맞은 말 고르기 8 · 쓰임이 틀린 낱말 고치기 5 · 빈칸 채우기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "철자가 비슷한 형용사는 <b>꾸미는 명사</b>로 가르고, hard·late·high·near 는 <b>-ly 가 붙으면 전혀 다른 뜻</b>(거의 ~않다·최근에·매우·거의)이 돼요.",
+  "sections": [
+    {
+      "h": "① 철자가 비슷한 형용사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "generous",
+          "너그러운, 후한",
+          {
+            "en": "My aunt is <b class=\"k\">generous</b> with her time.",
+            "ko": "이모는 시간을 아낌없이 내어 준다."
+          }
+        ],
+        [
+          "genuine",
+          "진짜의, 진심 어린",
+          {
+            "en": "This bag is made of <b class=\"k\">genuine</b> leather.",
+            "ko": "이 가방은 진짜 가죽으로 만들었다."
+          }
+        ],
+        [
+          "hostile",
+          "적대적인",
+          {
+            "en": "The crowd was <b class=\"k\">hostile</b> to the referee.",
+            "ko": "관중은 심판에게 적대적이었다."
+          }
+        ],
+        [
+          "hospitable",
+          "환대하는, 친절히 맞는",
+          {
+            "en": "The villagers were <b class=\"k\">hospitable</b> to visitors.",
+            "ko": "마을 사람들은 방문객을 환대했다."
+          }
+        ],
+        [
+          "virtual",
+          "가상의, 사실상의",
+          {
+            "en": "We took a <b class=\"k\">virtual</b> tour of the museum.",
+            "ko": "우리는 박물관을 가상으로 둘러보았다."
+          }
+        ],
+        [
+          "visual",
+          "시각의, 눈으로 보는",
+          {
+            "en": "The film has great <b class=\"k\">visual</b> effects.",
+            "ko": "그 영화는 시각 효과가 훌륭하다."
+          }
+        ],
+        [
+          "noble",
+          "고귀한, 숭고한",
+          {
+            "en": "Helping the poor is a <b class=\"k\">noble</b> act.",
+            "ko": "가난한 사람을 돕는 것은 숭고한 행동이다."
+          }
+        ],
+        [
+          "novel",
+          "새로운, 참신한",
+          {
+            "en": "She found a <b class=\"k\">novel</b> way to save energy.",
+            "ko": "그녀는 에너지를 아끼는 참신한 방법을 찾았다."
+          }
+        ]
+      ],
+      "tips": [
+        "generous 너그러운·후한(많이 주는) / genuine 진짜의(가짜가 아닌)",
+        "hostile 적대적인(적처럼) / hospitable 환대하는(hospital·host 처럼 맞아 주는)",
+        "virtual 가상의(VR = virtual reality) / visual 시각의(vision 시력)",
+        "noble 고귀한(훌륭한 마음) / novel 참신한(new, 명사로는 소설)"
+      ]
+    },
+    {
+      "h": "② -ly 가 붙으면 뜻이 달라지는 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "hard",
+          "열심히, 세게",
+          {
+            "en": "He studied <b class=\"k\">hard</b> for the test.",
+            "ko": "그는 시험을 위해 열심히 공부했다."
+          }
+        ],
+        [
+          "hardly",
+          "거의 ~않다",
+          {
+            "en": "I could <b class=\"k\">hardly</b> hear her voice.",
+            "ko": "나는 그녀의 목소리를 거의 들을 수 없었다."
+          }
+        ],
+        [
+          "late",
+          "늦게",
+          {
+            "en": "The bus arrived ten minutes <b class=\"k\">late</b>.",
+            "ko": "버스가 10분 늦게 도착했다."
+          }
+        ],
+        [
+          "lately",
+          "최근에, 요즘",
+          {
+            "en": "I have been busy <b class=\"k\">lately</b>.",
+            "ko": "나는 요즘 바빴다."
+          }
+        ],
+        [
+          "high",
+          "높이",
+          {
+            "en": "The kite flew <b class=\"k\">high</b> in the sky.",
+            "ko": "연이 하늘 높이 날았다."
+          }
+        ],
+        [
+          "highly",
+          "매우, 대단히",
+          {
+            "en": "The book is <b class=\"k\">highly</b> recommended.",
+            "ko": "그 책은 적극 추천된다."
+          }
+        ],
+        [
+          "near",
+          "가까이",
+          {
+            "en": "The exam is drawing <b class=\"k\">near</b>.",
+            "ko": "시험이 가까이 다가오고 있다."
+          }
+        ],
+        [
+          "nearly",
+          "거의",
+          {
+            "en": "It took <b class=\"k\">nearly</b> two hours.",
+            "ko": "거의 두 시간이 걸렸다."
+          }
+        ]
+      ],
+      "tips": [
+        "hard 열심히·세게 / hardly 거의 ~않다(부정의 뜻)",
+        "late 늦게 / lately 최근에(= recently, 현재완료와 함께)",
+        "high 높이(실제 높이) / highly 매우(정도: highly respected)",
+        "near 가까이(거리·시간) / nearly 거의(= almost)"
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "Experts checked the painting and confirmed that it was a (generous / genuine) work by the artist.",
+      "a": "<b>genuine</b> — 그 화가의 '진짜' 작품"
+    },
+    {
+      "q": "It rained so heavily that we could (hard / hardly) see the road ahead.",
+      "a": "<b>hardly</b> — 길이 '거의 안' 보였다"
+    },
+    {
+      "q": "쓰임 고치기: She gave up her seat on the lifeboat for a child; it was a truly <u>novel</u> act.",
+      "a": "<b>novel → noble</b> — 자리를 양보한 '숭고한' 행동"
+    },
+    {
+      "q": "쓰임 고치기: He worked <u>hardly</u> all year and finally passed the exam.",
+      "a": "<b>hardly → hard</b> — 시험에 붙을 만큼 '열심히'"
+    }
+  ],
+  "tip": "학생들이 가장 많이 틀리는 건 <b>hard와 hardly</b>예요. '열심히'를 쓰려고 hardly 를 고르면 <b>'거의 ~하지 않았다'</b>로 뜻이 정반대가 돼요. hardly 는 그 자체로 부정이라 not 과 함께 쓰지 않는다는 것도 기억하세요. lately 는 주로 <b>현재완료</b>(have been busy lately)와, late 는 arrive·get up 같은 동사 뒤에 온다는 점이 어법 문항의 단서예요.",
+  "faq": [
+    {
+      "q": "hard와 hardly는 어떻게 구별하나요?",
+      "a": "hard는 부사로 '열심히, 세게'이고, hardly는 '거의 ~않다'라는 부정의 뜻이에요. He works hard(그는 열심히 일한다)와 He hardly works(그는 거의 일하지 않는다)는 뜻이 정반대예요."
+    },
+    {
+      "q": "generous와 genuine은 어떻게 구별하나요?",
+      "a": "generous는 '너그러운, 후한'으로 남에게 아낌없이 주는 태도를 말하고, genuine은 '진짜의, 진심 어린'으로 가짜가 아니라는 뜻이에요. a generous gift(후한 선물), genuine leather(진짜 가죽)처럼 묶어서 외우세요."
+    },
+    {
+      "q": "워크북은 어떻게 받나요?",
+      "a": "자료실 페이지에서 카카오로 로그인한 뒤 [워크북 PDF 받기]를 누르면 카톡 '나와의 채팅'으로 A4 PDF를 보내 드려요. 문법 워크북 하루 1개, 어휘 워크북 하루 1개를 따로 받을 수 있어요."
+    }
+  ]
+}
