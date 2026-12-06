@@ -1,0 +1,233 @@
+{
+  "no": 116,
+  "cat": "vocab",
+  "slug": "confusing-words-16",
+  "stem": "어휘_헷갈리는_어휘_16",
+  "date": "2026-12-07",
+  "name": "헷갈리는 어휘 ⑯ sacred·scared 등 8쌍",
+  "level": "중·고등 어휘",
+  "tags": [
+    "혼동 어휘",
+    "어휘",
+    "수능 어휘"
+  ],
+  "title": "혼동 어휘 워크북 PDF – sacred scared, temporary contemporary, crucial cruel, adequate accurate 차이와 연습문제 20문항",
+  "h1": "혼동 어휘 워크북 PDF – sacred scared, temporary contemporary 차이와 연습문제 20문항",
+  "sub": "철자가 비슷한 형용사 짝 + 반대 뜻으로 헷갈리는 형용사 짝 — 구별 요령 + 연습문제 + 정답·해설",
+  "desc": "sacred/scared, temporary/contemporary, crucial/cruel, adequate/accurate, flexible/rigid, scarce/abundant, voluntary/compulsory, active/passive 8쌍의 뜻 차이와 구별 요령, 모의고사 어휘 문항 형식의 연습문제 20문항과 정답·해설을 담은 수업용 혼동 어휘 워크북 PDF. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "혼동 어휘 워크북",
+    "혼동 어휘 pdf",
+    "sacred scared 차이",
+    "temporary contemporary 차이",
+    "crucial cruel 차이",
+    "adequate accurate 차이",
+    "flexible rigid 뜻",
+    "scarce abundant 뜻",
+    "voluntary compulsory 뜻",
+    "active passive 뜻"
+  ],
+  "pack_short": "A4 4쪽 · 8쌍 · 20문항",
+  "pack": [
+    "어휘 정리 1쪽 (헷갈리는 8쌍 · 뜻 · 예문 · 구별 요령)",
+    "연습문제 20문항: 알맞은 말 고르기 8 · 쓰임이 틀린 낱말 고치기 5 · 빈칸 채우기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "철자가 비슷한 형용사는 <b>꾸미는 명사</b>로 가르고, 반대말 짝(flexible·rigid, scarce·abundant)은 <b>뒤따르는 설명</b>이 어느 쪽을 가리키는지 보세요.",
+  "sections": [
+    {
+      "h": "① 철자가 비슷한 형용사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "sacred",
+          "신성한",
+          {
+            "en": "The temple is a <b class=\"k\">sacred</b> place.",
+            "ko": "그 사원은 신성한 곳이다."
+          }
+        ],
+        [
+          "scared",
+          "겁먹은, 무서워하는",
+          {
+            "en": "The child was <b class=\"k\">scared</b> of the dark.",
+            "ko": "아이는 어둠을 무서워했다."
+          }
+        ],
+        [
+          "temporary",
+          "일시적인, 임시의",
+          {
+            "en": "He got a <b class=\"k\">temporary</b> job for the summer.",
+            "ko": "그는 여름 동안 임시 일자리를 구했다."
+          }
+        ],
+        [
+          "contemporary",
+          "현대의, 동시대의",
+          {
+            "en": "She enjoys <b class=\"k\">contemporary</b> art.",
+            "ko": "그녀는 현대 미술을 즐긴다."
+          }
+        ],
+        [
+          "crucial",
+          "매우 중요한, 결정적인",
+          {
+            "en": "Sleep is <b class=\"k\">crucial</b> for growth.",
+            "ko": "잠은 성장에 매우 중요하다."
+          }
+        ],
+        [
+          "cruel",
+          "잔인한",
+          {
+            "en": "It is <b class=\"k\">cruel</b> to hurt animals.",
+            "ko": "동물을 해치는 것은 잔인하다."
+          }
+        ],
+        [
+          "adequate",
+          "충분한, 적절한",
+          {
+            "en": "We need <b class=\"k\">adequate</b> time to prepare.",
+            "ko": "우리는 준비할 충분한 시간이 필요하다."
+          }
+        ],
+        [
+          "accurate",
+          "정확한",
+          {
+            "en": "The clock is very <b class=\"k\">accurate</b>.",
+            "ko": "그 시계는 매우 정확하다."
+          }
+        ]
+      ],
+      "tips": [
+        "sacred 신성한(성스러운 장소·책) / scared 겁먹은(scare 겁주다 + -d)",
+        "temporary 일시적인(잠깐 동안만) / contemporary 현대의·동시대의(con- 같은 시대)",
+        "crucial 결정적인(= very important) / cruel 잔인한(cruelty 잔인함)",
+        "adequate 충분한(= enough) / accurate 정확한(= exact, correct)"
+      ]
+    },
+    {
+      "h": "② 반대 뜻으로 헷갈리는 형용사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "flexible",
+          "유연한, 융통성 있는",
+          {
+            "en": "Our schedule is <b class=\"k\">flexible</b>.",
+            "ko": "우리 일정은 융통성이 있다."
+          }
+        ],
+        [
+          "rigid",
+          "뻣뻣한, 엄격한",
+          {
+            "en": "The school has <b class=\"k\">rigid</b> rules.",
+            "ko": "그 학교는 규칙이 엄격하다."
+          }
+        ],
+        [
+          "scarce",
+          "부족한, 드문",
+          {
+            "en": "Water is <b class=\"k\">scarce</b> in the desert.",
+            "ko": "사막에서는 물이 부족하다."
+          }
+        ],
+        [
+          "abundant",
+          "풍부한",
+          {
+            "en": "Fish are <b class=\"k\">abundant</b> in this lake.",
+            "ko": "이 호수에는 물고기가 풍부하다."
+          }
+        ],
+        [
+          "voluntary",
+          "자발적인",
+          {
+            "en": "The cleanup was <b class=\"k\">voluntary</b> work.",
+            "ko": "그 청소는 자발적인 활동이었다."
+          }
+        ],
+        [
+          "compulsory",
+          "의무적인, 필수의",
+          {
+            "en": "English is a <b class=\"k\">compulsory</b> subject.",
+            "ko": "영어는 필수 과목이다."
+          }
+        ],
+        [
+          "active",
+          "적극적인, 활동적인",
+          {
+            "en": "She takes an <b class=\"k\">active</b> part in class.",
+            "ko": "그녀는 수업에 적극적으로 참여한다."
+          }
+        ],
+        [
+          "passive",
+          "수동적인, 소극적인",
+          {
+            "en": "Don't be a <b class=\"k\">passive</b> listener.",
+            "ko": "수동적으로 듣기만 하지 마라."
+          }
+        ]
+      ],
+      "tips": [
+        "flexible 유연한(상황에 맞게 바꾸는) / rigid 엄격한·뻣뻣한(바뀌지 않는)",
+        "scarce 부족한(구하기 힘든) / abundant 풍부한(넘칠 만큼 많은)",
+        "voluntary 자발적인(volunteer 자원봉사자) / compulsory 의무적인(반드시 해야 하는)",
+        "active 적극적인(스스로 움직이는) / passive 수동적인(시키는 대로 받는)"
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "Visitors must take off their shoes before entering the (sacred / scared) temple.",
+      "a": "<b>sacred</b> — '신성한' 사원"
+    },
+    {
+      "q": "During the long drought, food became (scarce / abundant) and prices rose sharply.",
+      "a": "<b>scarce</b> — 가뭄으로 식량이 '부족해졌어요'"
+    },
+    {
+      "q": "쓰임 고치기: Laughing at someone's mistake in front of others is a <u>crucial</u> thing to do.",
+      "a": "<b>crucial → cruel</b> — 남의 실수를 비웃는 것은 '잔인한' 일"
+    },
+    {
+      "q": "쓰임 고치기: The scale was not <u>adequate</u>; it showed two kilograms more than my real weight.",
+      "a": "<b>adequate → accurate</b> — 저울이 '정확하지' 않았어요"
+    }
+  ],
+  "tip": "학생들이 가장 많이 틀리는 건 <b>adequate와 accurate</b>예요. adequate 는 <b>양이 충분한</b>(= enough), accurate 는 <b>틀림이 없는</b>(= exact)이에요. 시간·잠·돈처럼 양을 말하면 adequate, 시계·지도·정보처럼 맞고 틀림을 말하면 accurate 를 고르세요. temporary(일시적인)와 contemporary(현대의)는 길이가 달라도 뒷부분이 같아 빨리 읽으면 바뀌어 보이니 <b>con-</b> 이 붙었는지 꼭 확인하세요.",
+  "faq": [
+    {
+      "q": "adequate와 accurate는 어떻게 구별하나요?",
+      "a": "adequate는 '충분한, 적절한'으로 양이나 수준이 모자라지 않다는 뜻이고, accurate는 '정확한'으로 틀림이 없다는 뜻이에요. adequate time(충분한 시간), an accurate map(정확한 지도)처럼 묶어서 외우세요."
+    },
+    {
+      "q": "temporary와 contemporary는 어떻게 구별하나요?",
+      "a": "temporary는 '일시적인, 임시의'이고 contemporary는 '현대의, 동시대의'예요. a temporary job(임시 일자리), contemporary art(현대 미술)처럼 자주 함께 쓰는 명사로 구별하면 쉬워요."
+    },
+    {
+      "q": "워크북은 어떻게 받나요?",
+      "a": "자료실 페이지에서 카카오로 로그인한 뒤 [워크북 PDF 받기]를 누르면 카톡 '나와의 채팅'으로 A4 PDF를 보내 드려요. 문법 워크북 하루 1개, 어휘 워크북 하루 1개를 따로 받을 수 있어요."
+    }
+  ]
+}

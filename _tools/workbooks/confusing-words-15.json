@@ -1,0 +1,233 @@
+{
+  "no": 115,
+  "cat": "vocab",
+  "slug": "confusing-words-15",
+  "stem": "어휘_헷갈리는_어휘_15",
+  "date": "2026-12-07",
+  "name": "헷갈리는 어휘 ⑮ accept·except 등 8쌍",
+  "level": "중·고등 어휘",
+  "tags": [
+    "혼동 어휘",
+    "어휘",
+    "수능 어휘"
+  ],
+  "title": "혼동 어휘 워크북 PDF – accept except, oppose propose, aspect respect, context contest 차이와 연습문제 20문항",
+  "h1": "혼동 어휘 워크북 PDF – accept except, aspect respect 차이와 연습문제 20문항",
+  "sub": "철자가 비슷한 동사 짝 + 철자가 비슷한 명사 짝 — 구별 요령 + 연습문제 + 정답·해설",
+  "desc": "accept/except, oppose/propose, construct/instruct, detect/protect, aspect/respect, context/contest, region/religion, destiny/density 8쌍의 뜻 차이와 구별 요령, 모의고사 어휘 문항 형식의 연습문제 20문항과 정답·해설을 담은 수업용 혼동 어휘 워크북 PDF. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "혼동 어휘 워크북",
+    "혼동 어휘 pdf",
+    "accept except 차이",
+    "oppose propose 차이",
+    "construct instruct 차이",
+    "detect protect 차이",
+    "aspect respect 차이",
+    "context contest 차이",
+    "region religion 차이",
+    "destiny density 차이"
+  ],
+  "pack_short": "A4 4쪽 · 8쌍 · 20문항",
+  "pack": [
+    "어휘 정리 1쪽 (헷갈리는 8쌍 · 뜻 · 예문 · 구별 요령)",
+    "연습문제 20문항: 알맞은 말 고르기 8 · 쓰임이 틀린 낱말 고치기 5 · 빈칸 채우기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "철자가 비슷한 동사는 <b>목적어</b>로, 명사는 <b>함께 쓰는 말</b>로 갈라요. accept 는 동사(받아들이다), except 는 전치사(~을 제외하고)라서 <b>품사</b>부터 달라요.",
+  "sections": [
+    {
+      "h": "① 철자가 비슷한 동사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "accept",
+          "받아들이다",
+          {
+            "en": "She decided to <b class=\"k\">accept</b> the job offer.",
+            "ko": "그녀는 그 일자리 제안을 받아들이기로 했다."
+          }
+        ],
+        [
+          "except",
+          "~을 제외하고 (전치사)",
+          {
+            "en": "Everyone came <b class=\"k\">except</b> Minho.",
+            "ko": "민호만 빼고 모두 왔다."
+          }
+        ],
+        [
+          "oppose",
+          "반대하다",
+          {
+            "en": "Many residents <b class=\"k\">oppose</b> the new road.",
+            "ko": "많은 주민이 새 도로에 반대한다."
+          }
+        ],
+        [
+          "propose",
+          "제안하다",
+          {
+            "en": "He will <b class=\"k\">propose</b> a new plan.",
+            "ko": "그는 새 계획을 제안할 것이다."
+          }
+        ],
+        [
+          "construct",
+          "건설하다, 짓다",
+          {
+            "en": "They will <b class=\"k\">construct</b> a bridge here.",
+            "ko": "그들은 여기에 다리를 지을 것이다."
+          }
+        ],
+        [
+          "instruct",
+          "지시하다, 가르치다",
+          {
+            "en": "The coach <b class=\"k\">instructed</b> us to rest.",
+            "ko": "코치는 우리에게 쉬라고 지시했다."
+          }
+        ],
+        [
+          "detect",
+          "감지하다, 발견하다",
+          {
+            "en": "This sensor can <b class=\"k\">detect</b> smoke.",
+            "ko": "이 센서는 연기를 감지할 수 있다."
+          }
+        ],
+        [
+          "protect",
+          "보호하다",
+          {
+            "en": "Sunscreen <b class=\"k\">protects</b> your skin.",
+            "ko": "자외선 차단제는 피부를 보호한다."
+          }
+        ]
+      ],
+      "tips": [
+        "accept 받아들이다(동사) / except ~을 제외하고(전치사, ex- 밖으로 빼다)",
+        "oppose 반대하다(op- 맞서다) / propose 제안하다(pro- 앞으로 내놓다)",
+        "construct 건설하다(structure 구조물) / instruct 지시하다·가르치다(instructor 강사)",
+        "detect 감지하다(detective 탐정) / protect 보호하다(pro- 앞에서 막다)"
+      ]
+    },
+    {
+      "h": "② 철자가 비슷한 명사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "aspect",
+          "측면",
+          {
+            "en": "Consider every <b class=\"k\">aspect</b> of the problem.",
+            "ko": "문제의 모든 측면을 고려해라."
+          }
+        ],
+        [
+          "respect",
+          "존경, 존중",
+          {
+            "en": "We should show <b class=\"k\">respect</b> for others.",
+            "ko": "우리는 다른 사람을 존중해야 한다."
+          }
+        ],
+        [
+          "context",
+          "문맥, 맥락",
+          {
+            "en": "Guess the meaning from the <b class=\"k\">context</b>.",
+            "ko": "문맥에서 뜻을 짐작해 보아라."
+          }
+        ],
+        [
+          "contest",
+          "대회, 경연",
+          {
+            "en": "She won first prize in the <b class=\"k\">contest</b>.",
+            "ko": "그녀는 그 대회에서 1등 상을 탔다."
+          }
+        ],
+        [
+          "region",
+          "지역",
+          {
+            "en": "This <b class=\"k\">region</b> is famous for apples.",
+            "ko": "이 지역은 사과로 유명하다."
+          }
+        ],
+        [
+          "religion",
+          "종교",
+          {
+            "en": "People of every <b class=\"k\">religion</b> are welcome.",
+            "ko": "어떤 종교를 가진 사람이든 환영한다."
+          }
+        ],
+        [
+          "destiny",
+          "운명",
+          {
+            "en": "She believed it was her <b class=\"k\">destiny</b>.",
+            "ko": "그녀는 그것이 자신의 운명이라고 믿었다."
+          }
+        ],
+        [
+          "density",
+          "밀도",
+          {
+            "en": "The city has a high population <b class=\"k\">density</b>.",
+            "ko": "그 도시는 인구 밀도가 높다."
+          }
+        ]
+      ],
+      "tips": [
+        "aspect 측면(spect 보다: 보이는 면) / respect 존경·존중(re- 다시 보다)",
+        "context 문맥(text 글의 앞뒤) / contest 대회(test 겨루어 보다)",
+        "region 지역(regional 지역의) / religion 종교(religious 종교의)",
+        "destiny 운명(destination 목적지) / density 밀도(dense 빽빽한)"
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "The store is open every day (accept / except) Monday.",
+      "a": "<b>except</b> — 월요일만 '빼고' (전치사)"
+    },
+    {
+      "q": "A word can have different meanings depending on the (context / contest).",
+      "a": "<b>context</b> — 뜻은 '문맥'에 따라 달라져요"
+    },
+    {
+      "q": "쓰임 고치기: Wearing a helmet <u>detects</u> your head when you ride a bike.",
+      "a": "<b>detects → protects</b> — 헬멧은 머리를 '보호해요'"
+    },
+    {
+      "q": "쓰임 고치기: Price is only one <u>respect</u> of the problem; we should also think about quality.",
+      "a": "<b>respect → aspect</b> — 문제의 한 '측면'"
+    }
+  ],
+  "tip": "학생들이 가장 많이 틀리는 건 <b>accept와 except</b>예요. 발음이 비슷해서 헷갈리지만 accept 는 <b>동사</b>, except 는 <b>전치사</b>라서 자리부터 달라요. 주어 뒤 동사 자리면 accept, 명사 앞에서 '~만 빼고'면 except 예요. oppose·propose 는 뒤 내용이 <b>'막으려는지'</b>(oppose) <b>'내놓는지'</b>(propose)를 보면 정해져요.",
+  "faq": [
+    {
+      "q": "accept와 except는 어떻게 구별하나요?",
+      "a": "accept는 '받아들이다'라는 동사이고, except는 '~을 제외하고'라는 전치사예요. accept the offer(제안을 받아들이다), everyone except me(나만 빼고 모두)처럼 품사와 자리가 달라요."
+    },
+    {
+      "q": "aspect와 respect는 어떻게 구별하나요?",
+      "a": "aspect는 '측면'이고 respect는 '존경, 존중'이에요. every aspect of the problem(문제의 모든 측면), show respect for others(다른 사람을 존중하다)처럼 함께 쓰는 말로 외우면 쉬워요."
+    },
+    {
+      "q": "워크북은 어떻게 받나요?",
+      "a": "자료실 페이지에서 카카오로 로그인한 뒤 [워크북 PDF 받기]를 누르면 카톡 '나와의 채팅'으로 A4 PDF를 보내 드려요. 문법 워크북 하루 1개, 어휘 워크북 하루 1개를 따로 받을 수 있어요."
+    }
+  ]
+}
