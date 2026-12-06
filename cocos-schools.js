@@ -174,6 +174,65 @@
     }
     if (!put()) document.addEventListener('DOMContentLoaded', put);
   })();
+  // 첫 화면: '코코스 교실일지' 최신 3편 (2026-12-06 원장 요청). 라벨 글을 불러와 맨 위 소개 바로 아래에 넣는다.
+  (function () {
+    var here = location.pathname;
+    if (here !== '/' && here !== '/index.html') return;
+    if (/[?&]cocos-course=/.test(location.search)) return;
+    var LABEL = '코코스 교실일지';
+    var ALL = '/search/label/' + encodeURIComponent(LABEL);
+    function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+    function card(e) {
+      var link = (e.link || []).filter(function (l) { return l.rel === 'alternate'; })[0];
+      if (!link) return '';
+      var html = (e.content && e.content.$t) || '';
+      var m = html.match(/<img[^>]+src="([^"]+)"/i);
+      var img = m ? m[1] : '';
+      var no = (html.replace(/<[^>]+>/g, ' ').match(/교실일지\s*(\d{1,3})/) || [])[1];
+      var d = new Date(e.published.$t);
+      var date = d.getFullYear() + '. ' + (d.getMonth() + 1) + '. ' + d.getDate() + '.';
+      var title = e.title.$t.replace(/^[^｜|]*[｜|]\s*/, '');
+      return '<a class="cx-diary-card" href="' + esc(link.href) + '">' +
+        (img ? '<span class="cx-diary-img"><img src="' + esc(img) + '" alt="" loading="lazy"></span>' : '') +
+        '<span class="cx-diary-meta">' + (no ? '교실일지 ' + esc(no) + ' · ' : '') + esc(date) + '</span>' +
+        '<strong>' + esc(title) + '</strong></a>';
+    }
+    function build(list) {
+      if (document.getElementById('cocos-diary') || !list.length) return true;
+      var hero = document.getElementById('cocos-top');
+      var next = document.getElementById('cocos-program');
+      if (!hero && !next) return false;
+      var st = document.createElement('style');
+      st.textContent = '#cocos-diary{padding:56px 0 8px}' +
+        '#cocos-diary .cx-diary-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}' +
+        '#cocos-diary .cx-diary-card{box-sizing:border-box;display:flex;flex-direction:column;gap:8px;text-decoration:none;color:#1F2430;background:#fff;border:1px solid #dfe3ec;border-radius:14px;overflow:hidden;padding:0 0 16px;transition:transform .15s,box-shadow .15s}' +
+        '#cocos-diary .cx-diary-card:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(27,42,74,.10)}' +
+        '#cocos-diary .cx-diary-img{display:block;aspect-ratio:16/10;background:#eef1f6;overflow:hidden}' +
+        '#cocos-diary .cx-diary-img img{width:100%;height:100%;object-fit:cover;display:block}' +
+        '#cocos-diary .cx-diary-meta{padding:4px 16px 0;font-size:13px;font-weight:800;color:#2f5bd3;letter-spacing:.02em}' +
+        '#cocos-diary .cx-diary-card strong{padding:0 16px;font-size:16.5px;line-height:1.5;font-weight:700;word-break:keep-all}' +
+        '#cocos-diary .cx-diary-all{display:inline-block;margin-top:22px;padding:12px 20px;border:1px solid #1B2A4A;border-radius:999px;color:#1B2A4A;font-weight:700;text-decoration:none;font-size:15px}' +
+        '#cocos-diary .cx-diary-all:hover{background:#1B2A4A;color:#fff}' +
+        '@media (max-width:760px){#cocos-diary{padding:40px 0 4px}#cocos-diary .cx-diary-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}#cocos-diary .cx-diary-card{scroll-snap-align:start}}';
+      var s = document.createElement('section');
+      s.className = 'cx-section'; s.id = 'cocos-diary';
+      s.innerHTML = '<div class="cx-container"><div class="cx-sectionhead"><div><span class="cx-eyebrow">NEW / 코코스 교실일지</span>' +
+        '<h2 class="cx-heading">이번 주, 코코스 교실에서.</h2></div>' +
+        '<p>원장이 직접 전하는 수업 기록입니다.<br />어떤 교재로, 무엇을, 어떻게 확인했는지 적습니다.</p></div>' +
+        '<div class="cx-diary-grid">' + list.map(card).join('') + '</div>' +
+        '<a class="cx-diary-all" href="' + ALL + '">교실일지 전체 보기 →</a></div>';
+      document.head.appendChild(st);
+      if (next) next.parentNode.insertBefore(s, next); else hero.parentNode.insertBefore(s, hero.nextSibling);
+      return true;
+    }
+    fetch('/feeds/posts/default/-/' + encodeURIComponent(LABEL) + '?alt=json&max-results=3')
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        var list = (j.feed && j.feed.entry) || [];
+        if (!build(list)) document.addEventListener('DOMContentLoaded', function () { build(list); });
+      })
+      .catch(function () {});
+  })();
   var box = document.getElementById('cocos-schools');
   if (!box) return;
   var path = location.pathname;
