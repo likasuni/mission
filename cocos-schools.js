@@ -254,8 +254,8 @@
       if (!body) return false;
       if (body.querySelector('.cocos-subjects') || !isDiary()) return true;
       // 글 끝 '상담·등록 문의' 상자 바로 앞에 넣는다. 없으면 글 끝에 붙인다.
-      var cta = [].filter.call(body.querySelectorAll('div'), function (x) { return /^\s*상담·등록 문의/.test(x.textContent) && x.parentNode === body; }).pop();
-      if (cta) body.insertBefore(box(), cta); else body.appendChild(box());
+      var cta = [].filter.call(body.querySelectorAll('div'), function (x) { return x.firstElementChild && x.firstElementChild.textContent.trim() === '상담·등록 문의'; }).pop();
+      if (cta) cta.parentNode.insertBefore(box(), cta); else body.appendChild(box());
       return true;
     }
     var here = location.pathname;
