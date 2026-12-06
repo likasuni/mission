@@ -217,6 +217,52 @@
     }
     if (!add()) document.addEventListener('DOMContentLoaded', add);
   })();
+  // 교실일지 글 끝 '영어 말고도 함께 배우는 과목' 안내 + 첫 화면 교실일지 칸 아래 한 줄 (2026-12-06 원장 요청)
+  // 선생님 담당 학년은 첫 화면 선생님 칸과 같게 둔다. 바뀌면 여기도 고친다.
+  window.COCOS_SUBJECTS = [
+    ['수학', '김수정 선생님', '초6 ~ 중3', 'https://www.cocosedu.co.kr/2026/09/1123.html'],
+    ['과학', '최유림 선생님', '초6 ~ 중3', 'https://www.cocosedu.co.kr/2026/09/9.html'],
+    ['국어', '이태기 선생님', '중3 ~ 고3 · 내신·수능', 'https://www.cocosedu.co.kr/2026/03/blog-post_20.html']
+  ];
+  (function () {
+    var LABEL = '코코스 교실일지';
+    function isDiary() {
+      return [].some.call(document.querySelectorAll('a[href*="/search/label/"]'), function (a) {
+        if (a.closest('.post-body')) return false;
+        try { return decodeURIComponent(a.getAttribute('href')).indexOf('/search/label/' + LABEL) >= 0; } catch (e) { return false; }
+      });
+    }
+    function box() {
+      var d = document.createElement('div');
+      d.className = 'cocos-subjects';
+      d.style.cssText = 'box-sizing:border-box;max-width:100%;margin:28px 0 8px;padding:18px 18px 16px;background:#f5f7fb;border:1px solid #dfe3ec;border-radius:14px;';
+      var h = '<div style="font-size:18px;font-weight:800;color:#1B2A4A;margin:0 0 4px;">영어 말고도, 코코스에서 함께 배웁니다</div>' +
+        '<div style="font-size:14.5px;color:#5b6475;margin:0 0 12px;line-height:1.6;">과목마다 담당 선생님이 따로 지도합니다. 한 반 최대 7명, 무료 레벨테스트 후 반을 배정합니다.</div>' +
+        '<div style="display:flex;flex-wrap:wrap;gap:8px;">';
+      window.COCOS_SUBJECTS.forEach(function (s) {
+        h += '<a href="' + s[3] + '" style="box-sizing:border-box;flex:1 1 calc(33.333% - 6px);min-width:150px;display:block;padding:12px 14px;background:#fff;border:1px solid #cdd5e3;border-radius:10px;text-decoration:none;color:#1F2430;">' +
+          '<span style="display:inline-block;font-size:12.5px;font-weight:800;color:#fff;background:#1B2A4A;border-radius:6px;padding:2px 8px;margin-bottom:6px;">' + s[0] + '</span>' +
+          '<span style="display:block;font-size:16px;font-weight:800;color:#1B2A4A;">' + s[1] + '</span>' +
+          '<span style="display:block;font-size:13.5px;color:#5b6475;">' + s[2] + ' · 수업 소개 →</span></a>';
+      });
+      h += '</div><div style="font-size:14.5px;margin-top:12px;line-height:1.6;">고1은 <a href="https://www.cocosedu.co.kr/2026/11/1-5-7.html" style="color:#1B2A4A;font-weight:800;">영어·수학 통합반</a>도 있습니다.</div>';
+      d.innerHTML = h;
+      return d;
+    }
+    function put() {
+      var body = document.querySelector('.post-body');
+      if (!body) return false;
+      if (body.querySelector('.cocos-subjects') || !isDiary()) return true;
+      // 글 끝 '상담·등록 문의' 상자 바로 앞에 넣는다. 없으면 글 끝에 붙인다.
+      var cta = [].filter.call(body.querySelectorAll('div'), function (x) { return /^\s*상담·등록 문의/.test(x.textContent) && x.parentNode === body; }).pop();
+      if (cta) body.insertBefore(box(), cta); else body.appendChild(box());
+      return true;
+    }
+    var here = location.pathname;
+    if (here === '/' || here === '/index.html') return;
+    if (!/^\/\d{4}\/\d{2}\//.test(here)) return;
+    if (!put()) document.addEventListener('DOMContentLoaded', put);
+  })();
   // 첫 화면: '코코스 교실일지' 최신 3편 (2026-12-06 원장 요청). 라벨 글을 불러와 맨 위 소개 바로 아래에 넣는다.
   (function () {
     var here = location.pathname;
@@ -256,6 +302,8 @@
         '#cocos-diary .cx-diary-card strong{padding:0 16px;font-size:16.5px;line-height:1.5;font-weight:700;word-break:keep-all}' +
         '#cocos-diary .cx-diary-all{display:inline-block;margin-top:22px;padding:12px 20px;border:1px solid #1B2A4A;border-radius:999px;color:#1B2A4A;font-weight:700;text-decoration:none;font-size:15px}' +
         '#cocos-diary .cx-diary-all:hover{background:#1B2A4A;color:#fff}' +
+        '#cocos-diary .cx-diary-foot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-top:22px}#cocos-diary .cx-diary-foot .cx-diary-all{margin-top:0}' +
+        '#cocos-diary .cx-diary-subj{font-size:15px;color:#5b6475;line-height:1.7}#cocos-diary .cx-diary-subj a{color:#1B2A4A;font-weight:700;text-decoration:underline;text-underline-offset:3px}' +
         '@media (max-width:760px){#cocos-diary{padding:40px 0 4px}#cocos-diary .cx-diary-grid{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}#cocos-diary .cx-diary-card{scroll-snap-align:start}}';
       var s = document.createElement('section');
       s.className = 'cx-section'; s.id = 'cocos-diary';
@@ -263,7 +311,8 @@
         '<h2 class="cx-heading">이번 주, 코코스 교실에서.</h2></div>' +
         '<p>원장이 직접 전하는 수업 기록입니다.<br />어떤 교재로, 무엇을, 어떻게 확인했는지 적습니다.</p></div>' +
         '<div class="cx-diary-grid">' + list.map(card).join('') + '</div>' +
-        '<a class="cx-diary-all" href="' + ALL + '">교실일지 전체 보기 →</a></div>';
+        '<div class="cx-diary-foot"><a class="cx-diary-all" href="' + ALL + '">교실일지 전체 보기 →</a>' +
+        '<span class="cx-diary-subj">영어 말고도 함께 배웁니다 · ' + (window.COCOS_SUBJECTS || []).map(function (x) { return '<a href="' + x[3] + '">' + x[0] + ' ' + x[1].replace(' 선생님', '') + ' 선생님</a>'; }).join(' · ') + '</span></div></div>';
       document.head.appendChild(st);
       if (next) next.parentNode.insertBefore(s, next); else hero.parentNode.insertBefore(s, hero.nextSibling);
       return true;
