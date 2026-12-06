@@ -236,6 +236,13 @@ async function talkBoard(user) {
     if (ask) { ask = ask.slice(0, 80); sessionStorage.setItem('lks_ask', ask); }
   } catch (e) {}
   let limit = 10, open = false; // 처음엔 맨 위 글 1개만 (공지가 있으면 공지), '이전 글 보기'로 펼침
+  // 평소엔 한 줄로 접어 둠 (2026-12-06 원장님: 글이 한 달에 몇 개라 자리를 줄임). [요청 글 쓰기]·#talk 주소·?ask= 로 오면 펼침
+  const tog = box.querySelector('.tk-tog');
+  const setFold = f => { box.classList.toggle('tk-fold', f); if (tog) { tog.textContent = f ? '요청 글 쓰기' : '접기'; tog.setAttribute('aria-expanded', String(!f)); } if (f) { open = false; limit = 10; } };
+  if (tog) tog.onclick = () => { const f = !box.classList.contains('tk-fold'); setFold(f); load(); };
+  const unfoldIfHash = () => { if (location.hash === '#talk' && box.classList.contains('tk-fold')) { setFold(false); load(); setTimeout(() => box.scrollIntoView({ block: 'start' }), 50); } };
+  window.addEventListener('hashchange', unfoldIfHash);
+  if (ask || location.hash === '#talk') setFold(false);
   const admin = user ? !!(await sb.rpc('is_admin')).data : false;
   formEl.innerHTML = user ? `
     <textarea id="tk-body" maxlength="1000" placeholder="예) 자이스토리 2027 전국연합 모의고사 고1 분석노트도 받을 수 있나요? / 리딩파워 유형편 완성 자료 가능할까요? / 올림포스 단어 시험지 있나요?"></textarea>
@@ -283,9 +290,10 @@ async function talkBoard(user) {
     const { data, error } = await sb.rpc('talk_list', { p_limit: limit, p_offset: 0 });
     if (error) { listEl.innerHTML = '<p class="muted">게시판을 불러오지 못했어요. 잠시 후 다시 열어 주세요.</p>'; return; }
     const rows = data || [], total = rows.length ? Number(rows[0].total) : 0;
-    const shownRows = open ? rows : rows.slice(0, 1);
+    const fold = box.classList.contains('tk-fold');
+    const shownRows = open && !fold ? rows : rows.slice(0, 1);
     listEl.innerHTML = (shownRows.map(item).join('') || '<p class="muted">아직 문의가 없어요. 필요한 자료를 물어봐 주세요!</p>') +
-      (!open && total > 1 ? `<button class="pn-more" id="tk-open">이전 글 보기 (${total - 1}개)</button>`
+      (fold ? '' : !open && total > 1 ? `<button class="pn-more" id="tk-open">이전 글 보기 (${total - 1}개)</button>`
         : open ? (total > rows.length ? `<button class="rc-more" id="tk-more">더보기 (${total - rows.length}개)</button>` : '') + `<button class="pn-more" id="tk-open">접기</button>` : '');
     const mb = document.getElementById('tk-more');
     if (mb) mb.onclick = () => { limit += 10; load(); };

@@ -493,6 +493,17 @@ a.nb:hover { filter: brightness(1.12); }
 #talk.tk-in { margin: 18px 0 4px; border: 0; border-radius: 0; box-shadow: none; overflow: visible; background: transparent; }
 .tk-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; padding-top: 14px; border-top: 1px solid var(--line); }
 .tk-h b { font-size: 1rem; color: var(--navy); } .tk-h span { font-size: .82rem; color: var(--muted); }
+/* 신간교재 요청 접기 (2026-12-06 원장님): 평소엔 제목 한 줄 + 고정 공지 한 줄, [요청 글 쓰기]로 펼침 */
+.tk-h { align-items: center; } .tk-tog { margin-left: auto; padding: 6px 14px; border: 1px solid var(--navy); border-radius: 8px; background: #fff; color: var(--navy); font-size: .85rem; font-weight: 700; cursor: pointer; }
+#talk.tk-fold .tk-tog { background: var(--navy); color: #fff; }
+#talk.tk-fold .tk-form { display: none; }
+#talk.tk-fold .tk-list { margin-top: 10px; }
+#talk.tk-fold .tk-item { margin: 0; padding: 8px 12px; }
+#talk.tk-fold .tk-item .tk-pbtn, #talk.tk-fold .tk-item .tk-rp, #talk.tk-fold .tk-item .tk-go { display: none; }
+#talk.tk-fold .tk-item { display: flex; align-items: center; gap: 8px; }
+#talk.tk-fold .tk-top { flex: 0 0 auto; flex-wrap: nowrap; } #talk.tk-fold .tk-top > :not(.tk-pin):not(.tk-st) { display: none; }
+#talk.tk-fold .tk-tx { margin: 0; padding: 0 !important; background: none !important; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: .9rem; }
+@media (max-width: 640px) { .tk-h .tk-sub2 { flex: 1 1 100%; order: 3; } }
 /* 소통하기 게시판 (예전: 첫 화면 '자료 요청' 아래 독립 상자) */
 #talk { margin: 26px 0; border-radius: 16px; overflow: hidden; border: 2px solid #1e3a8a; background: #fff; box-shadow: 0 8px 24px rgba(30, 58, 138, .12); }
 #talk .rc-head { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 16px 20px; background: linear-gradient(135deg, #172554, #1e3a8a); color: #fff; }
