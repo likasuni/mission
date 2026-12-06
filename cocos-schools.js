@@ -226,21 +226,41 @@
   ];
   (function () {
     var LABEL = '코코스 교실일지';
+    // 글 자신의 라벨만 본다(사이드바 라벨 목록 제외). 2026-12-06: 전체 페이지를 보다가 모든 글에 상자가 붙던 문제 수정
+    function scope() {
+      var b = document.querySelector('.post-body');
+      return (b && b.closest('article')) || null;
+    }
     function isDiary() {
-      return [].some.call(document.querySelectorAll('a[href*="/search/label/"]'), function (a) {
+      var art = scope();
+      if (!art) return false;
+      return [].some.call(art.querySelectorAll('a[href*="/search/label/"]'), function (a) {
         if (a.closest('.post-body')) return false;
         try { return decodeURIComponent(a.getAttribute('href')).indexOf('/search/label/' + LABEL) >= 0; } catch (e) { return false; }
       });
     }
+    // 글의 과목(라벨·제목에 '과학'·'수학'·'국어')은 상자에서 뺀다 (2026-12-06 원장 요청: 과학 글에 과학 추천이 또 나오지 않게)
+    function postSubjects() {
+      var art = scope();
+      var t = [].map.call(art ? art.querySelectorAll('a[href*="/search/label/"]') : [], function (a) {
+        if (a.closest('.post-body')) return '';
+        try { return decodeURIComponent(a.getAttribute('href')).split('/search/label/')[1] || ''; } catch (e) { return ''; }
+      }).join(' ');
+      var h1 = art && art.querySelector('h1, .post-title, .entry-title');
+      t += ' ' + (h1 ? h1.textContent : '');
+      return window.COCOS_SUBJECTS.filter(function (s) { return t.indexOf(s[0]) >= 0; }).map(function (s) { return s[0]; });
+    }
     function box() {
+      var mine = postSubjects();
+      var list = window.COCOS_SUBJECTS.filter(function (s) { return mine.indexOf(s[0]) < 0; });
       var d = document.createElement('div');
       d.className = 'cocos-subjects';
       d.style.cssText = 'box-sizing:border-box;max-width:100%;margin:28px 0 8px;padding:18px 18px 16px;background:#f5f7fb;border:1px solid #dfe3ec;border-radius:14px;';
-      var h = '<div style="font-size:18px;font-weight:800;color:#1B2A4A;margin:0 0 4px;">영어 말고도, 코코스에서 함께 배웁니다</div>' +
+      var h = '<div style="font-size:18px;font-weight:800;color:#1B2A4A;margin:0 0 4px;">' + (mine.length ? '다른 과목도, 코코스에서 함께 배웁니다' : '영어 말고도, 코코스에서 함께 배웁니다') + '</div>' +
         '<div style="font-size:14.5px;color:#5b6475;margin:0 0 12px;line-height:1.6;">과목마다 담당 선생님이 따로 지도합니다. 한 반 최대 7명, 무료 레벨테스트 후 반을 배정합니다.</div>' +
         '<div style="display:flex;flex-wrap:wrap;gap:8px;">';
-      window.COCOS_SUBJECTS.forEach(function (s) {
-        h += '<a href="' + s[3] + '" style="box-sizing:border-box;flex:1 1 calc(33.333% - 6px);min-width:150px;display:block;padding:12px 14px;background:#fff;border:1px solid #cdd5e3;border-radius:10px;text-decoration:none;color:#1F2430;">' +
+      list.forEach(function (s) {
+        h += '<a href="' + s[3] + '" style="box-sizing:border-box;flex:1 1 calc(' + (list.length > 2 ? '33.333' : '50') + '% - 6px);min-width:150px;display:block;padding:12px 14px;background:#fff;border:1px solid #cdd5e3;border-radius:10px;text-decoration:none;color:#1F2430;">' +
           '<span style="display:inline-block;font-size:12.5px;font-weight:800;color:#fff;background:#1B2A4A;border-radius:6px;padding:2px 8px;margin-bottom:6px;">' + s[0] + '</span>' +
           '<span style="display:block;font-size:16px;font-weight:800;color:#1B2A4A;">' + s[1] + '</span>' +
           '<span style="display:block;font-size:13.5px;color:#5b6475;">' + s[2] + ' · 수업 소개 →</span></a>';
