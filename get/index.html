@@ -107,6 +107,11 @@
       html += btn('btn-navy', '/workbook/', '다른 문법 워크북 보기', 'workbook');
       html += btn('btn-line', '/notes/', '분석노트 요청하기', 'more');
       show(html, '워크북은 문법 1개 · 어휘 1개 · 학원문법자료 1개, 하루 모두 3개까지 받을 수 있어요.');
+    } else if (info.kind === 'seq' && q.g && q.y && q.m) { // 순차 단어학습 (2026-12-06~): y 는 화면 시행 연도 → 고3 6·9월 주소는 학년도(+1)
+      var iy = (+q.g === 3 && (+q.m === 6 || +q.m === 9)) ? +q.y + 1 : q.y;
+      html += btn('btn-navy', '/moe/go' + q.g + '/' + iy + '-' + pad(q.m) + '/eng/', q.y + '년 ' + q.m + '월 고' + q.g + ' 영어 해설·분석노트 보기', 'round');
+      html += btn('btn-line', '/words/#seq-req', '다른 회차 순차 단어학습', 'more');
+      show(html, '순차 단어학습을 받았어요. 같은 회차 해설과 함께 보면 더 좋아요.');
     } else if (info.kind === 'acad') { // 학원문법자료 (2026-12-01~)
       html += btn('btn-navy', '/academy/', '다른 학원문법자료 보기', 'academy');
       html += btn('btn-line', '/workbook/', '문법 워크북 보기', 'workbook');
@@ -139,6 +144,7 @@
     document.getElementById('lbl').textContent = info.label;
     if (info.kind === 'etc') document.getElementById('ttl').textContent = '요청하신 자료가 도착했어요';
     if (info.kind === 'wb') document.getElementById('ttl').textContent = '문법 워크북이 도착했어요';
+    if (info.kind === 'seq') document.getElementById('ttl').textContent = '순차 단어학습이 도착했어요';
     if (info.kind === 'acad') document.getElementById('ttl').textContent = '학원문법자료가 도착했어요';
     msg.textContent = until(info.expires_at) + '까지 열 수 있어요.';
     nextLinks(info);
