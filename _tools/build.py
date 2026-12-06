@@ -201,6 +201,37 @@ def cut_table(rows):
 
 CUT_NOTE = '<p class="note">교육청·평가원 채점 결과 기준이에요. 절대평가 과목은 등급별 비율(누적)을 함께 적었어요. 학습 참고용이며, 정확한 성적은 개인 성적표를 확인하세요.</p>'
 
+# 순차 단어학습 (2026-12-06 원장님): 회차별 '18→45번 순차 단어학습 + 파트별 테스트' PDF, 카카오 회원 하루 1개 카톡 (note-request kind 'seq')
+# 목록 _tools/seqwords.json [{g, y(화면 시행 연도), m(자료실 월), file}] → /words/seq.json (함수가 읽음, 파일 이름만). 드라이브 비공개 '기타자료/모의고사 단어 워크북(요청)'
+SEQ = json.load(open(os.path.join(ROOT, '_tools', 'seqwords.json'), encoding='utf-8'))
+SEQ_SET = {(x['g'], x['y'], x['m']) for x in SEQ}
+def seq_box(g, y, m):
+    return (f'<div class="seq-box" id="seq-req" data-g="{g}" data-y="{y}" data-m="{m}"><h3>순차 단어학습 <small>파트별 테스트 · 정답 포함 PDF</small></h3>'
+            '<p>18번부터 45번까지 시험지 순서대로 단어를 익히고, 파트(18~25 / 26~33 / 34~45)마다 30문항 테스트로 확인해요. 단어마다 지문 속 문장이 함께 있어요.</p>'
+            '<a class="seq-pv" href="/img/seqwords-sample.webp" target="_blank" rel="noopener"><img src="/img/seqwords-sample.webp" alt="순차 단어학습 1쪽 미리보기" loading="lazy" width="640" height="605"></a>'
+            f'<p class="seq-act"><button type="button" class="btn btn-gold seq-go" disabled>{y}년 {m}월 고{g} 카톡으로 받기</button></p>'
+            '<p class="seq-note meta">카카오 회원 하루 1개 (분석노트·워크북과 따로) · 받은 자료는 내 자료함에 남아요.</p><div class="seq-out"></div></div>')
+SEQ_CSS = ('<style>.seq-box{margin:14px 0 0;padding:16px 18px;border:1px solid #cfe6f5;border-radius:12px;background:#f6fbfe}.seq-box h3{margin:0 0 6px;font-size:1.02rem;color:var(--navy-d)}'
+           '.seq-box h3 small{font-size:.8rem;font-weight:600;color:var(--muted)}.seq-box p{margin:0 0 10px;font-size:.92rem;line-height:1.6}'
+           '.seq-pv{display:block;max-width:420px;margin:0 0 12px;border:1px solid var(--line);border-radius:8px;overflow:hidden}.seq-pv img{display:block;width:100%;height:auto}'
+           '.seq-act{margin:0 0 6px!important}.seq-note{margin:0!important}.seq-sel{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.seq-sel select{min-height:42px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font:inherit}</style>')
+
+def _seq_selects():  # 스크립트가 불리기 전에도 보이게 기본 선택지(고1 · 가장 최근 연도)를 미리 그려 둠. lib.js seqFill 이 다시 그림
+    gs = sorted({x['g'] for x in SEQ}); g = gs[0]
+    ys = sorted({x['y'] for x in SEQ if x['g'] == g}, reverse=True); y = ys[0]
+    ms = sorted({x['m'] for x in SEQ if x['g'] == g and x['y'] == y})
+    opt = lambda vals, fmt: ''.join(f'<option value="{v}">{fmt(v)}</option>' for v in vals)
+    return (f'<select data-k="g" aria-label="학년">{opt(gs, lambda v: f"고{v}")}</select><select data-k="y" aria-label="연도">{opt(ys, lambda v: f"{v}년")}</select>'
+            f'<select data-k="m" aria-label="월">{opt(ms, lambda v: f"{v}월")}</select>')
+def seq_pick():  # 학년·연도·월을 골라 받는 칸 (/notes/·/words/, 2026-12-06)
+    opts = json.dumps(sorted([[x['g'], x['y'], x['m']] for x in SEQ]), separators=(',', ':'))
+    return (SEQ_CSS + f'<section class="card"><div class="seq-box" id="seq-req" data-pick=\'{opts}\' style="margin:0"><h3>순차 단어학습 <small>파트별 테스트 · 정답 포함 PDF · 2022~2026년 고1·고2·고3</small></h3>'
+            '<p>18번부터 45번까지 시험지 순서대로 단어를 익히고, 파트마다 30문항 테스트로 확인해요. 회차를 고르면 카카오톡으로 보내 드려요.</p>'
+            '<a class="seq-pv" href="/img/seqwords-sample.webp" target="_blank" rel="noopener"><img src="/img/seqwords-sample.webp" alt="순차 단어학습 1쪽 미리보기" loading="lazy" width="640" height="605"></a>'
+            '<div class="seq-sel">' + _seq_selects() + '</div>'
+            '<p class="seq-act"><button type="button" class="btn btn-gold seq-go" disabled>카톡으로 받기</button></p>'
+            '<p class="seq-note meta">카카오 회원 하루 1개 (분석노트·워크북과 따로) · 받은 자료는 내 자료함에 남아요.</p><div class="seq-out"></div></div></section>')
+
 # ---------- 회차(session) 묶기 ----------
 sessions = collections.OrderedDict()
 for r in R:
@@ -466,7 +497,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
 /* 로그인·댓글 기능은 필요할 때만 불러옴: 로그인했던 회원 / 댓글 영역 근처까지 스크롤 / 로그인 버튼 클릭 */
 (function () {{
   if (location.pathname.indexOf('/notes') === 0 && location.hash === '#etc-req') {{ location.replace('/#talk'); return; }}  /* 옛 기타 자료 요청 → 자료 문의 (2026-11-14) */
-  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=6', '/lib.js?v=66'];
+  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=6', '/lib.js?v=67'];
   function next(i) {{ if (i >= srcs.length) {{ if (after) after(); return; }} var s = document.createElement('script'); s.src = srcs[i]; s.onload = function () {{ next(i + 1); }}; document.body.appendChild(s); }}
   function go() {{ if (!done) {{ done = true; next(0); }} }}
   window.lazyLogin = function () {{ after = function () {{ showLogin(); }}; if (done) {{ if (window.showLogin) showLogin(); }} else go(); }};
@@ -474,7 +505,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
   addEventListener('load', function () {{ setTimeout(function () {{ if (window.adsbygoogle && window.adsbygoogle.loaded) return; document.querySelectorAll('.ad-slot').forEach(function (d) {{ d.style.display = 'none'; }}); }}, 8000); }});
   var had = false; try {{ had = !!localStorage.getItem('sb-iiyhmskvdjgstoikonwu-auth-token'); }} catch (e) {{}}
   if (had || location.hash.indexOf('access_token') > -1) {{ go(); return; }}
-  var els = ['note-req', 'wb-req', 'comments', 'recent-cmt', 'talk', 'ns-member', 'my-box', 'wb-ask', 'ac-box'].map(function (id) {{ return document.getElementById(id); }}).filter(Boolean);
+  var els = ['note-req', 'wb-req', 'comments', 'recent-cmt', 'talk', 'ns-member', 'my-box', 'wb-ask', 'ac-box', 'seq-req'].map(function (id) {{ return document.getElementById(id); }}).filter(Boolean);
   if (els.length && 'IntersectionObserver' in window) {{
     var io = new IntersectionObserver(function (es) {{ if (es.some(function (x) {{ return x.isIntersecting; }})) {{ io.disconnect(); go(); }} }}, {{ rootMargin: '600px' }});
     els.forEach(function (el) {{ io.observe(el); }});
@@ -598,6 +629,7 @@ for idx, k in enumerate(keys_sorted):
             vs0 = sorted(dict(VAR.get(k, [])).items(), key=lambda x: vkey(x[0]))
             wd = WORDS.get(k)
             _vw = VOCAB_WB.get(subj_url(k, '영어'))  # 이 회차 어휘 워크북 (2026-11-30~)
+            _seqh = (SEQ_CSS + seq_box(k[1], s_year(k), k[3])) if k[0] == 'moe' and (k[1], s_year(k), k[3]) in SEQ_SET else ''  # 순차 단어학습 (2026-12-06)
             vwbh = (f'<p style="margin:0 0 8px"><a href="/workbook/{_vw["slug"]}/"><b>어휘 워크북 PDF – 핵심 어휘 정리 + 연습문제 20문항 →</b></a></p>' if _vw else '')
             en_top = (f'''<section class="card en-sec" id="notes"><h2>문항별 분석노트</h2>
 <div class="legend"><span><i class="nb open"></i>바로 보기</span><span><i class="nb req"></i>카톡 요청</span><span><i class="nb off"></i>준비 중</span></div>
@@ -606,8 +638,8 @@ for idx, k in enumerate(keys_sorted):
                 + ('<section class="card en-sec" id="var"><h2>변형문제 <small>무료 · 번호별 전체 공개</small></h2><div class="nbs">'
                    + ''.join(f'<a class="nb var" href="{view(i)}" target="_blank" rel="noopener">{e(n)}번</a>' for n, i in vs0) + '</div></section>'
                    if vs0 else '<section class="card en-sec" id="var"><h2>변형문제</h2><p class="muted">이 회차 변형문제는 준비 중이에요.</p></section>') + ad()
-                + (f'<section class="card en-sec" id="words"><h2>영어 단어 총정리</h2>' + vwbh + f'<p class="muted">이 회차 18~45번 지문의 핵심 어휘를 한 장에 정리했어요.</p><div class="dl"><a href="{view(wd)}" target="_blank" rel="noopener">미리보기</a><a href="{down(wd)}" rel="noopener">다운로드</a></div></section>'
-                   if wd else '<section class="card en-sec" id="words"><h2>영어 단어 총정리</h2>' + vwbh + ('' if vwbh else '<p class="muted">이 회차 단어 자료는 준비 중이에요.</p>') + '</section>'))
+                + (f'<section class="card en-sec" id="words"><h2>영어 단어 총정리</h2>' + vwbh + f'<p class="muted">이 회차 18~45번 지문의 핵심 어휘를 한 장에 정리했어요.</p><div class="dl"><a href="{view(wd)}" target="_blank" rel="noopener">미리보기</a><a href="{down(wd)}" rel="noopener">다운로드</a></div>' + _seqh + '</section>'
+                   if wd else '<section class="card en-sec" id="words"><h2>영어 단어 총정리</h2>' + vwbh + ('' if (vwbh or _seqh) else '<p class="muted">이 회차 단어 자료는 준비 중이에요.</p>') + _seqh + '</section>'))
         if s == '영어':
             pre = f' data-y="{s_year(k)}" data-m="{k[3]}" data-g="{k[1]}"' if k[0] == 'moe' else f' data-y="{k[2]}" data-m="0" data-g="3"'  # 수능: m=0, y=학년도 (2026-11-20~)
             vs = sorted(dict(VAR.get(k, [])).items(), key=lambda x: vkey(x[0]))
@@ -1315,6 +1347,7 @@ recent = '<div class="card"><h2>최근 회차</h2><div class="chips">' + ''.join
 en_sess = sorted([k for k in sessions if k[0] == 'moe' and '영어' in {r['subject'] for r in sessions[k]}], key=lambda k: (k[1], -s_year(k), -k[3]))
 note_files = sum(len(NOTES[k]) for k in en_sess)
 word_sess = [k for k in en_sess if k in WORDS]
+
 RQ_CSS = ('<style>.rq-in{margin:12px 0 0}.rq-in .rqb{min-height:60px;padding:10px 12px}'  # 자료 요청 버튼 3개를 요청 게시판 안으로 (2026-11-30 원장님: 겹치는 상자 합치기)
           '@media(max-width:760px){.rq-in.rq-box-btns{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.rq-in .rqb{min-height:56px;padding:8px 6px;text-align:center}.rq-in .rqb b{font-size:.86rem}.rq-in .rqb small{display:none}}</style>')
 # 첫 화면 큰 띠 (2026-12-01 원장님: 블로그 첫 화면처럼 코코스 로고 색 띠를 화면 양 끝까지 + 오른쪽에 바로 가기 버튼 3개: 내 자료함 · 알림 받기 · 공지사항)
@@ -1535,7 +1568,7 @@ def word_block(g):
     return out + '</div>'
 wbody = (f'''<h1 class="page-h1">모의고사 영어 단어 총정리 PDF (무료)</h1>
 <p class="lead">리카수니 원장이 전국연합학력평가 영어 18번부터 45번까지 지문의 핵심 어휘를 회차별로 정리한 단어 PDF예요. 단어 자료가 있는 {len(word_sess)}개 회차만 모았어요.</p>'''
-         + word_block(1) + word_block(2) + word_block(3) + '''<div class="card"><h2>이용 방법</h2><ul class="sum">
+         + seq_pick() + word_block(1) + word_block(2) + word_block(3) + '''<div class="card"><h2>이용 방법</h2><ul class="sum">
 <li>회차를 누르면 해당 회차 영어 페이지의 '영어 단어 총정리' 칸으로 이동해요.</li>
 <li>그 칸에서 단어 PDF를 바로 열고 내려받을 수 있어요.</li>
 <li>같은 페이지에서 문항별 분석노트·변형문제·원본 기출문제도 함께 이용할 수 있어요.</li>
@@ -1543,11 +1576,13 @@ wbody = (f'''<h1 class="page-h1">모의고사 영어 단어 총정리 PDF (무�
 page('/words/', '고1·고2·고3 모의고사 영어 단어 총정리 PDF 무료 | 리카수니 자료실',
      '전국연합학력평가 고1·고2·고3 영어 모의고사 회차별 단어 총정리 PDF 무료 다운로드. 18~45번 핵심 어휘, 리카수니 원장 직접 제작.', wbody,
      [('/', '홈'), ('/words/', '영어 단어')], '/words/')
+with open(os.path.join(ROOT, 'words', 'seq.json'), 'w', encoding='utf-8') as _f:  # 함수 note-request(seqWords)가 읽는 목록 (파일 이름만)
+    json.dump([{'g': x['g'], 'y': x['y'], 'm': x['m'], 'file': x['file']} for x in SEQ], _f, ensure_ascii=False, separators=(',', ':'))
 
 # 자료 요청: 광고는 요청 네모칸 안 맨 아래에만 (따로 떨어진 광고는 뺌, 2026-11-04 원장님 확정). lib.js 가 #note-req 안만 다시 그려서 광고는 그대로 남음
 nbody = '''<h1 class="page-h1">자료 요청 <small>분석노트 · 단어 시험지 · 변형문제</small></h1>
 <p class="lead">고1·고2·고3 영어 모의고사와 부교재(수능특강 라이트 등)의 문항별 분석노트를 여기서 요청하면 카카오톡으로 받아요.</p>
-<section class="card mission req-box"><div id="note-req"><h2>자료 요청 <small>모의고사 · 부교재 · 기타 자료</small></h2><p class="muted">불러오는 중...</p></div>''' + ad() + '''</section>
+<section class="card mission req-box"><div id="note-req"><h2>자료 요청 <small>모의고사 · 부교재 · 기타 자료</small></h2><p class="muted">불러오는 중...</p></div>''' + ad() + '''</section>''' + seq_pick() + '''
 <div class="card"><h2>이용 방법</h2><ul class="sum">
 <li>카카오로 로그인한 회원만 요청할 수 있어요.</li>
 <li>모의고사는 연도·월·학년·번호를, 부교재는 교재·강·번호를 골라 요청해요. (예: 2026년 9월 고1 30번, 수능특강 라이트 20강 1번)</li>

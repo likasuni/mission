@@ -31,7 +31,7 @@
 <nav class="crumb"><a href="/">홈</a> › <a href="/notes/">자료 요청</a></nav>
 <h1 class="page-h1">자료 요청 <small>분석노트 · 단어 시험지 · 변형문제</small></h1>
 <p class="lead">고1·고2·고3 영어 모의고사와 부교재(수능특강 라이트 등)의 문항별 분석노트를 여기서 요청하면 카카오톡으로 받아요.</p>
-<section class="card mission req-box"><div id="note-req"><h2>자료 요청 <small>모의고사 · 부교재 · 기타 자료</small></h2><p class="muted">불러오는 중...</p></div></section>
+<section class="card mission req-box"><div id="note-req"><h2>자료 요청 <small>모의고사 · 부교재 · 기타 자료</small></h2><p class="muted">불러오는 중...</p></div></section><style>.seq-box{margin:14px 0 0;padding:16px 18px;border:1px solid #cfe6f5;border-radius:12px;background:#f6fbfe}.seq-box h3{margin:0 0 6px;font-size:1.02rem;color:var(--navy-d)}.seq-box h3 small{font-size:.8rem;font-weight:600;color:var(--muted)}.seq-box p{margin:0 0 10px;font-size:.92rem;line-height:1.6}.seq-pv{display:block;max-width:420px;margin:0 0 12px;border:1px solid var(--line);border-radius:8px;overflow:hidden}.seq-pv img{display:block;width:100%;height:auto}.seq-act{margin:0 0 6px!important}.seq-note{margin:0!important}.seq-sel{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.seq-sel select{min-height:42px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font:inherit}</style><section class="card"><div class="seq-box" id="seq-req" data-pick='[[1,2022,3],[1,2022,6],[1,2022,9],[1,2022,11],[1,2023,3],[1,2023,6],[1,2023,9],[1,2023,11],[1,2024,3],[1,2024,6],[1,2024,9],[1,2024,10],[1,2025,3],[1,2025,6],[1,2025,9],[1,2025,10],[1,2026,3],[1,2026,6],[1,2026,9],[1,2026,10],[2,2022,3],[2,2022,6],[2,2022,9],[2,2022,11],[2,2023,3],[2,2023,6],[2,2023,9],[2,2023,11],[2,2024,3],[2,2024,6],[2,2024,9],[2,2024,10],[2,2025,3],[2,2025,6],[2,2025,9],[2,2025,10],[2,2026,3],[2,2026,6],[2,2026,9],[2,2026,10],[3,2022,3],[3,2022,6],[3,2022,9],[3,2022,10],[3,2023,3],[3,2023,6],[3,2023,9],[3,2023,10],[3,2024,3],[3,2024,6],[3,2024,9],[3,2024,10],[3,2025,3],[3,2025,6],[3,2025,9],[3,2025,10],[3,2026,3],[3,2026,6],[3,2026,9],[3,2026,10]]' style="margin:0"><h3>순차 단어학습 <small>파트별 테스트 · 정답 포함 PDF · 2022~2026년 고1·고2·고3</small></h3><p>18번부터 45번까지 시험지 순서대로 단어를 익히고, 파트마다 30문항 테스트로 확인해요. 회차를 고르면 카카오톡으로 보내 드려요.</p><a class="seq-pv" href="/img/seqwords-sample.webp" target="_blank" rel="noopener"><img src="/img/seqwords-sample.webp" alt="순차 단어학습 1쪽 미리보기" loading="lazy" width="640" height="605"></a><div class="seq-sel"><select data-k="g" aria-label="학년"><option value="1">고1</option><option value="2">고2</option><option value="3">고3</option></select><select data-k="y" aria-label="연도"><option value="2026">2026년</option><option value="2025">2025년</option><option value="2024">2024년</option><option value="2023">2023년</option><option value="2022">2022년</option></select><select data-k="m" aria-label="월"><option value="3">3월</option><option value="6">6월</option><option value="9">9월</option><option value="10">10월</option></select></div><p class="seq-act"><button type="button" class="btn btn-gold seq-go" disabled>카톡으로 받기</button></p><p class="seq-note meta">카카오 회원 하루 1개 (분석노트·워크북과 따로) · 받은 자료는 내 자료함에 남아요.</p><div class="seq-out"></div></div></section>
 <div class="card"><h2>이용 방법</h2><ul class="sum">
 <li>카카오로 로그인한 회원만 요청할 수 있어요.</li>
 <li>모의고사는 연도·월·학년·번호를, 부교재는 교재·강·번호를 골라 요청해요. (예: 2026년 9월 고1 30번, 수능특강 라이트 20강 1번)</li>
@@ -78,7 +78,7 @@
 /* 로그인·댓글 기능은 필요할 때만 불러옴: 로그인했던 회원 / 댓글 영역 근처까지 스크롤 / 로그인 버튼 클릭 */
 (function () {
   if (location.pathname.indexOf('/notes') === 0 && location.hash === '#etc-req') { location.replace('/#talk'); return; }  /* 옛 기타 자료 요청 → 자료 문의 (2026-11-14) */
-  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=6', '/lib.js?v=66'];
+  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=6', '/lib.js?v=67'];
   function next(i) { if (i >= srcs.length) { if (after) after(); return; } var s = document.createElement('script'); s.src = srcs[i]; s.onload = function () { next(i + 1); }; document.body.appendChild(s); }
   function go() { if (!done) { done = true; next(0); } }
   window.lazyLogin = function () { after = function () { showLogin(); }; if (done) { if (window.showLogin) showLogin(); } else go(); };
@@ -86,7 +86,7 @@
   addEventListener('load', function () { setTimeout(function () { if (window.adsbygoogle && window.adsbygoogle.loaded) return; document.querySelectorAll('.ad-slot').forEach(function (d) { d.style.display = 'none'; }); }, 8000); });
   var had = false; try { had = !!localStorage.getItem('sb-iiyhmskvdjgstoikonwu-auth-token'); } catch (e) {}
   if (had || location.hash.indexOf('access_token') > -1) { go(); return; }
-  var els = ['note-req', 'wb-req', 'comments', 'recent-cmt', 'talk', 'ns-member', 'my-box', 'wb-ask', 'ac-box'].map(function (id) { return document.getElementById(id); }).filter(Boolean);
+  var els = ['note-req', 'wb-req', 'comments', 'recent-cmt', 'talk', 'ns-member', 'my-box', 'wb-ask', 'ac-box', 'seq-req'].map(function (id) { return document.getElementById(id); }).filter(Boolean);
   if (els.length && 'IntersectionObserver' in window) {
     var io = new IntersectionObserver(function (es) { if (es.some(function (x) { return x.isIntersecting; })) { io.disconnect(); go(); } }, { rootMargin: '600px' });
     els.forEach(function (el) { io.observe(el); });
