@@ -190,7 +190,7 @@
         '#cx-search-panel button{box-sizing:border-box;flex:0 0 auto;height:48px;padding:0 18px;border:0;border-radius:8px;background:#1B2A4A;color:#fff;font-size:15.5px;font-weight:700;cursor:pointer}' +
         '#cx-search-panel .cx-search-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}' +
         '#cx-search-panel .cx-search-tags a{padding:6px 11px;border:1px solid #dfe3ec;border-radius:999px;font-size:13.5px;color:#3b4456;text-decoration:none;background:#f5f7fb}' +
-        '@media (max-width:420px){#cx-search-btn{width:42px;height:42px}#cx-site-header .cx-btn{padding-left:12px;padding-right:12px}}';
+        '@media (max-width:420px){#cx-search-btn{width:42px;height:42px}#cx-site-header .cx-headerinner{gap:8px}#cx-site-header .cx-btn{white-space:nowrap;padding-left:11px!important;padding-right:11px!important;font-size:14px}#cx-site-header .cx-toggle{width:44px;min-width:44px;height:42px;padding:0}}';
       document.head.appendChild(st);
       var btn = document.createElement('button');
       btn.type = 'button'; btn.id = 'cx-search-btn';
