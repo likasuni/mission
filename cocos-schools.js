@@ -219,48 +219,44 @@
   })();
   // 교실일지 글 끝 '영어 말고도 함께 배우는 과목' 안내 + 첫 화면 교실일지 칸 아래 한 줄 (2026-12-06 원장 요청)
   // 선생님 담당 학년은 첫 화면 선생님 칸과 같게 둔다. 바뀌면 여기도 고친다.
+  // 모든 글 끝(상담 상자 앞)에 '다른 과목' 안내 (2026-12-06 원장 요청)
+  // 과학 글이면 영어·수학·국어를, 영어 글이면 수학·과학·국어를 보여 준다. 글 과목은 글의 라벨·제목으로 정하고, 수학·과학·국어가 없으면 영어 글로 본다.
+  // 선생님 담당 학년은 첫 화면 선생님 칸과 같게 둔다. 바뀌면 여기도 고친다.
   window.COCOS_SUBJECTS = [
+    ['영어', '리카수니 원장', '어법 · 구문 · 모의고사', 'https://www.cocosedu.co.kr/2026/08/6-3.html'],
     ['수학', '김수정 선생님', '초6 ~ 중3', 'https://www.cocosedu.co.kr/2026/09/1123.html'],
     ['과학', '최유림 선생님', '초6 ~ 고3 · 통합과학·수능', 'https://www.cocosedu.co.kr/2026/09/9.html'],
     ['국어', '이태기 선생님', '중3 ~ 고3 · 내신·수능', 'https://www.cocosedu.co.kr/2026/03/blog-post_20.html']
   ];
   (function () {
-    var LABEL = '코코스 교실일지';
-    // 글 자신의 라벨만 본다(사이드바 라벨 목록 제외). 2026-12-06: 전체 페이지를 보다가 모든 글에 상자가 붙던 문제 수정
-    function scope() {
+    function art() {
       var b = document.querySelector('.post-body');
       return (b && b.closest('article')) || null;
     }
-    function isDiary() {
-      var art = scope();
-      if (!art) return false;
-      return [].some.call(art.querySelectorAll('a[href*="/search/label/"]'), function (a) {
-        if (a.closest('.post-body')) return false;
-        try { return decodeURIComponent(a.getAttribute('href')).indexOf('/search/label/' + LABEL) >= 0; } catch (e) { return false; }
-      });
-    }
-    // 글의 과목(라벨·제목에 '과학'·'수학'·'국어')은 상자에서 뺀다 (2026-12-06 원장 요청: 과학 글에 과학 추천이 또 나오지 않게)
-    function postSubjects() {
-      var art = scope();
-      var t = [].map.call(art ? art.querySelectorAll('a[href*="/search/label/"]') : [], function (a) {
-        if (a.closest('.post-body')) return '';
-        try { return decodeURIComponent(a.getAttribute('href')).split('/search/label/')[1] || ''; } catch (e) { return ''; }
+    // 글 자신의 라벨(사이드바 라벨 목록 제외)과 제목으로 글 과목을 정한다
+    function postSubjects(a) {
+      var t = [].map.call(a.querySelectorAll('a[href*="/search/label/"]'), function (x) {
+        if (x.closest('.post-body')) return '';
+        try { return decodeURIComponent(x.getAttribute('href')).split('/search/label/')[1] || ''; } catch (e) { return ''; }
       }).join(' ');
-      var h1 = art && art.querySelector('h1, .post-title, .entry-title');
+      var h1 = a.querySelector('h1, .post-title, .entry-title');
       t += ' ' + (h1 ? h1.textContent : '');
-      return window.COCOS_SUBJECTS.filter(function (s) { return t.indexOf(s[0]) >= 0; }).map(function (s) { return s[0]; });
+      var mine = window.COCOS_SUBJECTS.filter(function (s) { return s[0] !== '영어' && t.indexOf(s[0]) >= 0; }).map(function (s) { return s[0]; });
+      if (!mine.length || /영어(?!학원)/.test(t)) mine.unshift('영어');  // '영어학원'(학원 이름)은 과목으로 보지 않는다
+      return mine;
     }
-    function box() {
-      var mine = postSubjects();
+    function box(mine) {
       var list = window.COCOS_SUBJECTS.filter(function (s) { return mine.indexOf(s[0]) < 0; });
+      if (!list.length) return null;
       var d = document.createElement('div');
       d.className = 'cocos-subjects';
       d.style.cssText = 'box-sizing:border-box;max-width:100%;margin:28px 0 8px;padding:18px 18px 16px;background:#f5f7fb;border:1px solid #dfe3ec;border-radius:14px;';
-      var h = '<div style="font-size:18px;font-weight:800;color:#1B2A4A;margin:0 0 4px;">' + (mine.length ? '다른 과목도, 코코스에서 함께 배웁니다' : '영어 말고도, 코코스에서 함께 배웁니다') + '</div>' +
+      var w = list.length > 2 ? '33.333' : '50';
+      var h = '<div style="font-size:18px;font-weight:800;color:#1B2A4A;margin:0 0 4px;">' + mine.join('·') + ' 말고도, 코코스에서 함께 배웁니다</div>' +
         '<div style="font-size:14.5px;color:#5b6475;margin:0 0 12px;line-height:1.6;">과목마다 담당 선생님이 따로 지도합니다. 한 반 최대 7명, 무료 레벨테스트 후 반을 배정합니다.</div>' +
         '<div style="display:flex;flex-wrap:wrap;gap:8px;">';
       list.forEach(function (s) {
-        h += '<a href="' + s[3] + '" style="box-sizing:border-box;flex:1 1 calc(' + (list.length > 2 ? '33.333' : '50') + '% - 6px);min-width:150px;display:block;padding:12px 14px;background:#fff;border:1px solid #cdd5e3;border-radius:10px;text-decoration:none;color:#1F2430;">' +
+        h += '<a href="' + s[3] + '" style="box-sizing:border-box;flex:1 1 calc(' + w + '% - 6px);min-width:150px;display:block;padding:12px 14px;background:#fff;border:1px solid #cdd5e3;border-radius:10px;text-decoration:none;color:#1F2430;">' +
           '<span style="display:inline-block;font-size:12.5px;font-weight:800;color:#fff;background:#1B2A4A;border-radius:6px;padding:2px 8px;margin-bottom:6px;">' + s[0] + '</span>' +
           '<span style="display:block;font-size:16px;font-weight:800;color:#1B2A4A;">' + s[1] + '</span>' +
           '<span style="display:block;font-size:13.5px;color:#5b6475;">' + s[2] + ' · 수업 소개 →</span></a>';
@@ -272,14 +268,16 @@
     function put() {
       var body = document.querySelector('.post-body');
       if (!body) return false;
-      if (body.querySelector('.cocos-subjects') || !isDiary()) return true;
+      var a = art();
+      if (!a || body.querySelector('.cocos-subjects')) return true;
+      var b = box(postSubjects(a));
+      if (!b) return true;
       // 글 끝 '상담·등록 문의' 상자 바로 앞에 넣는다. 없으면 글 끝에 붙인다.
       var cta = [].filter.call(body.querySelectorAll('div'), function (x) { return x.firstElementChild && x.firstElementChild.textContent.trim() === '상담·등록 문의'; }).pop();
-      if (cta) cta.parentNode.insertBefore(box(), cta); else body.appendChild(box());
+      if (cta) cta.parentNode.insertBefore(b, cta); else body.appendChild(b);
       return true;
     }
     var here = location.pathname;
-    if (here === '/' || here === '/index.html') return;
     if (!/^\/\d{4}\/\d{2}\//.test(here)) return;
     if (!put()) document.addEventListener('DOMContentLoaded', put);
   })();
@@ -332,7 +330,7 @@
         '<p>원장이 직접 전하는 수업 기록입니다.<br />어떤 교재로, 무엇을, 어떻게 확인했는지 적습니다.</p></div>' +
         '<div class="cx-diary-grid">' + list.map(card).join('') + '</div>' +
         '<div class="cx-diary-foot"><a class="cx-diary-all" href="' + ALL + '">교실일지 전체 보기 →</a>' +
-        '<span class="cx-diary-subj">영어 말고도 함께 배웁니다 · ' + (window.COCOS_SUBJECTS || []).map(function (x) { return '<a href="' + x[3] + '">' + x[0] + ' ' + x[1].replace(' 선생님', '') + ' 선생님</a>'; }).join(' · ') + '</span></div></div>';
+        '<span class="cx-diary-subj">영어 말고도 함께 배웁니다 · ' + (window.COCOS_SUBJECTS || []).filter(function (x) { return x[0] !== '영어'; }).map(function (x) { return '<a href="' + x[3] + '">' + x[0] + ' ' + x[1].replace(' 선생님', '') + ' 선생님</a>'; }).join(' · ') + '</span></div></div>';
       document.head.appendChild(st);
       if (next) next.parentNode.insertBefore(s, next); else hero.parentNode.insertBefore(s, hero.nextSibling);
       return true;
