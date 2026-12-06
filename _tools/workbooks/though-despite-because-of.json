@@ -1,0 +1,181 @@
+{
+  "no": 29,
+  "slug": "though-despite-because-of",
+  "stem": "though_despite_because_of",
+  "date": "2026-12-08",
+  "name": "though vs despite, because vs because of",
+  "level": "중·고등 어법",
+  "tags": [
+    "접속사",
+    "전치사",
+    "양보·이유"
+  ],
+  "title": "though vs despite, because vs because of 차이 워크북 PDF – 절과 명사 구별, 연습문제 20문항",
+  "h1": "though vs despite, because vs because of 차이 워크북 PDF – 접속사와 전치사 구별 연습문제 20문항",
+  "sub": "뒤에 '주어 + 동사'가 오면 접속사, 명사(구)가 오면 전치사 — despite of 오답과 바꿔 쓰기까지",
+  "desc": "though·although(접속사)와 despite·in spite of(전치사), because(접속사)와 because of·due to(전치사)의 차이, despite + -ing, despite the fact that, 절↔명사구 바꿔 쓰기를 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "though despite 차이",
+    "because because of 차이",
+    "despite in spite of",
+    "접속사 전치사 구별",
+    "though despite 문제 pdf",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "뜻이 같아도 뒤에 오는 말이 달라요. <b>though·although·because</b>는 접속사라 뒤에 <b>주어 + 동사</b>, <b>despite·in spite of·because of·due to</b>는 전치사라 뒤에 <b>명사(구)·동명사</b>가 와요.",
+  "sections": [
+    {
+      "h": "① though와 despite는 어떻게 다른가요?",
+      "body": "둘 다 '~에도 불구하고'예요. though 뒤에는 절, despite 뒤에는 명사가 와요.",
+      "head": [
+        "형태",
+        "품사",
+        "예문"
+      ],
+      "rows": [
+        [
+          "though/although + 주어 + 동사",
+          "접속사",
+          {
+            "en": "<b class=\"k\">Although it was cold</b>, we went out.",
+            "ko": "추웠지만 우리는 밖에 나갔다."
+          }
+        ],
+        [
+          "despite + 명사(구)",
+          "전치사",
+          {
+            "en": "<b class=\"k\">Despite the cold</b>, we went out.",
+            "ko": "추위에도 불구하고 우리는 밖에 나갔다."
+          }
+        ],
+        [
+          "in spite of + 명사(구)",
+          "전치사 (= despite)",
+          {
+            "en": "<b class=\"k\">In spite of the noise</b>, he kept reading.",
+            "ko": "소음에도 불구하고 그는 계속 읽었다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② because와 because of는 어떻게 다른가요?",
+      "body": "둘 다 '~ 때문에'예요. because 뒤에는 절, because of 뒤에는 명사가 와요.",
+      "head": [
+        "형태",
+        "품사",
+        "예문"
+      ],
+      "rows": [
+        [
+          "because + 주어 + 동사",
+          "접속사",
+          {
+            "en": "We stayed home <b class=\"k\">because it rained</b>.",
+            "ko": "비가 와서 우리는 집에 있었다."
+          }
+        ],
+        [
+          "because of + 명사(구)",
+          "전치사",
+          {
+            "en": "We stayed home <b class=\"k\">because of the rain</b>.",
+            "ko": "비 때문에 우리는 집에 있었다."
+          }
+        ],
+        [
+          "due to + 명사(구)",
+          "전치사 (= because of)",
+          {
+            "en": "The train was late <b class=\"k\">due to the snow</b>.",
+            "ko": "눈 때문에 기차가 늦었다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 자주 틀리는 형태",
+      "body": "despite에는 of를 붙이지 않아요. 절을 쓰고 싶으면 despite the fact that을 써요.",
+      "head": [
+        "형태",
+        "포인트",
+        "예문"
+      ],
+      "rows": [
+        [
+          "despite + -ing",
+          "동명사도 명사 자리",
+          {
+            "en": "<b class=\"k\">Despite being tired</b>, she smiled.",
+            "ko": "피곤했지만 그녀는 웃었다."
+          }
+        ],
+        [
+          "despite the fact that + 절",
+          "절을 쓰는 방법",
+          {
+            "en": "<b class=\"k\">Despite the fact that he was sick</b>, he came.",
+            "ko": "아팠음에도 불구하고 그는 왔다."
+          }
+        ],
+        [
+          "even though + 절",
+          "though보다 강한 양보",
+          {
+            "en": "<b class=\"k\">Even though I was full</b>, I ate dessert.",
+            "ko": "배가 불렀는데도 나는 디저트를 먹었다."
+          }
+        ],
+        [
+          "despite of (X)",
+          "of 붙이지 않음",
+          {
+            "en": "<b class=\"k\">Despite</b> the rain, we played.",
+            "ko": "비에도 불구하고 우리는 경기했다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "(Though / Despite) the heavy rain, the game continued.",
+      "a": "<b>Despite</b> — 뒤에 명사구"
+    },
+    {
+      "q": "She was late (because / because of) she missed the bus.",
+      "a": "<b>because</b> — 뒤에 주어 + 동사"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: Despite of the cold weather, they went hiking.",
+      "a": "<b>Despite of → Despite</b> — despite에는 of 없음"
+    },
+    {
+      "q": "We canceled the picnic (because / because of) the storm.",
+      "a": "<b>because of</b> — 뒤에 명사"
+    }
+  ],
+  "tip": "<b>뜻으로 고르면 틀려요.</b> though와 despite, because와 because of는 뜻이 같아서 뒤에 동사가 있는지만 보면 돼요. 동사가 있으면 접속사, 없으면 전치사예요.",
+  "faq": [
+    {
+      "q": "though와 despite의 차이는 무엇인가요?",
+      "a": "뜻은 둘 다 '~에도 불구하고'지만, though(although)는 접속사라 뒤에 주어 + 동사가 오고, despite(in spite of)는 전치사라 뒤에 명사(구)나 동명사가 와요."
+    },
+    {
+      "q": "because와 because of는 어떻게 구별하나요?",
+      "a": "뒤를 보면 돼요. 주어 + 동사가 있으면 because, 명사(구)만 있으면 because of(= due to)를 써요. 예: because it rained / because of the rain."
+    },
+    {
+      "q": "though vs despite, because vs because of 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

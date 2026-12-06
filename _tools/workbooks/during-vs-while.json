@@ -1,0 +1,181 @@
+{
+  "no": 30,
+  "slug": "during-vs-while",
+  "stem": "during_vs_while",
+  "date": "2026-12-08",
+  "name": "during vs while",
+  "level": "중·고등 어법",
+  "tags": [
+    "전치사",
+    "접속사",
+    "시간 표현"
+  ],
+  "title": "during vs while 차이 워크북 PDF – 전치사와 접속사 구별, during vs for, 연습문제 20문항",
+  "h1": "during vs while 차이 워크북 PDF – 전치사·접속사 구별과 연습문제 20문항",
+  "sub": "뒤에 명사면 during, '주어 + 동사'면 while — during vs for, 대조의 while까지",
+  "desc": "during(전치사 + 명사)과 while(접속사 + 주어 + 동사)의 차이, while + -ing 생략, during(언제)과 for(얼마나)의 구별, '반면에'의 while까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "during while 차이",
+    "during for 차이",
+    "while 용법",
+    "while -ing",
+    "during while 문제 pdf",
+    "중학 영어 문법 워크북"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "둘 다 '~ 동안'이지만 <b>during</b>은 전치사라 뒤에 <b>명사</b>(the movie, summer), <b>while</b>은 접속사라 뒤에 <b>주어 + 동사</b>가 와요. 숫자로 된 기간(three days)은 <b>for</b>예요.",
+  "sections": [
+    {
+      "h": "① during과 while은 어떻게 다른가요?",
+      "body": "뜻은 같고 품사가 달라요. 뒤에 동사가 있으면 while이에요.",
+      "head": [
+        "형태",
+        "품사",
+        "예문"
+      ],
+      "rows": [
+        [
+          "during + 명사(구)",
+          "전치사",
+          {
+            "en": "I fell asleep <b class=\"k\">during the movie</b>.",
+            "ko": "나는 영화를 보는 동안 잠들었다."
+          }
+        ],
+        [
+          "while + 주어 + 동사",
+          "접속사",
+          {
+            "en": "I fell asleep <b class=\"k\">while I was watching</b> the movie.",
+            "ko": "나는 영화를 보는 동안 잠들었다."
+          }
+        ],
+        [
+          "while + -ing",
+          "주어가 같으면 생략",
+          {
+            "en": "She hurt her leg <b class=\"k\">while playing</b> soccer.",
+            "ko": "그녀는 축구를 하다가 다리를 다쳤다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② during과 for는 어떻게 다른가요?",
+      "body": "during은 '언제'(어떤 기간·행사 중), for는 '얼마나'(숫자로 된 길이)예요.",
+      "head": [
+        "형태",
+        "묻는 것",
+        "예문"
+      ],
+      "rows": [
+        [
+          "during + 기간 이름",
+          "언제",
+          {
+            "en": "We went camping <b class=\"k\">during the summer</b>.",
+            "ko": "우리는 여름 동안 캠핑을 갔다."
+          }
+        ],
+        [
+          "during + 행사·사건",
+          "~ 중에",
+          {
+            "en": "Turn off your phone <b class=\"k\">during the test</b>.",
+            "ko": "시험 중에는 휴대폰을 꺼라."
+          }
+        ],
+        [
+          "for + 숫자 기간",
+          "얼마나 오래",
+          {
+            "en": "We went camping <b class=\"k\">for three days</b>.",
+            "ko": "우리는 3일 동안 캠핑을 갔다."
+          }
+        ],
+        [
+          "during X → for",
+          "숫자 기간엔 during 불가",
+          {
+            "en": "I lived in Jeju <b class=\"k\">for two years</b>.",
+            "ko": "나는 2년 동안 제주에 살았다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ while의 또 다른 뜻",
+      "body": "while은 '~하는 동안' 말고 '~인 반면에'(대조)로도 써요. 쉼표와 함께 자주 나와요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "while + 진행형",
+          "~하는 동안 (동시 동작)",
+          {
+            "en": "<b class=\"k\">While he was cooking</b>, I set the table.",
+            "ko": "그가 요리하는 동안 나는 상을 차렸다."
+          }
+        ],
+        [
+          "A, while B",
+          "~인 반면에 (대조)",
+          {
+            "en": "I like summer, <b class=\"k\">while my brother likes winter</b>.",
+            "ko": "나는 여름을 좋아하는 반면 남동생은 겨울을 좋아한다."
+          }
+        ],
+        [
+          "during my stay",
+          "명사로 바꾸면 during",
+          {
+            "en": "<b class=\"k\">During my stay</b> in Busan, I ate a lot.",
+            "ko": "부산에 머무는 동안 나는 많이 먹었다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "He called me (during / while) I was taking a shower.",
+      "a": "<b>while</b> — 뒤에 주어 + 동사"
+    },
+    {
+      "q": "Don't use your phone (during / while) class.",
+      "a": "<b>during</b> — 뒤에 명사"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: I lived in Canada during three years.",
+      "a": "<b>during → for</b> — 숫자 기간"
+    },
+    {
+      "q": "She hurt her leg (during / while) playing basketball.",
+      "a": "<b>while</b> — while + -ing (주어 생략)"
+    }
+  ],
+  "tip": "<b>while 뒤에 -ing가 오면 전치사처럼 보여서</b> during으로 바꾸는 실수가 많아요. while playing은 while she was playing에서 주어와 be동사가 빠진 거예요.",
+  "faq": [
+    {
+      "q": "during과 while의 차이는 무엇인가요?",
+      "a": "뜻은 둘 다 '~ 동안'이지만 during은 전치사라 뒤에 명사(구), while은 접속사라 뒤에 주어 + 동사가 와요. 예: during the movie / while I was watching the movie."
+    },
+    {
+      "q": "during과 for는 어떻게 구별하나요?",
+      "a": "during은 '언제'(the summer, the test 같은 기간·행사 이름), for는 '얼마나'(three days, two years 같은 숫자 기간)예요. during three years는 틀린 표현이에요."
+    },
+    {
+      "q": "during vs while 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

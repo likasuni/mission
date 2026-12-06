@@ -334,7 +334,7 @@ def ad(on=False):
 def cp_card(b, sub=None):  # 표지(쿠팡 상품 사진)가 보이는 구매 카드. 사진이 없으면 글자 카드
     img = f'<img src="{e(b["image"])}" alt="{e(b["name"])}" loading="lazy" referrerpolicy="no-referrer">' if b.get('image') else ''
     sub = sub if sub is not None else b.get('note', '')
-    return (f'<a class="cp-card" href="{e(b["url"])}" target="_blank" rel="sponsored nofollow noopener">{img}<span><b>{e(b["name"])}</b>'
+    return (f'<a class="cp-card" href="{e(b["url"])}" target="_blank" rel="sponsored nofollow noopener" data-cp="{e(b["name"])}" data-pos="top">{img}<span><b>{e(b["name"])}</b>'
             + (f'<small>{e(sub)}</small>' if sub else '') + '<i>구매하기</i></span></a>')
 def cp_news(body, d, top=False):
     # top=True (교재 소식 글, 2026-11-23 원장님): 구매 상자는 맨 위 수수료 문구 바로 아래 한 번만, 크게. 본문 중간 <!--BUY:key-->·<!--BUYBOX--> 는 지움
@@ -351,6 +351,16 @@ def cp_news(body, d, top=False):
            '<p style="margin:0 0 6px;font-weight:800;color:#b42318;">교재 구매하기</p><div class="cp-cards">' + ''.join(cp_card(b) for b in bs)
            + '</div></div>') if bs else ''  # 쿠팡 문구는 글 맨 위 <!--CPDIS--> 한 번만
     return body.replace('<!--BUYBOX-->', box).replace('<!--CPDIS-->', dis).replace('<!--CPNOTE-->', '')
+# 교재 소식 글 끝 작은 구매 한 줄 (2026-12-07 원장님: 다 읽은 사람이 맨 위로 올라가지 않아도 되게, 수수료 문구는 맨 위 한 번 그대로)
+def cp_end(d):
+    f = os.path.join(d, 'coupang.json')
+    bs = [b for b in (json.load(open(f, encoding='utf-8')) if os.path.exists(f) else []) if b.get('url')]
+    if not bs: return ''
+    return ('<p class="cp-end"><b>이 교재 구매하기</b>' + ''.join(
+        f'<a href="{e(b["url"])}" target="_blank" rel="sponsored nofollow noopener" data-cp="{e(b["name"])}" data-pos="end">{e(b["name"])}</a>' for b in bs) + '</p>')
+# 쿠팡 구매 버튼 누른 횟수: GA 이벤트 cp_click (book·pos top/end·page, 2026-12-07 원장님)
+CP_JS = ('<script>document.querySelectorAll("a[data-cp]").forEach(function(a){a.addEventListener("click",function(){'
+         'try{gtag("event","cp_click",{book:a.dataset.cp,pos:a.dataset.pos||"",page:location.pathname})}catch(e){}})})</script>')
 # 교재 소식 글 → 첫 화면 '신간교재 요청'(#talk)으로 이끄는 상자 (2026-11-23 원장님: 문의글 활성화, 원장님이 답글로 답변)
 def ask_box(m):
     nm = _re.split(r'\s+[—–-]\s+', m['title'])[0]
@@ -851,11 +861,11 @@ NEWS = [m for m in NEWS if m.get('cat') != 'book']  # 학원 소식만
 NEWS_CSS = '.nw-list{list-style:none;margin:0;padding:0}.nw-list li+li{border-top:1px dashed var(--line)}.nw-list a{display:flex;gap:14px;align-items:center;padding:12px 0;color:inherit;text-decoration:none}.nw-list img.nw-cover{object-fit:contain;background:#fff}.nw-list img{flex:none;width:84px;height:84px;object-fit:cover;border-radius:10px;border:1px solid var(--line)}.nw-list small{color:var(--muted);font-size:.8rem}.nw-list b{display:block;color:var(--navy-d);margin:2px 0;line-height:1.4}.nw-list span{color:var(--muted);font-size:.9rem}.nw-list a:hover b{text-decoration:underline}.nw-list em{display:block;font-style:normal;color:#475569;font-size:.88rem;line-height:1.45}.nw-chip{display:inline-block;font-style:normal;font-size:.72rem;font-weight:700;padding:1px 8px;border-radius:999px;background:#eef2ff;color:#1f3a8a;margin-right:6px}.nw-chip.new{background:#fff1e6;color:#c2410c}.nw-chip.buy{background:#fee2e2;color:#b42318}.nw-cols{display:grid;grid-template-columns:1fr 1fr;gap:6px 28px}.nw-cols h3{font-size:1rem;margin:4px 0 0;color:var(--navy-d)}.nw-cols h3 small{color:var(--muted);font-weight:500}.nw-cols img{width:64px;height:64px}@media(max-width:760px){.nw-cols{grid-template-columns:1fr}}.nw-grid{display:grid;grid-template-columns:1fr 1fr;column-gap:28px}.nw-grid li+li{border-top:0}.nw-grid li{border-bottom:1px dashed var(--line)}@media(max-width:760px){.nw-grid{grid-template-columns:1fr}}' + '.nw-compact{display:block}.nw-compact section+section{margin-top:14px}.nw-compact .nw-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}.nw-compact .nw-list li,.nw-compact .nw-list li+li{border:1px solid var(--line);border-radius:12px;background:#fff;min-width:0}.nw-compact .nw-list li:hover{border-color:#c9d6f5;box-shadow:0 2px 8px rgba(30,58,138,.08)}.nw-compact a{padding:10px 12px;gap:12px}.nw-compact img{width:64px;height:64px}.nw-compact a>div{min-width:0}.nw-compact b{font-size:.95rem;margin:1px 0}.nw-compact small{font-size:.74rem}.nw-compact em{font-size:.82rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}@media(max-width:760px){.nw-compact .nw-list{grid-template-columns:1fr}}'
 def news_kind(m):  # 교재 소식 분류: 신간 소개 / 자료·정보
     return 'new' if m.get('tag', '').startswith('교재 신간') else 'info'
-BOOK_TYPES = ['독해', '어법·어휘', '구문·서술형', '듣기', '기출']  # 신간 소개 분류 (2026-11-23 원장님). meta.json "types" 가 없으면 제목으로 짐작
+BOOK_TYPES = ['독해', '어법·어휘', '구문·서술형', '기출']  # 신간 소개 분류 (2026-11-23 원장님, 2026-12-07 [듣기] 탭 뺌 — 듣기 전용 교재는 더 쓰지 않음). meta.json "types" 가 없으면 제목으로 짐작
 def book_types(m):
     if m.get('types'): return m['types']
     t = m['title']
-    rules = [('독해', r'독해|빈칸|순서|삽입'), ('어법·어휘', r'어법|어휘|VOCA|보카|단어'), ('구문·서술형', r'구문|서술형|영작'), ('듣기', r'듣기'), ('기출', r'기출|모의고사|학력평가|모의평가')]
+    rules = [('독해', r'독해|빈칸|순서|삽입'), ('어법·어휘', r'어법|어휘|VOCA|보카|단어'), ('구문·서술형', r'구문|서술형|영작'), ('기출', r'기출|모의고사|학력평가|모의평가')]
     return [k for k, rx in rules if _re.search(rx, t, _re.I)]
 from urllib.parse import quote
 def pub_txt(v):  # 출간일 '2026-11-01' 또는 '2026-11-01~2026-11-10' → '2026.11.01' / '2026.11.01~11.10'
@@ -878,7 +888,7 @@ def news_line(m, req=False):
             f'<div><small>{chip}' + (f'<i class="nw-pub">{pub_txt(m["pub"])} 출간</i><span class="nw-date">소개 {m["date"][5:].replace("-", ".")}</span>' if m.get('pub') else m["date"].replace("-", ".")) + '</small>'
             f'<b>{e(main)}</b>' + (f'<em>{e(sub)}</em>' if sub else '') + '</div></a>'
             + (f'<a class="nw-req" href="/?ask={quote(main)}#talk">자료<br> 요청하기</a>' if req and news_kind(m) == 'new' else '') + '</li>')
-def book_tabs(ms):  # 신간 소개 목록 위 분류 탭: 전체 · 독해 · 어법·어휘 · 구문·서술형 · 듣기 · 기출 (누르면 그 분류 글만)
+def book_tabs(ms):  # 신간 소개 목록 위 분류 탭: 전체 · 독해 · 어법·어휘 · 구문·서술형 · 기출 (누르면 그 분류 글만)
     cnt = {k: sum(k in book_types(m) for m in ms) for k in BOOK_TYPES}
     tabs = f'<button type="button" class="on" data-f="">전체 <small>{len(ms)}</small></button>' + ''.join(
         f'<button type="button" data-f="{e(k)}">{e(k)} <small>{c}</small></button>' for k, c in cnt.items() if c)
@@ -1007,7 +1017,8 @@ for m in NEWS + BOOKNEWS:
     body = cp_news(body, m['_dir'], isbook)
     if isbook:  # 신간교재 요청 상자: 끝 표기(※) 바로 앞, 없으면 글 끝
         mm = _re.search(r'<p[^>]*>\s*※', body)
-        body = body[:mm.start()] + ask_box(m) + body[mm.start():] if mm else body + ask_box(m)
+        tail = cp_end(m['_dir']) + ask_box(m)
+        body = (body[:mm.start()] + tail + body[mm.start():] if mm else body + tail) + CP_JS
     others =[x for x in (BOOKNEWS if isbook else NEWS) if x is not m][:5]
     body = f'<div class="card">{body}</div>' + (f'<div class="card"><style>{NEWS_CSS}</style><h2 style="font-size:1rem;margin:0 0 4px">{"다른 교재 소식" if isbook else "다른 학원 소식"}</h2><ul class="nw-list">{"".join(news_line(x) for x in others)}</ul></div>' if others else '')
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": m['title'], "description": m['desc'], "datePublished": m['date'],

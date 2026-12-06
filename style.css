@@ -819,6 +819,8 @@ textarea:focus, input:focus { outline-color: var(--navy); }
 .cp-cards.big .cp-card img { width: 92px; height: 122px; }
 .cp-cards.big .cp-card b { font-size: 1.08rem; }
 .cp-cards.big .cp-card i { font-size: 1rem; padding: 9px 18px; border-radius: 9px; margin-top: 8px; }
+.cp-end { box-sizing: border-box; width: 100%; max-width: 100%; overflow: hidden; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 22px 0 0; padding: 12px 16px; border: 1px solid #f5c2b8; border-radius: 12px; background: #fff5f3; }  /* 교재 소식 글 끝 구매 한 줄 (2026-12-07) */
+.cp-end b { color: #b42318; margin-right: 4px; } .cp-end a { padding: 6px 12px; border-radius: 8px; background: #e8402e; color: #fff; font-weight: 700; font-size: .9rem; text-decoration: none; }
 .ask-box { box-sizing: border-box; width: 100%; max-width: 100%; overflow: hidden; margin: 22px 0 14px; padding: 16px 18px; border: 2px solid #c7d2fe; border-radius: 14px; background: #eef2ff; }
 .ask-box > b { display: block; font-size: 1.05rem; color: #1e3a8a; }
 .ask-box p { margin: 6px 0 12px; font-size: .95rem; color: #374151; }
