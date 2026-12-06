@@ -191,7 +191,7 @@
       var no = (html.replace(/<[^>]+>/g, ' ').match(/교실일지\s*(\d{1,3})/) || [])[1];
       var d = new Date(e.published.$t);
       var date = d.getFullYear() + '. ' + (d.getMonth() + 1) + '. ' + d.getDate() + '.';
-      var title = e.title.$t.replace(/^[^｜|]*[｜|]\s*/, '');
+      var title = e.title.$t.replace(/^(분당\s*)?(이매동\s*)?(영어학원\s*)?코코스학원\s*[｜|]?\s*/, '');
       return '<a class="cx-diary-card" href="' + esc(link.href) + '">' +
         (img ? '<span class="cx-diary-img"><img src="' + esc(img) + '" alt="" loading="lazy"></span>' : '') +
         '<span class="cx-diary-meta">' + (no ? '교실일지 ' + esc(no) + ' · ' : '') + esc(date) + '</span>' +
