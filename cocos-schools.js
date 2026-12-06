@@ -174,6 +174,49 @@
     }
     if (!put()) document.addEventListener('DOMContentLoaded', put);
   })();
+  // 상단 돋보기 검색 (2026-12-06 원장 요청). 테마의 옛 검색창은 옛 머리글과 함께 숨겨져 있어 새 상단에 다시 넣는다.
+  (function () {
+    function add() {
+      var inner = document.querySelector('#cx-site-header .cx-headerinner');
+      if (!inner) return false;
+      if (document.getElementById('cx-search-btn')) return true;
+      var st = document.createElement('style');
+      st.textContent = '#cx-search-btn{box-sizing:border-box;display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;flex:0 0 auto;border:1px solid #dbe3ec;border-radius:5px;background:#fff;color:#1B2A4A;cursor:pointer;padding:0}' +
+        '#cx-search-btn svg{width:22px;height:22px}' +
+        '#cx-search-panel{box-sizing:border-box;border-top:1px solid #e6eaf1;background:#fff;padding:16px 0 18px}' +
+        '#cx-search-panel[hidden]{display:none}' +
+        '#cx-search-panel form{display:flex;gap:8px;max-width:640px}' +
+        '#cx-search-panel input{box-sizing:border-box;flex:1 1 auto;min-width:0;height:48px;padding:0 14px;border:1px solid #cdd5e3;border-radius:8px;font-size:16px;color:#1F2430}' +
+        '#cx-search-panel button{box-sizing:border-box;flex:0 0 auto;height:48px;padding:0 18px;border:0;border-radius:8px;background:#1B2A4A;color:#fff;font-size:15.5px;font-weight:700;cursor:pointer}' +
+        '#cx-search-panel .cx-search-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}' +
+        '#cx-search-panel .cx-search-tags a{padding:6px 11px;border:1px solid #dfe3ec;border-radius:999px;font-size:13.5px;color:#3b4456;text-decoration:none;background:#f5f7fb}' +
+        '@media (max-width:420px){#cx-search-btn{width:42px;height:42px}#cx-site-header .cx-btn{padding-left:12px;padding-right:12px}}';
+      document.head.appendChild(st);
+      var btn = document.createElement('button');
+      btn.type = 'button'; btn.id = 'cx-search-btn';
+      btn.setAttribute('aria-label', '검색'); btn.setAttribute('aria-expanded', 'false'); btn.setAttribute('aria-controls', 'cx-search-panel');
+      btn.innerHTML = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>';
+      var lv = inner.querySelector('.cx-btn');
+      inner.insertBefore(btn, lv || inner.querySelector('.cx-toggle'));
+      var panel = document.createElement('div');
+      panel.id = 'cx-search-panel'; panel.hidden = true;
+      var TAGS = ['하탑중', '이매고', '월말평가', '코코스 교실일지', '모의고사', '고1 영수통합반'];
+      panel.innerHTML = '<div class="cx-container"><form action="/search" method="get" role="search">' +
+        '<input type="search" name="q" placeholder="학교 이름, 학년, 교재로 찾아보세요" aria-label="홈페이지 글 검색" autocomplete="off" required>' +
+        '<button type="submit">검색</button></form><div class="cx-search-tags">' +
+        TAGS.map(function (t) { return '<a href="/search?q=' + encodeURIComponent(t) + '">' + t + '</a>'; }).join('') + '</div></div>';
+      inner.parentNode.insertBefore(panel, inner.nextSibling);
+      btn.addEventListener('click', function () {
+        var open = panel.hidden;
+        panel.hidden = !open;
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        if (open) panel.querySelector('input').focus();
+      });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !panel.hidden) { panel.hidden = true; btn.setAttribute('aria-expanded', 'false'); btn.focus(); } });
+      return true;
+    }
+    if (!add()) document.addEventListener('DOMContentLoaded', add);
+  })();
   // 첫 화면: '코코스 교실일지' 최신 3편 (2026-12-06 원장 요청). 라벨 글을 불러와 맨 위 소개 바로 아래에 넣는다.
   (function () {
     var here = location.pathname;
