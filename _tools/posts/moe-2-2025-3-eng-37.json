@@ -1,0 +1,213 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 37,
+  "type": "순서",
+  "points": 2,
+  "answer": 4,
+  "topic": "스트레스와 해마: 만성 스트레스가 뇌 구조를 바꾼다",
+  "date": "2027-01-02",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 37번",
+    "2025 3월 고2 영어 37번 해설",
+    "고2 3월 모의고사 37번 정답",
+    "2025 고2 3모 영어 37번",
+    "고2 모의고사 글의 순서",
+    "stress hippocampus 지문",
+    "drained brain"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 37번은 글의 순서 문항이에요. 스트레스가 뇌 구조에 영향을 준다는 주어진 글 뒤에, 해마가 작아진다는 연구(C), 해마가 하는 일(A), 만성 스트레스가 해마를 혼란시킨다(B)가 이어져 정답은 ④ (C)-(A)-(B)예요.",
+  "flow": [
+    [
+      "주어진 글",
+      "스트레스는 신체 질병뿐 아니라 뇌 구조 자체에도 영향을 주어, 지친 뇌를 겪을 가능성을 높인다."
+    ],
+    [
+      "(C)",
+      "스트레스를 겪는 건강한 사람의 뇌를 살핀 연구들이 있다. 한 연구는 더 작은 해마와 오래 지속된 스트레스 사이의 관련성을 보였다."
+    ],
+    [
+      "(A)",
+      "이게 왜 중요할까? 뇌의 이 부분은 스트레스 속 회복력과 기분 조절을 돕고, 주변의 안전을 살피며 위험한 이미지를 장기 기억에 저장한다."
+    ],
+    [
+      "(B)",
+      "해마는 이 모든 일을 신경계를 조절하는 임무로 한다. 하지만 만성 스트레스는 해마를 혼란시켜 코르티솔 신호를 켜 두게 하고, 싸움·도망·얼어붙음 상태에 가둔다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "(C) One study demonstrated a link between a smaller hippocampus and people who had experienced long-lasting stress.",
+      "ko": "(C) 한 연구는 더 작은 해마와 오래 지속된 스트레스를 겪은 사람들 사이의 관련성을 보여 주었다.",
+      "note": "주어진 글의 '뇌 구조'를 연구로 구체화하고 hippocampus(해마)를 처음 소개해요. 주어진 글 → (C)."
+    },
+    {
+      "en": "(A) Why does this matter? This part of the brain helps you remain resilient in the face of stress",
+      "ko": "(A) 이것이 왜 중요할까? 뇌의 이 부분은 당신이 스트레스에 직면했을 때 회복력을 유지하도록 돕는다.",
+      "note": "this(해마가 작아진다는 결과)와 This part of the brain(해마)이 (C)를 받아요. (C) → (A)."
+    },
+    {
+      "en": "(B) It does all these things as part of its duties of regulating your sympathetic and parasympathetic nervous systems.",
+      "ko": "(B) 그것은 교감·부교감 신경계를 조절하는 임무의 일환으로 이 모든 일을 한다.",
+      "note": "all these things 가 (A)에서 나열한 해마의 역할을 받아요. (A) → (B)."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① (A) - (C) - (B)",
+      "ko": "",
+      "why": "(A)의 this, This part of the brain 이 가리킬 대상(해마)이 주어진 글에 없어요."
+    },
+    {
+      "en": "② (B) - (A) - (C)",
+      "ko": "",
+      "why": "(B)의 It, all these things 가 가리킬 내용이 주어진 글에 없어요."
+    },
+    {
+      "en": "③ (B) - (C) - (A)",
+      "ko": "",
+      "why": "역시 (B)가 맨 앞에 올 수 없어요. 해마도, 해마의 역할도 아직 안 나왔어요."
+    },
+    {
+      "en": "④ (C) - (A) - (B)",
+      "ko": "",
+      "why": "정답. 해마가 작아진다는 연구(C) → 그게 왜 중요한지, 해마의 역할(A) → 그 역할과 만성 스트레스의 영향(B)."
+    },
+    {
+      "en": "⑤ (C) - (B) - (A)",
+      "ko": "",
+      "why": "(B)의 all these things 는 (A)에서 역할을 나열한 뒤라야 해요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "not only A but also B",
+      "ex": "Stress not only affects physical disease but also the very structure of our brains",
+      "d": "A, B 자리에 같은 꼴이 와야 해요. 여기선 affects 가 공통이고 physical disease / the very structure 가 짝이에요."
+    },
+    {
+      "t": "분사구문 (결과)",
+      "ex": "making us even more likely to experience a drained brain.",
+      "d": "앞 절의 결과를 덧붙이는 분사구문이에요. make + O + 형용사(likely). even 은 비교급 강조."
+    },
+    {
+      "t": "help + O + 동사원형",
+      "ex": "This part of the brain helps you remain resilient in the face of stress",
+      "d": "help 뒤 목적격 보어로 동사원형(remain) 또는 to부정사가 와요."
+    },
+    {
+      "t": "so (that) 목적",
+      "ex": "store dangerous images in your long-term memory so you can avoid them in the future.",
+      "d": "so (that) + 주어 + can = ~할 수 있도록."
+    },
+    {
+      "t": "lead to -ing / instead of",
+      "ex": "chronic stress can confuse the hippocampus and lead to turning signals for cortisol \"on\" instead of \"off,\"",
+      "d": "lead to 의 to 는 전치사라 turning. instead of = ~ 대신에."
+    }
+  ],
+  "vocab": [
+    [
+      "physical",
+      "신체의"
+    ],
+    [
+      "structure",
+      "구조"
+    ],
+    [
+      "drained",
+      "지친, 피로한"
+    ],
+    [
+      "reveal",
+      "밝히다"
+    ],
+    [
+      "go through",
+      "~을 겪다"
+    ],
+    [
+      "demonstrate",
+      "보여 주다"
+    ],
+    [
+      "hippocampus",
+      "해마"
+    ],
+    [
+      "long-lasting",
+      "오래 지속되는"
+    ],
+    [
+      "resilient",
+      "회복력이 있는"
+    ],
+    [
+      "in the face of",
+      "~에 직면하여"
+    ],
+    [
+      "regulation",
+      "조절"
+    ],
+    [
+      "monitor",
+      "감시하다"
+    ],
+    [
+      "long-term memory",
+      "장기 기억"
+    ],
+    [
+      "duty",
+      "임무"
+    ],
+    [
+      "regulate",
+      "조절하다"
+    ],
+    [
+      "sympathetic nervous system",
+      "교감 신경계"
+    ],
+    [
+      "chronic",
+      "만성적인"
+    ],
+    [
+      "cortisol",
+      "코르티솔"
+    ],
+    [
+      "trap",
+      "가두다"
+    ],
+    [
+      "constant",
+      "지속적인"
+    ]
+  ],
+  "summary": {
+    "en": "Long-lasting stress is linked to a smaller hippocampus, and chronic stress confuses it so that we stay stuck in a stress response.",
+    "ko": "오래 지속된 스트레스는 더 작은 해마와 관련이 있고, 만성 스트레스는 해마를 혼란시켜 우리를 스트레스 반응 상태에 머물게 한다."
+  },
+  "writing": {
+    "en": "Stress not only affects physical disease but also the very structure of our brains.",
+    "ko": "스트레스는 신체 질병뿐 아니라 뇌의 구조 자체에도 영향을 미친다."
+  },
+  "tip": "대명사와 지시어가 무엇을 가리키는지 보세요. (A)의 this, This part of the brain, (B)의 It, all these things 는 모두 앞에 무언가가 있어야 해요. 새 말(hippocampus)을 처음 소개하는 단락은 (C)뿐이라 (C)가 맨 앞이에요. 그다음 '왜 중요할까?'(A)로 역할을 말하고, all these things(B)로 묶어요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 37번 정답은?",
+      "④ (C)-(A)-(B)예요."
+    ],
+    [
+      "2025 3월 고2 37번은 어떤 유형인가요?",
+      "주어진 글 다음에 이어질 글의 순서를 고르는 유형(2점)이에요."
+    ],
+    [
+      "hippocampus(해마)는 어떤 일을 하나요?",
+      "글에 따르면 스트레스 속에서 회복력을 유지하고 기분을 조절하며, 주변의 안전을 살피고 위험한 이미지를 장기 기억에 저장해요."
+    ]
+  ]
+}

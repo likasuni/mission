@@ -1,0 +1,217 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 38,
+  "type": "문장 삽입",
+  "points": 3,
+  "answer": 3,
+  "topic": "추론에서 지식으로: 과학의 창의성과 베이지안 업데이팅",
+  "date": "2027-01-02",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 38번",
+    "2025 3월 고2 영어 38번 해설",
+    "고2 3월 모의고사 38번 정답",
+    "2025 고2 3모 영어 38번",
+    "고2 모의고사 문장 삽입 3점",
+    "Bayesian updating 지문",
+    "Knowledge is information that has demonstrated its usefulness"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 38번은 문장 삽입 3점 문항이에요. 가설은 현실에서 검증되기 전엔 추측에 불과하다는 문장 뒤에 '지식은 유용성을 입증한 정보'라는 주어진 문장이 와야, 뒤의 It(= 지식)이 '실험으로 틀린 이론을 걸러 낸 뒤 남은 것'으로 이어져요. 정답은 ③이에요.",
+  "flow": [
+    [
+      "도입",
+      "과학은 규칙에 기반한 절차지만 매우 창의적인 과정이다."
+    ],
+    [
+      "추론",
+      "추론은 철학적 발명으로, 신중한 숙고라는 머릿속 계산을 거쳐 만들어진다."
+    ],
+    [
+      "정보",
+      "하지만 가설은 현실에 비추어 검증되기 전엔 진정한 지식이 아니라 추측을 나타내는 정보일 뿐이다."
+    ],
+    [
+      "주어진 문장 (③)",
+      "지식은 자신의 유용성을 입증한 정보이다."
+    ],
+    [
+      "지식",
+      "그것은 여러 번의 실험 검증으로 틀린 이론을 없앤 뒤 남은 것이다."
+    ],
+    [
+      "베이지안 업데이팅",
+      "가설을 검증하고 모델을 고치는 학습 루프가 생기며, 이론은 반복 검증으로 점점 정확해진다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Knowledge is information that has demonstrated its usefulness.",
+      "ko": "지식은 자신의 유용성을 입증한 정보이다.",
+      "note": "주어진 문장. 정보(information)와 지식(knowledge)을 구분해 지식을 정의해요."
+    },
+    {
+      "en": "However, until the hypothesis is tested against reality, it is not yet truly knowledge; it is just information that represents speculation.",
+      "ko": "그러나, 가설이 현실에 비추어 검증되기 전까지 그것은 아직 진정한 지식이 아니며, 추측을 나타내는 정보일 뿐이다.",
+      "note": "③ 앞. 검증 전 = 그냥 정보. 그다음에 '지식 = 유용성을 입증한 정보'가 와야 대비가 맞아요."
+    },
+    {
+      "en": "It is what is left over after cycles of experimental testing have eliminated false theories.",
+      "ko": "그것은 여러 차례의 실험 검증이 틀린 이론을 없앤 뒤에 남은 것이다.",
+      "note": "③ 뒤. It 이 가리킬 말은 Knowledge 예요. 주어진 문장이 없으면 It 이 information(추측)을 가리키게 되어 어색해요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① It is important to recognize that although science is a rule-based procedure, it is very much a creative process. ( ① )",
+      "ko": "과학은 창의적 과정이라는 도입 뒤",
+      "why": "아직 추론(conjecture)이나 정보 이야기가 나오지 않았어요. 지식을 정의할 자리가 아니에요."
+    },
+    {
+      "en": "② A conjecture is a philosophical invention, cooked up rather mystically by the mind through the mental computation we call careful contemplation. ( ② )",
+      "ko": "추론은 철학적 발명이라는 문장 뒤",
+      "why": "뒤의 However, until the hypothesis is tested ~ 가 추론을 받아 이어져요. 여기에 넣으면 그 연결이 끊겨요."
+    },
+    {
+      "en": "③ However, until the hypothesis is tested against reality, it is not yet truly knowledge; it is just information that represents speculation. ( ③ )",
+      "ko": "검증 전엔 추측일 뿐이라는 문장 뒤",
+      "why": "정답. 검증 전 정보 ↔ 유용성을 입증한 정보(지식)가 대비되고, 뒤의 It 이 Knowledge 를 가리켜요."
+    },
+    {
+      "en": "④ It is what is left over after cycles of experimental testing have eliminated false theories. ( ④ )",
+      "ko": "틀린 이론을 없앤 뒤 남은 것이라는 문장 뒤",
+      "why": "이미 지식을 설명한 뒤예요. 그리고 이 문장의 It 이 가리킬 Knowledge 가 앞에 없게 돼요."
+    },
+    {
+      "en": "⑤ As scientists continually test their hypotheses and modify their models ..., a kind of \"learning loop\" emerges that statisticians call Bayesian updating. ( ⑤ )",
+      "ko": "베이지안 업데이팅 소개 뒤",
+      "why": "뒤 문장은 Bayesian updating 을 자세히 설명해요. 지식의 정의가 끼어들 자리가 아니에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "현재완료 / 관계대명사 that",
+      "ex": "Knowledge is information that has demonstrated its usefulness.",
+      "d": "that 은 information 을 받는 주격 관계대명사. 지금까지 입증해 왔다는 뜻이라 has demonstrated."
+    },
+    {
+      "t": "과거분사구 (뒤에서 수식)",
+      "ex": "A conjecture is a philosophical invention, cooked up rather mystically by the mind",
+      "d": "cooked up ~ 은 invention 을 설명하는 과거분사구(만들어진). we call careful contemplation 은 computation 을 꾸미는 관계절(목적격 생략)."
+    },
+    {
+      "t": "until 부사절 (현재 시제)",
+      "ex": "until the hypothesis is tested against reality, it is not yet truly knowledge",
+      "d": "시간 부사절에서는 미래 대신 현재 시제를 써요. is tested 는 수동태."
+    },
+    {
+      "t": "관계대명사 what",
+      "ex": "It is what is left over after cycles of experimental testing have eliminated false theories.",
+      "d": "what = the thing which. 선행사를 포함해 보어 자리 명사절을 만들어요."
+    },
+    {
+      "t": "관계부사 whereby",
+      "ex": "a mathematical process whereby an accepted theory or predictive model gets increasingly accurate",
+      "d": "whereby = by which. 뒤에 완전한 절이 와요. get + 형용사 = ~해지다."
+    }
+  ],
+  "vocab": [
+    [
+      "rule-based",
+      "규칙에 기반한"
+    ],
+    [
+      "procedure",
+      "절차"
+    ],
+    [
+      "conjecture",
+      "추론"
+    ],
+    [
+      "philosophical",
+      "철학적인"
+    ],
+    [
+      "cook up",
+      "만들어 내다"
+    ],
+    [
+      "mystically",
+      "신비롭게"
+    ],
+    [
+      "computation",
+      "계산"
+    ],
+    [
+      "contemplation",
+      "숙고"
+    ],
+    [
+      "hypothesis",
+      "가설"
+    ],
+    [
+      "speculation",
+      "추측"
+    ],
+    [
+      "demonstrate",
+      "입증하다"
+    ],
+    [
+      "usefulness",
+      "유용성"
+    ],
+    [
+      "eliminate",
+      "제거하다"
+    ],
+    [
+      "modify",
+      "수정하다"
+    ],
+    [
+      "account for",
+      "설명하다"
+    ],
+    [
+      "emerge",
+      "나타나다"
+    ],
+    [
+      "statistician",
+      "통계학자"
+    ],
+    [
+      "predictive",
+      "예측의"
+    ],
+    [
+      "variant",
+      "변형"
+    ]
+  ],
+  "summary": {
+    "en": "A hypothesis becomes knowledge only after it proves useful through repeated testing, a process seen in Bayesian updating.",
+    "ko": "가설은 반복된 검증을 통해 유용성을 입증한 뒤에야 지식이 되며, 이 과정은 베이지안 업데이팅에서 볼 수 있다."
+  },
+  "writing": {
+    "en": "Until the hypothesis is tested against reality, it is not yet truly knowledge.",
+    "ko": "가설이 현실에 비추어 검증되기 전까지 그것은 아직 진정한 지식이 아니다."
+  },
+  "tip": "주어진 문장이 정의문(A is B)이면, 그 A를 대명사로 받는 문장이 바로 뒤에 있어야 해요. ④ 앞 문장 It is what is left over ~ 의 It 은 '틀린 이론을 걸러 낸 뒤 남은 것', 곧 지식이에요. 그런데 바로 앞 문장은 '아직 지식이 아니다, 추측일 뿐'이라 It 이 붕 떠요. 그 사이 ③이 정답이에요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 38번 정답은?",
+      "③이에요. '검증 전엔 추측일 뿐'이라는 문장 뒤, It is what is left over ~ 앞에 들어가요."
+    ],
+    [
+      "2025 3월 고2 38번은 어떤 유형인가요?",
+      "주어진 문장이 들어가기에 가장 적절한 곳을 고르는 문장 삽입 유형(3점)이에요."
+    ],
+    [
+      "Bayesian updating(베이지안 업데이팅)은 무엇인가요?",
+      "이론이나 예측 모델을 여러 번 검증하고 고치면서 점점 더 정확하게 만드는 수학적 과정이에요."
+    ]
+  ]
+}

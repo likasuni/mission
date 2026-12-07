@@ -1,0 +1,217 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 34,
+  "type": "빈칸",
+  "points": 3,
+  "answer": 1,
+  "topic": "식물의 냄새와 소리: 해를 끼칠 수 있는 것에게서 자신을 지키는 도구",
+  "date": "2026-12-27",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 34번",
+    "2025 3월 고1 영어 34번 해설",
+    "고1 3월 모의고사 34번 정답",
+    "2025 고1 3모 영어 34번",
+    "고1 모의고사 빈칸 추론 3점",
+    "plants communicate scents sounds 지문",
+    "knee-jerk survival actions"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 34번은 3점 빈칸 추론 문항이에요. 식물은 냄새와 소리로 의사소통을 하는데, 이는 고통의 울부짖음이 아니라 살아남기 위한 자동적인 반응이라는 글이라, 냄새와 소리는 ① defending against things that might harm them(자신에게 해를 끼칠 수 있는 것에게서 지키기) 위한 도구예요.",
+  "flow": [
+    [
+      "주제",
+      "식물은 우리와 같은 방식은 아니지만 의사소통을 할 수 있다."
+    ],
+    [
+      "냄새",
+      "잔디를 깎은 뒤 나는 냄새는 사실 일종의 SOS 신호다."
+    ],
+    [
+      "소리",
+      "식물은 스트레스를 받으면 우리가 못 듣는 고주파 딸깍 소리를 내고, 물 부족과 잎 잘림에 따라 다른 소리를 낸다."
+    ],
+    [
+      "해석",
+      "전문가들은 식물이 고통으로 우는 것이 아니라 살아남기 위한 자동적인 반응이라고 본다."
+    ],
+    [
+      "빈칸 문장",
+      "식물의 주요 목표는 살아남는 것이고, 냄새와 소리는 [자신에게 해를 끼칠 수 있는 것에게서 지키기] 위한 도구다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "It's more likely that these reactions are knee-jerk survival actions.",
+      "ko": "이러한 반응은 살아남기 위한 자동적인 행위일 가능성이 더 크다.",
+      "note": "근거 1. 냄새와 소리 = 살아남기 위한 행동이에요."
+    },
+    {
+      "en": "Plants are living organisms, and their main objective is to survive.",
+      "ko": "식물은 살아 있는 유기체이며, 그들의 주요 목표는 살아남는 것이다.",
+      "note": "근거 2. 빈칸 바로 앞 문장. 살아남으려면 해로운 것을 막아야 해요."
+    },
+    {
+      "en": "You know that smell that hangs in the air after you've mowed the lawn? Yeah, that's actually an SOS.",
+      "ko": "잔디를 깎고 난 후 공기 중에 감도는 냄새를 아는가? 그렇다, 그것은 사실 일종의 SOS 신호다.",
+      "note": "근거 3. 냄새는 잎이 잘리는 위험에 대한 구조 신호예요. 해로운 것에 대응하는 도구라는 뜻이에요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "defending against things that might harm them",
+      "ko": "자신에게 해를 끼칠 수도 있는 것에게서 지키기",
+      "why": "정답. 살아남기 위한 자동적인 반응(survival actions)이라는 앞 문장과 이어져요."
+    },
+    {
+      "en": "showing their support for neighboring plants",
+      "ko": "이웃 식물에 대한 지지를 보이기",
+      "why": "이웃 식물을 돕는 이야기는 없어요. 냄새와 소리는 자기 생존을 위한 거예요."
+    },
+    {
+      "en": "hiding their pains and dissatisfaction",
+      "ko": "그들의 고통과 불만을 숨기기",
+      "why": "오히려 냄새로 불만(discontent)을 표현한다고 했어요. 숨기는 게 아니에요."
+    },
+    {
+      "en": "sharing nutrients with other plants",
+      "ko": "다른 식물과 영양분을 나누기",
+      "why": "영양분 이야기는 글에 없어요."
+    },
+    {
+      "en": "changing their genetic structure",
+      "ko": "그들의 유전 구조를 바꾸기",
+      "why": "유전자 이야기는 글에 없어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "although + 생략 구문",
+      "ex": "Plants can communicate, although not in the same way we do.",
+      "d": "although (they do) not (communicate) in the same way we do. 반복되는 말이 생략됐어요. we do = we communicate."
+    },
+    {
+      "t": "관계대명사 that / 완료",
+      "ex": "You know that smell that hangs in the air after you've mowed the lawn?",
+      "d": "앞 that 은 지시형용사, 뒤 that 은 smell 을 꾸미는 주격 관계대명사예요."
+    },
+    {
+      "t": "see if ~",
+      "ex": "Researchers experimented with plants and microphones to see if they could record any trouble calls.",
+      "d": "see if = ~인지 알아보다. if 는 명사절을 이끄는 접속사(~인지)예요."
+    },
+    {
+      "t": "주어 + 목적격 관계대명사 생략",
+      "ex": "The sound a plant makes when it's not getting watered differs from the one it'll make when a leaf is cut.",
+      "d": "The sound (that) a plant makes 가 주어, 동사는 differs. the one = the sound. differ from = ~와 다르다."
+    },
+    {
+      "t": "가주어 it + worth -ing",
+      "ex": "it's worth noting that experts don't think plants are crying out in pain.",
+      "d": "be worth -ing = ~할 가치가 있다. it 은 that 절을 받는 가주어예요."
+    }
+  ],
+  "vocab": [
+    [
+      "communicate",
+      "의사소통을 하다"
+    ],
+    [
+      "discontent",
+      "불만"
+    ],
+    [
+      "scent",
+      "냄새"
+    ],
+    [
+      "hang in the air",
+      "공기 중에 감돌다"
+    ],
+    [
+      "mow",
+      "(잔디를) 깎다"
+    ],
+    [
+      "lawn",
+      "잔디"
+    ],
+    [
+      "frequency",
+      "주파수"
+    ],
+    [
+      "experiment",
+      "실험하다"
+    ],
+    [
+      "record",
+      "녹음하다"
+    ],
+    [
+      "trouble call",
+      "곤경 신호"
+    ],
+    [
+      "high-frequency",
+      "고주파의"
+    ],
+    [
+      "stressor",
+      "스트레스 요인"
+    ],
+    [
+      "differ from",
+      "~와 다르다"
+    ],
+    [
+      "worth -ing",
+      "~할 가치가 있는"
+    ],
+    [
+      "cry out",
+      "울부짖다"
+    ],
+    [
+      "knee-jerk",
+      "자동적인, 반사적인"
+    ],
+    [
+      "survival",
+      "생존"
+    ],
+    [
+      "organism",
+      "유기체"
+    ],
+    [
+      "objective",
+      "목표"
+    ],
+    [
+      "defend against",
+      "~에게서 지키다"
+    ]
+  ],
+  "summary": {
+    "en": "Plants communicate through scents and sounds, which are automatic survival tools to defend against harm.",
+    "ko": "식물은 냄새와 소리로 의사소통하는데, 그것은 해로운 것에게서 자신을 지키기 위한 자동적인 생존 도구다."
+  },
+  "writing": {
+    "en": "It's more likely that these reactions are knee-jerk survival actions.",
+    "ko": "이러한 반응은 살아남기 위한 자동적인 행위일 가능성이 더 크다."
+  },
+  "tip": "However 뒤 문장이 글의 방향을 정해요. '고통으로 우는 게 아니다 → 살아남기 위한 자동 반응이다 → 목표는 생존이다'까지 읽으면, 냄새와 소리는 생존을 위협하는 것을 막는 도구예요. SOS, trouble calls 도 같은 쪽 단서예요. ③ hiding their pains 는 pain 이라는 단어를 되풀이한 함정이에요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 34번 정답은?",
+      "① defending against things that might harm them(자신에게 해를 끼칠 수도 있는 것에게서 지키기)이에요."
+    ],
+    [
+      "2025 3월 고1 34번은 몇 점인가요?",
+      "3점 빈칸 추론 문항이에요."
+    ],
+    [
+      "knee-jerk 은 무슨 뜻인가요?",
+      "무릎을 치면 다리가 튀어 오르는 반사처럼, 생각하지 않고 자동으로 나오는 반응을 말해요."
+    ]
+  ]
+}

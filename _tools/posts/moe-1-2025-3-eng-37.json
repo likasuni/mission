@@ -1,0 +1,201 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 37,
+  "type": "순서",
+  "points": 3,
+  "answer": 5,
+  "topic": "걸을 때 무릎 연골이 윤활액을 빨아들이고 짜내는 원리",
+  "date": "2026-12-28",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 37번",
+    "2025 3월 고1 영어 37번 해설",
+    "고1 3월 모의고사 37번 정답",
+    "2025 고1 3모 영어 37번",
+    "고1 모의고사 글의 순서 3점",
+    "cartilage synovial fluid 지문",
+    "knee cartilage sponge"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 37번은 3점 글의 순서 문항이에요. 걸을 때 체중을 오른쪽으로 옮기면 왼쪽 무릎 압력이 풀리고(C), 연골이 스펀지처럼 윤활액을 빨아들였다가 다시 체중이 실리면 짜내며(B), 이렇게 짜내고 빨아들이는 작용이 연골을 지켜 준다(A)는 순서라 정답은 ⑤ (C) - (B) - (A)예요.",
+  "flow": [
+    [
+      "주어진 글",
+      "연골은 관절, 특히 무릎처럼 체중을 지탱하는 관절의 건강한 기능에 아주 중요하다."
+    ],
+    [
+      "(C) 상황 설정",
+      "길을 걸으며 왼쪽 무릎 안을 들여다본다고 상상해 보자. 체중을 오른쪽으로 옮기면 왼쪽 무릎의 압력이 풀린다."
+    ],
+    [
+      "(B) 과정",
+      "그러면 왼쪽 무릎 연골이 스펀지처럼 윤활액을 빨아들인다. 다시 왼쪽으로 체중을 옮기면 윤활액이 짜여 나간다."
+    ],
+    [
+      "(A) 결과",
+      "이렇게 윤활액이 연골 안팎으로 짜이는 것이 걷기의 반복적인 압력에 연골이 부서지지 않고 반응하도록 돕는다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "When you shift your weight from your left leg to your right, the pressure on your left knee is released.",
+      "ko": "당신이 왼쪽 다리에서 오른쪽 다리로 체중을 옮길 때, 당신의 왼쪽 무릎의 압력이 풀린다.",
+      "note": "(C). Imagine 으로 상황을 처음 꺼내고 left knee 를 소개해요. 주어진 글 your knee 를 바로 이어받아요."
+    },
+    {
+      "en": "The cartilage in your left knee then \"drinks in\" synovial fluid, in much the same way that a sponge soaks up liquid",
+      "ko": "그러면 당신의 왼쪽 무릎의 연골은 스펀지가 액체를 흡수하는 것과 거의 같은 방식으로 윤활액을 흡수한다",
+      "note": "(B). then 은 (C)의 '압력이 풀린 뒤'를 가리켜요. 압력이 풀려야 빨아들일 수 있어요. (C) → (B)."
+    },
+    {
+      "en": "This squeezing of joint fluid into and out of the cartilage helps it respond to the off-and-on pressure of walking without breaking under the pressure.",
+      "ko": "이러한 관절 윤활액의 연골 안팎으로의 압착은 연골이 걷는 것의 반복적인 압력에 부서지지 않고 반응할 수 있도록 돕는다.",
+      "note": "(A). This squeezing ~ into and out of 는 (B)의 빨아들이기(drinks in)와 짜내기(squeezes out)를 한데 묶은 말이에요. (B) → (A)."
+    }
+  ],
+  "choices": [
+    {
+      "en": "(A) － (C) － (B)",
+      "ko": "결과 → 상황 → 과정",
+      "why": "(A)의 This squeezing 이 가리킬 짜내는 과정이 아직 나오지 않았어요."
+    },
+    {
+      "en": "(B) － (A) － (C)",
+      "ko": "과정 → 결과 → 상황",
+      "why": "(B)의 then(그러면)과 your left knee 앞에 압력이 풀리는 상황(C)이 먼저 있어야 해요."
+    },
+    {
+      "en": "(B) － (C) － (A)",
+      "ko": "과정 → 상황 → 결과",
+      "why": "역시 (B)가 맨 앞에 올 수 없어요. 무엇 다음의 then 인지 알 수 없어요."
+    },
+    {
+      "en": "(C) － (A) － (B)",
+      "ko": "상황 → 결과 → 과정",
+      "why": "(C)는 압력이 풀리는 것까지만 말해요. 짜내는 과정(B)이 없으면 (A)의 This squeezing 이 붕 떠요."
+    },
+    {
+      "en": "(C) － (B) － (A)",
+      "ko": "상황 → 과정 → 결과",
+      "why": "정답. 압력이 풀림(C) → 빨아들이고 짜냄(B) → 이 작용이 연골을 지킴(A)."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "부사절 especially if",
+      "ex": "especially if that joint bears weight, like your knee.",
+      "d": "especially if = 특히 ~라면. bear 는 여기서 '(무게를) 지탱하다'. like 는 전치사(~처럼)."
+    },
+    {
+      "t": "help + 목적어 + 동사원형",
+      "ex": "helps it respond to the off-and-on pressure of walking without breaking under the pressure.",
+      "d": "help A (to) do. 원형 respond 가 와요. it 은 the cartilage. without -ing = ~하지 않고."
+    },
+    {
+      "t": "in much the same way that",
+      "ex": "in much the same way that a sponge soaks up liquid when put in water.",
+      "d": "~와 거의 같은 방식으로. when put = when (it is) put. 접속사 뒤 주어+be 동사가 생략됐어요."
+    },
+    {
+      "t": "Imagine that + 진행형",
+      "ex": "Imagine for a moment that you're looking into the inner workings of your left knee as you walk down the street.",
+      "d": "명령문 Imagine 뒤 that 절. as 는 '~할 때, ~하면서'의 접속사예요."
+    },
+    {
+      "t": "수동태 be released",
+      "ex": "the pressure on your left knee is released.",
+      "d": "압력이 '풀리는' 쪽이라 수동태. 주어는 the pressure(전치사구 on your left knee 는 수식어)."
+    }
+  ],
+  "vocab": [
+    [
+      "cartilage",
+      "연골"
+    ],
+    [
+      "functioning",
+      "기능"
+    ],
+    [
+      "joint",
+      "관절"
+    ],
+    [
+      "bear weight",
+      "체중을 지탱하다"
+    ],
+    [
+      "squeeze",
+      "짜내다, 압착하다"
+    ],
+    [
+      "fluid",
+      "액체, 윤활액"
+    ],
+    [
+      "respond to",
+      "~에 반응하다"
+    ],
+    [
+      "off-and-on",
+      "반복적인, 단속적인"
+    ],
+    [
+      "pressure",
+      "압력"
+    ],
+    [
+      "drink in",
+      "빨아들이다"
+    ],
+    [
+      "synovial fluid",
+      "윤활액"
+    ],
+    [
+      "soak up",
+      "흡수하다"
+    ],
+    [
+      "transfer",
+      "옮기다"
+    ],
+    [
+      "inner workings",
+      "내부 작동 방식"
+    ],
+    [
+      "shift",
+      "옮기다"
+    ],
+    [
+      "release",
+      "풀다"
+    ],
+    [
+      "sponge",
+      "스펀지"
+    ]
+  ],
+  "summary": {
+    "en": "As we walk, knee cartilage soaks up and squeezes out joint fluid, which helps it handle repeated pressure without breaking.",
+    "ko": "걸을 때 무릎 연골은 관절액을 흡수했다가 짜내는데, 이것이 반복되는 압력에 연골이 부서지지 않고 견디게 돕는다."
+  },
+  "writing": {
+    "en": "This squeezing of joint fluid into and out of the cartilage helps it respond to the off-and-on pressure of walking.",
+    "ko": "이러한 관절 윤활액의 연골 안팎으로의 압착은 연골이 걷는 것의 반복적인 압력에 반응할 수 있도록 돕는다."
+  },
+  "tip": "과정 설명 글은 '시간 순서 + 지시어'로 풀어요. (C)의 Imagine 은 장면을 처음 여는 말이라 맨 앞이 자연스럽고, (B)의 then 은 '압력이 풀린 그다음'이에요. (A)의 This squeezing ~ into and out of 는 (B)의 drinks in 과 squeezes out 둘을 묶어 정리한 말이라 마지막이에요. 결과·정리 문장이 This + 명사로 시작하면 뒤쪽일 가능성이 커요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 37번 정답은?",
+      "⑤ (C) - (B) - (A)예요."
+    ],
+    [
+      "2025 3월 고1 37번은 몇 점인가요?",
+      "3점 글의 순서 문항이에요."
+    ],
+    [
+      "synovial fluid 는 무엇인가요?",
+      "관절 안에 있는 윤활액이에요. 연골이 이 액체를 스펀지처럼 빨아들였다가 짜내며 압력을 견뎌요."
+    ]
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 40,
+  "type": "요약문",
+  "points": 2,
+  "answer": 1,
+  "topic": "논리적 사고는 익숙한 문제에, 새로운 해결에는 창의적 사고가 필요하다",
+  "date": "2026-12-29",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 40번",
+    "2025 3월 고1 영어 40번 해설",
+    "고1 3월 모의고사 40번 정답",
+    "2025 고1 3모 영어 40번",
+    "고1 모의고사 요약문 완성",
+    "linear thinking creative brain 지문",
+    "Logical innovative"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 40번은 요약문 완성 문항이에요. 논리적(선형적) 사고는 아는 영역에서는 잘 통하지만 새로운 정보와 아이디어 앞에서는 부족하고, 새로운 해결책에는 창의적인 비선형 사고가 필요하다는 글이라 정답은 ① Logical …… innovative 예요.",
+  "flow": [
+    [
+      "문제 상황",
+      "발명품의 문제를 논리적으로 풀려고 하면 저항의 벽에 부딪힐 수 있다."
+    ],
+    [
+      "논리적 사고",
+      "논리적 사고는 추론 능력을 쓰는 선형적 과정이다. 우리가 알거나 경험한 영역에서는 잘 작동한다."
+    ],
+    [
+      "한계",
+      "하지만 새로운 정보·아이디어·관점을 다룰 때 선형적 사고는 흔히 부족하다."
+    ],
+    [
+      "창의성",
+      "창의성은 새 정보를 옛 문제에 적용하고 새 관점을 구상하는 것이라 비선형적으로, 곧 창의적인 뇌를 쓰는 법을 배우면 가장 효과적이다."
+    ],
+    [
+      "정리",
+      "선형적으로 생각하면 보수적이 되어 이미 알려진 기법만 떠올리게 된다. 이것이 바로 원하지 않는 것이다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Such logical thinking is a linear type of process, which uses our reasoning skills. This works fine when we're operating in the area of what we know or have experienced.",
+      "ko": "그러한 논리적 사고는 선형적 과정으로, 우리의 추론 능력을 활용한다. 이는 우리가 알고 있거나 경험해 본 영역에서 작업할 때는 잘 작동한다.",
+      "note": "(A) 근거. 익숙한 문제에 잘 통하는 사고 = logical. 요약문의 familiar problems 가 what we know or have experienced 예요."
+    },
+    {
+      "en": "However, when we need to deal with new information, ideas, and viewpoints, linear thinking will often come up short.",
+      "ko": "그러나 우리가 새로운 정보, 아이디어, 관점을 다뤄야 할 때 선형적 사고로는 흔히 충분하지 않을 것이다.",
+      "note": "요약문의 falls short in dealing with new ideas 를 그대로 바꿔 쓴 문장이에요."
+    },
+    {
+      "en": "if you think in a linear manner, you'll tend to be conservative and keep coming up with techniques which are already known.",
+      "ko": "여러분이 선형적인 방식으로 사고하면, 보수적으로 되고 이미 알려진 기술을 계속 떠올리려 할 것이다.",
+      "note": "(B) 근거. 이미 알려진(already known) 방법의 반대 → 창의적 사고가 내놓는 것은 새롭고 혁신적인(innovative) 해결책이에요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "Logical …… innovative",
+      "ko": "논리적인 …… 혁신적인",
+      "why": "정답. 익숙한 문제에 잘 통하는 것은 논리적 사고, 창의적 사고가 내는 것은 이미 알려진 것과 다른 혁신적인 해결책이에요."
+    },
+    {
+      "en": "Flexible …… instant",
+      "ko": "유연한 …… 즉각적인",
+      "why": "(A) 유연한 사고는 오히려 창의성 쪽이에요. 속도(instant) 이야기도 없어요."
+    },
+    {
+      "en": "Logical …… proven",
+      "ko": "논리적인 …… 검증된",
+      "why": "(A)는 맞지만 (B) proven(검증된)은 already known 쪽이라 반대예요."
+    },
+    {
+      "en": "Flexible …… superior",
+      "ko": "유연한 …… 우월한",
+      "why": "(A)가 틀려요. 익숙한 문제에 잘 통하는 것은 선형적·논리적 사고예요."
+    },
+    {
+      "en": "Logical …… collaborative",
+      "ko": "논리적인 …… 협력적인",
+      "why": "(A)는 맞지만 협력 이야기는 글에 없어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "in the course of -ing",
+      "ex": "In the course of trying to solve a problem with an invention, you may encounter a brick wall of resistance",
+      "d": "~하는 과정에서. 전치사 of 뒤라 동명사 trying."
+    },
+    {
+      "t": "계속적 용법 관계대명사 which",
+      "ex": "Such logical thinking is a linear type of process, which uses our reasoning skills.",
+      "d": ", which = and it. 앞의 process 를 받아 설명을 덧붙여요. that 은 콤마 뒤에 쓸 수 없어요."
+    },
+    {
+      "t": "관계대명사 what + 병렬",
+      "ex": "This works fine when we're operating in the area of what we know or have experienced.",
+      "d": "what we know or (what we) have experienced. 전치사 of 의 목적어로 what 절."
+    },
+    {
+      "t": "by definition / 명사 병렬",
+      "ex": "creativity by definition involves the application of new information to old problems and the conception of new viewpoints and ideas.",
+      "d": "by definition = 정의상. involves 의 목적어 두 개(the application ~, the conception ~)가 and 로 병렬."
+    },
+    {
+      "t": "keep -ing / 관계대명사 which",
+      "ex": "you'll tend to be conservative and keep coming up with techniques which are already known.",
+      "d": "keep -ing = 계속 ~하다. which 의 선행사 techniques(복수) → are."
+    },
+    {
+      "t": "관계대명사 what (보어)",
+      "ex": "This, of course, is just what you don't want.",
+      "d": "what = the thing which. is 의 보어 자리. just 가 '바로'로 강조해요."
+    }
+  ],
+  "vocab": [
+    [
+      "in the course of",
+      "~하는 과정에서"
+    ],
+    [
+      "invention",
+      "발명품"
+    ],
+    [
+      "encounter",
+      "맞닥뜨리다"
+    ],
+    [
+      "resistance",
+      "저항"
+    ],
+    [
+      "logically",
+      "논리적으로"
+    ],
+    [
+      "linear",
+      "선형의"
+    ],
+    [
+      "reasoning",
+      "추론"
+    ],
+    [
+      "operate",
+      "작업하다"
+    ],
+    [
+      "viewpoint",
+      "관점"
+    ],
+    [
+      "come up short",
+      "부족하다"
+    ],
+    [
+      "by definition",
+      "정의상"
+    ],
+    [
+      "application",
+      "적용"
+    ],
+    [
+      "conception",
+      "구상"
+    ],
+    [
+      "nonlinear",
+      "비선형의"
+    ],
+    [
+      "manner",
+      "방식"
+    ],
+    [
+      "conservative",
+      "보수적인"
+    ],
+    [
+      "come up with",
+      "생각해 내다"
+    ],
+    [
+      "fall short",
+      "부족하다"
+    ],
+    [
+      "innovative",
+      "혁신적인"
+    ],
+    [
+      "proven",
+      "검증된"
+    ]
+  ],
+  "summary": {
+    "en": "Logical thinking works well with familiar problems but falls short in dealing with new ideas, for which creative thinking is needed to come up with innovative solutions.",
+    "ko": "논리적 사고는 익숙한 문제에서는 잘 작동하지만 새로운 아이디어를 다루는 데에는 불충분한데, 이를 위해서는 혁신적인 해결책을 생각해 내는 데 창의적 사고가 필요하다."
+  },
+  "writing": {
+    "en": "If you think in a linear manner, you'll tend to be conservative and keep coming up with techniques which are already known.",
+    "ko": "선형적인 방식으로 사고하면 보수적으로 되고 이미 알려진 기법을 계속 떠올리게 될 것이다."
+  },
+  "tip": "요약문은 본문의 말이 어떻게 바뀌었는지 짝지어 보세요. (A)는 linear thinking·logical thinking 을 한 단어로 → Logical. (B)는 글 끝 '이미 알려진 기법(techniques which are already known)'의 반대말을 찾으면 돼요 → innovative. ③ proven(검증된)은 already known 과 같은 쪽이라 반대예요. Flexible 은 창의적 사고를 설명하는 말이라 (A)에 넣으면 뜻이 뒤집혀요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 40번 정답은?",
+      "① Logical …… innovative 예요."
+    ],
+    [
+      "2025 3월 고1 40번은 어떤 유형인가요?",
+      "글의 내용을 한 문장으로 요약할 때 빈칸 (A), (B)에 들어갈 말을 고르는 요약문 완성 유형이에요."
+    ],
+    [
+      "linear thinking(선형적 사고)은 무엇인가요?",
+      "한 단계씩 차례대로 따져 가는 논리적 사고예요. 아는 문제에는 잘 통하지만 새로운 아이디어를 내는 데는 부족하다고 했어요."
+    ]
+  ]
+}

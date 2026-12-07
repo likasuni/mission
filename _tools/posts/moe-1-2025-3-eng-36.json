@@ -1,0 +1,205 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 36,
+  "type": "순서",
+  "points": 3,
+  "answer": 5,
+  "topic": "생각할 수 있다고 개념을 가진 것은 아니다: 다람쥐의 비개념적 사고",
+  "date": "2026-12-28",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 36번",
+    "2025 3월 고1 영어 36번 해설",
+    "고1 3월 모의고사 36번 정답",
+    "2025 고1 3모 영어 36번",
+    "고1 모의고사 글의 순서 3점",
+    "squirrel concepts thinking 지문",
+    "non-conceptual thought"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 36번은 3점 글의 순서 문항이에요. 동물이 생각할 수 있다고 해서 개념을 가진 것은 아니라는 글로, 나무 사이를 건너가려는 다람쥐 예시(C) → 그 일에는 개념 없이 이미지로 생각하는 능력이면 충분하다(B) → 개념이 없다는 뜻은 아니다(A) 순서라 정답은 ⑤ (C) - (B) - (A)예요.",
+  "flow": [
+    [
+      "주어진 글",
+      "적어도 일부 동물은 언어가 없어도 생각할 수 있다고 가정해 보자."
+    ],
+    [
+      "(C) 단서 제시",
+      "그렇다고 개념을 가졌다는 뜻은 아니다. 어떤 사고는 비개념적일 수 있다. 예: 앞 나무 가지로 건너갈 방법을 계획하는 다람쥐."
+    ],
+    [
+      "(B) 예시 설명",
+      "이것을 하려면 다람쥐는 가지나 나무의 개념이 필요 없다. 이미지로 생각하고 머릿속 지도로 경로를 시도해 보는 능력이면 충분할 수 있다."
+    ],
+    [
+      "(A) 정리",
+      "그렇다고 다람쥐가 개념이 없다는 게 아니라 이 구체적인 사고에 필요 없다는 것이다. 동물이 개념을 가졌다고 하려면 특정한 능력을 보여 주어야 한다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "This doesn't necessarily mean that they possess concepts, for some forms of thought may be non-conceptual.",
+      "ko": "이것이 그들이 개념을 가지고 있다고 반드시 의미하지는 않는데, 왜냐하면 사고의 어떤 형태는 비개념적일 수도 있기 때문이다.",
+      "note": "(C). This 는 주어진 글의 '동물이 생각할 수 있다'를 받고, they 는 some animals 예요. 다람쥐를 처음 소개하니(a squirrel) 맨 앞이에요."
+    },
+    {
+      "en": "To do this, in principle she doesn't need a concept of branch nor a concept of tree.",
+      "ko": "이것을 하기 위해서, 원칙적으로 다람쥐는 나뭇가지의 개념이 필요하지 않고 또한 나무의 개념도 필요하지 않다.",
+      "note": "(B). this 는 (C) 끝 '앞 나무 가지로 건너가기'이고, she 는 (C)의 a squirrel 이에요. (C) → (B)."
+    },
+    {
+      "en": "This doesn't imply that squirrels lack concepts, simply that they don't need them for this concrete form of thinking.",
+      "ko": "이것은 다람쥐가 개념이 부족하다는 것을 의미하는 것이 아니라, 단지 다람쥐가 이 사고의 구체적인 형태를 위해 그것들이 필요하지 않다는 것을 의미한다.",
+      "note": "(A). This 는 (B)의 '개념 없이 이미지로 충분하다'를 받아 오해를 바로잡아요. (B) → (A)."
+    }
+  ],
+  "choices": [
+    {
+      "en": "(A) － (C) － (B)",
+      "ko": "정리 → 단서 → 예시 설명",
+      "why": "(A)의 squirrels, this concrete form of thinking 은 다람쥐 예시가 나온 뒤에만 쓸 수 있어요."
+    },
+    {
+      "en": "(B) － (A) － (C)",
+      "ko": "예시 설명 → 정리 → 단서",
+      "why": "(B)의 she 와 this 가 가리킬 다람쥐가 주어진 글에 없어요."
+    },
+    {
+      "en": "(B) － (C) － (A)",
+      "ko": "예시 설명 → 단서 → 정리",
+      "why": "역시 (B)가 맨 앞에 올 수 없어요. 다람쥐가 소개되기 전이에요."
+    },
+    {
+      "en": "(C) － (A) － (B)",
+      "ko": "단서 → 정리 → 예시 설명",
+      "why": "(C) 끝의 다람쥐 계획을 (B)의 To do this 가 바로 받아야 해요. (A)가 끼면 연결이 끊겨요."
+    },
+    {
+      "en": "(C) － (B) － (A)",
+      "ko": "단서 → 예시 설명 → 정리",
+      "why": "정답. 개념이 꼭 필요하진 않다·다람쥐 예(C) → 개념 없이 이미지로 충분(B) → 개념이 없다는 뜻은 아님(A)."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "be capable of -ing / despite -ing",
+      "ex": "at least some animals are capable of thinking despite lacking a language.",
+      "d": "be capable of + 동명사 = ~할 수 있다. despite 는 전치사라 뒤에 동명사 lacking(although 는 절)."
+    },
+    {
+      "t": "접속사 for (이유)",
+      "ex": "This doesn't necessarily mean that they possess concepts, for some forms of thought may be non-conceptual.",
+      "d": "콤마 뒤 for + 절 = 왜냐하면 ~이기 때문에. 전치사 for 와 구별해요. not necessarily = 반드시 ~은 아닌(부분 부정)."
+    },
+    {
+      "t": "간접의문문 how to부정사",
+      "ex": "a squirrel who is planning how to get from the branch she's currently standing on to a branch from the tree in front.",
+      "d": "how to get = 어떻게 가야 할지. from A to B. she's standing on 앞에 목적격 관계대명사 생략(전치사 on 이 뒤에 남음)."
+    },
+    {
+      "t": "not A nor B",
+      "ex": "she doesn't need a concept of branch nor a concept of tree.",
+      "d": "not ~ nor ~ = ~도 아니고 ~도 아니다. 부정을 이어 가요."
+    },
+    {
+      "t": "not just A but also B",
+      "ex": "we have to show not just that she's capable of thinking, but also that she has certain specific abilities.",
+      "d": "not just A but also B 에 that 절 두 개가 병렬로 와요. For us to be able to say 는 목적의 to부정사(us 는 의미상 주어)."
+    }
+  ],
+  "vocab": [
+    [
+      "assume",
+      "가정하다"
+    ],
+    [
+      "be capable of",
+      "~할 수 있다"
+    ],
+    [
+      "despite",
+      "~에도 불구하고"
+    ],
+    [
+      "lack",
+      "부족하다"
+    ],
+    [
+      "imply",
+      "의미하다, 암시하다"
+    ],
+    [
+      "concept",
+      "개념"
+    ],
+    [
+      "concrete",
+      "구체적인"
+    ],
+    [
+      "specific",
+      "특정한"
+    ],
+    [
+      "in principle",
+      "원칙적으로"
+    ],
+    [
+      "branch",
+      "나뭇가지"
+    ],
+    [
+      "mental map",
+      "머릿속 지도"
+    ],
+    [
+      "route",
+      "경로"
+    ],
+    [
+      "try out",
+      "시도해 보다"
+    ],
+    [
+      "necessarily",
+      "반드시"
+    ],
+    [
+      "possess",
+      "가지고 있다"
+    ],
+    [
+      "non-conceptual",
+      "비개념적인"
+    ],
+    [
+      "squirrel",
+      "다람쥐"
+    ],
+    [
+      "currently",
+      "현재"
+    ]
+  ],
+  "summary": {
+    "en": "Animals may think without concepts, as a squirrel can plan its route using images rather than concepts.",
+    "ko": "동물은 개념 없이도 생각할 수 있는데, 다람쥐가 개념이 아닌 이미지로 경로를 계획할 수 있는 것과 같다."
+  },
+  "writing": {
+    "en": "This doesn't necessarily mean that they possess concepts, for some forms of thought may be non-conceptual.",
+    "ko": "이것이 그들이 개념을 가지고 있다고 반드시 의미하지는 않는데, 사고의 어떤 형태는 비개념적일 수도 있기 때문이다."
+  },
+  "tip": "순서 문제는 대명사·지시어가 처음 등장하는 곳을 찾으세요. 다람쥐는 (C)에서 a squirrel 로 처음 나오고, (B)의 she 와 To do this, (A)의 squirrels 는 모두 그 뒤라야 해요. (B) '개념 없이 이미지로 충분' → (A) '그렇다고 개념이 없다는 건 아니다'처럼 오해를 바로잡는 문장이 마지막에 와요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 36번 정답은?",
+      "⑤ (C) - (B) - (A)예요."
+    ],
+    [
+      "2025 3월 고1 36번은 몇 점인가요?",
+      "3점 글의 순서 문항이에요."
+    ],
+    [
+      "non-conceptual 은 무슨 뜻인가요?",
+      "개념을 쓰지 않는다는 뜻이에요. 글에서는 '가지', '나무' 같은 개념 없이 이미지로만 생각하는 사고를 가리켜요."
+    ]
+  ]
+}

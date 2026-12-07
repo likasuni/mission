@@ -1,0 +1,201 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 35,
+  "type": "무관한 문장",
+  "points": 2,
+  "answer": 3,
+  "topic": "사전적 정의의 한계: 아는 단어로 모르는 단어를 정의한다",
+  "date": "2027-01-02",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 35번",
+    "2025 3월 고2 영어 35번 해설",
+    "고2 3월 모의고사 35번 정답",
+    "2025 고2 3모 영어 35번",
+    "고2 모의고사 무관한 문장",
+    "dictionary definition 지문",
+    "lexical definition"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 35번은 전체 흐름과 관계 없는 문장을 고르는 문항이에요. 사전은 독자가 이미 아는 단어로 모르는 단어를 정의하기 때문에 독자의 언어 실력이 필요하다는 글인데, ③만 '경험을 가리켜야만 정의되는 단어'라는 다른 이야기를 해서 정답은 ③이에요.",
+  "flow": [
+    [
+      "도입",
+      "사전은 단어 뜻을 찾는 좋은 자료다. 다른 단어로 단어를 정의하는 것을 어휘적 정의라 한다."
+    ],
+    [
+      "주제",
+      "하지만 사전적 정의의 한계를 이해해야 한다."
+    ],
+    [
+      "①② 설명",
+      "사전 정의는 독자에게 탄탄한 언어 이해를 요구한다. 사전은 아는 단어와 모르는 단어 사이의 번역기 역할을 한다."
+    ],
+    [
+      "③ (무관)",
+      "하지만 다른 단어가 아니라 경험 속 무언가를 가리켜야만 정의되는 단어도 있다."
+    ],
+    [
+      "④⑤ 마무리",
+      "가장 난해한 단어도 독자가 아는 단어로 정의되어야 하며, 그렇지 않으면 사전은 도움이 되지 않는다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "More often than not, a definition in a dictionary requires readers to have a fairly robust understanding of the language already at their disposal.",
+      "ko": "대부분, 사전 속 정의는 독자가 이미 마음대로 쓸 수 있는 언어에 대해 상당히 탄탄한 이해를 갖추도록 요구한다.",
+      "note": "① 글의 중심 내용이에요. 정의는 '이미 아는 말'에 기댄다."
+    },
+    {
+      "en": "However, there are words that may be defined not through other words but only by pointing to something in our experience.",
+      "ko": "하지만, 다른 단어를 통해서가 아니라 우리 경험 속의 무언가를 가리킴으로써만 정의될 수 있는 단어들이 있다.",
+      "note": "③ 정답. 글은 '단어로 단어를 정의하는' 사전의 한계를 말하는데, 이 문장만 단어로 정의되지 않는 경우를 꺼내요."
+    },
+    {
+      "en": "Even the most obscure words in a dictionary ... must be defined using words that the reader already knows and understands.",
+      "ko": "사전에서 가장 난해한 단어조차도 독자가 이미 알고 이해하는 단어를 사용해 정의되어야 한다.",
+      "note": "④ ②의 내용(아는 단어 ↔ 모르는 단어)을 이어 가요. ③을 빼면 ② → ④가 자연스러워요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① More often than not, a definition in a dictionary requires readers to have a fairly robust understanding of the language already at their disposal.",
+      "ko": "사전 정의는 독자의 탄탄한 언어 이해를 요구함",
+      "why": "적절. 앞 문장의 '사전적 정의의 한계'가 무엇인지 처음 설명해요."
+    },
+    {
+      "en": "② In other words, a dictionary functions in many cases as a cross-reference or translator between words one knows and words that one doesn't yet know.",
+      "ko": "사전은 아는 단어와 모르는 단어 사이의 번역기",
+      "why": "적절. In other words 로 ①을 다시 풀어 말해요."
+    },
+    {
+      "en": "③ However, there are words that may be defined not through other words but only by pointing to something in our experience.",
+      "ko": "경험을 가리켜야만 정의되는 단어가 있음",
+      "why": "정답(무관). 글은 사전이 아는 단어에 기대어 정의한다는 한계를 말하는데, 이 문장은 단어로 정의할 수 없는 경우라는 다른 화제예요."
+    },
+    {
+      "en": "④ Even the most obscure words in a dictionary, say, for example, \"pulchritudinous\" or \"kalokagathia,\" must be defined using words that the reader already knows and understands.",
+      "ko": "가장 난해한 단어도 아는 단어로 정의되어야 함",
+      "why": "적절. ②의 '아는 단어로 모르는 단어를'을 어려운 단어 예로 이어 가요."
+    },
+    {
+      "en": "⑤ Otherwise, the dictionary isn't very helpful.",
+      "ko": "그렇지 않으면 사전은 도움이 안 됨",
+      "why": "적절. ④의 조건(아는 단어로 정의)이 지켜지지 않으면 어떻게 되는지 말하며 마무리해요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "동명사 주어 + 수동태",
+      "ex": "Using one set of words to define another word is called a lexical definition.",
+      "d": "동명사구 주어는 단수 취급 → is called. call A B 의 수동태 A is called B."
+    },
+    {
+      "t": "가주어 it",
+      "ex": "But it's important to understand the limits of dictionary definitions.",
+      "d": "it 가주어, to understand 진주어예요."
+    },
+    {
+      "t": "require + O + to부정사",
+      "ex": "a definition in a dictionary requires readers to have a fairly robust understanding of the language",
+      "d": "require/ask/expect + 목적어 + to V. 수동태로 바꾸면 readers are required to have ~."
+    },
+    {
+      "t": "목적격 관계대명사 생략",
+      "ex": "between words one knows and words that one doesn't yet know.",
+      "d": "words (that) one knows 에서 목적격 관계대명사가 생략됐어요. 뒤는 that 을 살려 둔 같은 구조예요."
+    },
+    {
+      "t": "not A but B",
+      "ex": "words that may be defined not through other words but only by pointing to something in our experience.",
+      "d": "A, B 자리에 같은 꼴(전치사구)이 와요. by -ing = ~함으로써."
+    }
+  ],
+  "vocab": [
+    [
+      "relatively",
+      "비교적"
+    ],
+    [
+      "resource",
+      "자료, 자원"
+    ],
+    [
+      "define",
+      "정의하다"
+    ],
+    [
+      "definition",
+      "정의"
+    ],
+    [
+      "lexical",
+      "어휘적인"
+    ],
+    [
+      "limit",
+      "한계"
+    ],
+    [
+      "more often than not",
+      "대부분, 종종"
+    ],
+    [
+      "fairly",
+      "상당히"
+    ],
+    [
+      "robust",
+      "탄탄한"
+    ],
+    [
+      "at one's disposal",
+      "~의 마음대로 쓸 수 있는"
+    ],
+    [
+      "function as",
+      "~의 역할을 하다"
+    ],
+    [
+      "cross-reference",
+      "상호 참조"
+    ],
+    [
+      "translator",
+      "번역기"
+    ],
+    [
+      "point to",
+      "~을 가리키다"
+    ],
+    [
+      "obscure",
+      "난해한"
+    ],
+    [
+      "otherwise",
+      "그렇지 않으면"
+    ]
+  ],
+  "summary": {
+    "en": "Dictionaries define unknown words with words readers already know, so they are useful only if readers already have a good grasp of the language.",
+    "ko": "사전은 독자가 이미 아는 단어로 모르는 단어를 정의하므로, 독자가 언어를 잘 알고 있을 때만 쓸모가 있다."
+  },
+  "writing": {
+    "en": "A dictionary functions in many cases as a cross-reference or translator between words one knows and words that one doesn't yet know.",
+    "ko": "사전은 많은 경우 사람이 아는 단어와 아직 모르는 단어 사이의 상호 참조 또는 번역기 역할을 한다."
+  },
+  "tip": "무관한 문장은 주제문(But it's important to understand the limits of dictionary definitions)을 잡고, 각 문장이 그 '한계'를 설명하는지 보세요. ①②④⑤는 모두 '아는 단어에 기대야 한다'는 한 줄기예요. ③은 However 로 시작해 '경험으로만 정의되는 단어'라는 새 화제를 꺼내요. 그럴듯하지만 글이 그 이야기를 이어 가지 않아요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 35번 정답은?",
+      "③이에요. 경험을 가리켜야만 정의되는 단어 이야기는 사전 정의의 한계(아는 단어에 기댐)라는 흐름과 관계없어요."
+    ],
+    [
+      "2025 3월 고2 35번은 어떤 유형인가요?",
+      "전체 흐름과 관계 없는 문장을 고르는 유형(2점)이에요."
+    ],
+    [
+      "lexical definition 은 무슨 뜻인가요?",
+      "어휘적 정의, 곧 다른 단어들을 써서 한 단어의 뜻을 설명하는 정의예요."
+    ]
+  ]
+}

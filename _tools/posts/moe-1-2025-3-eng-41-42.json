@@ -1,0 +1,292 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 41,
+  "n2": 42,
+  "type": "장문 (제목·어휘)",
+  "points": 2,
+  "topic": "숫자가 모든 것을 말해 주지는 않는다: 수량화할 때는 신중하라",
+  "date": "2026-12-29",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 41~42번",
+    "2025 3월 고1 영어 41~42번 해설",
+    "고1 3월 모의고사 41번 정답",
+    "고1 3월 모의고사 42번 정답",
+    "2025 고1 3모 영어 41~42번",
+    "Numbers Don't Tell Us Everything 지문",
+    "고1 모의고사 장문"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 41~42번은 숫자로 바꾼 묘사의 한계를 다룬 장문이에요. 숫자는 말보다 정확하지 않고, 시험 점수나 통계는 사람의 사정과 고통을 지워 버린다며 수량화할 때 신중하라는 글이라 41번 제목은 ① Numbers Don't Tell Us Everything, 42번은 (b) include 를 eliminate 로 고쳐야 해서 ②예요.",
+  "flow": [
+    [
+      "통념",
+      "일부 연구자는 말이 정확한 차이를 담기에 불완전하고, 숫자가 가장 중립적인 묘사 언어라고 생각한다."
+    ],
+    [
+      "반박",
+      "묘사를 숫자로 바꾼다고 더 정확해지지 않는다. 숫자는 특정 목적에는 쓸모 있지만 엄청난 가치를 지닌 정보를 없애 버린다."
+    ],
+    [
+      "예시 1",
+      "학생들의 미래가 전국 시험 점수에 달려 있지만, 그 숫자는 학교의 질·과외 여부·부모의 지원·시험 불안을 설명하지 않는다."
+    ],
+    [
+      "예시 2",
+      "사람의 삶을 숫자로 바꾸면 도덕적으로 차단된다. 범죄·노숙·질병 통계는 사람들의 고통을 말하지 않고, 우리는 동요 없이 멀리 있는 일처럼 읽는다."
+    ],
+    [
+      "결론",
+      "통계는 눈물을 닦아 낸 인간이다. 수량화할 때는 신중하라."
+    ]
+  ],
+  "qs": [
+    {
+      "n": 41,
+      "type": "제목",
+      "points": 2,
+      "answer": 1,
+      "evidence": [
+        {
+          "en": "Numbers are no more appropriate 'pictures of the world' than words, music, or painting.",
+          "ko": "숫자가 말, 음악, 또는 그림보다 더 적절한 '세상의 묘사'는 아니다.",
+          "note": "글의 중심 주장. 숫자가 세상을 더 잘 보여 주는 것은 아니에요."
+        },
+        {
+          "en": "Statistics on crime, homelessness, or the spread of a disease say nothing of people's suffering.",
+          "ko": "범죄, 노숙자 문제, 질병의 확산에 관한 통계는 사람들의 고통에 대해 아무것도 말하지 않는다.",
+          "note": "숫자가 말해 주지 않는 것이 있다 = Numbers Don't Tell Us Everything."
+        },
+        {
+          "en": "Statistics are human beings with the tears wiped off. Quantify with caution.",
+          "ko": "통계는 눈물이 닦인 인간이다. 수량화할 때는 신중해라.",
+          "note": "결론. 숫자에는 사람의 사정이 빠져 있으니 조심하라는 말로 끝나요."
+        }
+      ],
+      "choices": [
+        {
+          "en": "Numbers Don't Tell Us Everything",
+          "ko": "숫자가 우리에게 모든 것을 말해 주지는 않는다",
+          "why": "정답. 시험 점수가 설명하지 않는 것, 통계가 말하지 않는 고통을 모두 담았어요."
+        },
+        {
+          "en": "Human Stories Uncovered by the Numbers",
+          "ko": "숫자로 드러난 인간의 이야기",
+          "why": "반대예요. 숫자는 사람의 이야기를 드러내는 게 아니라 지워 버린다고 했어요."
+        },
+        {
+          "en": "Data: A Framework for Understanding Humans",
+          "ko": "데이터: 인간을 이해하기 위한 틀",
+          "why": "데이터로 인간을 이해할 수 있다는 쪽이라 글과 반대예요."
+        },
+        {
+          "en": "The Limitations of Language in Conveying Truth",
+          "ko": "진실을 전달하는 데 있어 언어의 한계",
+          "why": "언어가 불완전하다는 건 일부 연구자의 생각일 뿐이고, 글은 숫자의 한계를 말해요."
+        },
+        {
+          "en": "The Advantages of Quantifying Human Experiences",
+          "ko": "인간의 경험을 수량화하는 것의 장점",
+          "why": "글은 수량화의 장점이 아니라 위험과 한계를 말하며 신중하라고 해요."
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "type": "어휘",
+      "points": 3,
+      "answer": 2,
+      "evidence": [
+        {
+          "en": "While useful for specific purposes (e.g. census taking, income distribution), they (b) include information of enormous value.",
+          "ko": "특정한 목적(예를 들어, 인구 조사, 소득 분포)에는 유용하지만, 숫자는 엄청난 가치를 지닌 정보를 (b) 포함한다.",
+          "note": "While(~이지만)으로 장점과 단점을 대비하는 문장이에요. 뒤에는 숫자의 단점이 와야 하니 include → eliminate(제거하다)."
+        },
+        {
+          "en": "These numbers do not account for the (c) quality of schools they have attended, whether they have been tutored, have supportive parents, have test anxiety, and so on.",
+          "ko": "이들 숫자는 그들이 다닌 학교의 (c) 질, 그들이 개인 교습을 받아 오는지, 지지적인 부모가 있는지, 시험 불안이 있는지 등의 여부를 설명하지 않는다.",
+          "note": "숫자가 빠뜨리는 정보의 예시예요. 가치 있는 정보를 담지 못한다(제거한다)는 (b) 자리의 뜻을 뒷받침해요."
+        },
+        {
+          "en": "We read the statistics as reports on events at a distance, thus allowing us to (e) escape without being disturbed.",
+          "ko": "우리는 그 통계를 멀리 있는 사건에 대한 보고서처럼 읽는데, 그러므로 이것은 우리가 동요되지 않고 (e) 도망갈 수 있도록 해준다.",
+          "note": "(d) morally insulating(도덕적으로 차단하는)을 풀어 준 문장이라 (d)·(e) 모두 적절해요."
+        }
+      ],
+      "choices": [
+        {
+          "en": "(a) accuracy",
+          "ko": "정확성",
+          "why": "적절. 말을 숫자로 바꿔도 더 정확해지지 않는다는 반박이에요."
+        },
+        {
+          "en": "(b) include",
+          "ko": "포함하다 → eliminate(제거하다)",
+          "why": "정답(부적절). While 로 장점(유용하다)과 대비되는 단점 자리라, 가치 있는 정보를 '없앤다'가 맞아요."
+        },
+        {
+          "en": "(c) quality",
+          "ko": "질",
+          "why": "적절. 시험 점수가 설명하지 못하는 것 중 하나로 학교의 질을 들어요."
+        },
+        {
+          "en": "(d) morally",
+          "ko": "도덕적으로",
+          "why": "적절. 숫자로 바꾸면 사람들의 고통에서 도덕적으로 차단된다는 뜻이에요."
+        },
+        {
+          "en": "(e) escape",
+          "ko": "도망가다, 벗어나다",
+          "why": "적절. 통계를 멀리 있는 일처럼 읽어서 마음의 동요 없이 빠져나간다는 뜻이에요."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "t": "view A as B",
+      "ex": "Some researchers view spoken languages as incomplete devices for capturing precise differences.",
+      "d": "view A as B = A를 B로 여기다. 같은 꼴: regard A as B, see A as B."
+    },
+    {
+      "t": "no more A than B",
+      "ex": "Numbers are no more appropriate 'pictures of the world' than words, music, or painting.",
+      "d": "A는 B보다 더 ~하지는 않다(B만큼이나 ~하지 않다). 숫자가 말보다 나은 게 없다는 뜻이에요."
+    },
+    {
+      "t": "접속사 + 분사 (While useful)",
+      "ex": "While useful for specific purposes (e.g. census taking, income distribution), they eliminate information of enormous value.",
+      "d": "While (they are) useful = 유용하지만. 주어와 be 동사가 생략됐어요. 42번이 이 대비에서 나왔어요."
+    },
+    {
+      "t": "의문사절 주어 + 단수 동사",
+      "ex": "whether they can continue with their education, where, and at what cost depends importantly on a handful of numbers.",
+      "d": "whether ~, where, at what cost 가 한 덩어리 명사절 주어라 단수 동사 depends. depend on = ~에 달려 있다."
+    },
+    {
+      "t": "전치사 + 관계대명사",
+      "ex": "putting aside the many ways in which statistical results can be manipulated",
+      "d": "in which + 완전한 절. 통계가 조작되는 '방식'을 설명해요. putting aside = ~은 제쳐 두고(분사구문)."
+    },
+    {
+      "t": "분사구문 thus -ing / with + 명사 + p.p.",
+      "ex": "We read the statistics as reports on events at a distance, thus allowing us to escape without being disturbed. Statistics are human beings with the tears wiped off.",
+      "d": "thus allowing = 그래서 ~하게 해 준다. with the tears wiped off = 눈물이 닦인 채로(눈물이 닦이는 수동이라 p.p.)."
+    }
+  ],
+  "vocab": [
+    [
+      "incomplete",
+      "불완전한"
+    ],
+    [
+      "device",
+      "도구"
+    ],
+    [
+      "precise",
+      "정확한"
+    ],
+    [
+      "represent",
+      "나타내다"
+    ],
+    [
+      "neutral",
+      "중립적인"
+    ],
+    [
+      "description",
+      "묘사"
+    ],
+    [
+      "accuracy",
+      "정확성"
+    ],
+    [
+      "appropriate",
+      "적절한"
+    ],
+    [
+      "census taking",
+      "인구 조사"
+    ],
+    [
+      "income distribution",
+      "소득 분포"
+    ],
+    [
+      "eliminate",
+      "제거하다"
+    ],
+    [
+      "enormous",
+      "엄청난"
+    ],
+    [
+      "in effect",
+      "사실상"
+    ],
+    [
+      "a handful of",
+      "한 줌의, 소수의"
+    ],
+    [
+      "account for",
+      "설명하다"
+    ],
+    [
+      "tutor",
+      "개인 교습을 하다"
+    ],
+    [
+      "anxiety",
+      "불안"
+    ],
+    [
+      "put aside",
+      "제쳐 두다"
+    ],
+    [
+      "statistical",
+      "통계의"
+    ],
+    [
+      "manipulate",
+      "조작하다"
+    ],
+    [
+      "insulating",
+      "차단하는"
+    ],
+    [
+      "disturb",
+      "동요시키다"
+    ],
+    [
+      "quantify",
+      "수량화하다"
+    ]
+  ],
+  "summary": {
+    "en": "Turning people's lives into numbers removes valuable information and hides human suffering, so we should quantify with caution.",
+    "ko": "사람들의 삶을 숫자로 바꾸면 가치 있는 정보가 사라지고 인간의 고통이 가려지므로, 수량화할 때는 신중해야 한다."
+  },
+  "writing": {
+    "en": "Statistics on crime, homelessness, or the spread of a disease say nothing of people's suffering.",
+    "ko": "범죄, 노숙자 문제, 질병의 확산에 관한 통계는 사람들의 고통에 대해 아무것도 말하지 않는다."
+  },
+  "tip": "41번은 However 뒤 반박과 마지막 두 문장(Statistics are human beings with the tears wiped off. Quantify with caution.)이 주제예요. 숫자가 말해 주지 않는 것이 있다는 ①이 딱 맞고, ④는 글 첫 문장의 '연구자들 생각'에 끌린 오답이에요. 42번은 While 처럼 대비를 만드는 접속사가 있는 문장을 먼저 보세요. '유용하지만 ~'의 뒤는 단점이어야 하니 include(포함하다)가 아니라 eliminate(제거하다)예요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 41번 정답은?",
+      "① Numbers Don't Tell Us Everything(숫자가 우리에게 모든 것을 말해 주지는 않는다)이에요."
+    ],
+    [
+      "2025년 3월 고1 모의고사 영어 42번 정답은?",
+      "② (b)예요. include(포함하다)를 eliminate(제거하다)로 고쳐야 해요. 42번은 3점이에요."
+    ],
+    [
+      "'Statistics are human beings with the tears wiped off'는 무슨 뜻인가요?",
+      "통계는 사람들의 눈물(고통과 사정)을 닦아 낸 숫자일 뿐이라는 뜻이에요. 숫자만 보면 사람의 이야기를 놓친다는 경고예요."
+    ]
+  ]
+}

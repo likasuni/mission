@@ -1,0 +1,213 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 29,
+  "type": "어법",
+  "points": 2,
+  "answer": 4,
+  "topic": "음식을 둘러싼 사교 모임의 의미는 맛에 달려 있지 않다는 통념",
+  "date": "2026-12-31",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 29번",
+    "2025 3월 고2 영어 29번 해설",
+    "고2 3월 모의고사 29번 정답",
+    "2025 고2 3모 영어 29번",
+    "고2 모의고사 어법",
+    "주어 동사 수 일치 does do",
+    "flavor of food is taking a back seat 지문"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 29번은 어법상 틀린 것을 고르는 문항이에요. ④ does 의 주어는 복수 명사 the ceremonies and rituals around food 이고, 사이에 동격 어구(the social events ~)가 끼어 있을 뿐이라 does 를 do 로 고쳐야 해요. 정답은 ④예요.",
+  "flow": [
+    [
+      "도입",
+      "음식 글에서 사회적 측면이 부각되는 것은 맛이 뒷전으로 밀려나고 있음을 보여 줄지도 모른다."
+    ],
+    [
+      "주장",
+      "대부분의 사람은 음식이 나오는 사교 자리에서 맛을 부수적인 것으로 본다. 모임의 의미는 맛에 달려 있지 않은 듯하다."
+    ],
+    [
+      "설명",
+      "맛은 배를 채우는 좁은 목적에 쓰이고, 그 뒤엔 모임의 사회적 역학 관계를 위한 배경이 된다. 맛의 감상은 개인적·주관적인 것으로 여겨진다."
+    ],
+    [
+      "결론",
+      "이 통념에 따르면 음식을 둘러싼 의식은 맛의 질에 의존하지 않으며, 맛에 지나치게 집중하면 사회적 관계의 더 큰 의미를 놓친다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "the ceremonies and rituals around food, the social events that supply food with its meaning, ④ does not depend on the quality of sensations provided by the food.",
+      "ko": "음식을 중심으로 하는 예식과 의식, 즉 음식에 의미를 부여하는 사교 행사는, 음식이 제공하는 감각의 질에 의존하지 않는다.",
+      "note": "정답 근거. 주어는 복수 the ceremonies and rituals. 콤마 사이 동격 어구를 걷어 내면 주어 + do not depend 가 돼요."
+    },
+    {
+      "en": "Flavor ② assists with the narrow purpose of filling the belly, and once that is accomplished it provides the backdrop",
+      "ko": "맛은 배를 채운다는 좁은 목적에 도움이 되고, 그 목적이 달성되면 배경을 제공한다.",
+      "note": "② 주어 Flavor(단수)의 동사 자리라 assists 가 맞아요. and 뒤 provides 와도 짝이에요."
+    },
+    {
+      "en": "These can be understood independently of the flavor of the food on offer, the appreciation of ③ which is understood to be personal and subjective.",
+      "ko": "이는 제공되는 음식의 맛과는 별개로 이해될 수 있으며, 그것(음식의 맛)에 대한 감상은 개인적이고 주관적인 것으로 이해된다.",
+      "note": "③ 콤마 뒤 계속적 용법이고 전치사 of 의 목적어라 which 가 맞아요. that 은 쓸 수 없어요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① that",
+      "ko": "명사절 접속사 that",
+      "why": "적절. suspect 의 목적어절을 이끌고, 뒤에 most people view ~ 라는 완전한 절이 와요."
+    },
+    {
+      "en": "② assists",
+      "ko": "주어 Flavor 의 동사",
+      "why": "적절. 문장의 주어 Flavor 뒤 동사 자리라 단수 동사 assists. and 뒤 provides 와 병렬이에요."
+    },
+    {
+      "en": "③ which",
+      "ko": "the appreciation of which",
+      "why": "적절. 선행사 the flavor of the food 를 받는 계속적 용법이고, 전치사 of 뒤라 that 은 못 써요."
+    },
+    {
+      "en": "④ does",
+      "ko": "does → do",
+      "why": "정답(틀림). 주어가 복수 the ceremonies and rituals 이라 do not depend 가 맞아요. 동격 어구 the social events ~ 에 속지 마세요."
+    },
+    {
+      "en": "⑤ excessively",
+      "ko": "부사 (동사 focus 수식)",
+      "why": "적절. to focus 의 to부정사(동사)를 꾸미므로 부사 excessively. 형용사 excessive 는 올 수 없어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "주어 + 동격 어구 + 동사 (수 일치)",
+      "ex": "the ceremonies and rituals around food, the social events that supply food with its meaning, do not depend on ~",
+      "d": "콤마 사이 동격 어구를 지우면 주어와 동사가 바로 보여요. 주어가 복수라 do."
+    },
+    {
+      "t": "전치사 + 관계대명사 which",
+      "ex": "the appreciation of which is understood to be personal and subjective",
+      "d": "= and the appreciation of it(=the flavor). 전치사 뒤에는 that 을 쓸 수 없어요."
+    },
+    {
+      "t": "view A as B (as of + 명사)",
+      "ex": "most people view flavor as of secondary importance",
+      "d": "view A as B = A를 B로 여기다. of + 추상명사 = 형용사(of secondary importance = 부수적으로 중요한)."
+    },
+    {
+      "t": "복합관계형용사 whatever",
+      "ex": "it provides the backdrop for whatever social dynamics characterize the gathering",
+      "d": "whatever + 명사 = 어떤 ~이든. 이 절 전체가 전치사 for 의 목적어예요. dynamics 가 복수라 characterize."
+    },
+    {
+      "t": "to부정사 주어 + 보어 to부정사",
+      "ex": "To focus excessively on flavor is to miss the larger significance of these social relations.",
+      "d": "주어 To focus ~ 는 단수 취급이라 is, 보어도 to miss. 'A하는 것은 B하는 것이다'. 부사 excessively 가 focus 를 꾸며요."
+    }
+  ],
+  "vocab": [
+    [
+      "prominence",
+      "두드러짐, 부각"
+    ],
+    [
+      "dimension",
+      "측면"
+    ],
+    [
+      "flavor",
+      "맛, 풍미"
+    ],
+    [
+      "take a back seat",
+      "뒷전으로 밀려나다"
+    ],
+    [
+      "suspect",
+      "~라고 생각하다"
+    ],
+    [
+      "secondary",
+      "부수적인, 이차적인"
+    ],
+    [
+      "gathering",
+      "모임"
+    ],
+    [
+      "coalesce",
+      "모이다, 합쳐지다"
+    ],
+    [
+      "assist with",
+      "~에 도움이 되다"
+    ],
+    [
+      "accomplish",
+      "달성하다"
+    ],
+    [
+      "backdrop",
+      "배경"
+    ],
+    [
+      "dynamics",
+      "역학 관계"
+    ],
+    [
+      "characterize",
+      "특징짓다"
+    ],
+    [
+      "independently of",
+      "~와 별개로"
+    ],
+    [
+      "on offer",
+      "제공되는"
+    ],
+    [
+      "appreciation",
+      "감상"
+    ],
+    [
+      "subjective",
+      "주관적인"
+    ],
+    [
+      "conventional wisdom",
+      "통념"
+    ],
+    [
+      "ritual",
+      "의식"
+    ],
+    [
+      "excessively",
+      "지나치게"
+    ]
+  ],
+  "summary": {
+    "en": "Conventional wisdom holds that social gatherings around food get their meaning from social relations, not from the flavor of the food.",
+    "ko": "통념에 따르면 음식을 둘러싼 사교 모임은 음식의 맛이 아니라 사회적 관계에서 의미를 얻는다."
+  },
+  "writing": {
+    "en": "To focus excessively on flavor is to miss the larger significance of these social relations.",
+    "ko": "맛에 지나치게 집중하는 것은 이러한 사회적 관계의 더 큰 의미를 놓치는 것이다."
+  },
+  "tip": "수 일치 문제는 밑줄 동사의 진짜 주어를 찾을 때 콤마 사이 동격 어구, 관계절, 전치사구를 괄호로 묶어 지우세요. ④는 the ceremonies and rituals(복수) + [the social events that ~] + does 라서 틀렸어요. ③처럼 전치사 뒤 which, ⑤처럼 동사를 꾸미는 부사도 자주 나와요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 29번 정답은?",
+      "④예요. 주어가 복수 the ceremonies and rituals around food 이라 does 를 do 로 고쳐야 해요."
+    ],
+    [
+      "2025 3월 고2 29번은 어떤 유형인가요?",
+      "밑줄 친 부분 중 어법상 틀린 것을 고르는 어법 유형(2점)이에요. 음식과 사교 모임을 다룬 지문이에요."
+    ],
+    [
+      "③ which 를 that 으로 바꿀 수 있나요?",
+      "안 돼요. 전치사 of 뒤이고 콤마 뒤 계속적 용법이라 that 은 쓸 수 없어요."
+    ]
+  ]
+}

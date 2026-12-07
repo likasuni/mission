@@ -1,0 +1,218 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 31,
+  "type": "빈칸",
+  "points": 2,
+  "answer": 1,
+  "topic": "Plato의 미의 형상: 진정한 아름다움은 추상적인 관념이다",
+  "date": "2026-12-27",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 31번",
+    "2025 3월 고1 영어 31번 해설",
+    "고1 3월 모의고사 31번 정답",
+    "2025 고1 3모 영어 31번",
+    "고1 모의고사 빈칸 추론",
+    "Plato Form of Beauty 지문",
+    "abstract idea like the number five"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 31번은 빈칸 추론 문항이에요. Plato는 진정한 아름다움(미의 형상)이 숫자 5처럼 색도 모양도 크기도 없는 관념이라고 봤다는 글이라, 빈칸에는 ① abstract(추상적인)가 들어가요.",
+  "flow": [
+    [
+      "주장",
+      "Plato는 아름다운 것을 볼 때 우리는 진정한 아름다움의 부분적인 반영만 보고 있다고 주장했다."
+    ],
+    [
+      "빈칸 문장",
+      "진정한 아름다움, 곧 미의 형상은 특정한 색·모양·크기가 없다. 오히려 숫자 5처럼 [추상적인] 관념이다."
+    ],
+    [
+      "예시 1",
+      "숫자 5는 파란색이나 빨간색으로, 크거나 작게 그릴 수 있지만 숫자 5 자체는 그 어느 것도 아니다. 물리적 형태가 없다."
+    ],
+    [
+      "예시 2",
+      "삼각형이라는 관념도 색이나 크기가 없지만 우리가 보는 모든 삼각형 안에 있다."
+    ],
+    [
+      "마무리",
+      "미의 형상도 우리가 보는 모든 아름다운 것 안에 어떻게든 들어 있다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "True beauty, or what Plato calls the Form of Beauty, has no particular color, shape, or size.",
+      "ko": "진정한 아름다움, 즉 Plato가 미의 형상이라고 부르는 것은 특정한 색상, 모양, 혹은 크기를 갖고 있지 않다.",
+      "note": "근거 1. 빈칸 바로 앞 문장. 색·모양·크기가 없다 = 눈에 보이는 구체적인 것이 아니다 → 추상적이다."
+    },
+    {
+      "en": "the number five itself is none of those things. It has no physical form.",
+      "ko": "숫자 5 자체는 그런 것들 중 어느 것도 아니다. 그것은 물리적 형태를 가지고 있지 않다.",
+      "note": "근거 2. 빈칸 뒤 like the number five 를 풀어 준 문장이에요. 물리적 형태가 없는 관념 = abstract."
+    },
+    {
+      "en": "Although it has no particular color or size, it somehow lies within each and every triangle you see.",
+      "ko": "그것은 특정한 색상이나 크기가 없을지라도, 당신이 보는 각각의 모든 삼각형 속에 어떻게든 존재한다.",
+      "note": "근거 3. 삼각형의 예도 같은 말을 반복해요. 형태 없이 모든 것 안에 들어 있는 관념이에요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "abstract",
+      "ko": "추상적인",
+      "why": "정답. 색·모양·크기·물리적 형태가 없는 관념이라는 설명과 딱 맞아요."
+    },
+    {
+      "en": "practical",
+      "ko": "실용적인",
+      "why": "쓸모가 있다는 이야기는 없어요. 글은 아름다움이 무엇인지(형태가 없는 관념)를 말해요."
+    },
+    {
+      "en": "imperfect",
+      "ko": "불완전한",
+      "why": "불완전한 건 우리가 보는 부분적인 반영(partial reflection)이에요. 진정한 아름다움 자체는 불완전하지 않아요."
+    },
+    {
+      "en": "visualized",
+      "ko": "시각화된",
+      "why": "정반대예요. 진정한 아름다움은 눈에 보이는 형태가 없어요."
+    },
+    {
+      "en": "changeable",
+      "ko": "변할 수 있는",
+      "why": "파란색·빨간색, 크게·작게 바뀌는 건 숫자 5의 그림이고, 숫자 5 자체는 그 어느 것도 아니에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "strike A as B",
+      "ex": "when you see something that strikes you as beautiful",
+      "d": "strike A as B = A에게 B라는 인상을 주다. 관계대명사 that 절이 something 을 꾸며요."
+    },
+    {
+      "t": "just as + 절",
+      "ex": "just as a painting or even a photograph only captures part of the real thing",
+      "d": "just as = 꼭 ~처럼. 앞 내용(부분적인 반영만 본다)과 같은 경우를 비교해서 보여 줘요."
+    },
+    {
+      "t": "관계대명사 what",
+      "ex": "what Plato calls the Form of Beauty",
+      "d": "what = the thing which. call A B(A를 B라고 부르다)에서 A 자리가 비어 what 이 돼요. True beauty 와 동격."
+    },
+    {
+      "t": "none of",
+      "ex": "the number five itself is none of those things.",
+      "d": "none of ~ = ~ 중 어느 것도 아니다. itself 는 the number five 를 강조하는 재귀대명사."
+    },
+    {
+      "t": "양보 접속사 although",
+      "ex": "Although it has no particular color or size, it somehow lies within each and every triangle you see.",
+      "d": "although + 절(비록 ~일지라도). 뒤에 명사구가 오면 despite. you see 앞에는 목적격 관계대명사가 생략됐어요."
+    },
+    {
+      "t": "the same is true of",
+      "ex": "Plato thought the same was true of beauty.",
+      "d": "the same is true of A = A도 마찬가지다. thought 와 시제를 맞춰 was 로 썼어요."
+    }
+  ],
+  "vocab": [
+    [
+      "argue",
+      "주장하다"
+    ],
+    [
+      "strike A as B",
+      "A에게 B라는 인상을 주다"
+    ],
+    [
+      "partial",
+      "부분적인"
+    ],
+    [
+      "reflection",
+      "반영"
+    ],
+    [
+      "capture",
+      "포착하다, 담아내다"
+    ],
+    [
+      "the real thing",
+      "실재하는 것"
+    ],
+    [
+      "form",
+      "형상, 형태"
+    ],
+    [
+      "particular",
+      "특정한"
+    ],
+    [
+      "rather",
+      "오히려"
+    ],
+    [
+      "idea",
+      "관념"
+    ],
+    [
+      "drawing",
+      "그림"
+    ],
+    [
+      "physical",
+      "물리적인"
+    ],
+    [
+      "triangle",
+      "삼각형"
+    ],
+    [
+      "somehow",
+      "어떻게든"
+    ],
+    [
+      "each and every",
+      "각각의 모든"
+    ],
+    [
+      "abstract",
+      "추상적인"
+    ],
+    [
+      "practical",
+      "실용적인"
+    ],
+    [
+      "imperfect",
+      "불완전한"
+    ],
+    [
+      "changeable",
+      "변할 수 있는"
+    ]
+  ],
+  "summary": {
+    "en": "Plato believed that true beauty is an abstract idea with no physical form, which lies within every beautiful thing we see.",
+    "ko": "Plato는 진정한 아름다움이 물리적 형태가 없는 추상적인 관념이며, 우리가 보는 모든 아름다운 것 속에 있다고 믿었다."
+  },
+  "writing": {
+    "en": "True beauty has no particular color, shape, or size; rather, it is an abstract idea, like the number five.",
+    "ko": "진정한 아름다움은 특정한 색상, 모양, 크기가 없다. 오히려 그것은 숫자 5처럼 추상적인 관념이다."
+  },
+  "tip": "빈칸 앞뒤를 같이 보세요. 앞 문장은 '색·모양·크기가 없다', 뒤는 'like the number five'와 'It has no physical form'이에요. 세 번 같은 말을 하니 빈칸은 '형태가 없는'을 한 단어로 줄인 abstract 예요. ③ imperfect 는 첫 문장의 partial(부분적인)에 끌려 고르기 쉬운데, 불완전한 건 우리가 보는 반영이지 진정한 아름다움이 아니에요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 31번 정답은?",
+      "① abstract(추상적인)예요. 진정한 아름다움은 숫자 5처럼 형태가 없는 관념이라는 내용이에요."
+    ],
+    [
+      "2025 3월 고1 31번은 어떤 유형인가요?",
+      "빈칸에 들어갈 말을 고르는 빈칸 추론 유형이에요. 선택지가 형용사 한 단어예요."
+    ],
+    [
+      "Form of Beauty(미의 형상)는 무슨 뜻인가요?",
+      "Plato가 말한 진정한 아름다움 그 자체예요. 눈에 보이는 아름다운 것들은 이 형상을 부분적으로 비춘 것이라고 봤어요."
+    ]
+  ]
+}
