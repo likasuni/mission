@@ -1,0 +1,229 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 35,
+  "type": "무관한 문장",
+  "points": 2,
+  "answer": 3,
+  "topic": "디지털 미니멀리즘이 정신 건강을 개선한다",
+  "date": "2026-12-18",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 35번",
+    "2026 6월 고1 영어 35번 해설",
+    "고1 6월 모의고사 35번 정답",
+    "2026 고1 6모 영어 35번",
+    "고1 모의고사 무관한 문장",
+    "digital minimalism 지문",
+    "흐름과 관계 없는 문장"
+  ],
+  "lead": "2026년 6월 고1 모의고사 영어 35번은 전체 흐름과 관계 없는 문장을 고르는 문항이에요. 디지털 기기와 소셜 미디어 사용을 줄이면 스트레스·불안이 줄고 수면이 좋아진다는 글인데, ③만 구매 결정을 위해 소셜 미디어에 의존한다는 내용이라 정답은 ③이에요.",
+  "flow": [
+    [
+      "주제",
+      "디지털 미니멀리즘을 받아들이면 정신 건강이 좋아질 수 있다는 것이 여러 사례 연구로 드러난다."
+    ],
+    [
+      "① 사례 1",
+      "Stanford 대학 연구: 소셜 미디어와 디지털 기기 사용을 제한한 참가자들은 스트레스·불안·우울이 더 낮았다."
+    ],
+    [
+      "② 설명",
+      "정보와 알림의 흐름을 줄여, 의미 있는 상호작용과 웰빙을 높이는 활동에 더 집중할 수 있었다."
+    ],
+    [
+      "③ (무관)",
+      "추가로, 참가자들은 구매 결정을 위한 정보를 얻으려고 소셜 미디어에 의존한다고 보고했다."
+    ],
+    [
+      "④ 사례 2",
+      "번아웃과 불면증을 겪던 한 직장인이 휴대폰 사용 경계 정하기, 마음 챙김 같은 기법을 실행했다."
+    ],
+    [
+      "⑤ 결과",
+      "그 결과 수면의 질이 좋아지고 스트레스가 줄었으며 평온함과 명료함을 새로 느꼈다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "It is evident through various case studies that adopting digital minimalism can lead to improved mental health outcomes.",
+      "ko": "디지털 미니멀리즘을 채택하는 것이 개선된 정신 건강 결과로 이어질 수 있다는 것은 다양한 사례 연구를 통해 분명히 드러난다.",
+      "note": "글의 주제문. 뒤 문장은 모두 '사용을 줄였더니 좋아졌다'는 사례여야 해요."
+    },
+    {
+      "en": "Additionally, participants reported relying on social media to get information for their purchasing decisions.",
+      "ko": "추가로, 참가자들은 구매 결정을 위한 정보를 얻기 위해 소셜 미디어에 의존한다고 보고했다.",
+      "note": "③. 소셜 미디어를 '줄인' 효과가 아니라 소셜 미디어에 '의존한다'는 내용이에요. 정신 건강과도 관계가 없어요."
+    },
+    {
+      "en": "By reducing the constant stream of information and notifications, individuals were able to focus more on meaningful interactions",
+      "ko": "정보와 알림의 끊임없는 흐름을 줄임으로써, 개인은 의미 있는 상호작용에 더 집중할 수 있었다.",
+      "note": "②. ①의 연구 결과가 왜 나왔는지 설명해요. ③을 빼면 ② 다음에 ④ In another case 가 자연스럽게 이어져요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① For instance, a study conducted by researchers at Stanford University found that participants who limited their use of social media and digital devices reported lower levels of stress, anxiety, and depression.",
+      "ko": "사용을 제한한 참가자들의 스트레스·불안·우울이 낮아짐",
+      "why": "적절. 주제문의 various case studies 를 For instance 로 받은 첫 사례예요."
+    },
+    {
+      "en": "② By reducing the constant stream of information and notifications, individuals were able to focus more on meaningful interactions and activities that promoted well-being.",
+      "ko": "정보·알림을 줄여 의미 있는 활동에 집중",
+      "why": "적절. ①의 결과가 나온 이유를 설명해요."
+    },
+    {
+      "en": "③ Additionally, participants reported relying on social media to get information for their purchasing decisions.",
+      "ko": "구매 결정을 위해 소셜 미디어에 의존",
+      "why": "정답(무관). 소셜 미디어 사용을 줄이는 글에서 혼자 소셜 미디어에 의존한다는 말을 해요. participants, reported, social media 같은 낱말로 눈속임했어요."
+    },
+    {
+      "en": "④ In another case, a corporate professional struggling with burnout and insomnia implemented digital minimalism techniques, such as setting boundaries for phone usage and practicing mindfulness.",
+      "ko": "번아웃을 겪던 직장인이 디지털 미니멀리즘 기법을 실행",
+      "why": "적절. In another case 로 두 번째 사례를 시작해요."
+    },
+    {
+      "en": "⑤ As a result, he experienced improved sleep quality, reduced stress levels, and a newfound sense of calm and clarity.",
+      "ko": "수면의 질 개선, 스트레스 감소",
+      "why": "적절. ④의 직장인(he)이 얻은 결과예요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "가주어 It ~ 진주어 that / 동명사 주어",
+      "ex": "It is evident through various case studies that adopting digital minimalism can lead to improved mental health outcomes.",
+      "d": "It 은 가주어, that 절이 진주어. that 절 안의 주어는 동명사구 adopting digital minimalism 이에요."
+    },
+    {
+      "t": "과거분사 후치 수식 + 주격 관계대명사",
+      "ex": "a study conducted by researchers at Stanford University found that participants who limited their use ... reported lower levels",
+      "d": "conducted ~ 가 study 를 꾸미고 문장의 동사는 found. that 절 안에서는 participants 가 주어, reported 가 동사예요."
+    },
+    {
+      "t": "by + 동명사",
+      "ex": "By reducing the constant stream of information and notifications, individuals were able to focus more on meaningful interactions",
+      "d": "~함으로써. 전치사 뒤라 동명사 reducing."
+    },
+    {
+      "t": "현재분사 후치 수식",
+      "ex": "a corporate professional struggling with burnout and insomnia implemented digital minimalism techniques",
+      "d": "struggling ~ 이 professional 을 꾸며요. 문장의 동사는 implemented 예요."
+    },
+    {
+      "t": "such as + 동명사 병렬 / 과거분사 형용사",
+      "ex": "such as setting boundaries for phone usage and practicing mindfulness / improved sleep quality, reduced stress levels",
+      "d": "setting 과 practicing 이 and 로 병렬. improved, reduced 는 명사를 꾸미는 과거분사(개선된, 감소된)예요."
+    }
+  ],
+  "vocab": [
+    [
+      "evident",
+      "분명한"
+    ],
+    [
+      "case study",
+      "사례 연구"
+    ],
+    [
+      "adopt",
+      "채택하다"
+    ],
+    [
+      "digital minimalism",
+      "디지털 미니멀리즘"
+    ],
+    [
+      "mental health",
+      "정신 건강"
+    ],
+    [
+      "outcome",
+      "결과"
+    ],
+    [
+      "conduct",
+      "수행하다"
+    ],
+    [
+      "participant",
+      "참가자"
+    ],
+    [
+      "anxiety",
+      "불안"
+    ],
+    [
+      "depression",
+      "우울"
+    ],
+    [
+      "constant",
+      "끊임없는"
+    ],
+    [
+      "notification",
+      "알림"
+    ],
+    [
+      "interaction",
+      "상호작용"
+    ],
+    [
+      "promote",
+      "촉진하다"
+    ],
+    [
+      "rely on",
+      "~에 의존하다"
+    ],
+    [
+      "purchasing decision",
+      "구매 결정"
+    ],
+    [
+      "burnout",
+      "번아웃, 극도의 피로"
+    ],
+    [
+      "insomnia",
+      "불면증"
+    ],
+    [
+      "implement",
+      "실행하다"
+    ],
+    [
+      "mindfulness",
+      "마음 챙김"
+    ],
+    [
+      "newfound",
+      "새로 생긴"
+    ],
+    [
+      "clarity",
+      "명료함"
+    ]
+  ],
+  "summary": {
+    "en": "Adopting digital minimalism by limiting the use of social media and digital devices can improve mental health.",
+    "ko": "소셜 미디어와 디지털 기기 사용을 제한하여 디지털 미니멀리즘을 채택하면 정신 건강을 개선할 수 있다."
+  },
+  "writing": {
+    "en": "It is evident through various case studies that adopting digital minimalism can lead to improved mental health outcomes.",
+    "ko": "디지털 미니멀리즘을 채택하는 것이 개선된 정신 건강 결과로 이어질 수 있다는 것은 다양한 사례 연구를 통해 분명히 드러난다."
+  },
+  "tip": "무관한 문장은 첫 문장에서 주제를 '줄이면 → 좋아진다'처럼 화살표로 잡아 두세요. ①은 제한 → 스트레스 감소, ②는 줄임 → 집중, ④⑤는 기법 실행 → 수면 개선으로 모두 같은 방향이에요. ③만 '소셜 미디어에 의존'이라 방향이 달라요. Additionally 처럼 자연스러운 연결어와 participants reported 같은 앞 문장 낱말이 그대로 들어 있어도 속지 마세요.",
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 35번 정답은?",
+      "③이에요. 디지털 사용을 줄이면 정신 건강이 좋아진다는 글에서 혼자 구매 결정을 위해 소셜 미디어에 의존한다는 말을 해요."
+    ],
+    [
+      "2026 6월 고1 35번은 어떤 유형인가요?",
+      "전체 흐름과 관계 없는 문장을 고르는 유형(2점)이에요."
+    ],
+    [
+      "digital minimalism 은 무슨 뜻인가요?",
+      "소셜 미디어와 디지털 기기 사용을 꼭 필요한 만큼으로 줄이는 생활 방식이에요. 글에서는 휴대폰 사용 경계 정하기를 예로 들어요."
+    ]
+  ]
+}

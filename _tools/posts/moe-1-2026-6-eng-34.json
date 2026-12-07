@@ -1,0 +1,217 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 34,
+  "type": "빈칸",
+  "points": 3,
+  "answer": 1,
+  "topic": "행동이 낳는 결과에 따라 행동을 바꾼다",
+  "date": "2026-12-17",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 34번",
+    "2026 6월 고1 영어 34번 해설",
+    "고1 6월 모의고사 34번 정답",
+    "2026 고1 6모 영어 34번",
+    "고1 모의고사 빈칸 추론 3점",
+    "in light of the consequences",
+    "adapt and adjust to their circumstances"
+  ],
+  "lead": "2026년 6월 고1 모의고사 영어 34번은 3점 빈칸 추론 문항이에요. 칭찬받은 아이는 그 방식을 계속하고, 효과가 없다고 느낀 무용수는 그 운동을 그만둔다는 예를 들어, 사람은 이익을 주는 행동은 하고 문제를 낳는 행동은 줄인다고 말해요. 그래서 빈칸에는 ① changing behaviors in light of the consequences(결과에 비추어 행동을 바꾸는 것)가 들어가요.",
+  "flow": [
+    [
+      "빈칸 문장",
+      "인간이 환경에 적응하는 특히 강력한 방식은 행동이 낳는 [결과에 비추어 행동을 바꾸는 것]이다."
+    ],
+    [
+      "예 1",
+      "운동을 정확히 해서 선생님께 칭찬받은 아이는 그 방식으로 계속할 가능성이 있다."
+    ],
+    [
+      "예 2",
+      "어떤 운동이 효과가 없다고 느낀 무용수는 더 유망해 보이는 다른 운동을 위해 그것을 그만둘 가능성이 있다."
+    ],
+    [
+      "일반화 1",
+      "우리는 이익을 주는 일을 하거나 문제·불편·불이익을 피하게 해 주는 방식으로 행동하는 경향이 있다."
+    ],
+    [
+      "일반화 2",
+      "문제·불편·불이익으로 이어지는 일은 덜 하고, 이익이나 보상이 없는 방식의 행동은 피하는 경향이 있다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "a child who gets praised by her teacher for doing an exercise correctly is likely to continue doing the exercise in that way.",
+      "ko": "운동을 정확히 한 것에 대해 선생님에게 칭찬받는 아이는 그런 방식으로 운동을 계속할 가능성이 있다.",
+      "note": "근거 1. 좋은 결과(칭찬) → 행동을 이어 가요."
+    },
+    {
+      "en": "A dancer who feels that a particular conditioning exercise is not giving any results is likely to give that exercise up",
+      "ko": "특정한 조건화 운동이 아무런 결과를 내지 못한다고 느끼는 무용수는 그 운동을 포기할 가능성이 있다.",
+      "note": "근거 2. 결과가 없음 → 행동을 그만둬요. 두 예 모두 '결과에 따라 행동이 달라진다'예요."
+    },
+    {
+      "en": "In general, we tend to do things that bring us some kind of benefit or act in ways that help us avoid some kind of problem, discomfort, or disadvantage.",
+      "ko": "일반적으로, 우리는 어떤 종류의 이익을 가져다 주는 일을 하거나 어떤 종류의 문제, 불편함, 또는 불이익을 피하도록 돕는 방식으로 행동하는 경향이 있다.",
+      "note": "근거 3. In general 로 예를 묶은 문장. 이익·불이익이 곧 빈칸의 consequences 예요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "changing behaviors in light of the consequences",
+      "ko": "결과에 비추어 행동을 바꾸는 것",
+      "why": "정답. 칭찬(좋은 결과)이면 계속하고 효과가 없으면 그만두는 것이 결과에 따라 행동을 바꾸는 거예요."
+    },
+    {
+      "en": "quitting things even after receiving the benefits",
+      "ko": "이익을 얻은 뒤에도 일을 그만두는 것",
+      "why": "반대예요. 이익을 주는 일은 계속한다고 했어요."
+    },
+    {
+      "en": "facing new challenges in spite of all the difficulties",
+      "ko": "모든 어려움에도 새로운 도전에 맞서는 것",
+      "why": "오히려 문제와 불편은 피하는 경향이 있다고 했어요."
+    },
+    {
+      "en": "doing exercises regardless of the possible outcomes",
+      "ko": "가능한 결과와 상관없이 운동을 하는 것",
+      "why": "exercise 라는 낱말로 만든 함정이에요. 결과와 '상관없이'가 아니라 결과에 '따라' 행동해요."
+    },
+    {
+      "en": "taking risks with the expectation of the financial profits",
+      "ko": "금전적 이익을 기대하며 위험을 감수하는 것",
+      "why": "돈이나 위험 감수 이야기는 없어요. benefit 은 칭찬·효과 같은 넓은 뜻이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "전치사 + 관계대명사 / 긴 주어",
+      "ex": "A particularly powerful way in which human beings adapt and adjust to their circumstances is by changing behaviors",
+      "d": "in which ~ circumstances 가 way 를 꾸며요. 주어의 핵심은 way 라 동사는 단수 is. by + 동명사 = ~함으로써."
+    },
+    {
+      "t": "주격 관계대명사 + 단수 동사",
+      "ex": "a child who gets praised by her teacher for doing an exercise correctly is likely to continue",
+      "d": "who ~ correctly 가 child 를 꾸미고, 문장의 동사는 is. get praised 는 수동의 뜻. 동사 doing 을 꾸미니 부사 correctly."
+    },
+    {
+      "t": "구동사의 목적어 위치",
+      "ex": "is likely to give that exercise up in favor of another one that seems more promising.",
+      "d": "give up 의 목적어가 가운데 왔어요. 대명사(it)일 때는 반드시 가운데(give it up). one = exercise."
+    },
+    {
+      "t": "help + 목적어 + 동사원형",
+      "ex": "act in ways that help us avoid some kind of problem, discomfort, or disadvantage.",
+      "d": "help 뒤 목적격보어는 동사원형(또는 to부정사). that 의 선행사가 ways 라 help 는 복수형."
+    },
+    {
+      "t": "avoid + 동명사",
+      "ex": "we tend to avoid acting in ways that do not bring any benefit or reward.",
+      "d": "avoid, stop, continue 뒤에는 동명사가 와요. tend to + 동사원형 = ~하는 경향이 있다."
+    }
+  ],
+  "vocab": [
+    [
+      "particularly",
+      "특히"
+    ],
+    [
+      "adapt",
+      "적응하다"
+    ],
+    [
+      "adjust",
+      "맞추다"
+    ],
+    [
+      "circumstance",
+      "환경, 상황"
+    ],
+    [
+      "in light of",
+      "~에 비추어"
+    ],
+    [
+      "consequence",
+      "결과"
+    ],
+    [
+      "yield",
+      "초래하다, 낳다"
+    ],
+    [
+      "praise",
+      "칭찬하다"
+    ],
+    [
+      "be likely to",
+      "~할 가능성이 있다"
+    ],
+    [
+      "conditioning",
+      "조건화, 체력 단련"
+    ],
+    [
+      "give up",
+      "포기하다"
+    ],
+    [
+      "in favor of",
+      "~을 위해, ~을 택하여"
+    ],
+    [
+      "promising",
+      "유망한"
+    ],
+    [
+      "tend to",
+      "~하는 경향이 있다"
+    ],
+    [
+      "benefit",
+      "이익"
+    ],
+    [
+      "discomfort",
+      "불편함"
+    ],
+    [
+      "disadvantage",
+      "불이익"
+    ],
+    [
+      "reward",
+      "보상"
+    ],
+    [
+      "regardless of",
+      "~와 상관없이"
+    ],
+    [
+      "outcome",
+      "결과"
+    ]
+  ],
+  "summary": {
+    "en": "People adapt to their circumstances by changing their behaviors according to the consequences those behaviors bring.",
+    "ko": "사람들은 행동이 가져오는 결과에 따라 행동을 바꿈으로써 환경에 적응한다."
+  },
+  "writing": {
+    "en": "We tend to do things that bring us some kind of benefit and avoid acting in ways that do not bring any benefit or reward.",
+    "ko": "우리는 어떤 종류의 이익을 가져다 주는 일을 하고, 어떤 이익이나 보상도 가져오지 않는 방식으로 행동하기를 피하는 경향이 있다."
+  },
+  "tip": "빈칸이 첫 문장에 있고 바로 뒤에 For instance 가 오면, 예시 두 개의 공통점이 답이에요. 칭찬받음 → 계속함, 효과 없음 → 그만둠. 둘을 한 줄로 묶으면 '결과를 보고 행동을 정한다'예요. 빈칸 뒤 that they yield 의 they 는 behaviors 이고, 행동이 '낳는' 것은 결과(consequences)라는 것도 확인하세요.",
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 34번 정답은?",
+      "① changing behaviors in light of the consequences(결과에 비추어 행동을 바꾸는 것)예요."
+    ],
+    [
+      "2026 6월 고1 34번은 어떤 유형인가요?",
+      "빈칸에 들어갈 말을 고르는 빈칸 추론 유형(3점)이에요. 빈칸이 글의 첫 문장에 있어요."
+    ],
+    [
+      "in light of 는 무슨 뜻인가요?",
+      "'~에 비추어, ~을 고려하여'라는 뜻이에요. in light of the consequences 는 '결과에 비추어'예요."
+    ]
+  ]
+}

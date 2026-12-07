@@ -1,0 +1,217 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 34,
+  "type": "빈칸",
+  "points": 3,
+  "answer": 5,
+  "topic": "뉴욕 노점 카트: 값비싼 상업 공간 대신 무료인 공공 보행로",
+  "date": "2026-12-22",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 34번",
+    "2026 6월 고2 영어 34번 해설",
+    "고2 6월 모의고사 34번 정답",
+    "2026 고2 6모 영어 34번",
+    "고2 모의고사 빈칸 추론 3점",
+    "sidewalk vending carts 지문",
+    "substitute A for B"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 34번은 3점 빈칸 추론 문항이에요. 뉴욕에서 가장 비싼 자원은 땅인데 공공 보행로 위의 공간은 노점상에게 무료라는 글이라, 이익을 극대화하려는 노점상은 '값비싼 상업 공간을 공공 보행로로 대신한다'는 ⑤가 정답이에요.",
+  "flow": [
+    [
+      "주제",
+      "대도시의 높은 토지 가격은 자원의 효율적 활용에 영향을 미친다."
+    ],
+    [
+      "질문",
+      "뉴욕시에만 3,000대가 넘는 보행로 판매 카트는 왜 이렇게 인기가 많을까?"
+    ],
+    [
+      "분석",
+      "핫도그를 공급하는 데 드는 자원(토지·노동·자본·기업가의 능력·중간재) 중 뉴욕에서 가장 비싼 것은 토지다."
+    ],
+    [
+      "수치",
+      "Madison Avenue 소매 공간은 평방피트당 연평균 550달러. 카트만 한 상업 공간을 빌리면 일 년에 20,000달러까지 든다."
+    ],
+    [
+      "빈칸 문장",
+      "하지만 공공 보행로 위의 공간은 노점상에게 무료다. 이익을 극대화하려는 노점상은 [값비싼 상업 공간 대신 공공 보행로를 쓴다]."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Aside from the necessary public permits, however, space on the public sidewalk is free to vendors.",
+      "ko": "그러나 필수적인 공공 허가 말고는, 공공 보행로 위의 공간은 노점상들에게 무료이다.",
+      "note": "근거 1. 빈칸 바로 앞 문장. however 로 '비싼 상업 공간'과 '무료인 보행로'가 맞서요."
+    },
+    {
+      "en": "Because operating a hot dog cart requires about 4 square yards, it could cost as much as $20,000 a year to rent that much commercial space.",
+      "ko": "핫도그 카트 운영에는 약 4제곱야드가 필요하므로, 그만큼의 상업 공간을 임대하는 데는 일 년에 20,000달러까지 비용이 들 수 있다.",
+      "note": "근거 2. 상업 공간은 값비싸요(costly commercial space). 빈칸의 뒷부분이에요."
+    },
+    {
+      "en": "The high price of land in metropolitan areas has implications for the efficient employment of resources.",
+      "ko": "대도시의 높은 토지 가격은 자원의 효율적 활용에 영향을 미친다.",
+      "note": "근거 3. 글의 주제문. 비싼 자원(땅)을 싼 자원(보행로)으로 바꿔 쓰는 것이 '효율적 활용'의 예예요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "depend less on public sidewalks as their business expands",
+      "ko": "사업이 확장됨에 따라 공공 보행로에 덜 의존한다",
+      "why": "글과 반대예요. 보행로가 무료라서 보행로를 쓴다는 내용이에요. 사업 확장 이야기도 없어요."
+    },
+    {
+      "en": "negotiate ingredient prices with suppliers to cut costs",
+      "ko": "비용을 줄이려고 공급업체와 재료 가격을 협상한다",
+      "why": "재료(중간재)는 자원 목록에 나오기만 해요. 글이 주목하는 비용은 땅값이에요."
+    },
+    {
+      "en": "devise new products to outcompete other vendors",
+      "ko": "다른 노점상을 이기려고 새 상품을 고안한다",
+      "why": "노점상끼리의 경쟁이나 신상품은 언급되지 않았어요."
+    },
+    {
+      "en": "promote their business to attract potential customers",
+      "ko": "잠재 고객을 끌려고 사업을 홍보한다",
+      "why": "홍보 이야기는 없어요. 인기의 이유를 비용(땅값)에서 찾는 글이에요."
+    },
+    {
+      "en": "substitute public sidewalks for costly commercial space",
+      "ko": "값비싼 상업 공간을 공공 보행로로 대신한다",
+      "why": "정답. 상업 공간은 일 년에 20,000달러까지 들지만 보행로는 무료라서, 이익을 극대화하려면 보행로를 써요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "as + 전치사구 / everything from A to B",
+      "ex": "in New York City, as in many large cities, sidewalk vending carts sell everything from hot dogs to ice cream.",
+      "d": "as in ~ = ~에서처럼. 문장의 주어는 sidewalk vending carts, 동사는 sell."
+    },
+    {
+      "t": "과거분사 후치 수식",
+      "ex": "Consider the resources used to supply hot dogs: land, labor, capital, entrepreneurial ability, plus intermediate goods",
+      "d": "used to supply = 공급하는 데 사용되는(자원). '~하곤 했다'의 used to 가 아니에요. resources 가 사용되는 쪽이라 과거분사."
+    },
+    {
+      "t": "의문사 + do you suppose + 동사",
+      "ex": "Which of these do you suppose is most expensive in New York City?",
+      "d": "do you suppose 가 삽입된 꼴. Which of these 가 is 의 주어라 뒤에 주어 없이 바로 is 가 와요."
+    },
+    {
+      "t": "동명사 주어 / 가주어 it",
+      "ex": "Because operating a hot dog cart requires about 4 square yards, it could cost as much as $20,000 a year to rent that much commercial space.",
+      "d": "동명사 주어 operating 은 단수 취급(requires). 뒤의 it 은 가주어, to rent 가 진주어예요."
+    },
+    {
+      "t": "substitute A for B",
+      "ex": "Profit-maximizing street vendors substitute public sidewalks for costly commercial space.",
+      "d": "B 대신 A 를 쓰다. for 뒤가 '버리는 쪽'이에요. 순서를 거꾸로 읽으면 뜻이 뒤집히니 조심하세요."
+    }
+  ],
+  "vocab": [
+    [
+      "metropolitan",
+      "대도시의"
+    ],
+    [
+      "implication",
+      "영향, 함의"
+    ],
+    [
+      "efficient",
+      "효율적인"
+    ],
+    [
+      "employment",
+      "활용, 사용"
+    ],
+    [
+      "resource",
+      "자원"
+    ],
+    [
+      "sidewalk",
+      "보행로, 인도"
+    ],
+    [
+      "vending cart",
+      "판매 카트"
+    ],
+    [
+      "capital",
+      "자본"
+    ],
+    [
+      "entrepreneurial",
+      "기업가의"
+    ],
+    [
+      "intermediate goods",
+      "중간재"
+    ],
+    [
+      "ingredient",
+      "재료"
+    ],
+    [
+      "retail",
+      "소매"
+    ],
+    [
+      "rent",
+      "임대되다; 임대하다"
+    ],
+    [
+      "square foot",
+      "평방피트"
+    ],
+    [
+      "commercial",
+      "상업의"
+    ],
+    [
+      "aside from",
+      "~ 말고는"
+    ],
+    [
+      "permit",
+      "허가(증)"
+    ],
+    [
+      "vendor",
+      "노점상, 판매자"
+    ],
+    [
+      "profit-maximizing",
+      "이익을 극대화하는"
+    ],
+    [
+      "substitute A for B",
+      "B 대신 A를 쓰다"
+    ]
+  ],
+  "summary": {
+    "en": "Because commercial land in big cities is so expensive, street vendors use free public sidewalks instead to maximize profit.",
+    "ko": "대도시의 상업용 땅은 매우 비싸기 때문에, 노점상들은 이익을 극대화하려고 그 대신 무료인 공공 보행로를 이용한다."
+  },
+  "writing": {
+    "en": "Aside from the necessary public permits, space on the public sidewalk is free to vendors.",
+    "ko": "필수적인 공공 허가 말고는, 공공 보행로 위의 공간은 노점상들에게 무료이다."
+  },
+  "tip": "글 끝 빈칸은 앞의 대비를 한 문장으로 묶는 자리예요. however 앞: 상업 공간 임대는 일 년에 20,000달러까지. however 뒤: 보행로는 무료. 그러면 이익을 극대화하는 노점상의 선택은 '비싼 것 대신 공짜를 쓴다'예요. substitute A for B 는 'B 대신 A'라서 ⑤는 '상업 공간 대신 보행로'로 읽어야 해요. ①도 sidewalks 가 나오지만 depend less(덜 의존)라서 반대예요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 34번 정답은?",
+      "⑤ substitute public sidewalks for costly commercial space(값비싼 상업 공간을 공공 보행로로 대신한다)예요."
+    ],
+    [
+      "2026 6월 고2 34번은 어떤 유형인가요?",
+      "빈칸에 들어갈 말을 고르는 빈칸 추론 유형이고 3점 문항이에요."
+    ],
+    [
+      "substitute A for B 는 어떻게 해석하나요?",
+      "'B 대신 A를 쓰다'예요. 그래서 정답 선택지는 '값비싼 상업 공간(B) 대신 공공 보행로(A)를 쓴다'는 뜻이에요."
+    ]
+  ]
+}

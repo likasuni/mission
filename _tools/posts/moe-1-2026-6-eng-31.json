@@ -1,0 +1,225 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 31,
+  "type": "빈칸",
+  "points": 2,
+  "answer": 2,
+  "topic": "끊임없이 변하는 세계: 우리는 단순한 수동적 관찰자가 아니다",
+  "date": "2026-12-17",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 31번",
+    "2026 6월 고1 영어 31번 해설",
+    "고1 6월 모의고사 31번 정답",
+    "2026 고1 6모 영어 31번",
+    "고1 모의고사 빈칸 추론",
+    "No man ever steps in the same river twice",
+    "passive observers"
+  ],
+  "lead": "2026년 6월 고1 모의고사 영어 31번은 빈칸 추론 문항이에요. 세계는 끊임없이 변하고, 강물에 발을 담그면 우리 자신이 그 강을 바꾼다는 글이라, 우리는 변화를 지켜보기만 하는 존재가 아니라는 뜻의 ② passive observers(수동적인 관찰자)가 정답이에요.",
+  "flow": [
+    [
+      "주제",
+      "우리의 세계는 서로 연결되어 있을 뿐 아니라, 감지하지 못해도 끊임없이 변한다."
+    ],
+    [
+      "예 1",
+      "이 글을 읽는 동안에도 당신은 나이 들고, 뇌의 신경망도 감지할 수 없게 변한다."
+    ],
+    [
+      "예 2",
+      "아무것도 하지 않는 것 같을 때도 주변 밖에서는 미래의 삶을 바꿀 사건이 일어나고 있다."
+    ],
+    [
+      "인용",
+      "Heraclitus: 누구도 같은 강물에 두 번 발을 담글 수 없다. 강도 사람도 같지 않기 때문이다."
+    ],
+    [
+      "빈칸 문장",
+      "제자 Cratylus는 우리가 단순한 [수동적인 관찰자]가 아니라고 덧붙였다. 강물에 발을 담그면 '당신'이 강을 바꾼다."
+    ],
+    [
+      "마무리",
+      "정적인 것은 없다. 아주 작은 변화도 시간이 지나면 쌓인다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "When you step in a river, you change it.",
+      "ko": "당신이 강물에 발을 담그면, '당신'이 그것을 변화시킨다.",
+      "note": "근거 1. 빈칸 바로 뒤 문장. 문제지에서 you 가 강조돼 있어요. 우리는 지켜보는 쪽이 아니라 바꾸는 쪽이에요."
+    },
+    {
+      "en": "Nothing is static. Even microscopic changes add up over time.",
+      "ko": "정적인 것은 아무것도 없다. 극히 작은 변화들조차 시간이 지나면서 쌓인다.",
+      "note": "근거 2. 우리가 만든 작은 변화도 쌓인다 = 우리는 변화에 참여해요."
+    },
+    {
+      "en": "To that, Cratylus, a student of Heraclitus, added that we are not mere ______.",
+      "ko": "이에 대해, Heraclitus의 제자인 Cratylus는 우리가 단순한 ______가 아니라고 덧붙였다.",
+      "note": "근거 3. not mere 가 있으니 빈칸에는 뒤 내용(강을 바꾸는 사람)과 반대되는 말이 들어가야 해요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "effective leaders",
+      "ko": "유능한 지도자",
+      "why": "지도력에 관한 내용은 없어요."
+    },
+    {
+      "en": "passive observers",
+      "ko": "수동적인 관찰자",
+      "why": "정답. 강물에 발을 담그면 우리가 강을 바꾸니, 변화를 지켜보기만 하는 존재가 아니에요."
+    },
+    {
+      "en": "accurate predictors",
+      "ko": "정확한 예측가",
+      "why": "미래의 일을 '아직 깨닫지 못한다'는 말은 있지만, 빈칸 뒤 내용(우리가 바꾼다)과 이어지지 않아요."
+    },
+    {
+      "en": "sensitive dreamers",
+      "ko": "예민한 몽상가",
+      "why": "꿈이나 감수성 이야기는 없어요."
+    },
+    {
+      "en": "influential philosophers",
+      "ko": "영향력 있는 철학자",
+      "why": "철학자 두 사람이 나오지만 '우리'가 철학자인지 아닌지를 말하는 글이 아니에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "not just A but B",
+      "ex": "Our world is not just interconnected, but ever-changing, even if we can't sense it.",
+      "d": "A뿐만 아니라 B도. A, B 가 형용사 interconnected, ever-changing 으로 같은 꼴이에요. even if 는 '비록 ~일지라도'."
+    },
+    {
+      "t": "접속사 as (~하는 동안)",
+      "ex": "the neural networks in your brain are also imperceptibly changing as you perceive each word.",
+      "d": "as + 주어 + 동사 = ~할 때, ~하는 동안. 주어가 networks 라 복수 동사 are."
+    },
+    {
+      "t": "선행사와 떨어진 관계대명사 that",
+      "ex": "events are taking place outside your immediate surroundings that will change your life in the future",
+      "d": "that 절이 꾸미는 말은 바로 앞 surroundings 가 아니라 events 예요. 삶을 바꾸는 것은 사건이니까요."
+    },
+    {
+      "t": "접속사 for (왜냐하면)",
+      "ex": "For it's not the same river and he's not the same man.",
+      "d": "여기서 For 는 전치사가 아니라 이유를 덧붙이는 접속사예요."
+    },
+    {
+      "t": "add that 절 / 동사 add up",
+      "ex": "Cratylus, a student of Heraclitus, added that we are not mere ...  / Even microscopic changes add up over time.",
+      "d": "콤마 사이는 동격. add that ~ 은 '~라고 덧붙이다', add up 은 '쌓이다, 합쳐지다'예요."
+    }
+  ],
+  "vocab": [
+    [
+      "interconnected",
+      "서로 연결된"
+    ],
+    [
+      "ever-changing",
+      "끊임없이 변하는"
+    ],
+    [
+      "sense",
+      "감지하다"
+    ],
+    [
+      "age",
+      "나이 들다"
+    ],
+    [
+      "minute",
+      "미세한"
+    ],
+    [
+      "neural network",
+      "신경망"
+    ],
+    [
+      "imperceptibly",
+      "감지할 수 없게"
+    ],
+    [
+      "perceive",
+      "인식하다"
+    ],
+    [
+      "crucially",
+      "결정적으로"
+    ],
+    [
+      "seemingly",
+      "겉보기에"
+    ],
+    [
+      "of note",
+      "주목할 만한"
+    ],
+    [
+      "take place",
+      "일어나다"
+    ],
+    [
+      "immediate surroundings",
+      "가까운 주변 환경"
+    ],
+    [
+      "philosopher",
+      "철학자"
+    ],
+    [
+      "point out",
+      "지적하다"
+    ],
+    [
+      "mere",
+      "단순한"
+    ],
+    [
+      "passive",
+      "수동적인"
+    ],
+    [
+      "observer",
+      "관찰자"
+    ],
+    [
+      "static",
+      "정적인"
+    ],
+    [
+      "microscopic",
+      "극히 작은"
+    ],
+    [
+      "add up",
+      "쌓이다"
+    ]
+  ],
+  "summary": {
+    "en": "The world is constantly changing, and we are not passive observers but part of that change.",
+    "ko": "세계는 끊임없이 변하고 있으며, 우리는 수동적인 관찰자가 아니라 그 변화의 일부이다."
+  },
+  "writing": {
+    "en": "Even when we're seemingly not doing anything of note, events are taking place that will change your life in the future.",
+    "ko": "우리가 겉보기에 주목할 만한 어떤 것도 하지 않을 때조차도, 미래에 당신의 삶을 변화시킬 사건들이 일어나고 있다."
+  },
+  "tip": "빈칸 문장에 not 이 있으면 뒤 문장과 '반대'로 맞춰야 해요. 빈칸 뒤 'When you step in a river, you change it.'은 우리가 강을 바꾼다는 말이에요. 그러니 'not mere ___'의 빈칸은 '바꾸지 않고 보기만 하는 사람'이 돼야 해요. 앞의 Heraclitus 는 강과 사람이 변한다고만 했고, 제자는 한 걸음 더 나아가 사람이 강을 바꾼다고 덧붙인 거예요.",
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 31번 정답은?",
+      "② passive observers(수동적인 관찰자)예요. 강물에 발을 담그면 우리가 강을 바꾸므로 우리는 단순한 관찰자가 아니라는 내용이에요."
+    ],
+    [
+      "2026 6월 고1 31번은 어떤 유형인가요?",
+      "빈칸에 들어갈 말을 고르는 빈칸 추론 유형(2점)이에요."
+    ],
+    [
+      "No man ever steps in the same river twice 는 무슨 뜻인가요?",
+      "강물도 계속 흐르고 사람도 계속 변하기 때문에, 누구도 똑같은 강물에 두 번 발을 담글 수 없다는 뜻이에요. 모든 것이 변한다는 말이에요."
+    ]
+  ]
+}

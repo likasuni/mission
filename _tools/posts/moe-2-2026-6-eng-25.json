@@ -1,0 +1,210 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 25,
+  "type": "도표",
+  "points": 2,
+  "answer": 4,
+  "topic": "지역별 65세 초과·15세 미만 인구 비율 (2024년)",
+  "date": "2026-12-21",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 25번",
+    "2026 6월 고2 영어 25번 해설",
+    "고2 6월 모의고사 25번 정답",
+    "2026 고2 6모 영어 25번",
+    "고2 모의고사 도표",
+    "Proportions of Selected Age Groups of the World Population by Region",
+    "도표 불일치 풀이"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 25번은 도표와 일치하지 않는 문장을 고르는 문항이에요. 65세 초과와 15세 미만 인구 비율의 차이는 중앙아시아가 오세아니아보다 더 큰데, ④는 더 작다(smaller)고 해서 정답은 ④예요.",
+  "flow": [
+    [
+      "도표 소개",
+      "2024년 다섯 지역(북아메리카, 유럽, 오세아니아, 중앙아시아, 사하라 이남 아프리카)의 65세 초과와 15세 미만 인구 비율을 보여 준다."
+    ],
+    [
+      "①",
+      "북아메리카는 두 비율이 18%로 같은 유일한 지역이다."
+    ],
+    [
+      "②",
+      "유럽은 65세 초과 비율이 15세 미만 비율보다 4퍼센트포인트 높다."
+    ],
+    [
+      "③",
+      "오세아니아는 15세 미만 비율이 유럽보다 높고, 65세 초과 비율은 그 반대다."
+    ],
+    [
+      "④ (불일치)",
+      "두 연령 집단 비율의 차이가 중앙아시아에서 오세아니아보다 작다고 했지만, 실제로는 중앙아시아의 차이가 더 크다."
+    ],
+    [
+      "⑤",
+      "사하라 이남 아프리카는 15세 미만 비율이 다섯 지역 중 가장 높다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "The gap between the proportions of the selected age groups in Central Asia was smaller than that in Oceania.",
+      "ko": "중앙아시아에서 선정된 연령 집단들의 비율 간 차이는 오세아니아에서의 그것보다 더 작았다.",
+      "note": "④ 문장. 지역마다 두 막대의 차이를 구해 비교하면 중앙아시아 쪽이 더 커요. smaller 가 아니라 larger 여야 해요."
+    },
+    {
+      "en": "North America was the only region where the proportions of people over 65 and under 15 were identical, both standing at 18%.",
+      "ko": "북아메리카는 65세 초과와 15세 미만인 사람들의 비율이 동일했던 유일한 지역이었으며, 둘 다 18%였다.",
+      "note": "the only(유일한)가 들어간 문장은 나머지 네 지역도 확인해야 해요. 도표와 일치해요."
+    },
+    {
+      "en": "In Europe, the proportion of people over 65 exceeded the proportion of those under 15 by 4 percentage points.",
+      "ko": "유럽에서는 65세 초과인 사람들의 비율이 15세 미만인 사람들의 비율을 4퍼센트포인트 차이로 넘어섰다.",
+      "note": "exceed A by B = A를 B만큼 넘어서다. 뺄셈이 필요한 문장이에요. 도표와 일치해요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "North America was the only region where the proportions of people over 65 and under 15 were identical, both standing at 18%.",
+      "ko": "북아메리카만 두 비율이 18%로 같음",
+      "why": "일치. 두 막대가 모두 18%이고, 두 비율이 같은 지역은 북아메리카뿐이에요."
+    },
+    {
+      "en": "In Europe, the proportion of people over 65 exceeded the proportion of those under 15 by 4 percentage points.",
+      "ko": "유럽은 65세 초과가 15세 미만보다 4퍼센트포인트 높음",
+      "why": "일치. 유럽의 두 막대 차이가 4퍼센트포인트예요."
+    },
+    {
+      "en": "In Oceania, the proportion of people under 15 was higher than that in Europe, whereas the reverse was true for the proportion of people over 65.",
+      "ko": "오세아니아는 15세 미만은 유럽보다 높고 65세 초과는 유럽보다 낮음",
+      "why": "일치. 두 지역의 같은 항목끼리 비교하면 도표와 일치해요."
+    },
+    {
+      "en": "The gap between the proportions of the selected age groups in Central Asia was smaller than that in Oceania.",
+      "ko": "중앙아시아의 두 비율 차이가 오세아니아보다 작음",
+      "why": "정답(불일치). 두 비율의 차이는 중앙아시아가 오세아니아보다 더 커요."
+    },
+    {
+      "en": "Compared to the other regions, Sub-Saharan Africa showed the greatest proportion of people under 15.",
+      "ko": "사하라 이남 아프리카의 15세 미만 비율이 가장 높음",
+      "why": "일치. 다섯 지역의 15세 미만 막대를 비교하면 도표와 일치해요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "관계부사 where",
+      "ex": "North America was the only region where the proportions of people over 65 and under 15 were identical",
+      "d": "where 뒤에 완전한 절이 와요. 선행사는 장소 the only region, 절의 주어 the proportions 가 복수라 were."
+    },
+    {
+      "t": "분사구문",
+      "ex": "both standing at 18%",
+      "d": "both(둘 다)가 의미상 주어인 분사구문이에요. stand at + 수치 = (수치가) ~이다."
+    },
+    {
+      "t": "exceed A by B / 대명사 those",
+      "ex": "the proportion of people over 65 exceeded the proportion of those under 15 by 4 percentage points",
+      "d": "by 는 차이를 나타내요. those = people. 복수 명사를 받아서 that 이 아니라 those."
+    },
+    {
+      "t": "대명사 that",
+      "ex": "the proportion of people under 15 was higher than that in Europe",
+      "d": "that = the proportion of people under 15. 단수 명사를 받아서 that 이에요."
+    },
+    {
+      "t": "접속사 whereas",
+      "ex": "whereas the reverse was true for the proportion of people over 65",
+      "d": "whereas = ~인 반면. the reverse was true = 그 반대가 사실이었다."
+    },
+    {
+      "t": "주어 + 전치사구 + 동사 (수 일치)",
+      "ex": "The gap between the proportions of the selected age groups in Central Asia was smaller than that in Oceania.",
+      "d": "주어는 단수 The gap 이라 was. 여기서 that = the gap 이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "proportion",
+      "비율"
+    ],
+    [
+      "selected",
+      "선정된"
+    ],
+    [
+      "age group",
+      "연령 집단"
+    ],
+    [
+      "population",
+      "인구"
+    ],
+    [
+      "region",
+      "지역"
+    ],
+    [
+      "aged over 65",
+      "65세 초과의"
+    ],
+    [
+      "identical",
+      "동일한"
+    ],
+    [
+      "stand at",
+      "(수치가) ~이다"
+    ],
+    [
+      "exceed",
+      "넘어서다, 초과하다"
+    ],
+    [
+      "percentage point",
+      "퍼센트포인트"
+    ],
+    [
+      "whereas",
+      "~인 반면"
+    ],
+    [
+      "the reverse",
+      "그 반대"
+    ],
+    [
+      "gap",
+      "차이, 격차"
+    ],
+    [
+      "compared to",
+      "~와 비교하여"
+    ],
+    [
+      "Sub-Saharan Africa",
+      "사하라 이남 아프리카"
+    ],
+    [
+      "Oceania",
+      "오세아니아"
+    ]
+  ],
+  "summary": {
+    "en": "The graph shows the proportions of people aged over 65 and under 15 in five regions of the world in 2024.",
+    "ko": "이 도표는 2024년 세계 다섯 지역에서 65세 초과와 15세 미만인 사람들의 비율을 보여 준다."
+  },
+  "writing": {
+    "en": "In Oceania, the proportion of people under 15 was higher than that in Europe, whereas the reverse was true for the proportion of people over 65.",
+    "ko": "오세아니아에서 15세 미만인 사람들의 비율은 유럽보다 높았던 반면, 65세 초과인 사람들의 비율은 그 반대였다."
+  },
+  "tip": "도표 문제는 계산이 들어간 문장을 먼저 의심하세요. gap(차이), exceed ~ by(~만큼 넘다), twice(두 배)가 든 선택지에서 답이 자주 나와요. 이 문항도 지역마다 두 막대의 차이를 구해서 비교해야 하는 ④가 답이고, smaller 와 larger 한 단어 차이예요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 25번 정답은?",
+      "④예요. 두 연령 집단 비율의 차이는 중앙아시아가 오세아니아보다 더 큰데 더 작다고 했어요."
+    ],
+    [
+      "2026 6월 고2 25번은 어떤 유형인가요?",
+      "도표의 내용과 일치하지 않는 것을 고르는 유형(2점)이에요."
+    ],
+    [
+      "percentage point 는 percent 와 어떻게 다른가요?",
+      "퍼센트포인트는 두 퍼센트 값을 그대로 뺀 차이예요. 20%와 16%의 차이는 4퍼센트포인트라고 말해요."
+    ]
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 24,
+  "type": "제목",
+  "points": 2,
+  "answer": 1,
+  "topic": "소셜 미디어 스크롤로 급히 오른 도파민은 균형을 맞추려 기준선 아래로 떨어진다",
+  "date": "2026-12-15",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 24번",
+    "2026 6월 고1 영어 24번 해설",
+    "고1 6월 모의고사 24번 정답",
+    "2026 고1 6모 영어 24번",
+    "고1 모의고사 글의 제목",
+    "dopamine homeostasis 도파민 항상성 지문",
+    "what goes up must come down"
+  ],
+  "lead": "2026년 6월 고1 모의고사 영어 24번은 소셜 미디어를 스크롤할 때 뇌에서 일어나는 일을 설명한 글의 제목 문항이에요. 도파민이 빠르게 오르면 뇌가 균형(항상성)을 맞추려고 도파민을 기준선 아래로 그만큼 떨어뜨려, 스크롤하기 전보다 기분이 더 나빠진다고 해요. 정답은 ① The Dopamine Seesaw: How Scrolling Makes You Feel이에요.",
+  "flow": [
+    [
+      "도입",
+      "소셜 미디어를 스크롤할 때, 곧 빠른 도파민 활동을 할 때 뇌에서 일어나는 일을 살펴보자."
+    ],
+    [
+      "상승",
+      "앱을 열면 바로 기분이 좋아진다. 도파민 수치가 믿을 수 없이 빠르게 올라 뇌에서 쾌락을 경험한다."
+    ],
+    [
+      "원리",
+      "문제는 '올라간 것은 반드시 내려온다'는 것이다. 뇌와 몸은 늘 항상성, 곧 균형을 찾는다."
+    ],
+    [
+      "하강",
+      "균형을 맞추려고 도파민은 기준선 아래로 같은 양만큼 빠르게 떨어지고, 스크롤을 시작하기 전보다 기분이 훨씬 나빠진다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "The challenge this creates is as with everything in our universe: as the laws of physics explain, 'what goes up, must come down'.",
+      "ko": "이것이 만들어 내는 난제는 우리 우주의 모든 것들과 마찬가지이다. 즉, 물리학 법칙이 설명하듯이, '올라가는 것은, 반드시 내려와야 한다.'",
+      "note": "오르면 내려온다는 원리예요. 제목의 '시소(Seesaw)'가 이 문장을 비유한 말이에요."
+    },
+    {
+      "en": "Your brain and body are always seeking something called 'homeostasis', which simply means balance.",
+      "ko": "당신의 뇌와 몸은 '항상성'이라고 불리는 어떤 것을 항상 추구하고 있는데, 그것은 단순히 균형을 의미한다.",
+      "note": "도파민이 다시 내려가는 까닭이에요. 균형을 잡는 시소의 모습과 같아요."
+    },
+    {
+      "en": "the dopamine then has to quickly drop an equal amount below your baseline level in order to rebalance, making you feel even worse than before you started scrolling",
+      "ko": "그때 도파민은 다시 균형을 맞추기 위해 당신의 기준선 수치 아래로 동일한 양만큼 빠르게 떨어져야 하고, 스크롤을 시작하기 전보다 당신을 훨씬 더 기분이 나쁘게 만든다",
+      "note": "정답 근거. 스크롤이 결국 어떤 기분을 만드는지(How Scrolling Makes You Feel)가 여기 나와요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "The Dopamine Seesaw: How Scrolling Makes You Feel",
+      "ko": "도파민 시소: 스크롤이 당신의 기분을 어떻게 만드는가",
+      "why": "정답. 도파민이 올랐다가 그만큼 내려가는 것을 시소에 빗댔고, 스크롤 뒤의 기분까지 담았어요."
+    },
+    {
+      "en": "Stop Blaming Social Media for All Your Problems!",
+      "ko": "당신의 모든 문제를 소셜 미디어 탓으로 돌리지 마라!",
+      "why": "반대 방향이에요. 글은 소셜 미디어 스크롤이 기분을 더 나쁘게 만든다고 설명해요."
+    },
+    {
+      "en": "Tips for Regaining Balance from Social Media",
+      "ko": "소셜 미디어에서 균형을 되찾는 요령",
+      "why": "balance 는 나오지만 뇌가 스스로 맞추는 균형이에요. 요령이나 해결책은 글에 없어요."
+    },
+    {
+      "en": "Dopamine: The Motivator to Take Action",
+      "ko": "도파민: 행동하게 하는 동기 요인",
+      "why": "도파민이 행동의 동기가 된다는 내용은 없어요. 올랐다가 떨어지는 과정만 다뤄요."
+    },
+    {
+      "en": "The More Scrolling, the Less Interaction",
+      "ko": "스크롤을 많이 할수록 상호작용은 줄어든다",
+      "why": "사람 사이의 상호작용은 글에서 다루지 않아요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "의문사절 목적어 / 접속사 + 분사 (주어 생략)",
+      "ex": "Let's look at what is occurring in your brain when scrolling on social media, a quick dopamine activity.",
+      "d": "what is occurring ~ 이 look at 의 목적어예요. when scrolling 은 when you are scrolling 에서 주어와 be동사가 빠진 꼴이에요. 쉼표 뒤는 scrolling on social media 를 다시 설명하는 동격이에요."
+    },
+    {
+      "t": "목적격 관계대명사 생략 / 주어·동사 수 일치",
+      "ex": "The challenge this creates is as with everything in our universe",
+      "d": "The challenge (that) this creates 가 주어, 동사는 is 예요. this 는 도파민이 급히 오르는 일을 가리켜요."
+    },
+    {
+      "t": "과거분사 수식 / 계속적 용법 which",
+      "ex": "Your brain and body are always seeking something called 'homeostasis', which simply means balance.",
+      "d": "called 는 something 을 뒤에서 꾸며요(~라고 불리는). which 는 homeostasis 를 받아 덧붙여 설명하고, 단수라 means 예요."
+    },
+    {
+      "t": "in order to부정사 (목적)",
+      "ex": "In order to achieve homeostasis, or balance, the dopamine then has to quickly drop an equal amount below your baseline level in order to rebalance",
+      "d": "in order to = ~하기 위해. or 는 '즉'이라는 뜻으로 homeostasis 를 쉬운 말로 바꿔 줘요."
+    },
+    {
+      "t": "분사구문 / make + 목적어 + 동사원형 / 비교급 강조 even",
+      "ex": "making you feel even worse than before you started scrolling",
+      "d": "making 은 앞 내용의 결과를 나타내는 분사구문이에요. 사역동사 make 뒤는 동사원형 feel. even 은 비교급 worse 를 강조해요(very 는 안 돼요)."
+    }
+  ],
+  "vocab": [
+    [
+      "occur",
+      "일어나다"
+    ],
+    [
+      "scroll",
+      "스크롤하다, 화면을 넘기다"
+    ],
+    [
+      "dopamine",
+      "도파민"
+    ],
+    [
+      "immediately",
+      "즉시"
+    ],
+    [
+      "notice",
+      "알아차리다"
+    ],
+    [
+      "level",
+      "수치, 수준"
+    ],
+    [
+      "increase",
+      "증가하다"
+    ],
+    [
+      "incredibly",
+      "믿을 수 없이"
+    ],
+    [
+      "pleasure",
+      "쾌락, 즐거움"
+    ],
+    [
+      "challenge",
+      "난제, 어려움"
+    ],
+    [
+      "universe",
+      "우주"
+    ],
+    [
+      "physics",
+      "물리학"
+    ],
+    [
+      "seek",
+      "추구하다"
+    ],
+    [
+      "homeostasis",
+      "항상성"
+    ],
+    [
+      "balance",
+      "균형"
+    ],
+    [
+      "with this in mind",
+      "이것을 염두에 두고"
+    ],
+    [
+      "achieve",
+      "이루다"
+    ],
+    [
+      "equal",
+      "동일한"
+    ],
+    [
+      "amount",
+      "양"
+    ],
+    [
+      "baseline",
+      "기준선"
+    ],
+    [
+      "rebalance",
+      "다시 균형을 맞추다"
+    ]
+  ],
+  "summary": {
+    "en": "Scrolling social media raises dopamine very fast, but the brain seeks balance, so dopamine drops below the baseline and you feel worse than before.",
+    "ko": "소셜 미디어를 스크롤하면 도파민이 매우 빠르게 오르지만, 뇌는 균형을 찾기 때문에 도파민이 기준선 아래로 떨어져 전보다 기분이 나빠진다."
+  },
+  "writing": {
+    "en": "Your brain and body are always seeking something called 'homeostasis', which simply means balance.",
+    "ko": "당신의 뇌와 몸은 '항상성'이라고 불리는 어떤 것을 항상 추구하고 있는데, 그것은 단순히 균형을 의미한다."
+  },
+  "tip": "제목 문제는 글의 흐름을 한 줄로 줄인 뒤 그 줄 전체를 담은 선택지를 고르세요. 이 글은 '도파민이 오른다 → 균형 때문에 그만큼 내려간다 → 기분이 더 나빠진다'예요. 올라갔다 내려가는 모습을 Seesaw 로 비유한 ①이 답이에요. ③처럼 balance 한 낱말만 겹치는 선택지는 글에 요령(Tips)이 있는지 확인하고 지우세요.",
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 24번 정답은?",
+      "① The Dopamine Seesaw: How Scrolling Makes You Feel 이에요. 도파민이 빠르게 오른 뒤 균형을 맞추려 기준선 아래로 떨어져 기분이 더 나빠진다는 내용이 근거예요."
+    ],
+    [
+      "2026 6월 고1 24번은 어떤 유형인가요?",
+      "글의 제목을 고르는 문항이에요. 소셜 미디어 스크롤과 도파민, 항상성을 다룬 지문이에요."
+    ],
+    [
+      "homeostasis 는 무슨 뜻인가요?",
+      "'항상성'이에요. 글에서는 which simply means balance, 곧 '균형'이라고 쉽게 풀어 줘요. 뇌와 몸이 늘 균형 잡힌 상태로 돌아가려는 성질이에요."
+    ]
+  ]
+}

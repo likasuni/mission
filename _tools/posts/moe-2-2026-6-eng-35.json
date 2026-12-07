@@ -1,0 +1,226 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 35,
+  "type": "무관한 문장",
+  "points": 2,
+  "answer": 3,
+  "topic": "예술 작품 이해하기: 눈으로만이 아니라 맥락 정보로 해석한다",
+  "date": "2026-12-23",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 35번",
+    "2026 6월 고2 영어 35번 해설",
+    "고2 6월 모의고사 35번 정답",
+    "2026 고2 6모 영어 35번",
+    "고2 모의고사 무관한 문장",
+    "work of art context 지문",
+    "흐름과 관계 없는 문장"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 35번은 전체 흐름과 관계 없는 문장을 고르는 문항이에요. 글은 작품의 장소·시기·문화·창작자 같은 맥락 정보가 작품 이해를 돕는다고 말하는데, ③만 배경이나 창작자, 역사적 맥락에 영향받지 말고 보이는 대로 이해하라고 해서 정답은 ③이에요.",
+  "flow": [
+    [
+      "주제",
+      "예술 작품을 볼 때 내용을 알아보고 이해하는 과정은 단지 시각적인 것만이 아니다."
+    ],
+    [
+      "① 설명",
+      "그것은 정신적 과정이기도 하며, 작품 안과 작품에 관해 우리가 식별하고 분류할 수 있는 요소에 바탕을 둔다."
+    ],
+    [
+      "② 단서",
+      "작품이 어디에 있는지, 언제 만들어졌는지, 어떤 문화에서 왔는지, 누가 왜 만들었는지가 의미의 단서를 준다."
+    ],
+    [
+      "③ (무관)",
+      "작품의 배경, 창작자, 역사적 맥락에 영향받지 않고 보이는 대로 이해하려고 노력해야 한다."
+    ],
+    [
+      "④ 맥락",
+      "우리가 모을 수 있는 어떤 정보든 작품의 맥락을 이해하는 데 도움이 된다."
+    ],
+    [
+      "⑤ 해석",
+      "그런 다음 모은 맥락 정보를 모두 써서 작품의 내용이 무엇을 의미하고 상징하는지 해석한다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "As we look and think, we may be given clues about what the work means by where it is, when it was made, what culture it came from, who created it, or why it was made.",
+      "ko": "우리가 보고 생각할 때, 우리는 그것이 어디에 있는지, 언제 만들어졌는지, 어떤 문화에서 왔는지, 누가 창조했는지, 또는 왜 만들어졌는지에 의해 그 작품이 무엇을 의미하는지에 대한 단서들을 제공받을 수도 있다.",
+      "note": "②. 글의 방향이에요. 작품 밖의 정보(장소·시기·문화·창작자)가 의미를 알려 주는 단서가 돼요."
+    },
+    {
+      "en": "We should strive to understand a work of art as we see it, without being influenced by the background of the work, its creator, or its historical context.",
+      "ko": "우리는 작품의 배경, 그것의 창작자, 또는 역사적 맥락에 의해 영향을 받지 않고, 우리가 예술 작품을 보는 대로 그것을 이해하도록 노력해야 한다.",
+      "note": "③. 맥락에 영향받지 말라는 말이라 ②와 정반대예요. 같은 낱말(creator, context)을 쓰지만 방향이 달라요."
+    },
+    {
+      "en": "Any information we can gather helps us understand the work's context",
+      "ko": "우리가 수집할 수 있는 어떤 정보라도 우리가 그 작품의 맥락을 이해하는 데 도움을 준다",
+      "note": "④. ②의 clues 를 Any information 으로 받아요. ③을 빼면 ② → ④가 바로 이어져요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① It is a mental process as well, largely based on the elements within and about the work we can identify and categorize.",
+      "ko": "정신적 과정이기도 함",
+      "why": "적절. 앞 문장의 not just a visual one 을 as well 로 받아 '정신적 과정이기도 하다'고 이어요."
+    },
+    {
+      "en": "② As we look and think, we may be given clues about what the work means by where it is, when it was made, what culture it came from, who created it, or why it was made.",
+      "ko": "장소·시기·문화·창작자가 의미의 단서를 줌",
+      "why": "적절. ①의 elements about the work(작품에 관한 요소)를 구체적으로 풀어요."
+    },
+    {
+      "en": "③ We should strive to understand a work of art as we see it, without being influenced by the background of the work, its creator, or its historical context.",
+      "ko": "배경·창작자·맥락에 영향받지 말고 보이는 대로 이해해야 함",
+      "why": "정답(무관). 글은 맥락 정보를 써서 작품을 이해한다고 말하는데, 이 문장만 맥락을 배제하라고 해요."
+    },
+    {
+      "en": "④ Any information we can gather helps us understand the work's context, that is, for what historical, social, personal, political, or scientific reasons the work of art was made.",
+      "ko": "모은 정보가 작품의 맥락 이해를 도움",
+      "why": "적절. ②의 단서들을 정보로 받아, 그것이 맥락 이해로 이어진다고 말해요."
+    },
+    {
+      "en": "⑤ And then, using all the contextual information we have gathered, we interpret the work of art's content to discover what it means or symbolizes.",
+      "ko": "맥락 정보로 작품의 내용을 해석함",
+      "why": "적절. And then 으로 다음 단계(해석)를 말해요. ④의 정보 수집 뒤에 와요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "긴 주어 + 단수 동사",
+      "ex": "The process we go through when we look at a work of art to determine if we recognize and can make sense of its content is not just a visual one.",
+      "d": "주어의 핵심은 The process, 동사는 is. process 뒤에 목적격 관계대명사가 생략됐어요. one = process. 수 일치로 내기 좋은 문장이에요."
+    },
+    {
+      "t": "과거분사 분사구 / 관계대명사 생략",
+      "ex": "largely based on the elements within and about the work we can identify and categorize.",
+      "d": "based on ~ 은 앞 내용을 덧붙이는 분사구. the elements (that) we can identify 에서 목적격 관계대명사가 생략됐어요."
+    },
+    {
+      "t": "4형식 수동태 + 간접의문문 병렬",
+      "ex": "we may be given clues about what the work means by where it is, when it was made, what culture it came from, who created it, or why it was made.",
+      "d": "give A B 의 수동태(be given B). by 뒤에 의문사절 다섯 개가 병렬이고 모두 의문사 + 주어 + 동사 어순이에요."
+    },
+    {
+      "t": "without + 동명사 수동",
+      "ex": "without being influenced by the background of the work, its creator, or its historical context.",
+      "d": "우리가 영향을 받는 쪽이라 being influenced. 전치사 뒤라 동명사예요."
+    },
+    {
+      "t": "help + 목적어 + 동사원형 / 전치사 + 의문사",
+      "ex": "Any information we can gather helps us understand the work's context, that is, for what historical, social, personal, political, or scientific reasons the work of art was made.",
+      "d": "주어 Any information 이 단수라 helps. help + 목적어 + (to) 동사원형. for what ~ reasons 는 '어떤 이유들로'라는 간접의문문이에요."
+    },
+    {
+      "t": "분사구문 / 목적의 to부정사",
+      "ex": "using all the contextual information we have gathered, we interpret the work of art's content to discover what it means or symbolizes.",
+      "d": "using 의 주어는 we. to discover 는 목적(~하기 위해). what it means or symbolizes 는 discover 의 목적어절이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "process",
+      "과정"
+    ],
+    [
+      "go through",
+      "거치다, 겪다"
+    ],
+    [
+      "work of art",
+      "예술 작품"
+    ],
+    [
+      "determine",
+      "결정하다, 알아내다"
+    ],
+    [
+      "recognize",
+      "인식하다, 알아보다"
+    ],
+    [
+      "make sense of",
+      "~을 이해하다"
+    ],
+    [
+      "content",
+      "내용"
+    ],
+    [
+      "visual",
+      "시각적인"
+    ],
+    [
+      "mental",
+      "정신적인"
+    ],
+    [
+      "element",
+      "요소"
+    ],
+    [
+      "identify",
+      "식별하다"
+    ],
+    [
+      "categorize",
+      "분류하다"
+    ],
+    [
+      "clue",
+      "단서"
+    ],
+    [
+      "strive to",
+      "~하려고 노력하다"
+    ],
+    [
+      "influence",
+      "영향을 주다"
+    ],
+    [
+      "historical context",
+      "역사적 맥락"
+    ],
+    [
+      "gather",
+      "모으다, 수집하다"
+    ],
+    [
+      "contextual",
+      "맥락의"
+    ],
+    [
+      "interpret",
+      "해석하다"
+    ],
+    [
+      "symbolize",
+      "상징하다"
+    ]
+  ],
+  "summary": {
+    "en": "Understanding a work of art is a mental process as well as a visual one, in which we use contextual information to interpret its meaning.",
+    "ko": "예술 작품을 이해하는 것은 시각적 과정일 뿐 아니라 정신적 과정이며, 그 과정에서 우리는 맥락 정보를 이용해 그 의미를 해석한다."
+  },
+  "writing": {
+    "en": "Any information we can gather helps us understand the work's context.",
+    "ko": "우리가 수집할 수 있는 어떤 정보라도 우리가 그 작품의 맥락을 이해하는 데 도움을 준다."
+  },
+  "tip": "무관한 문장은 대개 글의 핵심어를 그대로 쓰면서 방향만 뒤집어요. 이 글의 핵심어는 context(맥락)이고 방향은 '맥락 정보를 써라(+)'예요. ③도 background, creator, historical context 를 말하지만 without being influenced(영향받지 말고)라서 (−)예요. ③을 빼고 ②의 clues → ④의 Any information → ⑤의 all the contextual information 이 이어지는지 확인하면 돼요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 35번 정답은?",
+      "③이에요. 맥락 정보로 작품을 이해한다는 글에서 혼자 맥락에 영향받지 말라고 말해요."
+    ],
+    [
+      "2026 6월 고2 35번은 어떤 유형인가요?",
+      "전체 흐름과 관계 없는 문장을 고르는 유형(2점)이에요."
+    ],
+    [
+      "③은 맥락 이야기인데 왜 무관한가요?",
+      "낱말은 같지만 주장이 반대예요. 앞뒤 문장은 작품의 배경과 창작자 정보가 이해를 돕는다고 하고, ③은 그런 것에 영향받지 말라고 해요."
+    ]
+  ]
+}

@@ -1,0 +1,222 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 33,
+  "type": "빈칸",
+  "points": 3,
+  "answer": 2,
+  "topic": "진화는 멈추지 않고 변하는 환경을 끊임없이 따라간다",
+  "date": "2026-12-22",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 33번",
+    "2026 6월 고2 영어 33번 해설",
+    "고2 6월 모의고사 33번 정답",
+    "2026 고2 6모 영어 33번",
+    "고2 모의고사 빈칸 추론 3점",
+    "selection pressure 지문",
+    "Evolution will come to a standstill"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 33번은 3점 빈칸 추론 문항이에요. 기온이 내려가면 털이 길어지는 쪽으로, 다시 오르면 짧아지는 쪽으로 선택 압력이 바뀐다는 글이라, 진화는 멈추지 않고 '변화하는 환경을 끊임없이 추적한다'는 ② constantly tracks the changing environment 가 정답이에요.",
+  "flow": [
+    [
+      "전제",
+      "진화는 빙하기의 시작, 평균 강수량의 변화, 항상풍의 변화처럼 조건 속의 무언가가 변할 때까지 정지한다."
+    ],
+    [
+      "사실",
+      "진화적 시간 규모만큼 긴 시간을 다룰 때 그런 변화는 실제로 일어난다."
+    ],
+    [
+      "빈칸 문장",
+      "그 결과 진화는 보통 멈추지 않고 [변화하는 환경을 끊임없이 추적한다]."
+    ],
+    [
+      "예 1",
+      "평균 기온이 수 세기에 걸쳐 꾸준히 내려가면, 동물들은 더 긴 털을 기르는 방향으로 밀려간다."
+    ],
+    [
+      "예 2",
+      "수천 년 뒤 추세가 뒤집혀 기온이 다시 오르면, 새로운 선택 압력을 받아 더 짧은 털 쪽으로 밀려간다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Such changes do happen when we are dealing with a timescale as long as the evolutionary one.",
+      "ko": "그러한 변화들은 우리가 진화적인 것만큼 긴 시간 규모를 다루고 있을 때 실제로 일어난다.",
+      "note": "근거 1. 환경 변화는 실제로 일어난다 → 그래서(As a consequence) 진화도 멈추지 않는다. 빈칸 문장의 원인이에요."
+    },
+    {
+      "en": "successive generations of animals will be propelled by a steady selection 'pressure' in the direction, say, of growing longer coats of hair.",
+      "ko": "동물들의 잇따른 세대들은 꾸준한 선택 '압력'에 의해, 이를테면 더 긴 털을 자라게 하는 방향으로 나아가게 될 것이다.",
+      "note": "근거 2. 기온이 내려가면 털이 길어져요. 진화가 환경 변화를 따라가는 첫 번째 예예요."
+    },
+    {
+      "en": "the animals will come under the influence of a new selection pressure, and will be pushed towards growing shorter coats again.",
+      "ko": "그 동물들은 새로운 선택 압력의 영향 아래 놓이게 될 것이며, 다시 더 짧은 털을 자라게 하는 쪽으로 나아가게 될 것이다.",
+      "note": "근거 3. 기온이 다시 오르면 털이 짧아져요. 환경이 바뀔 때마다 방향을 바꿔 따라가니 tracks 예요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "occurs regardless of local temperature trend",
+      "ko": "지역의 기온 추세와 관계없이 일어난다",
+      "why": "글과 반대예요. 기온 추세가 바뀌면 털 길이의 방향도 바뀐다고 했어요."
+    },
+    {
+      "en": "constantly tracks the changing environment",
+      "ko": "변화하는 환경을 끊임없이 추적한다",
+      "why": "정답. 기온 하강 → 긴 털, 기온 상승 → 짧은 털. 진화가 환경 변화를 계속 따라가요."
+    },
+    {
+      "en": "finds ways to bring nature into balance",
+      "ko": "자연을 균형 상태로 만드는 방법을 찾는다",
+      "why": "진화가 자연을 바꾼다는 내용이 아니에요. 환경이 바뀌고 생물이 그에 맞춰 바뀌는 방향이에요."
+    },
+    {
+      "en": "makes species compete with one another",
+      "ko": "종들이 서로 경쟁하게 만든다",
+      "why": "종 사이의 경쟁은 언급되지 않았어요."
+    },
+    {
+      "en": "gradually threatens the survival of hairy animals",
+      "ko": "털이 많은 동물의 생존을 점차 위협한다",
+      "why": "털은 예시일 뿐이고, 생존이 위협받는다는 이야기는 없어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "시간 부사절의 현재시제",
+      "ex": "Evolution will come to a standstill until something in the conditions changes",
+      "d": "until 이 이끄는 시간 부사절에서는 미래의 일도 현재시제(changes). 주어 something 에 맞춰 단수예요."
+    },
+    {
+      "t": "강조의 do / 대명사 one",
+      "ex": "Such changes do happen when we are dealing with a timescale as long as the evolutionary one.",
+      "d": "do happen = 정말로 일어난다(동사 강조). one = timescale. as + 형용사 + as 원급 비교."
+    },
+    {
+      "t": "not A but B",
+      "ex": "evolution normally does not come to a halt, but constantly tracks the changing environment.",
+      "d": "A 가 아니라 B. come 과 tracks 가 대비돼요. but 뒤 동사는 주어 evolution 에 맞춰 단수 tracks."
+    },
+    {
+      "t": "동격 + 주격 관계대명사",
+      "ex": "a steady downward drift in the average temperature in the area, a drift that persists over centuries",
+      "d": "뒤의 a drift ~ 는 앞의 drift 를 다시 설명하는 동격. that 의 선행사가 단수 a drift 라 persists."
+    },
+    {
+      "t": "미래 수동태 / 전치사 + 동명사",
+      "ex": "successive generations of animals will be propelled by a steady selection 'pressure' in the direction, say, of growing longer coats of hair.",
+      "d": "세대가 밀려가는 쪽이라 will be propelled. say 는 삽입된 '이를테면'. in the direction of + 동명사."
+    },
+    {
+      "t": "If 절 동사 병렬",
+      "ex": "If after a few thousand years of reduced temperature the trend reverses and average temperatures creep up again",
+      "d": "If 절 안에 주어 + 동사가 두 쌍(the trend reverses / temperatures creep up) and 로 병렬. 조건 부사절이라 현재시제예요."
+    }
+  ],
+  "vocab": [
+    [
+      "evolution",
+      "진화"
+    ],
+    [
+      "come to a standstill",
+      "정지하다"
+    ],
+    [
+      "onset",
+      "시작"
+    ],
+    [
+      "ice age",
+      "빙하기"
+    ],
+    [
+      "rainfall",
+      "강수량"
+    ],
+    [
+      "prevailing wind",
+      "항상풍"
+    ],
+    [
+      "timescale",
+      "시간 규모"
+    ],
+    [
+      "as a consequence",
+      "그 결과"
+    ],
+    [
+      "come to a halt",
+      "멈추다"
+    ],
+    [
+      "track",
+      "추적하다, 따라가다"
+    ],
+    [
+      "steady",
+      "꾸준한"
+    ],
+    [
+      "downward drift",
+      "하향 추세"
+    ],
+    [
+      "persist",
+      "지속되다"
+    ],
+    [
+      "successive",
+      "잇따른, 연속적인"
+    ],
+    [
+      "propel",
+      "나아가게 하다"
+    ],
+    [
+      "selection pressure",
+      "선택 압력"
+    ],
+    [
+      "coat",
+      "(동물의) 털"
+    ],
+    [
+      "reverse",
+      "역전되다"
+    ],
+    [
+      "creep up",
+      "서서히 올라가다"
+    ],
+    [
+      "regardless of",
+      "~와 관계없이"
+    ]
+  ],
+  "summary": {
+    "en": "Because environmental conditions keep changing over long timescales, evolution does not stop but keeps following those changes.",
+    "ko": "환경 조건은 긴 시간 규모에 걸쳐 계속 변하기 때문에, 진화는 멈추지 않고 그 변화를 계속 따라간다."
+  },
+  "writing": {
+    "en": "Evolution normally does not come to a halt, but constantly tracks the changing environment.",
+    "ko": "진화는 보통 정지하지 않고, 변화하는 환경을 끊임없이 추적한다."
+  },
+  "tip": "not A but B 빈칸은 A 의 반대말을 넣는 자리예요. A 는 come to a halt(멈추다)이니 B 는 '계속 움직인다'는 말이어야 해요. 무엇을 따라 움직이는지는 뒤의 두 If 문장이 알려 줘요. 기온이 내려가면 긴 털, 올라가면 짧은 털 → 환경을 따라가요. ①은 temperature 라는 낱말로 끌지만 regardless of(관계없이)라서 정반대예요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 33번 정답은?",
+      "② constantly tracks the changing environment(변화하는 환경을 끊임없이 추적한다)예요."
+    ],
+    [
+      "2026 6월 고2 33번은 어떤 유형인가요?",
+      "빈칸에 들어갈 말을 고르는 빈칸 추론 유형이고 3점 문항이에요."
+    ],
+    [
+      "selection pressure(선택 압력)는 무슨 뜻인가요?",
+      "환경이 특정 형질을 가진 개체가 더 잘 살아남도록 밀어 주는 힘이에요. 글에서는 기온이 내려가면 긴 털 쪽으로, 올라가면 짧은 털 쪽으로 작용해요."
+    ]
+  ]
+}

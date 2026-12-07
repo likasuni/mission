@@ -1,0 +1,223 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 29,
+  "type": "어법",
+  "points": 3,
+  "answer": 2,
+  "topic": "할인 쿠폰과 생각 없이 하는 행동 (문명은 생각하지 않고 할 수 있는 일을 늘리며 진보한다)",
+  "date": "2026-12-21",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 29번",
+    "2026 6월 고2 영어 29번 해설",
+    "고2 6월 모의고사 29번 정답",
+    "2026 고2 6모 영어 29번",
+    "고2 모의고사 어법",
+    "문장의 동사 찾기",
+    "producing produced",
+    "discount coupon Whitehead 지문"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 29번은 어법상 틀린 것을 고르는 3점 문항이에요. Mailed-out coupons 가 주어인데 that 관계절 뒤에 문장의 동사가 없으므로 ② producing 을 동사 produced 로 고쳐야 해요. 정답은 ②예요.",
+  "flow": [
+    [
+      "인용",
+      "Whitehead 는 문명이 '생각하지 않고 수행할 수 있는 작업의 수'를 늘림으로써 진보한다고 했다."
+    ],
+    [
+      "예시",
+      "할인 쿠폰은 쿠폰을 내면 값이 깎일 것이라고 소비자가 가정하게 해 준다."
+    ],
+    [
+      "사례",
+      "한 타이어 회사에서 인쇄 오류로 아무 할인도 없는 쿠폰을 보냈는데, 할인이 큰 정상 쿠폰만큼 고객 반응이 나왔다."
+    ],
+    [
+      "교훈",
+      "우리는 쿠폰이 돈뿐 아니라 생각하는 데 드는 시간과 정신적 에너지도 아껴 주기를 기대한다. 두뇌 부담을 덜어 주는 것이 더 중요할 수 있다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Mailed-out coupons that — because of a printing error — offered no savings to recipients ② producing just as much customer response as did error-free coupons that offered substantial savings.",
+      "ko": "인쇄 오류로 인해 수령자에게 아무런 절약도 제공하지 않은 우편 발송 쿠폰들이, 상당한 절약을 제공했던 오류 없는 쿠폰들이 그랬던 것과 똑같이 많은 고객 반응을 만들어 냈다.",
+      "note": "정답 근거. offered 는 that 관계절의 동사예요. 주어 Mailed-out coupons 의 동사가 따로 필요하니 producing 이 아니라 produced 여야 해요."
+    },
+    {
+      "en": "Take, for example, the \"advance\" ① offered to civilization by the discount coupon",
+      "ko": "예를 들어, 할인 쿠폰에 의해 문명에 제공되는 '진보'를 살펴보자",
+      "note": "① 진보는 쿠폰에 의해 '제공되는' 쪽이라 과거분사 offered 가 맞아요. 뒤의 by 가 단서예요."
+    },
+    {
+      "en": "Not only ④ do we expect them to save us money, we also expect them to save us the time and mental energy",
+      "ko": "우리는 그것들이 우리에게 돈을 절약하게 해 줄 것을 기대할 뿐만 아니라, 시간과 정신적 에너지도 절약해 줄 것으로 기대한다",
+      "note": "④ 부정어 Not only 가 문장 앞에 나와 do + 주어 + 동사원형으로 도치됐어요. 주어 we 에 맞춰 do."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① offered",
+      "ko": "과거분사 (수동 수식)",
+      "why": "적절. the \"advance\" 가 쿠폰에 의해 '제공되는' 쪽이에요. (which is) offered ~ by 로 보면 돼요."
+    },
+    {
+      "en": "② producing",
+      "ko": "producing → produced",
+      "why": "정답(틀림). 주어 Mailed-out coupons 의 동사가 없어요. 과거 사실이라 produced 로 고쳐요."
+    },
+    {
+      "en": "③ that",
+      "ko": "접속사 that (보어절)",
+      "why": "적절. is 뒤 보어 자리의 명사절을 이끌고, 뒤에 we expect discount coupons to do double duty 라는 완전한 절이 와요."
+    },
+    {
+      "en": "④ do",
+      "ko": "부정어 도치",
+      "why": "적절. Not only 가 문두에 와서 do we expect 로 도치됐어요. 주어가 we, 현재 시제라 do."
+    },
+    {
+      "en": "⑤ potentially",
+      "ko": "부사 (형용사 수식)",
+      "why": "적절. 형용사 more important 를 꾸미므로 부사예요. -thing 은 형용사가 뒤에서 꾸며요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "문장의 동사 찾기 (준동사 vs 동사)",
+      "ex": "Mailed-out coupons that ... offered no savings to recipients produced just as much customer response",
+      "d": "주어 뒤에 관계절이 끼어 있으면 관계절의 동사(offered)를 지우고 문장의 동사가 있는지 확인하세요."
+    },
+    {
+      "t": "as ~ as + 도치 (대동사 did)",
+      "ex": "just as much customer response as did error-free coupons that offered substantial savings",
+      "d": "did = produced. as 뒤에서 주어(error-free coupons)가 길어 대동사 did 가 앞으로 나왔어요."
+    },
+    {
+      "t": "전치사 + 관계대명사",
+      "ex": "The extent to which we have learned to operate mechanically on that assumption is illustrated",
+      "d": "to which 뒤에 완전한 절. 주어 The extent 가 단수라 동사는 is illustrated(수동태)."
+    },
+    {
+      "t": "부정어 도치",
+      "ex": "Not only do we expect them to save us money, we also expect them to save us the time and mental energy",
+      "d": "Not only + do/does/did + 주어 + 동사원형. expect + 목적어 + to V, save + 간접목적어 + 직접목적어."
+    },
+    {
+      "t": "과거분사 후치 수식",
+      "ex": "the time and mental energy required to think about how to do it",
+      "d": "required 가 앞 명사를 꾸며요. 시간과 에너지는 '요구되는' 쪽이라 과거분사예요."
+    },
+    {
+      "t": "계속적 용법 which + allow A to V",
+      "ex": "the discount coupon, which allows consumers to assume that they will receive a reduced purchase price by presenting the coupon",
+      "d": "which 의 선행사는 the discount coupon(단수)이라 allows. by + 동명사 = ~함으로써."
+    }
+  ],
+  "vocab": [
+    [
+      "renowned",
+      "저명한"
+    ],
+    [
+      "philosopher",
+      "철학자"
+    ],
+    [
+      "assert",
+      "주장하다"
+    ],
+    [
+      "civilization",
+      "문명"
+    ],
+    [
+      "advance",
+      "진보하다; 진보"
+    ],
+    [
+      "extend",
+      "확장하다, 늘리다"
+    ],
+    [
+      "operation",
+      "작업"
+    ],
+    [
+      "perform",
+      "수행하다"
+    ],
+    [
+      "consumer",
+      "소비자"
+    ],
+    [
+      "assume",
+      "가정하다"
+    ],
+    [
+      "purchase",
+      "구매"
+    ],
+    [
+      "extent",
+      "정도"
+    ],
+    [
+      "mechanically",
+      "기계적으로"
+    ],
+    [
+      "assumption",
+      "가정"
+    ],
+    [
+      "illustrate",
+      "설명하다, 보여 주다"
+    ],
+    [
+      "recipient",
+      "수령자"
+    ],
+    [
+      "substantial",
+      "상당한"
+    ],
+    [
+      "instructive",
+      "교훈적인"
+    ],
+    [
+      "do double duty",
+      "이중 임무를 하다"
+    ],
+    [
+      "potentially",
+      "잠재적으로"
+    ],
+    [
+      "strain",
+      "부담"
+    ]
+  ],
+  "summary": {
+    "en": "We respond to discount coupons mechanically because we expect them to save us not only money but also the time and mental energy of thinking.",
+    "ko": "우리가 할인 쿠폰에 기계적으로 반응하는 것은 쿠폰이 돈뿐만 아니라 생각하는 데 드는 시간과 정신적 에너지도 아껴 주기를 기대하기 때문이다."
+  },
+  "writing": {
+    "en": "Mailed-out coupons that offered no savings to recipients produced just as much customer response as did error-free coupons that offered substantial savings.",
+    "ko": "수령자에게 아무런 절약도 제공하지 않은 우편 발송 쿠폰들이, 상당한 절약을 제공했던 오류 없는 쿠폰들이 그랬던 것과 똑같이 많은 고객 반응을 만들어 냈다."
+  },
+  "tip": "어법 문제에서 밑줄이 -ing 나 p.p. 이면 먼저 그 문장의 진짜 동사를 찾으세요. 주어 뒤에 that 관계절이나 대시(—) 삽입구가 길게 끼어 있으면 관계절의 동사를 문장의 동사로 착각하기 쉬워요. 이 문장은 offered(관계절) 말고는 동사가 없어서 producing 이 동사 produced 가 돼야 해요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 29번 정답은?",
+      "②예요. producing 을 produced 로 고쳐야 해요. 주어 Mailed-out coupons 의 동사가 필요하기 때문이에요."
+    ],
+    [
+      "2026 6월 고2 29번은 어떤 유형인가요?",
+      "밑줄 친 부분 중 어법상 틀린 것을 고르는 어법 유형(3점)이에요."
+    ],
+    [
+      "④ do 는 왜 맞나요?",
+      "부정어 Not only 가 문장 맨 앞에 나오면 'do + 주어 + 동사원형' 순서로 도치돼요. 주어가 we 이고 현재 시제라 do 가 맞아요."
+    ]
+  ]
+}

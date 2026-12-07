@@ -1,0 +1,221 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 28,
+  "type": "안내문 일치",
+  "points": 2,
+  "answer": 3,
+  "topic": "One-day Glass Art Workshop 안내",
+  "date": "2026-12-21",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 28번",
+    "2026 6월 고2 영어 28번 해설",
+    "고2 6월 모의고사 28번 정답",
+    "2026 고2 6모 영어 28번",
+    "고2 모의고사 안내문 일치",
+    "One-day Glass Art Workshop",
+    "Spark Studio 안내문"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 28번은 안내문과 일치하는 것을 고르는 문항이에요. 참가 대상 항목에 '10 people maximum'이라고 했으므로 정답은 ③ '최대 10명까지 참여 가능하다'예요.",
+  "flow": [
+    [
+      "소개",
+      "Spark Studio 에서 유리를 가열하고 모양을 만들어 예술 작품으로 만드는 법을 배운다."
+    ],
+    [
+      "시간",
+      "7월 12일 오전 9시 30분~11시 30분"
+    ],
+    [
+      "참가 대상",
+      "안전을 위해 성인과 12세 초과 어린이만, 최대 10명"
+    ],
+    [
+      "상세 정보",
+      "1인당 60달러(도구·재료 포함), 컵·꽃병·그릇 중 하나를 만든다."
+    ],
+    [
+      "참고",
+      "유리는 식는 데 24시간이 필요해서 작품은 다른 날 찾아가야 한다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "10 people maximum",
+      "ko": "최대 10명",
+      "note": "정답 근거. ③과 일치해요."
+    },
+    {
+      "en": "$60 per person, including all tools and materials",
+      "ko": "1인당 60달러, 모든 도구와 재료 포함",
+      "note": "④의 함정. 50달러가 아니라 60달러예요."
+    },
+    {
+      "en": "Glass objects need 24 hours to cool, so you must pick up your artwork another day.",
+      "ko": "유리로 된 물건은 식는 데 24시간이 필요하므로, 여러분의 작품을 다른 날에 수령해야 합니다.",
+      "note": "⑤의 함정. 당일이 아니라 다른 날 찾아가요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "오후 시간대에 진행된다.",
+      "ko": "오후 진행",
+      "why": "불일치. 9:30 - 11:30 a.m. 오전이에요."
+    },
+    {
+      "en": "성인은 참여할 수 없다.",
+      "ko": "성인 참여 불가",
+      "why": "불일치. only adults & children over 12. 성인과 12세 초과 어린이가 대상이에요."
+    },
+    {
+      "en": "최대 10명까지 참여 가능하다.",
+      "ko": "최대 10명",
+      "why": "정답(일치). 10 people maximum."
+    },
+    {
+      "en": "1인당 50달러이다.",
+      "ko": "1인당 50달러",
+      "why": "불일치. $60 per person. 60달러예요."
+    },
+    {
+      "en": "당일에 자신의 작품을 가져갈 수 있다.",
+      "ko": "당일 작품 수령",
+      "why": "불일치. you must pick up your artwork another day. 다른 날 찾아가야 해요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "지각동사 + 목적어 + 동사원형",
+      "ex": "Have you ever seen glass melt and glow like lava?",
+      "d": "see + 목적어 + 동사원형. melt 와 glow 가 and 로 병렬이에요. 현재완료 경험(Have you ever p.p.)."
+    },
+    {
+      "t": "how to V + 병렬",
+      "ex": "learn how to heat and shape glass into a beautiful piece of art",
+      "d": "how to 뒤 heat 과 shape 가 병렬. shape A into B = A를 B 모양으로 만들다."
+    },
+    {
+      "t": "전치사 including",
+      "ex": "$60 per person, including all tools and materials",
+      "d": "including = ~을 포함하여. 뒤에 명사가 와요."
+    },
+    {
+      "t": "need + 시간 + to V",
+      "ex": "Glass objects need 24 hours to cool",
+      "d": "to cool = 식기 위해, 식는 데. 주어 Glass objects 가 복수라 need."
+    },
+    {
+      "t": "접속사 so / 조동사 must",
+      "ex": "so you must pick up your artwork another day",
+      "d": "so = 그래서(결과). pick up 의 목적어가 명사라 pick up your artwork, 대명사면 pick it up."
+    }
+  ],
+  "vocab": [
+    [
+      "one-day",
+      "일일의, 하루짜리"
+    ],
+    [
+      "workshop",
+      "워크숍"
+    ],
+    [
+      "melt",
+      "녹다"
+    ],
+    [
+      "glow",
+      "빛나다"
+    ],
+    [
+      "lava",
+      "용암"
+    ],
+    [
+      "heat",
+      "가열하다"
+    ],
+    [
+      "shape",
+      "모양을 만들다"
+    ],
+    [
+      "a piece of art",
+      "예술 작품"
+    ],
+    [
+      "participant",
+      "참가자"
+    ],
+    [
+      "safety",
+      "안전"
+    ],
+    [
+      "adult",
+      "성인"
+    ],
+    [
+      "maximum",
+      "최대"
+    ],
+    [
+      "per person",
+      "1인당"
+    ],
+    [
+      "including",
+      "~을 포함하여"
+    ],
+    [
+      "tool",
+      "도구"
+    ],
+    [
+      "material",
+      "재료"
+    ],
+    [
+      "vase",
+      "꽃병"
+    ],
+    [
+      "bowl",
+      "그릇"
+    ],
+    [
+      "cool",
+      "식다"
+    ],
+    [
+      "pick up",
+      "찾아가다, 수령하다"
+    ],
+    [
+      "sign up",
+      "등록하다"
+    ]
+  ],
+  "summary": {
+    "en": "The One-day Glass Art Workshop teaches up to 10 participants to make a glass piece for $60 each, and the artwork must be picked up on another day.",
+    "ko": "One-day Glass Art Workshop 은 최대 10명의 참가자에게 1인당 60달러에 유리 작품 만드는 법을 가르치며, 작품은 다른 날 찾아가야 한다."
+  },
+  "writing": {
+    "en": "Glass objects need 24 hours to cool, so you must pick up your artwork another day.",
+    "ko": "유리로 된 물건은 식는 데 24시간이 필요하므로, 여러분의 작품을 다른 날에 수령해야 합니다."
+  },
+  "tip": "27번은 '일치하지 않는 것', 28번은 '일치하는 것'이라 발문부터 확인하세요. 선택지의 a.m./p.m., 금액, 인원 같은 숫자를 안내문 그 줄에서 맞춰 보면 돼요. only adults & children over 12 처럼 only 가 붙은 줄은 '누가 되는지'를 거꾸로 묻는 함정(②)으로 자주 나와요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 28번 정답은?",
+      "③ '최대 10명까지 참여 가능하다'예요. 안내문에 10 people maximum 이라고 나와요."
+    ],
+    [
+      "2026 6월 고2 28번은 어떤 유형인가요?",
+      "안내문의 내용과 일치하는 것을 고르는 유형(2점)이에요."
+    ],
+    [
+      "⑤번은 왜 틀렸나요?",
+      "유리가 식는 데 24시간이 필요해서 작품은 당일이 아니라 다른 날 찾아가야 해요."
+    ]
+  ]
+}

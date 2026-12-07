@@ -1,0 +1,217 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 33,
+  "type": "빈칸",
+  "points": 3,
+  "answer": 2,
+  "topic": "냄새에는 정확히 반응하지만 말로 표현하기는 어렵다",
+  "date": "2026-12-17",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 33번",
+    "2026 6월 고1 영어 33번 해설",
+    "고1 6월 모의고사 33번 정답",
+    "2026 고1 6모 영어 33번",
+    "고1 모의고사 빈칸 추론 3점",
+    "olfactory experience 지문",
+    "we are not well-equipped to talk about them"
+  ],
+  "lead": "2026년 6월 고1 모의고사 영어 33번은 3점 빈칸 추론 문항이에요. 냄새를 묘사하는 고유한 낱말이 없고 흔한 냄새의 이름도 잘 대지 못하지만, 맥주는 마시고 소변은 마시지 않는 것처럼 반응은 정확하다는 글이에요. 그래서 빈칸에는 ② we are not well-equipped to talk about them(냄새에 대해 이야기할 능력은 잘 갖추어져 있지 않다)이 들어가요.",
+  "flow": [
+    [
+      "주제",
+      "무슨 냄새가 나는지 말하는 것은 후각 경험을 말하는 가장 기본적인 방식인데, 이것조차 어렵다."
+    ],
+    [
+      "근거 1",
+      "영어에는 '파랑', '초록'이 색을 묘사하듯 냄새를 묘사하는 낱말이 없다. 대신 냄새의 근원을 말한다(꽃 같은, 과일 같은, 생선 같은)."
+    ],
+    [
+      "근거 2",
+      "가장 익숙한 냄새도 평소의 맥락을 벗어나면 식별하기 어렵다. 실험 참가자 대다수가 맥주, 소변, 장미, 모터 오일의 이름을 대지 못했다."
+    ],
+    [
+      "전환",
+      "하지만 이름을 대지 못한 사람도 맥주는 마시고 소변이나 모터 오일은 마시지 않을 것이다."
+    ],
+    [
+      "빈칸 문장",
+      "진화가 우리 뇌를 이렇게 만들었다. 우리는 냄새에 정확히 반응하지만, [그것에 대해 말할 준비는 잘 되어 있지 않다]."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "even this most basic way of talking about smells is challenging.",
+      "ko": "냄새에 관해 이야기하는 이 가장 기본적인 방식조차도 어렵다.",
+      "note": "근거 1. 글의 첫 문장이 주제예요. 빈칸은 이 내용을 마지막에 다시 말한 거예요."
+    },
+    {
+      "en": "In one experiment the majority of participants was unable to name very common odors like beer, urine, roses, or motor oil.",
+      "ko": "한 실험에서 참가자 대다수는 맥주, 소변, 장미, 또는 모터 오일 같은 매우 흔한 냄새의 이름을 댈 수 없었다.",
+      "note": "근거 2. 이름을 대지 못한다 = 냄새를 말로 표현하지 못한다."
+    },
+    {
+      "en": "even those who couldn't name any of these odors would drink the beer but not the urine or the motor oil.",
+      "ko": "이 냄새들 중 어떤 것도 이름을 대지 못한 사람들조차도 맥주는 마셔도 소변이나 모터 오일은 마시지 않을 것이다.",
+      "note": "근거 3. 빈칸 문장 앞부분 'respond to odors correctly'의 예예요. but 뒤 빈칸은 이와 대비되는 '말하기는 어렵다'가 돼요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "we manage to identify their exact sources",
+      "ko": "우리는 그것들의 정확한 근원을 어떻게든 식별해 낸다",
+      "why": "반대예요. 흔한 냄새의 이름도 대지 못했다고 했어요. but 뒤에 올 대비 내용도 아니에요."
+    },
+    {
+      "en": "we are not well-equipped to talk about them",
+      "ko": "우리는 그것들에 대해 이야기할 능력이 잘 갖추어져 있지 않다",
+      "why": "정답. 반응은 정확하지만(맥주는 마시고 소변은 안 마심) 말로 표현하기는 어렵다(이름을 못 댐)."
+    },
+    {
+      "en": "our perceptions do not lead to strong emotions",
+      "ko": "우리의 지각은 강한 감정으로 이어지지 않는다",
+      "why": "감정에 관한 내용은 없어요."
+    },
+    {
+      "en": "we cannot distinguish them without visual information",
+      "ko": "시각 정보 없이는 그것들을 구별하지 못한다",
+      "why": "색을 나타내는 낱말(blue, green)은 비교 대상으로 나왔을 뿐, 시각 정보가 필요하다는 말은 없어요."
+    },
+    {
+      "en": "these responses can be wrong without the usual context",
+      "ko": "평소의 맥락이 없으면 이 반응들은 틀릴 수 있다",
+      "why": "usual context 는 본문에 있는 말이지만, 맥락이 없을 때 어려운 것은 반응이 아니라 '이름 대기'예요. 반응은 정확하다고 했어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "동명사 주어 + 간접의문문",
+      "ex": "Talking about what something smells like is the most basic way of talking about our olfactory experience",
+      "d": "주어는 동명사구 Talking ~ like, 동사는 단수 is. what ~ smells like 는 '무슨 냄새가 나는지'."
+    },
+    {
+      "t": "전치사 + 관계대명사",
+      "ex": "to describe smells in the same way in which \"blue\" or \"green\" describe colors.",
+      "d": "in which 뒤에는 완전한 절이 와요. 주어가 A or B 인데 낱말 두 개를 가리켜 복수 동사 describe."
+    },
+    {
+      "t": "감각동사 + 형용사",
+      "ex": "Things smell \"flowery,\" \"fruity,\" or \"fishy.\"",
+      "d": "smell, look, feel 같은 감각동사 뒤에는 부사가 아니라 형용사가 와요."
+    },
+    {
+      "t": "수동태 / when 절",
+      "ex": "even the most familiar odors are difficult to identify when they are not experienced in their usual context.",
+      "d": "냄새는 '경험되는' 쪽이라 수동태. difficult to identify 는 '식별하기에 어려운'."
+    },
+    {
+      "t": "those who / 조동사 would",
+      "ex": "even those who couldn't name any of these odors would drink the beer but not the urine or the motor oil.",
+      "d": "those who = ~하는 사람들. would 는 '(그런 상황이라면) ~할 것이다'라는 추측이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "olfactory",
+      "후각의"
+    ],
+    [
+      "challenging",
+      "어려운"
+    ],
+    [
+      "describe",
+      "묘사하다"
+    ],
+    [
+      "source",
+      "근원"
+    ],
+    [
+      "odor",
+      "냄새"
+    ],
+    [
+      "flowery",
+      "꽃 같은"
+    ],
+    [
+      "fishy",
+      "생선 같은, 비린"
+    ],
+    [
+      "furthermore",
+      "게다가"
+    ],
+    [
+      "familiar",
+      "익숙한"
+    ],
+    [
+      "identify",
+      "식별하다"
+    ],
+    [
+      "context",
+      "맥락"
+    ],
+    [
+      "majority",
+      "대다수"
+    ],
+    [
+      "participant",
+      "참가자"
+    ],
+    [
+      "urine",
+      "소변"
+    ],
+    [
+      "obviously",
+      "분명히"
+    ],
+    [
+      "evolution",
+      "진화"
+    ],
+    [
+      "shape",
+      "형성하다"
+    ],
+    [
+      "respond to",
+      "~에 반응하다"
+    ],
+    [
+      "be well-equipped to",
+      "~할 능력을 잘 갖추다"
+    ],
+    [
+      "distinguish",
+      "구별하다"
+    ]
+  ],
+  "summary": {
+    "en": "Although we respond to odors correctly, we find it difficult to describe or name them in words.",
+    "ko": "우리는 냄새에 정확하게 반응하지만, 그것을 말로 묘사하거나 이름 대는 것은 어려워한다."
+  },
+  "writing": {
+    "en": "Even the most familiar odors are difficult to identify when they are not experienced in their usual context.",
+    "ko": "가장 익숙한 냄새조차도 평소의 맥락에서 경험되지 않을 때는 식별하기 어렵다."
+  },
+  "tip": "빈칸이 but 뒤에 있으면 but 앞과 '대비'되는 말을 찾으세요. 앞은 respond to odors correctly(반응은 정확). 그러면 뒤는 '못하는 것'이어야 하고, 글에서 못한다고 한 것은 처음부터 끝까지 talking about smells, name(말하기·이름 대기)예요. ⑤는 본문의 usual context 를 그대로 가져왔지만 '반응이 틀릴 수 있다'는 말은 but 앞의 correctly 와 부딪혀요.",
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 33번 정답은?",
+      "② we are not well-equipped to talk about them 이에요. 냄새에 반응은 잘하지만 말로 표현하는 능력은 부족하다는 내용이에요."
+    ],
+    [
+      "2026 6월 고1 33번은 어떤 유형인가요?",
+      "빈칸에 들어갈 말을 고르는 빈칸 추론 유형(3점)이에요."
+    ],
+    [
+      "⑤는 왜 답이 아닌가요?",
+      "평소의 맥락이 없을 때 어려워지는 것은 냄새의 이름을 대는 일이에요. 반응은 여러 방식으로 정확하다고 했으니 '반응이 틀릴 수 있다'는 글과 맞지 않아요."
+    ]
+  ]
+}

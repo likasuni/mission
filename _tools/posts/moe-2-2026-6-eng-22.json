@@ -1,0 +1,214 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 22,
+  "type": "요지",
+  "points": 2,
+  "answer": 2,
+  "topic": "낮은 확률 사건의 발생 가능성을 과대평가하는 경향",
+  "date": "2026-12-20",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 22번",
+    "2026 6월 고2 영어 22번 해설",
+    "고2 6월 모의고사 22번 정답",
+    "2026 고2 6모 영어 22번",
+    "고2 모의고사 글의 요지",
+    "low-probability events 지문",
+    "We overestimate the likelihood",
+    "the 비교급 the 비교급"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 22번은 객관적 확률과 주관적 확률의 차이를 다룬 요지 문항이에요. 일어날 가능성이 낮은 사건일수록 우리는 그 가능성을 실제보다 크게 느끼고 의사 결정에 더 많이 반영한다는 글이라 정답은 ② '우리는 낮은 확률 사건의 발생 가능성을 과대평가한다'예요.",
+  "flow": [
+    [
+      "질문",
+      "결정을 내릴 때 우리는 1퍼센트의 가능성을 1퍼센트 그대로 취급할까, 다르게 취급할까?"
+    ],
+    [
+      "정의",
+      "일어날 수는 있지만 그럴 것 같지 않은 낮은 확률 사건은 대략 25퍼센트까지의 확률로 정의할 수 있다."
+    ],
+    [
+      "요지",
+      "낮은 확률 사건은 그래야 하는 것보다 의사 결정에 더 크게 반영된다. 우리는 그 가능성을 과대평가하고, 확률이 작을수록 더 과대평가한다."
+    ],
+    [
+      "예시",
+      "복권을 사는 사람들은 당첨을 낙관하지만, 실제 당첨 가능성은 1억 7,500만 분의 1 정도다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Low-probability events tend to factor more into decisions than they should.",
+      "ko": "낮은 확률 사건들은 그래야 하는 것보다 의사 결정에 더 크게 반영되는 경향이 있다.",
+      "note": "근거 1. 글의 방향을 처음 밝히는 문장이에요."
+    },
+    {
+      "en": "We overestimate the likelihood of these low-probability events.",
+      "ko": "우리는 이러한 낮은 확률 사건의 가능성을 과대평가한다.",
+      "note": "근거 2. 요지문. ②와 그대로 맞아요."
+    },
+    {
+      "en": "In general, the smaller the probability, the more we overestimate its likelihood.",
+      "ko": "일반적으로, 확률이 더 작을수록 우리는 그것의 가능성을 더 과대평가한다.",
+      "note": "근거 3. In general 로 일반화해서 요지를 다시 한번 말해요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "비합리적 결정이 반복되면 조직이 실패할 확률이 높아진다.",
+      "ko": "비합리적 결정과 조직 실패",
+      "why": "'결정', '확률'이라는 낱말만 가져왔어요. 조직 이야기는 없어요."
+    },
+    {
+      "en": "우리는 낮은 확률 사건의 발생 가능성을 과대평가한다.",
+      "ko": "낮은 확률 사건 과대평가",
+      "why": "정답. We overestimate the likelihood of these low-probability events 를 옮긴 선택지예요."
+    },
+    {
+      "en": "행운에만 의존하는 것은 개인의 내적 성장을 저해한다.",
+      "ko": "행운 의존과 내적 성장",
+      "why": "복권 예시에서 떠올리기 쉬운 함정이에요. 내적 성장 이야기는 없어요."
+    },
+    {
+      "en": "우리는 단순한 사건을 복잡하게 해석하는 경향이 있다.",
+      "ko": "단순한 사건을 복잡하게 해석",
+      "why": "경향(tend to)은 맞지만 내용이 달라요. 복잡하게 해석하는 것이 아니라 확률을 크게 느끼는 거예요."
+    },
+    {
+      "en": "다양한 가능성을 고려하면 최선의 의사 결정을 내릴 수 있다.",
+      "ko": "다양한 가능성 고려",
+      "why": "의사 결정 요령을 알려 주는 글이 아니에요. 우리가 확률을 어떻게 잘못 느끼는지를 설명해요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "주격 관계대명사 + 삽입",
+      "ex": "Events that could happen but aren't likely — low-probability events — can be defined as probabilities up to about 25 percent.",
+      "d": "주어는 Events, 동사는 can be defined. that 절 안에서 could happen 과 aren't likely 가 but 으로 이어져요."
+    },
+    {
+      "t": "대동사 should",
+      "ex": "Low-probability events tend to factor more into decisions than they should.",
+      "d": "should 뒤에 factor into decisions 가 생략됐어요. '그래야 하는 것보다'로 해석해요."
+    },
+    {
+      "t": "seem like + 절",
+      "ex": "an event that has an objective one-percent chance of occurring could subjectively seem like it has a five-percent chance of occurring",
+      "d": "주어 an event 의 동사는 could seem. chance of + 동명사(occurring)."
+    },
+    {
+      "t": "the 비교급, the 비교급",
+      "ex": "the smaller the probability, the more we overestimate its likelihood",
+      "d": "~할수록 더 …하다. 앞 절에서 be 동사(is)가 생략됐어요."
+    },
+    {
+      "t": "동명사의 의미상 주어",
+      "ex": "the odds of a single ticket winning the largest, most popular U.S. lotteries are on the order of one in 175 million",
+      "d": "a single ticket 이 winning 의 의미상 주어예요. 주어 the odds 는 복수 취급이라 are."
+    }
+  ],
+  "vocab": [
+    [
+      "objective",
+      "객관적인"
+    ],
+    [
+      "probability",
+      "확률"
+    ],
+    [
+      "subjective",
+      "주관적인"
+    ],
+    [
+      "weight",
+      "가중치"
+    ],
+    [
+      "make a decision",
+      "결정을 내리다"
+    ],
+    [
+      "treat",
+      "취급하다"
+    ],
+    [
+      "chance",
+      "가능성"
+    ],
+    [
+      "likely",
+      "~할 것 같은"
+    ],
+    [
+      "define",
+      "정의하다"
+    ],
+    [
+      "up to",
+      "~까지"
+    ],
+    [
+      "tend to",
+      "~하는 경향이 있다"
+    ],
+    [
+      "factor into",
+      "~에 반영되다, 요인으로 작용하다"
+    ],
+    [
+      "occur",
+      "발생하다"
+    ],
+    [
+      "overestimate",
+      "과대평가하다"
+    ],
+    [
+      "likelihood",
+      "가능성"
+    ],
+    [
+      "in general",
+      "일반적으로"
+    ],
+    [
+      "lottery",
+      "복권"
+    ],
+    [
+      "optimistic",
+      "낙관적인"
+    ],
+    [
+      "odds",
+      "가능성, 승산"
+    ],
+    [
+      "on the order of",
+      "~와 비슷한, 대략 ~ 정도의"
+    ]
+  ],
+  "summary": {
+    "en": "People tend to overestimate the likelihood of low-probability events, and the smaller the probability, the greater the overestimation.",
+    "ko": "사람들은 낮은 확률 사건의 가능성을 과대평가하는 경향이 있고, 확률이 작을수록 더 크게 과대평가한다."
+  },
+  "writing": {
+    "en": "In general, the smaller the probability, the more we overestimate its likelihood.",
+    "ko": "일반적으로, 확률이 더 작을수록 우리는 그것의 가능성을 더 과대평가한다."
+  },
+  "tip": "요지 문제는 That is(즉), In general(일반적으로), For example(예를 들어) 같은 신호어를 표시하세요. That is 와 In general 뒤는 요지를 다시 말하는 자리이고, For example 뒤는 예시라 요지가 아니에요. 이 글은 We overestimate ~ 한 문장이 그대로 답이에요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 22번 정답은?",
+      "② '우리는 낮은 확률 사건의 발생 가능성을 과대평가한다'예요."
+    ],
+    [
+      "2026 6월 고2 22번은 어떤 유형인가요?",
+      "글의 요지로 가장 적절한 것을 고르는 유형(2점)이에요."
+    ],
+    [
+      "복권 이야기는 왜 나오나요?",
+      "낮은 확률 사건을 과대평가하는 예시예요. 실제 당첨 가능성은 1억 7,500만 분의 1 정도인데도 복권을 사는 사람들은 당첨을 낙관해요."
+    ]
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 30,
+  "type": "어휘",
+  "points": 2,
+  "answer": 3,
+  "topic": "아이들의 관찰과 그리기를 돕는 도구, 뷰파인더",
+  "date": "2026-12-17",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 30번",
+    "2026 6월 고1 영어 30번 해설",
+    "고1 6월 모의고사 30번 정답",
+    "2026 고1 6모 영어 30번",
+    "고1 모의고사 어휘",
+    "viewfinder 뷰파인더 지문",
+    "keep track of 뜻"
+  ],
+  "lead": "2026년 6월 고1 모의고사 영어 30번은 밑줄 친 낱말 중 문맥상 쓰임이 적절하지 않은 것을 고르는 어휘 문항이에요. 뷰파인더는 볼 때마다 같은 영역으로 되돌아가게 해서, 어디를 보고 있는지 따라가기 어려워하는 아이들을 '돕는' 도구이므로 ③ confuse(혼란스럽게 하다)는 help 같은 말이 되어야 해요. 정답은 ③이에요.",
+  "flow": [
+    [
+      "정의",
+      "뷰파인더는 가운데에 구멍이 뚫린 카드로, 그림이나 물체의 한 부분을 따로 떼어 보는 데 쓴다. 전체에 주의를 빼앗기지 않고 작은 부분에 집중하게 해 준다."
+    ],
+    [
+      "쓰임",
+      "아이들이 집중하고 관찰과 그리기를 정리하도록 돕는 유용한 도구다."
+    ],
+    [
+      "효과",
+      "주저하는 아이에게는 보는 것에 경계를 주어 돕고, 어디를 보는지 놓치는 아이는 볼 때마다 같은 영역으로 되돌아오게 해서 돕는다."
+    ],
+    [
+      "만들 때",
+      "카드 크기를 고려한다. 구멍 둘레가 나머지 시각 정보를 가릴 만큼 넉넉해야 하지만 너무 크고 다루기 힘들면 안 된다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "It is a useful tool that can help children ② focus or organise their observation and drawing.",
+      "ko": "그것은 아이들이 집중하거나 관찰하기와 그리기를 조직하는 것을 도울 수 있는 유용한 도구이다.",
+      "note": "글 전체가 뷰파인더를 '도움이 되는 도구'로 봐요. 이 방향과 어긋나는 낱말이 답이에요."
+    },
+    {
+      "en": "It can support hesitant children by giving a boundary to what they are looking at and it can ③ confuse children who find it hard to keep track of where and what they are looking at",
+      "ko": "그것은 주저하는 아이들에게 그들이 보고 있는 것에 대한 경계를 제공함으로써 도움을 줄 수 있고, 자신이 어디를 그리고 무엇을 보고 있는지 따라가기 어려워하는 아이들을 혼란스럽게 할 수 있다",
+      "note": "앞 절이 support 이고 and 로 이어져요. 뒤 절도 같은 방향(help)이어야 하는데 confuse 는 반대예요."
+    },
+    {
+      "en": "by bringing them back to the same area each time they look and look back",
+      "ko": "그들이 보고 다시 볼 때마다 같은 영역으로 되돌아가게 함으로써",
+      "note": "정답 근거. 같은 자리로 되돌려 주는 것은 길을 잃는 아이를 돕는 방법이에요. 혼란스럽게 하는 방법이 아니에요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① whole",
+      "ko": "전체",
+      "why": "적절. '작은 한 부분'에 집중한다고 했으니, 주의를 빼앗는 것은 보이는 것의 '전체'예요."
+    },
+    {
+      "en": "② focus",
+      "ko": "집중하다",
+      "why": "적절. 앞 문장의 concentrate on 과 같은 뜻이에요. 한 부분만 보게 해 주니 집중을 도와요."
+    },
+    {
+      "en": "③ confuse",
+      "ko": "혼란스럽게 하다 → help(돕다)",
+      "why": "정답(부적절). 같은 영역으로 되돌아오게 해 주는 것은 아이를 돕는 일이에요. 앞의 support 와 같은 방향이어야 해요."
+    },
+    {
+      "en": "④ size",
+      "ko": "크기",
+      "why": "적절. 바로 뒤에서 구멍 둘레의 카드가 넉넉해야 하지만 너무 크면 안 된다고 크기를 설명해요."
+    },
+    {
+      "en": "⑤ block out",
+      "ko": "차단하다",
+      "why": "적절. 구멍 둘레의 카드가 나머지 시각 정보를 가려 줘야 한 부분만 볼 수 있어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "with + 목적어 + 과거분사 / 계속적 용법 which",
+      "ex": "A viewfinder is a piece of card with a hole cut through it in the middle, which can be used to isolate a part of a picture or object.",
+      "d": "구멍은 '뚫리는' 쪽이라 과거분사 cut 이에요. which 는 a piece of card 를 받아요. be used to + 동사원형 = ~하는 데 쓰이다(be used to -ing '~에 익숙하다'와 구별)."
+    },
+    {
+      "t": "allow + 목적어 + to부정사 / without being p.p.",
+      "ex": "It allows us to concentrate on one small part or area without being distracted by the whole of what can be seen.",
+      "d": "전치사 without 뒤에 동명사의 수동형 being distracted 가 왔어요. what can be seen = 보일 수 있는 것."
+    },
+    {
+      "t": "주격 관계대명사 that / help + 목적어 + 동사원형",
+      "ex": "It is a useful tool that can help children focus or organise their observation and drawing.",
+      "d": "that 이 a useful tool 을 꾸며요. help children 뒤에 동사원형 focus 와 organise 가 or 로 이어져요. organise 는 영국식 철자예요."
+    },
+    {
+      "t": "가목적어 it / 의문사절",
+      "ex": "children who find it hard to keep track of where and what they are looking at",
+      "d": "find + it + 형용사 + to부정사. it 은 가목적어, to keep ~ 이 진목적어예요. where and what they are looking at 은 of 의 목적어인 의문사절이에요."
+    },
+    {
+      "t": "enough + 명사 + to부정사",
+      "ex": "You need enough card around the hole to block out the rest of the visual information from the child's field of vision",
+      "d": "enough 는 명사 앞에 와요(enough card). 형용사·부사는 뒤에서 꾸며요(big enough). to block out = 차단할 만큼."
+    }
+  ],
+  "vocab": [
+    [
+      "viewfinder",
+      "뷰파인더"
+    ],
+    [
+      "isolate",
+      "분리하다"
+    ],
+    [
+      "concentrate on",
+      "~에 집중하다"
+    ],
+    [
+      "distract",
+      "(주의를) 흐트러뜨리다"
+    ],
+    [
+      "whole",
+      "전체"
+    ],
+    [
+      "organise",
+      "조직하다, 정리하다"
+    ],
+    [
+      "observation",
+      "관찰"
+    ],
+    [
+      "support",
+      "돕다, 지지하다"
+    ],
+    [
+      "hesitant",
+      "주저하는"
+    ],
+    [
+      "boundary",
+      "경계"
+    ],
+    [
+      "confuse",
+      "혼란스럽게 하다"
+    ],
+    [
+      "keep track of",
+      "~을 따라가다, 놓치지 않다"
+    ],
+    [
+      "each time",
+      "~할 때마다"
+    ],
+    [
+      "take into consideration",
+      "~을 고려하다"
+    ],
+    [
+      "block out",
+      "차단하다"
+    ],
+    [
+      "the rest of",
+      "~의 나머지"
+    ],
+    [
+      "visual",
+      "시각의"
+    ],
+    [
+      "field of vision",
+      "시야"
+    ],
+    [
+      "unwieldy",
+      "다루기 힘든"
+    ]
+  ],
+  "summary": {
+    "en": "A viewfinder, a card with a hole in it, helps children focus on one part of what they see and organise their observation and drawing.",
+    "ko": "구멍이 뚫린 카드인 뷰파인더는 아이들이 보는 것의 한 부분에 집중하고 관찰과 그리기를 정리하도록 돕는다."
+  },
+  "writing": {
+    "en": "It allows us to concentrate on one small part or area without being distracted by the whole of what can be seen.",
+    "ko": "그것은 우리가 보이는 것의 전체에 의해 주의가 산만해지지 않고 하나의 작은 부분이나 영역에 집중할 수 있게 해 준다."
+  },
+  "tip": "낱말 쓰임 문제는 글의 방향을 먼저 정하세요. 이 글은 처음부터 끝까지 '뷰파인더는 도움이 된다'예요. 그 방향과 반대인 낱말이 답이에요. and 로 이어진 두 절(It can support ~ and it can ~)은 방향이 같아야 하고, 밑줄 뒤의 by -ing(방법)와도 맞는지 확인하세요.",
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 30번 정답은?",
+      "③ confuse 예요. 볼 때마다 같은 영역으로 되돌아오게 해 주는 것은 아이를 돕는 일이라 help 같은 낱말이 와야 해요. 해설지도 '혼란스럽게 할(→ 도움을 줄)'로 밝혀요."
+    ],
+    [
+      "2026 6월 고1 30번은 어떤 유형인가요?",
+      "밑줄 친 낱말 중 문맥상 쓰임이 적절하지 않은 것을 고르는 어휘 문항이에요. 아이들의 관찰과 그리기를 돕는 뷰파인더를 다룬 지문이에요."
+    ],
+    [
+      "keep track of 는 무슨 뜻인가요?",
+      "'~을 놓치지 않고 따라가다'라는 뜻이에요. find it hard to keep track of where and what they are looking at 은 '자기가 어디를, 무엇을 보고 있는지 따라가기 어려워하다'예요."
+    ]
+  ]
+}
