@@ -1862,6 +1862,33 @@ WB_CSS = _re.sub(r'\s+', ' ', """
 .wb-pv small{display:block;text-align:center;font-size:.72rem;font-weight:700;color:var(--navy);padding:3px 0;background:#eef4ff}
 .wb-pack .wb-go{display:flex;flex-direction:column;align-items:center;gap:8px}
 """).strip()
+# 복사 버튼 공통 (번역 탭에서 시작, 2026-12-08 문법·어휘 워크북에도)
+import html as _html
+TR_CSS = _re.sub(r'\s+', ' ', """
+.tr-tbl td.cp,.tr-tbl th.cp{width:64px;text-align:center}
+.tr-tbl .bad{color:#b91c1c} .tr-tbl .bad::after{content:" (X)";font-weight:700}
+.tr-tbl .ex{display:block;margin-top:4px;font-size:.86rem;font-weight:400;color:#475569}
+.tr-cp{font:inherit;font-size:.8rem;font-weight:700;padding:5px 10px;border-radius:8px;border:1px solid #9cc9e6;background:#e9f5fc;color:#0074b5;cursor:pointer;white-space:nowrap}
+.tr-cp:hover{background:#d6edfa} .tr-cp.ok{background:#0074b5;border-color:#0074b5;color:#fff}
+.tr-all{border:1px solid #cfe6f5;border-radius:12px;background:#f7fbfe;padding:14px 16px}
+.tr-all pre{margin:10px 0 12px;padding:12px 14px;background:#fff;border:1px solid var(--line);border-radius:10px;font-size:.86rem;line-height:1.7;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere}
+.tr-all .tr-cp{font-size:.92rem;padding:9px 16px}
+@media(max-width:480px){.tr-tbl td.cp,.tr-tbl th.cp{width:40px;padding-left:4px;padding-right:4px}.tr-tbl td .tr-cp{padding:4px 6px;font-size:.72rem}}
+""").strip()
+TR_JS = ('<script>(function(){function cp(t,b){function ok(){var o=b.textContent;b.textContent="복사됨";b.classList.add("ok");setTimeout(function(){b.textContent=o;b.classList.remove("ok")},1500);'
+         'try{gtag("event","tr_copy",{kind:b.dataset.k||"row"})}catch(e){}}'
+         'if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,function(){fb()})}else fb();'
+         'function fb(){var a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();try{document.execCommand("copy");ok()}catch(e){}document.body.removeChild(a)}}'
+         'document.querySelectorAll(".tr-cp").forEach(function(b){b.addEventListener("click",function(){var t=b.dataset.t;if(b.dataset.from){t=document.getElementById(b.dataset.from).textContent}cp(t,b)})})})();</script>')
+def _plain(x):  # 표 칸(문자열·{en,ko}) → 복사용 글자 (태그 빼고)
+    if isinstance(x, dict): x = x.get('en', '') + (f" ({x['ko']})" if x.get('ko') else '')
+    return _html.unescape(_re.sub(r'<[^>]+>', '', str(x))).strip()
+def wb_copy_line(row):  # 워크북 표 한 줄 복사 (2026-12-08 원장님: 번역처럼 복사 버튼): '형태 → 뜻 · 예문 (해석)'
+    t = [_plain(c) for c in row]
+    return f'{t[0]} → {t[1]}' + (f' · {t[2]}' if len(t) > 2 and t[2] else '')
+def wb_note(w):  # 분석노트용 전체 복사: 어휘는 V 줄, 문법은 S 줄
+    tag = 'V' if w.get('cat') == 'vocab' else 'S'
+    return '\n'.join(f'{tag} {_plain(r[0])}: {_plain(r[1])}' for sec in w['sections'] for r in sec['rows'] if len(r) > 1)
 WBS = []
 _wd = os.path.join(ROOT, '_tools', 'workbooks')
 # 매일 아침 예약 작업(코코스 문법 블로그 연재)이 드라이브 '기타자료/문법 워크북/_페이지/'에 올린 페이지 json 을 가져와요
@@ -1905,7 +1932,7 @@ for w in WBS:
     url = f'/workbook/{w["slug"]}/'
     LASTMOD[url] = w.get('updated', w['date'])
     PUB[url] = w['date']
-    h = [f'<style>{MEMO_CSS}{WB_CSS}</style><article class="mm card">',
+    h = [f'<style>{MEMO_CSS}{WB_CSS}{TR_CSS}</style><article class="mm card">',
          '<div class="mm-tags"><span class="mm-tag bk">' + ('어휘 워크북' if w.get('cat') == 'vocab' else '문법 워크북') + '</span>' + ''.join(f'<span class="mm-tag">{e(t)}</span>' for t in [w['level']] + w.get('tags', [])) + '</div>',
          f'<h1>{e(w["h1"])}</h1><p class="sub">{e(w["sub"])}</p>',
          f'<div class="mm-one"><small>한 줄 결론</small>{w["one"]}</div>',
@@ -1915,14 +1942,20 @@ for w in WBS:
          + (f'<p style="margin:10px 0 0"><a href="{e(w["link"]["href"])}"><b>{e(w["link"]["label"])} →</b></a></p>' if w.get('link') else '')]  # 어휘 워크북: 그 회차 해설로 (2026-11-30)
     for sec in w['sections']:
         h.append(f'<h2>{e(sec["h"])}</h2>' + (f'<p>{sec["body"]}</p>' if sec.get('body') else '')
-                 + '<table class="wb-tbl"><thead><tr>' + ''.join(f'<th>{e(x)}</th>' for x in sec['head']) + '</tr></thead><tbody>'
-                 + ''.join('<tr>' + ''.join(f'<td>{wb_cell(c)}</td>' for c in row) + '</tr>' for row in sec['rows']) + '</tbody></table>'
+                 + '<table class="wb-tbl tr-tbl"><thead><tr>' + ''.join(f'<th>{e(x)}</th>' for x in sec['head']) + '<th class="cp">복사</th></tr></thead><tbody>'
+                 + ''.join('<tr>' + ''.join(f'<td>{wb_cell(c)}</td>' for c in row) + f'<td class="cp"><button type="button" class="tr-cp" data-t="{e(wb_copy_line(row))}">복사</button></td></tr>' for row in sec['rows']) + '</tbody></table>'
                  + ('<div class="wb-tip"><b>구별 요령</b><ul style="margin:6px 0 0;padding-left:18px">' + ''.join(f'<li>{e(x)}</li>' for x in sec['tips']) + '</ul></div>' if sec.get('tips') else ''))  # 혼동 어휘 (2026-11-30)
     h.append(ad(True) + '</article>')  # 개념 정리 상자 맨 아래 (받기 버튼과 떨어진 자리)
     h.append('<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">워크북 문제 미리보기</h2>'
              f'<p class="muted">워크북 {e(w["pack_short"])} 중 일부예요. 전체 문제와 정답·해설은 PDF에 있어요.</p>'
              + ''.join(f'<div class="mm-q"><p>{i + 1}. {q["q"]}</p><details><summary>정답 보기</summary><p>{q["a"]}</p></details></div>' for i, q in enumerate(w['preview']))
              + (f'<div class="wb-tip"><b>수업에서 가장 많이 틀리는 부분</b><br>{w["tip"]}</div>' if w.get('tip') else '') + '</section>')
+    _nt = wb_note(w)
+    if _nt:
+        h.append(f'<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">분석노트용 전체 복사</h2><div class="tr-all">'
+                 f'<p style="margin:0">이 워크북 표의 {"단어와 뜻을 어휘 칸(V 줄)" if w.get("cat") == "vocab" else "형태와 뜻을 구문 줄(S 줄)"} 형식으로 한 번에 복사해요. 표의 [복사]는 한 줄씩 복사해요.</p>'
+                 f'<pre id="wb-all-{e(w["slug"])}">{e(_nt)}</pre>'
+                 f'<button type="button" class="tr-cp" data-k="wb_all" data-from="wb-all-{e(w["slug"])}">분석노트용 전체 복사</button></div></section>')
     h.append(f'<section class="mm card" id="wb-req" data-wb="{e(w["stem"])}" data-title="{e(w["name"])}" style="margin-top:16px"><h2>{e(w["name"])} 워크북 PDF 받기</h2><p class="muted">불러오는 중...</p></section>')
     if w.get('faq'):
         h.append('<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">자주 묻는 질문</h2><div class="faq">'
@@ -1938,6 +1971,7 @@ for w in WBS:
     if w.get('faq'):
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q['q'], "acceptedAnswer": {"@type": "Answer", "text": q['a']}} for q in w['faq']]})
+    h.append(TR_JS)
     page(url, f'{w["title"]} | 리카수니 자료실', w['desc'], ''.join(h),
          [('/', '홈'), (_lp, _ln), (url, w['name'])], _lp, comments=(f'wb-{w["slug"]}', f'{w["name"]} 워크북'), extra_ld=ld, og_type='article')
 # 문법 워크북 /workbook/ · 어휘 워크북 /vocab/ — 메뉴·목록·검색을 따로 (2026-11-30 원장님). 어휘 상세 주소는 /workbook/<slug>/ 그대로
@@ -2031,21 +2065,6 @@ _trd = os.path.join(ROOT, '_tools', 'translate')
 TRS = sorted([json.load(open(os.path.join(_trd, f), encoding='utf-8')) for f in (sorted(os.listdir(_trd)) if os.path.isdir(_trd) else []) if f.endswith('.json')], key=lambda t: (t['date'], t['slug']), reverse=True)
 TRS = [t for t in TRS if t['date'] <= TODAY]
 TR_KIND = {'tech': '번역 기법', 'topic': '주제별 표현'}
-TR_CSS = _re.sub(r'\s+', ' ', """
-.tr-tbl td.cp,.tr-tbl th.cp{width:64px;text-align:center}
-.tr-tbl .bad{color:#b91c1c} .tr-tbl .bad::after{content:" (X)";font-weight:700}
-.tr-tbl .ex{display:block;margin-top:4px;font-size:.86rem;font-weight:400;color:#475569}
-.tr-cp{font:inherit;font-size:.8rem;font-weight:700;padding:5px 10px;border-radius:8px;border:1px solid #9cc9e6;background:#e9f5fc;color:#0074b5;cursor:pointer;white-space:nowrap}
-.tr-cp:hover{background:#d6edfa} .tr-cp.ok{background:#0074b5;border-color:#0074b5;color:#fff}
-.tr-all{border:1px solid #cfe6f5;border-radius:12px;background:#f7fbfe;padding:14px 16px}
-.tr-all pre{margin:10px 0 12px;padding:12px 14px;background:#fff;border:1px solid var(--line);border-radius:10px;font-size:.86rem;line-height:1.7;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere}
-.tr-all .tr-cp{font-size:.92rem;padding:9px 16px}
-""").strip()
-TR_JS = ('<script>(function(){function cp(t,b){function ok(){var o=b.textContent;b.textContent="복사됨";b.classList.add("ok");setTimeout(function(){b.textContent=o;b.classList.remove("ok")},1500);'
-         'try{gtag("event","tr_copy",{kind:b.dataset.k||"row"})}catch(e){}}'
-         'if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,function(){fb()})}else fb();'
-         'function fb(){var a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();try{document.execCommand("copy");ok()}catch(e){}document.body.removeChild(a)}}'
-         'document.querySelectorAll(".tr-cp").forEach(function(b){b.addEventListener("click",function(){var t=b.dataset.t;if(b.dataset.from){t=document.getElementById(b.dataset.from).textContent}cp(t,b)})})})();</script>')
 def tr_cell(c):
     if isinstance(c, dict):
         if 'bad' in c: return f'<span class="bad">{e(c["bad"])}</span>'
