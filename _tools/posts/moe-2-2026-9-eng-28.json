@@ -1,0 +1,201 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 28,
+  "type": "안내문 일치",
+  "points": 2,
+  "answer": 4,
+  "topic": "2026 Footnote Dance Program 안내",
+  "date": "2026-12-13",
+  "keywords": [
+    "2026년 9월 고2 모의고사 영어 28번",
+    "2026 9월 고2 영어 28번 해설",
+    "고2 9월 모의고사 28번 정답",
+    "2026 고2 9모 영어 28번",
+    "고2 모의고사 안내문 일치",
+    "Footnote Dance Program",
+    "안내문 풀이"
+  ],
+  "lead": "2026년 9월 고2 모의고사 영어 28번은 안내문과 일치하는 것을 고르는 문항이에요. 셋째 날 Open Studio 에 친구와 가족을 초대한다고 했으므로 정답은 ④ '워크숍 일정 중 친구와 가족을 초대하는 날이 있다'예요.",
+  "flow": [
+    [
+      "대상",
+      "13-18세 청소년을 위한 모던 댄스 프로그램"
+    ],
+    [
+      "일시·장소",
+      "10월 21일(수)~23일(금), 매일 오후 5시~8시, Footnote Studio"
+    ],
+    [
+      "비용",
+      "워크숍 1개 50달러, 3개 모두 120달러"
+    ],
+    [
+      "일정",
+      "1일차 Dance Lesson, 2일차 Performance Practice, 3일차 Open Studio(친구·가족 초대)"
+    ],
+    [
+      "정보",
+      "무료 셔틀 버스 제공, 사전 등록 필수"
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "[Day 3] Open Studio: Friends and family are invited to see what participants have created!",
+      "ko": "[3일차] Open Studio: 참가자들이 창작한 것을 볼 수 있도록 친구와 가족이 초대됩니다!",
+      "note": "정답 근거. 셋째 날에 친구와 가족을 초대해요. ④와 일치."
+    },
+    {
+      "en": "Cost: $50 per workshop, or $120 for all three workshops",
+      "ko": "비용: 워크숍당 50달러, 3개의 워크숍 모두 참가 시 120달러",
+      "note": "③의 함정. 120달러는 한 개가 아니라 세 개 전체 값이에요."
+    },
+    {
+      "en": "A free shuttle bus service will be provided for all participants and visitors.",
+      "ko": "무료 셔틀 버스 서비스가 모든 참가자와 방문객에게 제공될 것입니다.",
+      "note": "⑤의 함정. 셔틀 버스는 무료(free)예요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "참가 대상은 13세 미만이다.",
+      "ko": "13세 미만 대상",
+      "why": "불일치. youth aged 13-18. 13세부터 18세까지예요."
+    },
+    {
+      "en": "오전에 진행된다.",
+      "ko": "오전 진행",
+      "why": "불일치. 5 p.m.-8 p.m. each day. 매일 오후예요."
+    },
+    {
+      "en": "한 개의 워크숍 참가 비용은 120달러이다.",
+      "ko": "워크숍 1개 120달러",
+      "why": "불일치. $50 per workshop. 120달러는 세 개 모두 참가할 때예요."
+    },
+    {
+      "en": "워크숍 일정 중 친구와 가족을 초대하는 날이 있다.",
+      "ko": "친구·가족 초대하는 날",
+      "why": "정답(일치). [Day 3] Open Studio: Friends and family are invited."
+    },
+    {
+      "en": "셔틀 버스는 유료로 제공된다.",
+      "ko": "셔틀 버스 유료",
+      "why": "불일치. A free shuttle bus service. 무료예요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "과거분사 수식",
+      "ex": "a modern dance program created for youth aged 13-18",
+      "d": "created(만들어진)가 program 을, aged(나이가 ~인)가 youth 를 뒤에서 꾸며요."
+    },
+    {
+      "t": "전치사 through",
+      "ex": "Build creative confidence through guided movement exercises.",
+      "d": "through = ~을 통해. guided 는 과거분사로 exercises 를 꾸며요(안내를 받는 연습)."
+    },
+    {
+      "t": "명령문 병렬",
+      "ex": "Refine your performance skills and learn to connect with your audience.",
+      "d": "동사원형 Refine 과 learn 이 and 로 이어져요."
+    },
+    {
+      "t": "수동태 + 관계대명사 what",
+      "ex": "Friends and family are invited to see what participants have created!",
+      "d": "what = the thing which. see 의 목적어절을 이끌고, 그 안에서 created 의 목적어 역할을 해요."
+    },
+    {
+      "t": "조동사 수동태",
+      "ex": "A free shuttle bus service will be provided / Preregistration is required.",
+      "d": "서비스는 제공되고 등록은 요구되는 쪽이라 수동태예요."
+    }
+  ],
+  "vocab": [
+    [
+      "youth",
+      "청소년"
+    ],
+    [
+      "aged",
+      "(나이가) ~세인"
+    ],
+    [
+      "per",
+      "~당"
+    ],
+    [
+      "workshop",
+      "워크숍"
+    ],
+    [
+      "creative",
+      "창의적인"
+    ],
+    [
+      "confidence",
+      "자신감"
+    ],
+    [
+      "guided",
+      "안내를 받는"
+    ],
+    [
+      "movement",
+      "동작"
+    ],
+    [
+      "refine",
+      "다듬다, 연마하다"
+    ],
+    [
+      "performance",
+      "공연"
+    ],
+    [
+      "connect with",
+      "~와 연결되다"
+    ],
+    [
+      "audience",
+      "관객"
+    ],
+    [
+      "participant",
+      "참가자"
+    ],
+    [
+      "shuttle bus",
+      "셔틀 버스"
+    ],
+    [
+      "preregistration",
+      "사전 등록"
+    ],
+    [
+      "require",
+      "요구하다"
+    ]
+  ],
+  "summary": {
+    "en": "The 2026 Footnote Dance Program offers three evening workshops for teens, and friends and family are invited on the last day.",
+    "ko": "2026 Footnote Dance Program 은 십 대를 위한 저녁 워크숍 세 개를 열고, 마지막 날에는 친구와 가족을 초대한다."
+  },
+  "writing": {
+    "en": "Friends and family are invited to see what participants have created!",
+    "ko": "참가자들이 창작한 것을 볼 수 있도록 친구와 가족이 초대됩니다!"
+  },
+  "tip": "안내문 문제는 선택지 순서가 안내문 순서와 같아요. 선택지의 숫자·시간·유무료를 안내문 그 줄에서 하나씩 맞춰 보세요. 이 문항은 '일치하는 것'을 묻는다는 점만 조심하면 돼요. 27번(일치하지 않는 것)과 바로 붙어 있어서 발문을 헷갈리기 쉬워요.",
+  "faq": [
+    [
+      "2026년 9월 고2 모의고사 영어 28번 정답은?",
+      "④ '워크숍 일정 중 친구와 가족을 초대하는 날이 있다'예요. 3일차 Open Studio 에 친구와 가족이 초대돼요."
+    ],
+    [
+      "2026 9월 고2 28번은 어떤 유형인가요?",
+      "안내문의 내용과 일치하는 것을 고르는 유형(2점)이에요."
+    ],
+    [
+      "③번은 왜 틀렸나요?",
+      "워크숍 하나는 50달러이고, 120달러는 세 개를 모두 들을 때의 비용이에요."
+    ]
+  ]
+}

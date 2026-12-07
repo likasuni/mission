@@ -1,0 +1,201 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 25,
+  "type": "도표",
+  "points": 2,
+  "answer": 4,
+  "topic": "연령대별 스포츠 콘텐츠 이용 지불 의사",
+  "date": "2026-12-12",
+  "keywords": [
+    "2026년 9월 고2 모의고사 영어 25번",
+    "2026 9월 고2 영어 25번 해설",
+    "고2 9월 모의고사 25번 정답",
+    "2026 고2 9모 영어 25번",
+    "고2 모의고사 도표",
+    "willingness to pay for sports content",
+    "도표 불일치 풀이"
+  ],
+  "lead": "2026년 9월 고2 모의고사 영어 25번은 도표와 일치하지 않는 문장을 고르는 문항이에요. 55-64세에서 'Very willing'과 'Willing'을 더하면 28%인데 ④는 25% 미만(below 25 percent)이라고 해서 정답은 ④예요.",
+  "flow": [
+    [
+      "도표 소개",
+      "16-24세부터 55-64세까지 다섯 연령대의 스포츠 콘텐츠 이용 지불 의사를 보여 준다."
+    ],
+    [
+      "①",
+      "'Willing' 비율은 16-24세가 가장 높고 55-64세가 가장 낮다."
+    ],
+    [
+      "②",
+      "25-34세의 'Willing' 비율이 35-44세보다 높다."
+    ],
+    [
+      "③",
+      "45-54세는 'Very unwilling'과 'Unwilling' 비율이 같다."
+    ],
+    [
+      "④ (불일치)",
+      "55-64세에서 'Very willing' + 'Willing' 합이 25% 미만이라고 했지만 실제 합은 28%다."
+    ],
+    [
+      "⑤",
+      "'Very unwilling' 비율은 연령대가 올라갈수록 커진다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "In the 55-64 age group, the combined percentage of those who are Very willing and Willing to pay is below 25 percent.",
+      "ko": "55-64세 연령대에서 '매우 지불할 의사가 있는' 응답자와 '지불할 의사가 있는' 응답자를 합친 비율은 25%보다 낮다.",
+      "note": "④ 문장. 도표에서 두 항목을 더하면 28%라서 below(미만)가 아니라 above(초과)여야 해요."
+    },
+    {
+      "en": "The proportion of respondents who are Willing to pay is highest in the 16-24 age group, and it is lowest in the 55-64 age group.",
+      "ko": "'지불할 의사가 있는' 응답자의 비율은 16-24세 연령대에서 가장 높고 55-64세 연령대에서 가장 낮다.",
+      "note": "최상급 문장은 다섯 연령대의 같은 항목 숫자를 모두 훑어야 해요. 도표와 일치해요."
+    },
+    {
+      "en": "Throughout the five age groups, the percentage of those who are Very unwilling to pay increases as the age range goes up.",
+      "ko": "다섯 연령대에 걸쳐 '매우 지불할 의사가 없는' 응답자의 비율은 연령대가 올라감에 따라 증가한다.",
+      "note": "증가·감소 문장은 왼쪽부터 차례로 커지는지 확인해요. 도표와 일치해요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "The proportion of respondents who are Willing to pay is highest in the 16-24 age group, and it is lowest in the 55-64 age group.",
+      "ko": "'Willing' 비율은 16-24세가 최고, 55-64세가 최저",
+      "why": "일치. 다섯 연령대의 Willing 숫자를 비교하면 맞아요."
+    },
+    {
+      "en": "The percentage of those who are Willing to pay in the 25-34 age group is higher than that of those who are Willing to pay in the 35-44 age group.",
+      "ko": "25-34세의 'Willing' 비율이 35-44세보다 높음",
+      "why": "일치. 두 연령대의 Willing 숫자만 비교하면 돼요."
+    },
+    {
+      "en": "The 45-54 age group has the same percentage of respondents who are Very unwilling to pay and Unwilling to pay.",
+      "ko": "45-54세는 'Very unwilling'과 'Unwilling' 비율이 같음",
+      "why": "일치. 45-54세 막대에서 두 항목의 숫자가 같아요."
+    },
+    {
+      "en": "In the 55-64 age group, the combined percentage of those who are Very willing and Willing to pay is below 25 percent.",
+      "ko": "55-64세의 'Very willing' + 'Willing' 합이 25% 미만",
+      "why": "정답(불일치). 두 항목을 더하면 28%라 25%보다 높아요."
+    },
+    {
+      "en": "Throughout the five age groups, the percentage of those who are Very unwilling to pay increases as the age range goes up.",
+      "ko": "'Very unwilling' 비율은 연령대가 올라갈수록 증가",
+      "why": "일치. 연령대 순서대로 숫자가 커져요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "주격 관계대명사 + 수 일치",
+      "ex": "The proportion of respondents who are Willing to pay is highest",
+      "d": "who 의 선행사는 복수 respondents 라 are, 문장의 주어는 단수 The proportion 이라 is."
+    },
+    {
+      "t": "대명사 that",
+      "ex": "is higher than that of those who are Willing to pay in the 35-44 age group",
+      "d": "that = the percentage. 비교 대상의 명사를 반복하지 않으려고 써요. 복수 명사라면 those."
+    },
+    {
+      "t": "the same A and B",
+      "ex": "has the same percentage of respondents who are Very unwilling to pay and Unwilling to pay",
+      "d": "두 항목의 비율이 같다는 표현. 도표 문제 단골 표현이에요."
+    },
+    {
+      "t": "과거분사 수식",
+      "ex": "the combined percentage of those who are Very willing and Willing to pay",
+      "d": "combined = 합쳐진. 비율이 '합쳐지는' 쪽이라 과거분사예요. those who = ~하는 사람들."
+    },
+    {
+      "t": "접속사 as (~함에 따라)",
+      "ex": "increases as the age range goes up",
+      "d": "as 가 비례를 나타내요. increase 는 자동사라 수동태로 쓰지 않아요."
+    }
+  ],
+  "vocab": [
+    [
+      "willingness",
+      "의사, 기꺼이 하려는 마음"
+    ],
+    [
+      "access",
+      "이용, 접근"
+    ],
+    [
+      "content",
+      "콘텐츠"
+    ],
+    [
+      "age group",
+      "연령대"
+    ],
+    [
+      "range from A to B",
+      "A에서 B까지 이르다"
+    ],
+    [
+      "proportion",
+      "비율"
+    ],
+    [
+      "respondent",
+      "응답자"
+    ],
+    [
+      "willing",
+      "기꺼이 ~하는"
+    ],
+    [
+      "unwilling",
+      "~할 의사가 없는"
+    ],
+    [
+      "percentage",
+      "비율"
+    ],
+    [
+      "combined",
+      "합친"
+    ],
+    [
+      "below",
+      "~ 미만"
+    ],
+    [
+      "throughout",
+      "~에 걸쳐"
+    ],
+    [
+      "increase",
+      "증가하다"
+    ],
+    [
+      "go up",
+      "올라가다"
+    ]
+  ],
+  "summary": {
+    "en": "The graph shows how willing people in five age groups are to pay for access to sports content.",
+    "ko": "이 도표는 다섯 연령대의 사람들이 스포츠 콘텐츠 이용에 얼마나 지불할 의사가 있는지를 보여 준다."
+  },
+  "writing": {
+    "en": "The percentage of those who are Very unwilling to pay increases as the age range goes up.",
+    "ko": "'매우 지불할 의사가 없는' 사람들의 비율은 연령대가 올라감에 따라 증가한다."
+  },
+  "tip": "도표 문제는 계산이 들어간 문장을 먼저 의심하세요. combined(합), twice(두 배), difference(차이), more than half(절반 이상)가 든 선택지에서 답이 자주 나와요. 이 문항도 두 항목을 더해야 하는 ④가 답이고, below 와 above 한 단어 차이예요.",
+  "faq": [
+    [
+      "2026년 9월 고2 모의고사 영어 25번 정답은?",
+      "④예요. 55-64세에서 'Very willing'과 'Willing'을 합치면 28%라 25% 미만이 아니에요."
+    ],
+    [
+      "2026 9월 고2 25번은 어떤 유형인가요?",
+      "도표의 내용과 일치하지 않는 것을 고르는 유형(2점)이에요."
+    ],
+    [
+      "도표 문제는 어떻게 빨리 푸나요?",
+      "합·배수·차이처럼 계산이 필요한 문장과 최상급 문장부터 도표 숫자와 맞춰 보세요."
+    ]
+  ]
+}

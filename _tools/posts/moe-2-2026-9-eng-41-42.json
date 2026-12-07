@@ -1,0 +1,284 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 41,
+  "n2": 42,
+  "type": "장문 (제목·어휘)",
+  "points": 2,
+  "topic": "알고리즘이 설계한 디지털 환경에서 인간의 주체성 지키기",
+  "date": "2026-12-14",
+  "lead": "2026년 9월 고2 모의고사 영어 41~42번은 '선택 구조(choice architecture)'와 알고리즘을 다룬 장문이에요. 알고리즘이 우리의 선택을 슬쩍 이끄는 디지털 환경에서 인간의 주체성을 어떻게 기르고 지킬지를 말하는 글이라 41번 제목은 ① Fostering Human Agency in Designed Digital Spaces, 42번은 (d) following 을 challenging 으로 고쳐야 해서 ④예요.",
+  "flow": [
+    [
+      "개념",
+      "'선택 구조'는 선택이 이루어지는 환경의 설계가 사람들의 결정에 큰 영향을 준다는 개념이다."
+    ],
+    [
+      "알고리즘",
+      "알고리즘은 우리 디지털 환경의 정교한 설계자다. 무엇을 보고 추천받을지를 골라 우리를 특정 경로로 슬쩍 이끈다."
+    ],
+    [
+      "양면성",
+      "넛지는 건강한 습관처럼 좋은 목적에도 쓰이지만, 설계자의 목표가 개인의 복지·자율성과 맞지 않으면 조작이 될 수 있다."
+    ],
+    [
+      "질문",
+      "점점 알고리즘화되는 세상에서 인간의 주체성을 어떻게 기르고 지킬 것인가?"
+    ],
+    [
+      "답",
+      "기술과 비판적 관계를 유지하려는 의식적 노력이 필요하다. 다양한 관점 찾기, 추천에 도전하기, 예측을 거스르는 선택하기, 결과물을 건전하게 의심하기."
+    ]
+  ],
+  "tip": "장문 제목은 두 번째 단락 첫머리의 질문(The question then becomes: how can we ~?)이 곧 글의 주제예요. 질문 속 human agency, algorithmic world 가 선택지 ①에 그대로 들어 있어요. 어휘는 and 로 나란히 놓인 말끼리 방향이 같은지 보세요. seeking out diverse perspectives, (d), making choices that go against the predicted grain 은 모두 알고리즘을 그대로 따르지 않는 행동이라 following 만 반대예요.",
+  "keywords": [
+    "2026년 9월 고2 모의고사 영어 41~42번",
+    "2026 9월 고2 영어 41~42번 해설",
+    "고2 9월 모의고사 41번 정답",
+    "고2 9월 모의고사 42번 정답",
+    "2026 고2 9모 영어 41번",
+    "2026 고2 9모 영어 42번",
+    "choice architecture 지문",
+    "고2 모의고사 장문 독해"
+  ],
+  "qs": [
+    {
+      "n": 41,
+      "type": "제목",
+      "points": 2,
+      "answer": 1,
+      "evidence": [
+        {
+          "en": "The question then becomes: how can we cultivate and protect our human agency in an increasingly algorithmic world?",
+          "ko": "그러면 질문은 다음과 같다. 점점 더 알고리즘화되는 세상에서 우리는 어떻게 인간의 주체성을 기르고 보호할 수 있을까?",
+          "note": "글의 중심 질문이에요. cultivate = Fostering, human agency 그대로, algorithmic world = Designed Digital Spaces."
+        },
+        {
+          "en": "Algorithms are, in essence, sophisticated architects of our digital environments.",
+          "ko": "알고리즘은 본질적으로 우리 디지털 환경의 정교한 설계자이다.",
+          "note": "디지털 환경이 '설계된' 공간이라는 뜻이에요. 제목의 Designed Digital Spaces 와 연결돼요."
+        },
+        {
+          "en": "It requires a conscious effort to maintain critical engagement with the technologies we use.",
+          "ko": "그것은 우리가 사용하는 기술과 비판적인 관계를 유지하려는 의식적인 노력을 필요로 한다.",
+          "note": "질문에 대한 답. 주체성을 지키는 방법을 말하는 글이에요."
+        }
+      ],
+      "choices": [
+        {
+          "en": "Fostering Human Agency in Designed Digital Spaces",
+          "ko": "설계된 디지털 공간에서 인간의 주체성 기르기",
+          "why": "정답. 알고리즘이 설계한 환경(첫 단락) + 주체성을 기르고 지키는 방법(둘째 단락)을 모두 담았어요."
+        },
+        {
+          "en": "Reclaim Creativity in an Excessively Automated World",
+          "ko": "지나치게 자동화된 세상에서 창의성을 되찾아라",
+          "why": "글이 지키려는 것은 창의성이 아니라 주체성(스스로 선택하는 힘)이에요."
+        },
+        {
+          "en": "The Ethical Controversy of Algorithmic Decision-Making",
+          "ko": "알고리즘 의사 결정의 윤리적 논란",
+          "why": "조작 가능성은 언급되지만 윤리 논쟁을 다루는 글이 아니라 개인이 어떻게 대응할지를 말해요."
+        },
+        {
+          "en": "Emotional Bias: The Primary Force Behind Online Choices",
+          "ko": "감정적 편향: 온라인 선택의 주된 힘",
+          "why": "선택에 영향을 주는 것은 감정이 아니라 환경의 설계(알고리즘)라고 했어요."
+        },
+        {
+          "en": "Human Intuition: The Key to Innovating Digital Environments",
+          "ko": "인간의 직관: 디지털 환경 혁신의 열쇠",
+          "why": "직관이나 디지털 환경을 혁신하는 이야기는 없어요."
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "type": "어휘",
+      "points": 2,
+      "answer": 4,
+      "evidence": [
+        {
+          "en": "It means actively seeking out diverse perspectives, (d) following algorithmic recommendations, and making deliberate choices that go against the predicted grain.",
+          "ko": "이는 적극적으로 다양한 관점을 찾고, 알고리즘의 추천을 (d) 따르며, 예측된 흐름에 반하는 의도적인 선택을 하는 것을 의미한다.",
+          "note": "세 가지가 and 로 병렬이에요. 앞뒤는 알고리즘에 기대지 않는 행동인데 가운데만 추천을 따르면 모순이에요. following → challenging(도전하기)."
+        },
+        {
+          "en": "It requires a (c) conscious effort to maintain critical engagement with the technologies we use.",
+          "ko": "그것은 우리가 사용하는 기술과 비판적인 관계를 유지하려는 (c) 의식적인 노력을 필요로 한다.",
+          "note": "비판적 관계(critical engagement)를 유지하는 것이 답이니, 추천을 그대로 따르는 것은 맞지 않아요. (c) conscious 는 적절해요."
+        },
+        {
+          "en": "their data is a (e) reflection of past realities, not necessarily a prescription for future flourishing.",
+          "ko": "그 데이터는 과거 현실의 (e) 반영일 뿐, 반드시 미래의 번영을 위한 처방은 아니다.",
+          "note": "데이터는 지나간 일을 비춘 것이라는 뜻이라 reflection 은 적절해요. past 와 future 가 대비돼요."
+        }
+      ],
+      "choices": [
+        {
+          "en": "(a) sophisticated",
+          "ko": "정교한",
+          "why": "적절. 무엇을 보고 추천받을지를 골라 우리를 이끄는 알고리즘은 정교한 설계자예요."
+        },
+        {
+          "en": "(b) particular",
+          "ko": "특정한",
+          "why": "적절. 넛지는 사람들을 정해진 특정 경로로 이끌어요. nudge us towards particular paths."
+        },
+        {
+          "en": "(c) conscious",
+          "ko": "의식적인",
+          "why": "적절. 알고리즘에 휩쓸리지 않으려면 일부러 하는 의식적인 노력이 필요해요."
+        },
+        {
+          "en": "(d) following",
+          "ko": "따르는 것 → challenging(도전하는 것)",
+          "why": "정답(부적절). 다양한 관점을 찾고 예측을 거스르는 선택을 하라는 문맥이라 추천을 따르는 게 아니라 도전해야 해요."
+        },
+        {
+          "en": "(e) reflection",
+          "ko": "반영",
+          "why": "적절. 데이터는 과거 현실을 비춘 것일 뿐 미래의 처방이 아니라는 대비예요."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "t": "과거분사 삽입구",
+      "ex": "The concept of \"choice architecture,\" popularized in behavioral economics, highlights how ~",
+      "d": "콤마 사이의 popularized ~ 는 concept 를 설명하는 과거분사구(대중화된). 문장의 동사는 highlights 예요."
+    },
+    {
+      "t": "전치사 + 관계대명사",
+      "ex": "the design of the environment in which choices are made",
+      "d": "in which = where. 뒤에 완전한 절(choices are made)이 와요. 29번 어법과 같은 원리예요."
+    },
+    {
+      "t": "by + 동명사 + what 절 병렬",
+      "ex": "By curating what we see, what we are recommended, and what options are presented to us",
+      "d": "curating 의 목적어로 what 절 세 개가 나란히 와요. 추천받고 제시되는 쪽이라 수동태."
+    },
+    {
+      "t": "동명사 병렬",
+      "ex": "It means actively seeking out ..., challenging ..., and making deliberate choices",
+      "d": "mean + 동명사 = ~을 의미하다. 세 동명사가 and 로 병렬이에요. 42번이 바로 이 구조에서 나왔어요."
+    },
+    {
+      "t": "remember that A, and that B",
+      "ex": "remembering that these systems are designed by humans with specific goals, and that their data is a reflection of past realities",
+      "d": "목적어절이 둘일 때 두 번째 that 은 생략하지 않아요."
+    }
+  ],
+  "vocab": [
+    [
+      "choice architecture",
+      "선택 구조"
+    ],
+    [
+      "popularize",
+      "대중화하다"
+    ],
+    [
+      "behavioral economics",
+      "행동 경제학"
+    ],
+    [
+      "highlight",
+      "강조하다"
+    ],
+    [
+      "in essence",
+      "본질적으로"
+    ],
+    [
+      "sophisticated",
+      "정교한"
+    ],
+    [
+      "curate",
+      "선별하다"
+    ],
+    [
+      "subtly",
+      "미묘하게"
+    ],
+    [
+      "nudge",
+      "가볍게 자극하다; 넛지"
+    ],
+    [
+      "manipulation",
+      "조작"
+    ],
+    [
+      "underlying",
+      "밑바탕에 있는"
+    ],
+    [
+      "be aligned with",
+      "~와 일치하다"
+    ],
+    [
+      "autonomy",
+      "자율성"
+    ],
+    [
+      "cultivate",
+      "기르다"
+    ],
+    [
+      "agency",
+      "주체성"
+    ],
+    [
+      "conscious",
+      "의식적인"
+    ],
+    [
+      "engagement",
+      "관계 맺기, 참여"
+    ],
+    [
+      "deliberate",
+      "의도적인"
+    ],
+    [
+      "go against the grain",
+      "흐름을 거스르다"
+    ],
+    [
+      "skepticism",
+      "회의론, 의심"
+    ],
+    [
+      "prescription",
+      "처방"
+    ],
+    [
+      "flourishing",
+      "번영"
+    ]
+  ],
+  "summary": {
+    "en": "Since algorithms design our digital environments and nudge our choices, we must make a conscious effort to protect our human agency.",
+    "ko": "알고리즘이 우리의 디지털 환경을 설계하고 선택을 슬쩍 이끌기 때문에, 우리는 인간의 주체성을 지키려는 의식적인 노력을 해야 한다."
+  },
+  "writing": {
+    "en": "It requires a conscious effort to maintain critical engagement with the technologies we use.",
+    "ko": "그것은 우리가 사용하는 기술과 비판적인 관계를 유지하려는 의식적인 노력을 필요로 한다."
+  },
+  "faq": [
+    [
+      "2026년 9월 고2 모의고사 영어 41번 정답은?",
+      "① Fostering Human Agency in Designed Digital Spaces(설계된 디지털 공간에서 인간의 주체성 기르기)예요."
+    ],
+    [
+      "2026년 9월 고2 모의고사 영어 42번 정답은?",
+      "④ (d)예요. following(따르는 것)을 challenging(도전하는 것)으로 고쳐야 해요."
+    ],
+    [
+      "choice architecture(선택 구조)는 무슨 뜻인가요?",
+      "선택이 이루어지는 환경을 어떻게 설계하느냐가 사람들의 결정에 큰 영향을 준다는 행동 경제학 개념이에요."
+    ]
+  ]
+}

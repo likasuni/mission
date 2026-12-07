@@ -1,0 +1,221 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 38,
+  "type": "문장 삽입",
+  "points": 3,
+  "answer": 3,
+  "topic": "밀도와 혼잡: 혼잡은 기분과 행동을 강화한다",
+  "date": "2026-12-14",
+  "keywords": [
+    "2026년 9월 고2 모의고사 영어 38번",
+    "2026 9월 고2 영어 38번 해설",
+    "고2 9월 모의고사 38번 정답",
+    "2026 고2 9모 영어 38번",
+    "고2 모의고사 문장 삽입 3점",
+    "density crowding 지문",
+    "주어진 문장 위치"
+  ],
+  "lead": "2026년 9월 고2 모의고사 영어 38번은 3점 문장 삽입 문항이에요. 주어진 문장은 'So ~ 콘서트를 기대하는 사람은 혼잡이 즐거움을 높인다'는 긍정 예시예요. '밀도가 높아지면 기분과 행동이 강화된다'는 문장 뒤, 'But if they are dreading an event'(반대 예시) 앞인 ③에 들어가요.",
+  "flow": [
+    [
+      "구분",
+      "환경심리학자들은 밀도(물리적 측정)와 혼잡(공간이 부족하다는 심리적 느낌)을 구분한다."
+    ],
+    [
+      "일반적 견해",
+      "보통 높은 밀도가 혼잡을 낳고, 사람들은 감각 과부하·통제 결여·스트레스와 불안을 겪는다."
+    ],
+    [
+      "다른 견해",
+      "하지만 일부 심리학자는 혼잡을 중립적으로 보고, 밀도가 높아지면 기분과 행동이 강화된다고 믿는다."
+    ],
+    [
+      "주어진 문장 (③)",
+      "그래서 콘서트를 기대하고 있다면 혼잡하다는 느낌이 공연의 즐거움을 높인다."
+    ],
+    [
+      "반대 예시",
+      "하지만 행사를 두려워하고 있다면 혼잡은 그 경험을 훨씬 나쁘게 만든다."
+    ],
+    [
+      "공동체로 확장",
+      "공격적인 집단은 밀도가 높아지면 폭력적이 될 수 있고, 반대로 공원 같은 긍정적 공간은 기분을 올린다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "So if an individual is looking forward to a concert, say, the feeling of crowding enhances their enjoyment of the performance.",
+      "ko": "그래서, 예를 들어 한 개인이 콘서트를 기대하고 있다면, 혼잡하다는 느낌은 공연의 즐거움을 높인다.",
+      "note": "주어진 문장. So 는 앞의 일반 진술을 받아 예를 드는 말이고, an individual·a concert 는 처음 소개되는 말이에요."
+    },
+    {
+      "en": "However, some psychologists see crowding as neutral rather than invariably negative, and believe that people's moods and behaviors intensify as density increases.",
+      "ko": "하지만 몇몇 심리학자들은 혼잡을 변함없이 부정적인 것으로 보기보다 중립적으로 보고, 밀도가 올라감에 따라 사람들의 기분과 행동도 강화된다고 믿는다.",
+      "note": "③ 앞 문장. 기분이 강화된다(intensify) → 그래서(So) 기대하던 사람은 더 즐겁다. 원인과 예시로 이어져요."
+    },
+    {
+      "en": "But if they are dreading an event, crowding will make the person's experience of it even worse.",
+      "ko": "그러나 만약 그들이 행사를 두려워하고 있다면, 혼잡은 그 사람의 경험을 훨씬 더 나쁘게 만들 것이다.",
+      "note": "③ 뒤 문장. But 은 앞에 긍정 예시가 있어야 쓸 수 있고, they 와 the person 은 주어진 문장의 an individual 을 받아요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① Environmental psychologists make a distinction between the physical measurement of density ... and crowding ... ( ① )",
+      "ko": "밀도와 혼잡의 구분 뒤",
+      "why": "아직 용어를 정의하는 단계예요. So 로 예를 들 만한 주장이 나오지 않았어요."
+    },
+    {
+      "en": "② Usually, high density is needed for the phenomenon of crowding, which makes people experience sensory overload, a lack of control, and rising stress and anxiety. ( ② )",
+      "ko": "혼잡의 부정적 영향 뒤",
+      "why": "앞은 혼잡이 스트레스와 불안을 준다는 부정적 내용이에요. '그래서 즐거움이 커진다'로 이어질 수 없고, 뒤의 However 와도 맞지 않아요."
+    },
+    {
+      "en": "③ However, some psychologists see crowding as neutral rather than invariably negative, and believe that people's moods and behaviors intensify as density increases. ( ③ )",
+      "ko": "기분과 행동이 강화된다는 견해 뒤",
+      "why": "정답. 기분이 강화된다 → (So) 기대하던 콘서트는 더 즐겁다 → (But) 두려워하던 행사는 더 나쁘다."
+    },
+    {
+      "en": "④ But if they are dreading an event, crowding will make the person's experience of it even worse. ( ④ )",
+      "ko": "부정 예시 뒤",
+      "why": "주어진 문장이 여기 오면 But if they 의 they 가 가리킬 사람이 앞에 없어요. 긍정 → 부정 순서도 뒤집혀요."
+    },
+    {
+      "en": "⑤ Put into a community setting, crowding may accentuate the dominant behavior — an aggressive group may turn violent as density rises. ( ⑤ )",
+      "ko": "공동체 예시 뒤",
+      "why": "이미 개인에서 공동체로 넘어갔어요. 뒤의 Conversely 는 공격적 집단과 긍정적 공간을 대비해요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "make a distinction between A and B",
+      "ex": "make a distinction between the physical measurement of density (...) and crowding (...)",
+      "d": "A 와 B 를 구분하다. 괄호 속 설명이 길어도 between ~ and 를 짝지어 읽어요."
+    },
+    {
+      "t": "계속적 용법 which + 사역동사 make",
+      "ex": "crowding, which makes people experience sensory overload",
+      "d": "which 는 앞 내용(혼잡 현상)을 받아요. make + 목적어 + 동사원형."
+    },
+    {
+      "t": "see A as B / A rather than B",
+      "ex": "see crowding as neutral rather than invariably negative",
+      "d": "A 를 B 로 보다. rather than 앞뒤는 형용사 neutral 과 negative 로 같은 꼴이에요."
+    },
+    {
+      "t": "단수 they",
+      "ex": "if an individual is looking forward to a concert ... their enjoyment / if they are dreading an event",
+      "d": "성별을 정하지 않은 한 사람(an individual)을 they/their 로 받아요. 이 대명사가 삽입 위치의 단서예요."
+    },
+    {
+      "t": "분사구문 (수동)",
+      "ex": "Put into a community setting, crowding may accentuate the dominant behavior",
+      "d": "When it is put into ~ 을 줄인 꼴. 혼잡이 공동체 환경에 넣어지는 쪽이라 과거분사 Put."
+    }
+  ],
+  "vocab": [
+    [
+      "environmental psychologist",
+      "환경심리학자"
+    ],
+    [
+      "distinction",
+      "구분"
+    ],
+    [
+      "measurement",
+      "측정"
+    ],
+    [
+      "density",
+      "밀도"
+    ],
+    [
+      "crowding",
+      "혼잡(함)"
+    ],
+    [
+      "phenomenon",
+      "현상"
+    ],
+    [
+      "sensory overload",
+      "감각 과부하"
+    ],
+    [
+      "anxiety",
+      "불안"
+    ],
+    [
+      "neutral",
+      "중립적인"
+    ],
+    [
+      "invariably",
+      "변함없이, 언제나"
+    ],
+    [
+      "intensify",
+      "강화되다"
+    ],
+    [
+      "look forward to",
+      "~을 기대하다"
+    ],
+    [
+      "enhance",
+      "높이다"
+    ],
+    [
+      "dread",
+      "두려워하다"
+    ],
+    [
+      "accentuate",
+      "두드러지게 하다"
+    ],
+    [
+      "dominant",
+      "지배적인"
+    ],
+    [
+      "aggressive",
+      "공격적인"
+    ],
+    [
+      "conversely",
+      "반대로"
+    ],
+    [
+      "pedestrian",
+      "보행자"
+    ],
+    [
+      "defuse",
+      "완화하다"
+    ]
+  ],
+  "summary": {
+    "en": "Crowding is not always negative; it intensifies people's existing moods, making good experiences better and bad ones worse.",
+    "ko": "혼잡이 항상 부정적인 것은 아니며, 사람들이 이미 가진 기분을 강화하여 좋은 경험은 더 좋게, 나쁜 경험은 더 나쁘게 만든다."
+  },
+  "writing": {
+    "en": "Some psychologists see crowding as neutral rather than invariably negative, and believe that people's moods and behaviors intensify as density increases.",
+    "ko": "몇몇 심리학자들은 혼잡을 변함없이 부정적인 것으로 보기보다 중립적으로 보고, 밀도가 올라감에 따라 사람들의 기분과 행동도 강화된다고 믿는다."
+  },
+  "tip": "문장 삽입은 주어진 문장의 연결어(So)와 본문의 대명사를 함께 보세요. ④ 앞 문장 'But if they are dreading an event'에서 they 와 But 이 붕 떠 있어요. they 가 가리킬 사람(an individual)과 But 이 뒤집을 긍정 내용이 바로 앞에 있어야 하니, 그 자리가 ③이에요.",
+  "faq": [
+    [
+      "2026년 9월 고2 모의고사 영어 38번 정답은?",
+      "③이에요. 기분과 행동이 강화된다는 문장 뒤, But if they are dreading an event 앞에 들어가요."
+    ],
+    [
+      "2026 9월 고2 38번은 어떤 유형인가요?",
+      "주어진 문장이 들어가기에 가장 적절한 곳을 고르는 문장 삽입 유형(3점)이에요."
+    ],
+    [
+      "density 와 crowding 은 어떻게 다른가요?",
+      "density 는 한 공간에 사람이 얼마나 있는지를 잰 물리적 수치이고, crowding 은 공간이 부족하다고 느끼는 심리적 감정이에요."
+    ]
+  ]
+}

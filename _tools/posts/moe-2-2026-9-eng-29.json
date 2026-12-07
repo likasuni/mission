@@ -1,0 +1,202 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 29,
+  "type": "어법",
+  "points": 3,
+  "answer": 5,
+  "topic": "자본주의와 값싼 자연, 미개척 영역(frontier)의 역할",
+  "date": "2026-12-13",
+  "keywords": [
+    "2026년 9월 고2 모의고사 영어 29번",
+    "2026 9월 고2 영어 29번 해설",
+    "고2 9월 모의고사 29번 정답",
+    "2026 고2 9모 영어 29번",
+    "고2 모의고사 어법",
+    "which where 구별",
+    "관계대명사 관계부사",
+    "Capitalism cheap natures 지문"
+  ],
+  "lead": "2026년 9월 고2 모의고사 영어 29번은 어법상 틀린 것을 고르는 3점 문항이에요. ⑤ which 뒤에 'the new cheap things can be seized'라는 빠진 성분이 없는 완전한 절이 오므로 장소 선행사 places 에 맞는 관계부사 where 로 고쳐야 해요. 정답은 ⑤예요.",
+  "flow": [
+    [
+      "정의",
+      "자본주의는 현금이 어디에나 있는 체제가 아니라, 값싼 자연의 바다 안에 현금 교환의 섬이 있는 체제다."
+    ],
+    [
+      "문제",
+      "현금 거래 관계 안에서 삶을 재생산하는 것은 비싸고, 시간이 갈수록 더 비싸진다."
+    ],
+    [
+      "전개",
+      "임금을 묶어도 불평등은 위기를 낳고, 노동은 비싸진다. 생산은 섬을 고갈시키고 에너지도 더는 싸지 않다. 기후가 변해 작물도 예전만큼 자라지 않는다."
+    ],
+    [
+      "결론",
+      "그래서 미개척 영역이 중요하다. 새로운 값싼 것들을 차지할 수 있는 장소를 주기 때문이다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Frontiers are so important in these processes because they offer places ⑤ which the new cheap things can be seized",
+      "ko": "이러한 과정에서 미개척 영역이 매우 중요한데, 그것이 새로운 값싼 것들이 확보될 수 있는 장소를 제공하기 때문이다.",
+      "note": "정답 근거. which 뒤 the new cheap things can be seized 는 주어 + 수동태로 완전한 절이에요. 선행사가 장소(places)이니 where(= in which)가 맞아요."
+    },
+    {
+      "en": "Capitalism is not a system where cash is everywhere but rather ① one in which islands of cash exchange exist",
+      "ko": "자본주의는 현금이 어디에나 있는 체제가 아니라, 오히려 현금 교환의 섬들이 존재하는 체제이다.",
+      "note": "① one = a system. in which 뒤에 islands ~ exist 라는 완전한 절이 와서 맞아요. ⑤와 짝으로 비교하세요."
+    },
+    {
+      "en": "crises of the kind we've recently seen ③ bring about populist protests",
+      "ko": "우리가 최근에 포퓰리스트 시위를 일으키는 것을 목격한 종류의 위기",
+      "note": "③ 지각동사 see + 목적어 + 동사원형. 목적어(the kind)가 관계사절 앞으로 나가 있어서 seen 바로 뒤에 원형 bring 이 보여요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① one",
+      "ko": "one = a system (부정대명사)",
+      "why": "적절. 앞의 a system 을 받는 대명사예요. not A but rather B 에서 B 자리에 왔고, 뒤의 in which 절이 꾸며요."
+    },
+    {
+      "en": "② Reproducing",
+      "ko": "동명사 주어",
+      "why": "적절. Reproducing life within the cash nexus 가 주어, 동사는 단수 is. 동명사 주어는 단수 취급해요."
+    },
+    {
+      "en": "③ bring",
+      "ko": "see + 목적어 + 동사원형",
+      "why": "적절. the kind (that) we've recently seen bring about ~. 지각동사 seen 의 목적격보어라 동사원형이 맞아요."
+    },
+    {
+      "en": "④ abundantly",
+      "ko": "부사 (동사 grow 수식)",
+      "why": "적절. as ~ as 사이에서 동사 grow 를 꾸미므로 부사. grow 가 여기서는 자동사(자라다)라 형용사 abundant 가 올 수 없어요."
+    },
+    {
+      "en": "⑤ which",
+      "ko": "which → where",
+      "why": "정답(틀림). 뒤가 완전한 절(the new cheap things can be seized)이라 관계대명사 which 는 안 돼요. where 또는 in which."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "관계대명사 vs 관계부사",
+      "ex": "places where the new cheap things can be seized",
+      "d": "뒤에 주어나 목적어가 빠져 있으면 which, 빠진 것이 없으면 where. 수동태(can be seized)는 목적어가 필요 없어 완전한 절이에요."
+    },
+    {
+      "t": "전치사 + 관계대명사",
+      "ex": "one in which islands of cash exchange exist",
+      "d": "in which = where. 전치사 + which 뒤에는 완전한 절이 와요."
+    },
+    {
+      "t": "not A but rather B",
+      "ex": "Capitalism is not a system where cash is everywhere but rather one in which ~",
+      "d": "A 가 아니라 오히려 B. A 와 B 는 같은 꼴(a system where ~ / one in which ~)이에요."
+    },
+    {
+      "t": "지각동사 + 목적어 + 동사원형",
+      "ex": "crises of the kind we've recently seen bring about populist protests",
+      "d": "원래 문장은 we have seen the kind (of crises) bring about protests. 목적어가 선행사로 빠져나간 구조예요."
+    },
+    {
+      "t": "as + 부사 + as + 대동사",
+      "ex": "crops can no longer grow as abundantly as they once did",
+      "d": "did = grew. 앞 동사 grow 를 받는 대동사예요. 일반동사를 받으므로 were 가 아니라 did."
+    }
+  ],
+  "vocab": [
+    [
+      "capitalism",
+      "자본주의"
+    ],
+    [
+      "exchange",
+      "교환"
+    ],
+    [
+      "potentially",
+      "잠재적으로"
+    ],
+    [
+      "reproduce",
+      "재생산하다"
+    ],
+    [
+      "cash nexus",
+      "현금 거래 관계"
+    ],
+    [
+      "wage",
+      "임금"
+    ],
+    [
+      "roll back",
+      "삭감하다, 되돌리다"
+    ],
+    [
+      "inequality",
+      "불평등"
+    ],
+    [
+      "crisis",
+      "위기 (복수 crises)"
+    ],
+    [
+      "bring about",
+      "~을 초래하다"
+    ],
+    [
+      "protest",
+      "시위"
+    ],
+    [
+      "dignity",
+      "존엄성"
+    ],
+    [
+      "burn through",
+      "~을 다 써 버리다"
+    ],
+    [
+      "abundantly",
+      "풍부하게"
+    ],
+    [
+      "frontier",
+      "미개척 영역, 변경"
+    ],
+    [
+      "seize",
+      "차지하다, 붙잡다"
+    ],
+    [
+      "forcefully",
+      "강제로"
+    ]
+  ],
+  "summary": {
+    "en": "Because life within the cash economy keeps getting more expensive, capitalism depends on frontiers where new cheap things can be seized.",
+    "ko": "현금 경제 안의 삶은 계속 비싸지기 때문에, 자본주의는 새로운 값싼 것들을 차지할 수 있는 미개척 영역에 의존한다."
+  },
+  "writing": {
+    "en": "Frontiers are so important in these processes because they offer places where the new cheap things can be seized.",
+    "ko": "이러한 과정에서 미개척 영역이 매우 중요한데, 그것이 새로운 값싼 것들이 확보될 수 있는 장소를 제공하기 때문이다."
+  },
+  "tip": "어법 문제에서 밑줄 which·that·what·where 가 보이면 바로 뒤 절이 완전한지부터 세어 보세요. 이 지문은 같은 원리를 두 번 써요. ① in which + 완전한 절(맞음), ⑤ which + 완전한 절(틀림). 수동태 can be seized 를 '목적어가 빠진 절'로 착각하게 만든 문제예요.",
+  "faq": [
+    [
+      "2026년 9월 고2 모의고사 영어 29번 정답은?",
+      "⑤예요. which 를 where 로 고쳐야 해요. 뒤에 완전한 절이 오고 선행사가 장소(places)이기 때문이에요."
+    ],
+    [
+      "2026 9월 고2 29번은 어떤 유형인가요?",
+      "밑줄 친 부분 중 어법상 틀린 것을 고르는 어법 유형(3점)이에요."
+    ],
+    [
+      "③ bring 은 왜 맞나요?",
+      "지각동사 see 는 '목적어 + 동사원형'을 써요. 목적어 the kind 가 관계사절의 선행사로 앞에 나가 있어서 seen 뒤에 바로 bring 이 온 거예요."
+    ]
+  ]
+}
