@@ -1330,7 +1330,7 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' (2026-12-01 원장님: 2단
     tr_li = ''.join(f'<li><a href="/translate/{e(t["slug"])}/" style="padding:7px 0"><small>{t["date"][5:].replace("-", ".")}</small> '
                     f'<b style="font-size:.95rem">{e(t["name"])}</b></a></li>' for t in tr[:3])
     tr_col = (f'<div class="wbh-c"><h3>번역 <small>{len(tr)}개</small></h3>'
-              '<p class="wbh-i">직역하면 어색한 영어 문장을 <b>자연스러운 우리말로 옮기는 기법과 표현</b>이에요. 표현마다 복사 버튼이 있고, 로그인 없이 볼 수 있어요.</p>'
+              '<p class="wbh-i">직역하면 어색한 영어 문장을 <b>자연스러운 우리말로 옮기는 기법과 표현</b>이에요. 표현마다 <b>[복사] 버튼</b>이 있어 분석노트·수업 자료에 바로 붙여 쓸 수 있고, 로그인 없이 볼 수 있어요.</p>'
               '<form action="/translate/" method="get" class="wbh-f"><input name="q" type="search" placeholder="번역 표현 검색 (예: allow, 물주구문)" aria-label="번역 검색"><button class="btn btn-navy btn-sm" type="submit">검색</button></form>'
               + (f'<ul class="mm-list">{tr_li}</ul>' if tr_li else '<p class="muted">곧 첫 글이 올라와요.</p>')
               + '<p style="margin:6px 0 0"><a href="/translate/">번역 전체 보기 →</a></p></div>')
@@ -1344,12 +1344,12 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' (2026-12-01 원장님: 2단
               'function go(t){bs.forEach(function(x){var on=x.dataset.t===t;x.classList.toggle("on",on);x.setAttribute("aria-selected",on)});ps.forEach(function(p){p.classList.toggle("on",p.dataset.t===t)})}'
               'bs.forEach(function(x){x.onclick=function(){go(x.dataset.t);try{gtag("event","wb_home_tab",{tab:x.dataset.t})}catch(e){}}})})();</script>')
     panels = {'g': col('문법 워크북', g, '/workbook/', '문법 검색 (예: used to, 관계대명사)', '문법 워크북',
-                       'used to·would, make·let·have처럼 <b>헷갈리는 문법을 한 주제씩</b> 개념·연습문제로 정리했어요. 원하는 주제는 요청하면 만들어 드려요.'),
+                       'used to·would, make·let·have처럼 <b>헷갈리는 문법을 한 주제씩</b> 개념·연습문제로 정리했어요. 표마다 <b>[복사] 버튼</b>이 있어 분석노트·수업 자료에 바로 붙여 쓸 수 있어요. 원하는 주제는 요청하면 만들어 드려요.'),
               'v': col('어휘 워크북', v, '/vocab/', '단어 검색 (예: adapt, lie)', '어휘 워크북',
-                       'adapt·adopt, rise·raise처럼 <b>헷갈리는 어휘를 짝으로</b> 뜻 비교·연습문제로 정리했어요. 원하는 단어는 요청하면 만들어 드려요.'),
+                       'adapt·adopt, rise·raise처럼 <b>헷갈리는 어휘를 짝으로</b> 뜻 비교·연습문제로 정리했어요. 표마다 <b>[복사] 버튼</b>이 있어 분석노트·수업 자료에 바로 붙여 쓸 수 있어요. 원하는 단어는 요청하면 만들어 드려요.'),
               'a': ac_col, 't': tr_col}
     return (f'<section class="card mm-home bx" id="workbooks"><style>{MEMO_CSS}</style>{css}{tab_css}<h2 class="bx-h">워크북 PDF '
-            '<small>하루 문법 1개 · 어휘 1개 · 학원문법자료 1개, 카톡으로 받기</small></h2>'
+            '<small>하루 문법 1개 · 어휘 1개 · 학원문법자료 1개, 카톡으로 받기 · 표 내용은 [복사] 버튼으로 바로 복사</small></h2>'
             '<div class="bx-b"><div class="wbh-tabs" role="tablist">'
             + ''.join(f'<button type="button" role="tab" data-t="{k}" aria-selected="{"true" if k == "g" else "false"}"{" class=on" if k == "g" else ""}>{n}</button>' for k, n in tabs)
             + '</div>' + ''.join(f'<div class="wbh-p{" on" if k == "g" else ""}" data-t="{k}" role="tabpanel">{panels[k]}</div>' for k, _ in tabs)
@@ -2006,7 +2006,7 @@ page('/workbook/', '문법 워크북 PDF – 중·고등 영어 어법 개념 �
      + ' 헷갈리는 단어는 <a href="/vocab/"><b>어휘 워크북</b></a>에 있어요.</p></section>'
      + (f'<div class="card mm"><div class="wb-search"><input id="wb-q" type="search" placeholder="문법 검색 (예: used to, 사역동사, to부정사)" aria-label="문법 워크북 검색"></div>'
         + '<div class="wb-chips">' + ''.join(f'<button type="button" data-t="{e(t)}">{e(t)}</button>' for t in WB_TAGS) + '</div>'
-        + f'<p class="meta" style="margin:0 0 6px">전체 {len(WB_G)}개 · 이름을 누르면 개념 정리와 문제 미리보기, PDF 받기가 있어요.</p>'
+        + f'<p class="meta" style="margin:0 0 6px">전체 {len(WB_G)}개 · 이름을 누르면 개념 정리와 문제 미리보기, PDF 받기가 있어요 표 내용은 <b>[복사]</b> 버튼으로 분석노트에 바로 붙여 쓸 수 있어요.</p>'
         + '<ul class="wb-list">' + ''.join(wb_row(i + 1, w) for i, w in enumerate(WB_G)) + '</ul>'
         + '<p class="wb-empty" id="wb-empty">찾는 문법 워크북이 아직 없어요. 아래 <a href="#wb-ask"><b>워크북 요청하기</b></a>에 필요한 문법을 적어 주시면 만들어서 카톡으로 보내 드려요.</p></div>' + WB_JS + WB_ASK('grammar')
         if WB_G else '<div class="card"><p class="muted">곧 첫 워크북이 올라와요.</p></div>'),
@@ -2015,7 +2015,7 @@ page('/vocab/', '어휘 워크북 PDF – 헷갈리는 영어 단어(혼동 어�
      '리카수니 원장이 수업에서 쓰는 영어 혼동 어휘 워크북 PDF. adapt/adopt, affect/effect, rise/raise, lie/lay처럼 헷갈리는 짝을 뜻·예문·구별 요령과 연습문제 20문항, 정답·해설로 정리했어요. 단어 하나로 검색할 수 있어요.',
      f'<style>{MEMO_CSS}{WB_CSS}</style><section class="hero"><h1>어휘 워크북</h1><p>철자는 비슷한데 뜻이 다른 영어 단어를 <b>짝으로</b> 모은 워크북이에요. 뜻·예문·구별 요령 → 연습문제 → 정답·해설 순서로 A4에 정리했어요. ' + _WB_HERO + '</p></section>'
      + (f'<div class="card mm"><div class="wb-search"><input id="wb-q" type="search" placeholder="단어 검색 (예: adapt, lie, affect, 민감한)" aria-label="어휘 워크북 단어 검색"></div>'
-        + f'<p class="meta" style="margin:0 0 6px">전체 {len(WB_V)}개 · 영어 단어나 우리말 뜻으로 찾을 수 있어요. 이름을 누르면 짝별 정리와 PDF 받기가 있어요.</p>'
+        + f'<p class="meta" style="margin:0 0 6px">전체 {len(WB_V)}개 · 영어 단어나 우리말 뜻으로 찾을 수 있어요. 이름을 누르면 짝별 정리와 PDF 받기가 있어요 표 내용은 <b>[복사]</b> 버튼으로 분석노트에 바로 붙여 쓸 수 있어요.</p>'
         + '<ul class="wb-list">' + ''.join(vocab_row(i + 1, w) for i, w in enumerate(WB_V)) + '</ul>'
         + '<p class="wb-empty" id="wb-empty">이 단어가 든 어휘 워크북이 아직 없어요. 아래 <a href="#wb-ask"><b>워크북 요청하기</b></a>에 헷갈리는 단어를 적어 주시면 만들어서 카톡으로 보내 드려요.</p></div>' + WB_JS + WB_ASK('vocab')
         if WB_V else '<div class="card"><p class="muted">곧 첫 어휘 워크북이 올라와요.</p></div>'),
