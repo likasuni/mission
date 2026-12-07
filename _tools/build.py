@@ -208,12 +208,12 @@ SEQ_SET = {(x['g'], x['y'], x['m']) for x in SEQ}
 def seq_box(g, y, m):
     return (f'<div class="seq-box" id="seq-req" data-g="{g}" data-y="{y}" data-m="{m}"><h3>순차 단어학습 <small>파트별 테스트 · 정답 포함 PDF</small></h3>'
             '<p>18번부터 45번까지 시험지 순서대로 단어를 익히고, 파트(18~25 / 26~33 / 34~45)마다 30문항 테스트로 확인해요. 단어마다 지문 속 문장이 함께 있어요.</p>'
-            '<a class="seq-pv" href="/img/seqwords-sample.webp" target="_blank" rel="noopener"><img src="/img/seqwords-sample.webp" alt="순차 단어학습 1쪽 미리보기" loading="lazy" width="640" height="605"></a>'
+            '<div class="seq-row"><a class="seq-pv" href="/img/seqwords-sample.webp" target="_blank" rel="noopener"><img src="/img/seqwords-sample.webp" alt="순차 단어학습 1쪽 미리보기" loading="lazy" width="640" height="605"></a><div class="seq-side">'
             f'<p class="seq-act"><button type="button" class="btn btn-gold seq-go" disabled>{y}년 {m}월 고{g} 카톡으로 받기</button></p>'
-            '<p class="seq-note meta">카카오 회원 하루 1개 (분석노트·워크북과 따로) · 받은 자료는 내 자료함에 남아요.</p><div class="seq-out"></div></div>')
+            '<p class="seq-note meta">카카오 회원 하루 1개 (분석노트·워크북과 따로) · 받은 자료는 내 자료함에 남아요.</p><div class="seq-out"></div></div></div></div>')
 SEQ_CSS = ('<style>.seq-box{margin:14px 0 0;padding:16px 18px;border:1px solid #cfe6f5;border-radius:12px;background:#f6fbfe}.seq-box h3{margin:0 0 6px;font-size:1.02rem;color:var(--navy-d)}'
            '.seq-box h3 small{font-size:.8rem;font-weight:600;color:var(--muted)}.seq-box p{margin:0 0 10px;font-size:.92rem;line-height:1.6}'
-           '.seq-pv{display:block;max-width:420px;margin:0 0 12px;border:1px solid var(--line);border-radius:8px;overflow:hidden}.seq-pv img{display:block;width:100%;height:auto}'
+           '.seq-row{display:flex;gap:20px;align-items:center}.seq-side{flex:1;min-width:0}@media(max-width:640px){.seq-row{display:block}.seq-pv{margin:0 0 12px!important}}.seq-pv{display:block;flex:0 0 280px;max-width:280px;margin:0;border:1px solid var(--line);border-radius:8px;overflow:hidden}.seq-pv img{display:block;width:100%;height:auto}'
            '.seq-act{margin:0 0 6px!important}.seq-note{margin:0!important}.seq-sel{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.seq-sel select{min-height:42px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font:inherit}</style>')
 
 def _seq_selects():  # 스크립트가 불리기 전에도 보이게 기본 선택지(고1 · 가장 최근 연도)를 미리 그려 둠. lib.js seqFill 이 다시 그림
@@ -227,10 +227,10 @@ def seq_pick():  # 학년·연도·월을 골라 받는 칸 (/notes/·/words/, 2
     opts = json.dumps(sorted([[x['g'], x['y'], x['m']] for x in SEQ]), separators=(',', ':'))
     return (SEQ_CSS + f'<section class="card"><div class="seq-box" id="seq-req" data-pick=\'{opts}\' style="margin:0"><h3>순차 단어학습 <small>파트별 테스트 · 정답 포함 PDF · 2022~2026년 고1·고2·고3</small></h3>'
             '<p>18번부터 45번까지 시험지 순서대로 단어를 익히고, 파트마다 30문항 테스트로 확인해요. 회차를 고르면 카카오톡으로 보내 드려요.</p>'
-            '<a class="seq-pv" href="/img/seqwords-sample.webp" target="_blank" rel="noopener"><img src="/img/seqwords-sample.webp" alt="순차 단어학습 1쪽 미리보기" loading="lazy" width="640" height="605"></a>'
+            '<div class="seq-row"><a class="seq-pv" href="/img/seqwords-sample.webp" target="_blank" rel="noopener"><img src="/img/seqwords-sample.webp" alt="순차 단어학습 1쪽 미리보기" loading="lazy" width="640" height="605"></a><div class="seq-side">'
             '<div class="seq-sel">' + _seq_selects() + '</div>'
             '<p class="seq-act"><button type="button" class="btn btn-gold seq-go" disabled>카톡으로 받기</button></p>'
-            '<p class="seq-note meta">카카오 회원 하루 1개 (분석노트·워크북과 따로) · 받은 자료는 내 자료함에 남아요.</p><div class="seq-out"></div></div></section>')
+            '<p class="seq-note meta">카카오 회원 하루 1개 (분석노트·워크북과 따로) · 받은 자료는 내 자료함에 남아요.</p><div class="seq-out"></div></div></div></div></section>')
 
 # ---------- 회차(session) 묶기 ----------
 sessions = collections.OrderedDict()
