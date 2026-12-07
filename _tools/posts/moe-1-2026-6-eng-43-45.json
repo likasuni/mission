@@ -1,0 +1,335 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 43,
+  "n2": 45,
+  "type": "장문 (순서·지칭·내용 일치)",
+  "points": 2,
+  "topic": "질투하던 Lisa의 축하를 받고 달라진 성악가 Emma",
+  "date": "2026-12-19",
+  "lead": "2026년 6월 고1 모의고사 영어 43~45번은 재능은 있지만 인정받지 못하던 성악가 Emma가 같은 고등학교 출신 Lisa의 성공을 질투하다가, 대회에서 1등을 하고 Lisa의 따뜻한 축하를 받으며 달라지는 이야기의 장문 세트예요. 43번 순서는 (A) → (C) → (B) → (D), 44번은 (b)만 Lisa, 45번은 '대회에서 2등을 차지했다'가 불일치예요. 정답은 43번 ②, 44번 ②, 45번 ④예요.",
+  "flow": [
+    [
+      "(A)",
+      "재능 있는 성악가 Emma는 인정받지 못해 힘들어하고, 같은 고등학교를 다닌 Lisa의 성공을 질투한다. 수도에서 열리는 큰 성악 대회에 나가기로 하고 몇 달 동안 준비한다."
+    ],
+    [
+      "(C)",
+      "대회 날, 콘서트홀에서 Lisa를 응원하는 많은 청중을 보고 자신을 Lisa와 비교한다. 온 마음을 다해 공연하고, 결과가 발표된다. 놀랍게도 1등은 Lisa가 아니라 Emma였다."
+    ],
+    [
+      "(B)",
+      "잠시 뒤 Lisa가 따뜻한 미소로 다가와 축하해 준다. 결과에 연연하지 않는 듯한 Lisa는 '늘 너의 노력에 감동했고 계속 응원해 왔다'고 말한다."
+    ],
+    [
+      "(D)",
+      "이 말에 Emma는 자신의 질투가 부끄러워지고, 더 나은 길을 찾도록 영감을 받는다. 둘은 서로 응원하며 같은 무대에 서고, Emma는 마침내 단독 콘서트 기회를 얻는다."
+    ]
+  ],
+  "tip": "43번: (A) 끝 '대회 준비에 몇 달' → (C) '대회 날이 되었을 때', (C) 끝 '결과 발표, Emma 1등' → (B) '잠시 뒤 Lisa가 축하하러 옴', (B) 끝 Lisa의 말 → (D) 'These words(이 말)'처럼 단락 끝과 첫 문장을 이어 보세요. 44번: 여자 둘이 나오는 글은 she 가 나올 때마다 '무엇을 한 사람인가'를 확인하세요. 따옴표 안의 you 는 말하는 사람이 아니라 듣는 사람이에요. 45번: 등수 같은 숫자는 본문 표현(first place)과 꼭 대조하세요.",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 43~45번",
+    "2026 6월 고1 영어 43~45번 해설",
+    "고1 6월 모의고사 43번 정답",
+    "고1 6월 모의고사 44번 정답",
+    "고1 6월 모의고사 45번 정답",
+    "2026 고1 6모 영어 43번",
+    "고1 모의고사 장문 독해",
+    "Emma Lisa vocal competition 지문"
+  ],
+  "qs": [
+    {
+      "n": 43,
+      "type": "장문 순서",
+      "points": 2,
+      "answer": 2,
+      "evidence": [
+        {
+          "en": "(A) … She spent months preparing her masterpiece of a performance, hoping this would finally be her opportunity to shine. / (C) When the competition day arrived, Emma felt nervous.",
+          "ko": "(A) … 그녀는 이것이 마침내 빛날 기회가 될 거라고 희망하면서, 완벽한 공연을 준비하는 데 몇 달을 보냈다. / (C) 대회 날이 되었을 때, Emma는 긴장했다.",
+          "note": "대회 준비 → 대회 날. (A) → (C)."
+        },
+        {
+          "en": "(C) … To her surprise, Emma got first place, not Lisa. / (B) Moments later, Lisa came over to congratulate Emma with a warm smile.",
+          "ko": "(C) … 놀랍게도, Lisa가 아니라, Emma가 1등을 차지했다. / (B) 잠시 후, Lisa가 따뜻한 미소를 지으며 Emma에게 다가와 축하해 주었다.",
+          "note": "1등 발표 → 잠시 뒤 축하. (C) → (B)."
+        },
+        {
+          "en": "(B) … Lisa added, \"I've always been moved by your effort and have been supporting you all along.\" / (D) These words made Emma feel embarrassed at her jealousy.",
+          "ko": "(B) … Lisa는 \"난 항상 너의 노력에 감동 받았고 늘 너를 응원해 왔어.\"라고 덧붙였다. / (D) 이 말은 Emma가 자신의 질투심에 부끄러움을 느끼게 했다.",
+          "note": "Lisa의 말 → These words(이 말). (B) → (D)."
+        }
+      ],
+      "choices": [
+        {
+          "en": "① (B) - (D) - (C)",
+          "ko": "",
+          "why": "(B)의 축하는 (C)에서 결과가 발표된 뒤라야 해요."
+        },
+        {
+          "en": "② (C) - (B) - (D)",
+          "ko": "",
+          "why": "정답. 대회 날·1등(C) → Lisa의 축하와 응원의 말(B) → 그 말에 부끄러워지고 달라짐(D)."
+        },
+        {
+          "en": "③ (C) - (D) - (B)",
+          "ko": "",
+          "why": "(D)의 These words 가 가리킬 Lisa의 말이 (B)에 있어요. (B)가 먼저 와야 해요."
+        },
+        {
+          "en": "④ (D) - (B) - (C)",
+          "ko": "",
+          "why": "(D)의 These words 가 받을 말이 (A)에는 없어요. 단독 콘서트를 얻는 결말이 맨 앞에 올 수도 없어요."
+        },
+        {
+          "en": "⑤ (D) - (C) - (B)",
+          "ko": "",
+          "why": "역시 (D)가 (A) 바로 뒤에 올 수 없어요. (D)는 이야기의 결말이에요."
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "type": "지칭 대상",
+      "points": 2,
+      "answer": 2,
+      "evidence": [
+        {
+          "en": "(a) She spent months preparing her masterpiece of a performance",
+          "ko": "(a) 그녀는 완벽한 공연을 준비하는 데 몇 달을 보냈다.",
+          "note": "대회에 나가기로 하고 준비한 사람은 Emma. (a) = Emma."
+        },
+        {
+          "en": "She said, \"Your hard work and dedication really paid off. I'm so happy for you.\" (b) She didn't seem bothered by the results.",
+          "ko": "그녀는 \"네 노력과 헌신이 정말 결실을 얻었구나. 나는 정말 기뻐.\"라고 말했다. (b) 그녀는 결과에 연연하지 않는 듯했다.",
+          "note": "축하의 말을 하고, 1등을 놓쳤는데도 결과에 연연하지 않은 사람은 Lisa. (b) = Lisa."
+        },
+        {
+          "en": "Lisa added, \"I've always been moved by your effort and have been supporting (c) you all along.\"",
+          "ko": "Lisa는 \"난 항상 너의 노력에 감동 받았고 늘 (c) 너를 응원해 왔어.\"라고 덧붙였다.",
+          "note": "Lisa가 하는 말 속의 you 는 듣는 사람 Emma. (c) = Emma."
+        }
+      ],
+      "choices": [
+        {
+          "en": "(a) She",
+          "ko": "Emma",
+          "why": "성악 대회를 위해 몇 달 동안 공연을 준비한 사람은 Emma예요."
+        },
+        {
+          "en": "(b) She",
+          "ko": "Lisa",
+          "why": "정답. Emma를 축하하며 결과에 연연하지 않는 듯했던 사람은 Lisa예요."
+        },
+        {
+          "en": "(c) you",
+          "ko": "Emma",
+          "why": "Lisa가 Emma에게 하는 말이라 you 는 Emma예요."
+        },
+        {
+          "en": "(d) her",
+          "ko": "Emma",
+          "why": "자기 차례에 몇 달 간의 준비를 모든 음에 쏟아부은 사람은 Emma예요."
+        },
+        {
+          "en": "(e) she",
+          "ko": "Emma",
+          "why": "Lisa의 말을 듣고 더 나은 길을 찾도록 영감을 받은 사람은 Emma예요."
+        }
+      ]
+    },
+    {
+      "n": 45,
+      "type": "내용 불일치",
+      "points": 2,
+      "answer": 4,
+      "evidence": [
+        {
+          "en": "Lisa, who went to the same high school with her, had quickly become famous with powerful performances.",
+          "ko": "Lisa는, 그녀와 같은 고등학교에 다녔는데, 뛰어난 공연으로 금세 유명해졌다.",
+          "note": "① 일치."
+        },
+        {
+          "en": "To her surprise, Emma got first place, not Lisa.",
+          "ko": "놀랍게도, Lisa가 아니라, Emma가 1등을 차지했다.",
+          "note": "④ '2등을 차지했다'와 달라요. 정답."
+        },
+        {
+          "en": "Emma became more confident and, finally, got a chance to have her solo concert.",
+          "ko": "Emma는 더욱 자신감을 얻게 되었고, 마침내, 단독 콘서트를 할 기회를 얻었다.",
+          "note": "⑤ 일치."
+        }
+      ],
+      "choices": [
+        {
+          "en": "Lisa는 Emma와 같은 고등학교에 다녔다.",
+          "ko": "(A)",
+          "why": "일치. Lisa, who went to the same high school with her"
+        },
+        {
+          "en": "Lisa는 Emma에게 다가와 축하해 주었다.",
+          "ko": "(B)",
+          "why": "일치. Lisa came over to congratulate Emma with a warm smile."
+        },
+        {
+          "en": "Emma는 Lisa를 응원하는 많은 청중을 보았다.",
+          "ko": "(C)",
+          "why": "일치. Emma saw a large audience cheering for Lisa."
+        },
+        {
+          "en": "Emma는 대회에서 2등을 차지했다.",
+          "ko": "(C)",
+          "why": "정답(불일치). Emma got first place, not Lisa — 2등이 아니라 1등이에요."
+        },
+        {
+          "en": "Emma는 단독 콘서트를 할 기회를 얻었다.",
+          "ko": "(D)",
+          "why": "일치. got a chance to have her solo concert."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "t": "관계대명사 계속적 용법 + 과거완료",
+      "ex": "Lisa, who went to the same high school with her, had quickly become famous with powerful performances.",
+      "d": "콤마 사이 who 절이 Lisa 를 덧붙여 설명해요. Emma가 질투한 시점보다 먼저 유명해졌으니 had become."
+    },
+    {
+      "t": "감각동사 feel + 형용사 + 분사구문",
+      "ex": "Emma felt jealous watching Lisa's success.",
+      "d": "feel 뒤에는 형용사 jealous. watching ~ 은 '~을 보면서'라는 분사구문이에요."
+    },
+    {
+      "t": "spend + 시간 + -ing / 분사구문",
+      "ex": "She spent months preparing her masterpiece of a performance, hoping this would finally be her opportunity to shine.",
+      "d": "spend 시간 -ing = ~하는 데 시간을 쓰다(to prepare ✗). hoping ~ 은 동시 동작의 분사구문."
+    },
+    {
+      "t": "지각동사 + 목적어 + -ing / cannot help but",
+      "ex": "Emma saw a large audience cheering for Lisa. She couldn't help but compare herself to Lisa.",
+      "d": "see + 목적어 + -ing. cannot help but + 동사원형 = ~하지 않을 수 없다. 주어와 같은 사람이라 재귀대명사 herself."
+    },
+    {
+      "t": "현재완료 수동 / 현재완료 진행",
+      "ex": "I've always been moved by your effort and have been supporting you all along.",
+      "d": "감동을 '받은' 쪽이라 have been moved(수동), 응원을 '해 온' 쪽이라 have been supporting(진행). 모양이 비슷해 어법 문제로 내기 좋아요."
+    },
+    {
+      "t": "사역동사 make / 독립분사구문",
+      "ex": "These words made Emma feel embarrassed at her jealousy. ... They hugged warmly, their bond strengthened.",
+      "d": "make + 목적어 + 동사원형. their bond (being) strengthened 는 주어가 다른 분사구문이고, 유대는 '강해지는' 쪽이라 과거분사예요."
+    }
+  ],
+  "vocab": [
+    [
+      "talented",
+      "재능 있는"
+    ],
+    [
+      "vocalist",
+      "성악가, 가수"
+    ],
+    [
+      "struggle to",
+      "~하려고 애쓰다"
+    ],
+    [
+      "gain recognition",
+      "인정받다"
+    ],
+    [
+      "jealous",
+      "질투하는"
+    ],
+    [
+      "competition",
+      "대회"
+    ],
+    [
+      "capital city",
+      "수도"
+    ],
+    [
+      "masterpiece",
+      "걸작"
+    ],
+    [
+      "congratulate",
+      "축하하다"
+    ],
+    [
+      "dedication",
+      "헌신"
+    ],
+    [
+      "pay off",
+      "결실을 얻다"
+    ],
+    [
+      "bothered",
+      "신경 쓰는"
+    ],
+    [
+      "grateful",
+      "감사하는"
+    ],
+    [
+      "all along",
+      "줄곧, 내내"
+    ],
+    [
+      "cannot help but",
+      "~하지 않을 수 없다"
+    ],
+    [
+      "pour A into B",
+      "A를 B에 쏟아붓다"
+    ],
+    [
+      "judge",
+      "심사위원"
+    ],
+    [
+      "evaluate",
+      "평가하다"
+    ],
+    [
+      "embarrassed",
+      "부끄러운"
+    ],
+    [
+      "jealousy",
+      "질투"
+    ],
+    [
+      "inspired",
+      "영감을 받은"
+    ],
+    [
+      "bond",
+      "유대"
+    ]
+  ],
+  "summary": {
+    "en": "Emma, who had been jealous of Lisa, won the competition and, moved by Lisa's sincere congratulations, became her supportive friend.",
+    "ko": "Lisa를 질투하던 Emma는 대회에서 우승했고, Lisa의 진심 어린 축하에 감동하여 서로 응원하는 친구가 되었다."
+  },
+  "writing": {
+    "en": "These words made Emma feel embarrassed at her jealousy.",
+    "ko": "이 말은 Emma가 자신의 질투심에 부끄러움을 느끼게 했다."
+  },
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 43~45번 정답은?",
+      "43번 ② (C)-(B)-(D), 44번 ② (b), 45번 ④예요."
+    ],
+    [
+      "44번에서 (b)만 다른 이유는?",
+      "Emma를 축하하며 결과에 연연하지 않는 듯했던 사람은 Lisa예요. 나머지 (a)(c)(d)(e)는 모두 Emma예요."
+    ],
+    [
+      "45번 ④는 왜 틀린가요?",
+      "본문에 Emma got first place, not Lisa 라고 나와요. Emma는 2등이 아니라 1등을 했어요."
+    ]
+  ]
+}
