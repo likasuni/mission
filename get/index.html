@@ -17,6 +17,11 @@
 .gt-label { font-weight: 700; color: var(--navy); font-size: 1.05rem; margin: 4px 0 14px; word-break: keep-all; }
 .gt-open { display: block; width: 100%; max-width: 360px; margin: 0 auto; padding: 16px 18px; font-size: 1.1rem; box-sizing: border-box; }
 .gt-tip { margin-top: 12px; }
+/* 받은 뒤 한 장 더 (2026-12-07 원장님): PDF 버튼 아래 해설·전자책 큰 버튼 (광고 아님) */
+.gt-one { margin: 18px auto 0; padding-top: 16px; border-top: 1px dashed #e3e7ef; max-width: 360px; }
+.gt-one small { display: block; margin-bottom: 8px; color: var(--muted); font-size: .88rem; }
+.gt-one .btn { display: block; padding: 14px 16px; font-size: 1.02rem; box-sizing: border-box; }
+.gt-push { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-top: 12px; padding: 10px 12px; border-radius: 10px; background: #eef6fc; border: 1px solid #cfe6f5; font-size: .92rem; font-weight: 700; color: var(--navy-d); }
 .gt-next h3 { margin: 0 0 4px; }
 .gt-next .gt-links { display: grid; gap: 10px; margin-top: 12px; }
 .gt-next .gt-links .btn { display: block; text-align: center; padding: 13px 14px; box-sizing: border-box; }
@@ -34,6 +39,7 @@
 <p class="gt-label" id="lbl"></p>
 <p><a class="btn btn-gold gt-open" id="go" href="#">PDF 열기</a></p>
 <p class="muted" id="msg"></p>
+<p class="gt-one" id="one" style="display:none"></p>
 <p class="meta gt-tip" id="tip">카카오톡 안에서 파일이 안 열리면 오른쪽 위 메뉴(⋮)에서 <b>다른 브라우저로 열기</b>를 눌러 주세요.</p>
 </div>
 
@@ -41,6 +47,7 @@
 <h3>이어서 공부하기</h3>
 <p class="meta" id="next-sub">받은 자료와 같이 보면 좋아요.</p>
 <div class="gt-links" id="links"></div>
+<div class="push-ask gt-push" id="pa" style="display:none"><span>새 회차 해설이 올라오면 알려 드릴까요?</span><button type="button" class="btn btn-navy btn-sm push-btn">알림 켜기</button></div>
 </div>
 
 
@@ -89,17 +96,21 @@
     var q = info.query || {}, html = '';
     if (info.kind === 'moe' && q.y && +q.m === 0) { // 수능 (y = 학년도, 2026-11-20~)
       var sr = '/suneung/' + q.y + '/eng/';
-      html += btn('btn-navy', sr + q.n + '/', q.n + '번 문항 해설 보기 (있으면)', 'post');
+      lists().then(function (L) {
+        var k = 'moe-g3-' + q.y + '-0-' + q.n, e = L[0][k], po = L[1][k];
+        one(e ? btn('btn-navy', e, q.n + '번 전자책 화면으로 바로 보기', 'ebook') : po ? btn('btn-navy', po, q.n + '번 문항 해설 보기', 'post') : btn('btn-navy', sr, '수능 영어 해설·자료 보기', 'round'), e || po ? '다운로드 없이 화면으로도 볼 수 있어요' : '같은 시험 해설을 화면으로 볼 수 있어요');
+      });
       html += btn('btn-line', sr, q.y + '학년도 수능 영어 자료 보기', 'round');
       html += btn('btn-line', '/notes/?g=3&y=' + q.y + '&m=0', '같은 수능 다른 번호 받기', 'more');
       show(html, q.y + '학년도 수능 영어 ' + q.n + '번을 받았어요. 같은 시험 자료를 이어서 볼 수 있어요.');
     } else if (info.kind === 'moe' && q.g && q.y && q.m) {
       var round = '/moe/go' + q.g + '/' + q.y + '-' + pad(q.m) + '/eng/';
       var name = q.y + '년 ' + q.m + '월 고' + q.g;
-      fetch('/notes/view/list.json', { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }).then(function (eb) {
-        var e = eb['moe-g' + q.g + '-' + q.y + '-' + q.m + '-' + q.n];
-        if (e) html += btn('btn-navy', e, '' + q.n + '번 전자책 보기 (화면으로 바로)', 'ebook') + btn('btn-line', e.replace('#ebook', ''), q.n + '번 문항 해설 보기', 'post');
-        html += btn('btn-line', round, name + ' 영어 회차 자료 보기', 'round');
+      lists().then(function (L) {
+        var k = 'moe-g' + q.g + '-' + q.y + '-' + q.m + '-' + q.n, e = L[0][k], po = L[1][k];
+        one(e ? btn('btn-navy', e, q.n + '번 전자책 화면으로 바로 보기', 'ebook') : po ? btn('btn-navy', po, q.n + '번 문항 해설 보기', 'post') : btn('btn-navy', round, name + ' 영어 해설·자료 보기', 'round'), e || po ? '다운로드 없이 화면으로도 볼 수 있어요' : '같은 회차 해설을 화면으로 볼 수 있어요');
+        if (e && po) html += btn('btn-line', po, q.n + '번 문항 해설 보기', 'post');
+        if (e || po) html += btn('btn-line', round, name + ' 영어 회차 자료 보기', 'round');
         html += btn('btn-line', '/notes/?g=' + q.g + '&y=' + q.y + '&m=' + q.m, '같은 회차 다른 번호 받기', 'more');
         show(html, name + ' 영어 ' + q.n + '번을 받았어요. 같은 회차 자료를 이어서 볼 수 있어요.');
       });
@@ -124,7 +135,11 @@
       show(btn('btn-line', '/notes/', '다른 자료 요청하기', 'more'));
     }
   }
+  function getj(u) { return fetch(u, { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); }
+  function lists() { return Promise.all([getj('/notes/view/list.json'), getj('/notes/view/posts.json')]); }
+  function one(html, sub) { var o = document.getElementById('one'); o.innerHTML = '<small>' + sub + '</small>' + html; o.style.display = ''; }
   function show(html, sub) {
+    setTimeout(function () { var P = window.likaPush, pa = document.getElementById('pa'); if (pa && P && P.supported && !P.isOn()) pa.style.display = ''; }, 1500);
     document.getElementById('links').innerHTML = html;
     if (sub) document.getElementById('next-sub').textContent = sub;
     document.getElementById('next').style.display = '';
@@ -155,6 +170,7 @@
   addEventListener('load', function () { setTimeout(function () { if (window.adsbygoogle && window.adsbygoogle.loaded) return; document.querySelectorAll('.ad-slot').forEach(function (d) { d.style.display = 'none'; }); }, 8000); });
 })();
 </script>
+<script src="/push.js?v=9" defer></script>
 <!-- 방문자 수: build.py VISIT_JS 와 같게 -->
 <script>
 (function () { try {

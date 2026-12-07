@@ -499,7 +499,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
 /* 로그인·댓글 기능은 필요할 때만 불러옴: 로그인했던 회원 / 댓글 영역 근처까지 스크롤 / 로그인 버튼 클릭 */
 (function () {{
   if (location.pathname.indexOf('/notes') === 0 && location.hash === '#etc-req') {{ location.replace('/#talk'); return; }}  /* 옛 기타 자료 요청 → 자료 문의 (2026-11-14) */
-  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=6', '/lib.js?v=68'];
+  var done = false, after = null, srcs = ['https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.58.0/dist/umd/supabase.js', '/common.js?v=6', '/lib.js?v=69'];
   function next(i) {{ if (i >= srcs.length) {{ if (after) after(); return; }} var s = document.createElement('script'); s.src = srcs[i]; s.onload = function () {{ next(i + 1); }}; document.body.appendChild(s); }}
   function go() {{ if (!done) {{ done = true; next(0); }} }}
   window.lazyLogin = function () {{ after = function () {{ showLogin(); }}; if (done) {{ if (window.showLogin) showLogin(); }} else go(); }};
@@ -2053,6 +2053,9 @@ open(os.path.join(ROOT, 'rss.xml'), 'w').write(
     + '</channel></rss>')
 open(os.path.join(ROOT, 'robots.txt'), 'w').write(f'User-agent: *\nAllow: /\nDisallow: /admin.html\nDisallow: /get/\nDisallow: /notes/pv/\nDisallow: /my/\nSitemap: {SITE}/sitemap.xml\n')
 json.dump(EBOOK, open(os.path.join(ROOT, 'notes', 'view', 'list.json'), 'w'), sort_keys=True)  # [전자책 보기] 버튼용
+# 해설 주소 목록 (번호 키 → 해설 주소, 세트는 번호마다): 받기 화면·요청 직후 화면의 '해설 보기' 큰 버튼용 (2026-12-07 원장님: 받은 뒤 한 장 더)
+json.dump({nv_key(p['k'], x): post_url(p) for p in POSTS if p['subj'] == '영어' for x in range(p['n'], p.get('n2', p['n']) + 1)},
+          open(os.path.join(ROOT, 'notes', 'view', 'posts.json'), 'w'), sort_keys=True)
 # 분석노트 미리보기 목록 (notes/pv/*.jpg → index.json, 첫 화면 '받을 수 있어요' 칸의 [미리보기] 버튼이 읽음)
 _pvd = os.path.join(ROOT, 'notes', 'pv'); os.makedirs(_pvd, exist_ok=True)
 json.dump(sorted(_ud.normalize('NFC', f[:-4]) for f in os.listdir(_pvd) if f.endswith('.jpg')), open(os.path.join(_pvd, 'index.json'), 'w'))  # macOS 가 한글 파일 이름을 자모 분리(NFD)로 돌려줄 수 있어 NFC 로 맞춤 (화면의 키와 같게)
