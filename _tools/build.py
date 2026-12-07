@@ -638,7 +638,8 @@ for idx, k in enumerate(keys_sorted):
                 + ('<section class="card en-sec" id="var"><h2>변형문제 <small>무료 · 번호별 전체 공개</small></h2><div class="nbs">'
                    + ''.join(f'<a class="nb var" href="{view(i)}" target="_blank" rel="noopener">{e(n)}번</a>' for n, i in vs0) + '</div></section>'
                    if vs0 else '<section class="card en-sec" id="var"><h2>변형문제</h2><p class="muted">이 회차 변형문제는 준비 중이에요.</p></section>') + ad()
-                + (f'<section class="card en-sec" id="words"><h2>영어 단어 총정리</h2>' + vwbh + f'<p class="muted">이 회차 18~45번 지문의 핵심 어휘를 한 장에 정리했어요.</p><div class="dl"><a href="{view(wd)}" target="_blank" rel="noopener">미리보기</a><a href="{down(wd)}" rel="noopener">다운로드</a></div>' + _seqh + '</section>'
+                + (('<section class="card en-sec" id="words"><h2>영어 단어</h2>' + vwbh + _seqh + '</section>') if _seqh  # 순차 단어학습이 있는 회차는 기존 단어 총정리(미리보기·다운로드)를 뺌 (2026-12-07 원장님: 둘이 붙어 있어 헷갈림)
+                   else f'<section class="card en-sec" id="words"><h2>영어 단어 총정리</h2>' + vwbh + f'<p class="muted">이 회차 18~45번 지문의 핵심 어휘를 한 장에 정리했어요.</p><div class="dl"><a href="{view(wd)}" target="_blank" rel="noopener">미리보기</a><a href="{down(wd)}" rel="noopener">다운로드</a></div>' + _seqh + '</section>'
                    if wd else '<section class="card en-sec" id="words"><h2>영어 단어 총정리</h2>' + vwbh + ('' if (vwbh or _seqh) else '<p class="muted">이 회차 단어 자료는 준비 중이에요.</p>') + _seqh + '</section>'))
         if s == '영어':
             pre = f' data-y="{s_year(k)}" data-m="{k[3]}" data-g="{k[1]}"' if k[0] == 'moe' else f' data-y="{k[2]}" data-m="0" data-g="3"'  # 수능: m=0, y=학년도 (2026-11-20~)
