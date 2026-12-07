@@ -1,0 +1,213 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 21,
+  "type": "함축 의미",
+  "points": 3,
+  "answer": 4,
+  "topic": "텃밭 재배자는 본래 불안정한 상태(채소 최대 생산)를 계속 개입해 붙잡아 둔다",
+  "date": "2026-12-30",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 21번",
+    "2025 3월 고2 영어 21번 해설",
+    "고2 3월 모의고사 21번 정답",
+    "2025 고2 3모 영어 21번",
+    "고2 모의고사 함축 의미",
+    "keeping the ball on a slope",
+    "ecosystem states 텃밭 지문"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 21번은 밑줄 친 keeping the ball on a slope(경사면 위에 공을 잡아 두기)의 뜻을 묻는 3점 문항이에요. 채소 생산을 최대로 하는 상태는 생태계에 본래 불안정해서 재배자가 계속 개입해 붙잡아 둔다는 뜻이라 정답은 ④ maintaining an unstable ecosystem for high vegetable yield(높은 채소 수확을 위해 불안정한 생태계를 유지하기)예요.",
+  "flow": [
+    [
+      "도입",
+      "텃밭이 있는 사람이면 생태계 상태라는 개념을 알 것이다. 텃밭은 재배자가 특정 상태(과일·채소 생산 최대화)로 유지하려는 작은 생태계다."
+    ],
+    [
+      "개입",
+      "재배자는 잡초를 뽑고 살충제를 뿌리고 울타리를 치며 거의 항상 생태계에 개입한다."
+    ],
+    [
+      "밑줄",
+      "채소 성장 최대화는 생태계에 본질적으로 불안정한 상태라서, 재배자는 경사면 위에 공을 잡아 두고 있는 셈이다."
+    ],
+    [
+      "결과",
+      "하루라도 개입을 멈추면 밭은 더 안정된 상태로 옮겨 가고, 다른 식물과 야생 동물 때문에 수확량이 줄어든다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Since maximizing vegetable growth is an inherently unstable state for the ecosystem, the grower is effectively keeping the ball on a slope.",
+      "ko": "채소의 성장을 극대화하는 것은 생태계에게는 본질적으로 불안정한 상태이기 때문에, 재배자는 사실상 경사면 위에 공을 잡아 두고 있는 것이다.",
+      "note": "근거 1. Since 절이 밑줄의 이유예요. 경사면의 공 = 불안정한 상태, 잡아 두기 = 유지하기."
+    },
+    {
+      "en": "If the grower stops intervening, even for a day, the ecosystem, that small patch of ground, will naturally begin to shift to a more stable state.",
+      "ko": "만약 단 하루만이라도 재배자가 개입을 멈춘다면, 그 생태계, 즉 그 땅의 작은 밭은 자연히 더 안정된 상태로 변화하기 시작할 것이다.",
+      "note": "근거 2. 손을 놓으면 공이 굴러 내려가듯 안정된 상태로 간다는 비유의 뒷부분이에요."
+    },
+    {
+      "en": "The garden is a small ecosystem that the grower attempts to keep in a specific state, namely the maximization of fruit and vegetable production.",
+      "ko": "텃밭은 재배자가 특정한 상태, 즉 과일과 채소 생산의 극대화를 유지하려고 애쓰는 작은 생태계이다.",
+      "note": "근거 3. 무엇을 위해 붙잡아 두는지(높은 수확)를 알려 줘요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "improving the garden's environment without human intervention",
+      "ko": "사람의 개입 없이 텃밭 환경 개선하기",
+      "why": "반대예요. 재배자는 거의 항상 개입하고(intervening) 있어요."
+    },
+    {
+      "en": "altering the ecosystem of the garden to maximize its stability",
+      "ko": "안정성을 최대화하도록 텃밭 생태계 바꾸기",
+      "why": "재배자가 붙잡는 상태는 안정이 아니라 불안정한 상태예요. 안정은 개입을 멈췄을 때 생겨요."
+    },
+    {
+      "en": "balancing increased plant diversity with ecosystem stability",
+      "ko": "식물 다양성과 생태계 안정의 균형",
+      "why": "재배자는 원치 않는 식물을 뽑아요. 다양성을 늘리는 게 아니에요."
+    },
+    {
+      "en": "maintaining an unstable ecosystem for high vegetable yield",
+      "ko": "높은 채소 수확을 위해 불안정한 생태계 유지하기",
+      "why": "정답. 불안정한 상태(unstable state)를 개입으로 유지해서 채소 생산을 최대로 해요."
+    },
+    {
+      "en": "boosting the harmonious growth of plants in the wild",
+      "ko": "야생에서 식물이 조화롭게 자라도록 돕기",
+      "why": "텃밭 이야기이고, 야생은 개입을 멈췄을 때 밀고 들어오는 쪽이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "목적격 관계대명사 that + keep A in B",
+      "ex": "a small ecosystem that the grower attempts to keep in a specific state",
+      "d": "that 은 keep 의 목적어 역할. keep A in a state = A를 어떤 상태로 유지하다."
+    },
+    {
+      "t": "stop + V-ing vs stop + to V",
+      "ex": "If the grower stops intervening, even for a day",
+      "d": "stop V-ing = ~하던 것을 멈추다. stop to V 는 '~하려고 멈추다'라 뜻이 달라져요."
+    },
+    {
+      "t": "stop A from V-ing",
+      "ex": "fence off the patch to stop insects and other animals from consuming the vegetables",
+      "d": "A가 ~하지 못하게 막다. keep·prevent A from V-ing 와 같은 꼴이에요."
+    },
+    {
+      "t": "동명사 주어 + 단수 동사",
+      "ex": "Since maximizing vegetable growth is an inherently unstable state",
+      "d": "동명사구 주어는 단수 취급이라 is."
+    },
+    {
+      "t": "as 이유 접속사 + 복수 주어",
+      "ex": "as other plants crowd out the vegetables and wildlife consume the produce",
+      "d": "as = ~하기 때문에. wildlife 는 집합 명사라 여기선 복수 동사 consume 이 쓰였어요. produce 는 명사(농산물)예요."
+    }
+  ],
+  "vocab": [
+    [
+      "ecosystem",
+      "생태계"
+    ],
+    [
+      "state",
+      "상태"
+    ],
+    [
+      "attempt to",
+      "~하려고 애쓰다"
+    ],
+    [
+      "namely",
+      "즉"
+    ],
+    [
+      "maximization",
+      "극대화"
+    ],
+    [
+      "intervene",
+      "개입하다"
+    ],
+    [
+      "dynamics",
+      "역학 관계"
+    ],
+    [
+      "insecticide",
+      "살충제"
+    ],
+    [
+      "fence off",
+      "울타리를 치다"
+    ],
+    [
+      "patch",
+      "(작은) 밭"
+    ],
+    [
+      "consume",
+      "먹다, 소비하다"
+    ],
+    [
+      "inherently",
+      "본질적으로"
+    ],
+    [
+      "unstable",
+      "불안정한"
+    ],
+    [
+      "effectively",
+      "사실상"
+    ],
+    [
+      "slope",
+      "경사면"
+    ],
+    [
+      "shift",
+      "바뀌다, 옮겨 가다"
+    ],
+    [
+      "yield",
+      "수확(량)"
+    ],
+    [
+      "crowd out",
+      "밀어내다"
+    ],
+    [
+      "wildlife",
+      "야생 동물"
+    ],
+    [
+      "produce",
+      "농작물(명사)"
+    ]
+  ],
+  "summary": {
+    "en": "A vegetable garden is kept in an unstable, high-yield state only because the grower keeps intervening; without that, it shifts to a more stable state.",
+    "ko": "텃밭은 재배자가 계속 개입하기 때문에만 수확이 많은 불안정한 상태로 유지되며, 개입이 없으면 더 안정된 상태로 옮겨 간다."
+  },
+  "writing": {
+    "en": "Since maximizing vegetable growth is an inherently unstable state for the ecosystem, the grower is effectively keeping the ball on a slope.",
+    "ko": "채소 성장을 극대화하는 것은 생태계에 본질적으로 불안정한 상태이므로, 재배자는 사실상 경사면 위에 공을 잡아 두고 있는 것이다."
+  },
+  "tip": "함축 의미 문제는 밑줄 바로 앞 Since·because 절에서 비유의 뜻을 찾으세요. 경사면의 공은 손을 놓으면 굴러 내려가요. 즉 '불안정한 것을 힘써 붙잡아 둔다'예요. 선택지에서 stable 과 unstable 중 어느 쪽을 유지하는지 꼭 확인하세요. ②는 단어만 바꿔 놓은 함정이에요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 21번 정답은?",
+      "④ maintaining an unstable ecosystem for high vegetable yield 예요. 채소 최대 생산은 불안정한 상태라 계속 개입해서 유지한다는 뜻이에요."
+    ],
+    [
+      "2025 3월 고2 21번은 어떤 유형인가요?",
+      "밑줄 친 어구 keeping the ball on a slope 가 뜻하는 바를 고르는 함축 의미 문항(3점)이에요."
+    ],
+    [
+      "② altering the ecosystem ... to maximize its stability 는 왜 틀렸나요?",
+      "재배자가 최대화하는 건 안정성이 아니라 채소 생산이에요. 생태계는 개입을 멈출 때 오히려 더 안정된 상태로 가요."
+    ]
+  ]
+}

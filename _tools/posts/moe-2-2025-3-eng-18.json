@@ -1,0 +1,209 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 18,
+  "type": "목적",
+  "points": 2,
+  "answer": 5,
+  "topic": "아파트 관리 공지: 복도에 둔 개인 물품을 4월 14일까지 치워 달라는 요청",
+  "date": "2026-12-29",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 18번",
+    "2025 3월 고2 영어 18번 해설",
+    "고2 3월 모의고사 18번 정답",
+    "2025 고2 3모 영어 18번",
+    "고2 모의고사 목적 찾기",
+    "keep all hallways free of personal belongings",
+    "Hilltop Apartment 공지문"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 18번은 Hilltop 아파트 주민에게 보낸 공지문의 목적을 묻는 문항이에요. 소방 안전 규정에 따라 복도에 놓인 개인 물품을 4월 14일까지 치워 달라고 요청하는 글이라 정답은 ⑤ '복도에 놓인 개인 물품을 치울 것을 요청하려고'예요.",
+  "flow": [
+    [
+      "근거 규정",
+      "소방 안전 규정에 따라 모든 복도에 자전거·상자·작은 가구 같은 개인 물품이 없어야 한다."
+    ],
+    [
+      "이유",
+      "복도는 비상시 중요한 대피 통로라서 무엇이든 놓여 있으면 길을 막아 심각한 위험이 된다."
+    ],
+    [
+      "요청(목적)",
+      "모든 주민의 안전을 위해 복도의 개인 물품을 4월 14일 월요일까지 치워 달라."
+    ],
+    [
+      "마무리",
+      "따르지 않으면 벌금이 있을 수 있음을 알리고 협조에 감사한다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "To ensure the safety of all residents, we request that any personal items placed in the hallways be removed by Monday, April 14th.",
+      "ko": "모든 주민의 안전을 보장하기 위해, 복도에 놓인 모든 개인 물품을 4월 14일 월요일까지 치워 주시기를 요청드립니다.",
+      "note": "정답 근거. we request that ~ 이 글의 목적 문장이에요. ⑤와 그대로 겹쳐요."
+    },
+    {
+      "en": "In accordance with fire safety regulations, it is essential to keep all hallways free of personal belongings such as bicycles, boxes, and small furniture.",
+      "ko": "소방 안전 규정에 따라 모든 복도에는 자전거, 상자, 작은 가구와 같은 개인 물품이 없도록 하는 것이 중요합니다.",
+      "note": "요청의 배경이에요. small furniture 만 보고 ② '소형 가구 분리 배출'로 가면 안 돼요."
+    },
+    {
+      "en": "Please note that not following this may result in penalties.",
+      "ko": "이를 따르지 않는 것은 벌금으로 이어질 수 있다는 점을 유의해 주시기 바랍니다.",
+      "note": "벌금은 '부과될 수 있다'는 경고예요. 이미 부과됐다는 ③과 달라요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "화재 발생 시 대피 요령을 안내하려고",
+      "ko": "화재 시 대피 요령 안내",
+      "why": "evacuation routes 는 복도를 비워야 하는 이유로만 나와요. 대피 방법을 알려 주는 글이 아니에요."
+    },
+    {
+      "en": "소형 가구의 분리 배출 방법을 공지하려고",
+      "ko": "소형 가구 분리 배출",
+      "why": "small furniture 는 복도에 두면 안 되는 물건의 예일 뿐이에요. 버리는 방법은 없어요."
+    },
+    {
+      "en": "소방 안전 규정 위반으로 벌금이 부과되었음을 알리려고",
+      "ko": "벌금 부과 통보",
+      "why": "may result in penalties 는 앞으로 생길 수 있는 일이에요. 이미 부과된 게 아니에요."
+    },
+    {
+      "en": "주인 없이 방치된 물품이 폐기되었음을 통보하려고",
+      "ko": "방치 물품 폐기 통보",
+      "why": "물품을 치워 달라고 요청하는 글이지, 폐기했다는 통보가 아니에요."
+    },
+    {
+      "en": "복도에 놓인 개인 물품을 치울 것을 요청하려고",
+      "ko": "복도 개인 물품 치우기 요청",
+      "why": "정답. we request that any personal items placed in the hallways be removed 가 목적 문장이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "keep + 목적어 + 형용사구",
+      "ex": "it is essential to keep all hallways free of personal belongings",
+      "d": "keep A free of B = A에 B가 없도록 하다. free 는 목적격보어(형용사)예요. it 은 가주어, to keep ~ 이 진주어예요."
+    },
+    {
+      "t": "request that + 주어 + (should) 동사원형",
+      "ex": "we request that any personal items placed in the hallways be removed",
+      "d": "요구·요청 동사(request, ask, insist, suggest) 뒤 that절은 (should) 동사원형. 그래서 are removed 가 아니라 be removed 예요."
+    },
+    {
+      "t": "과거분사 후치 수식",
+      "ex": "any personal items placed in the hallways",
+      "d": "items 가 '놓인' 쪽이라 과거분사 placed. placing 으로 바꾸면 틀려요."
+    },
+    {
+      "t": "주어 + 과거분사구 + 동사",
+      "ex": "anything left there could block the way and pose serious safety risks",
+      "d": "anything 을 left there 가 꾸미고, 동사 could block 과 pose 가 and 로 병렬이에요."
+    },
+    {
+      "t": "동명사 주어 (부정)",
+      "ex": "not following this may result in penalties",
+      "d": "not 은 동명사 앞에 써요. 동명사 주어는 단수 취급, result in = ~을 낳다(결과)."
+    }
+  ],
+  "vocab": [
+    [
+      "resident",
+      "주민"
+    ],
+    [
+      "in accordance with",
+      "~에 따라"
+    ],
+    [
+      "regulation",
+      "규정"
+    ],
+    [
+      "essential",
+      "필수적인, 중요한"
+    ],
+    [
+      "hallway",
+      "복도"
+    ],
+    [
+      "belongings",
+      "소지품, 물품"
+    ],
+    [
+      "serve as",
+      "~의 역할을 하다"
+    ],
+    [
+      "critical",
+      "중요한"
+    ],
+    [
+      "evacuation route",
+      "대피 통로"
+    ],
+    [
+      "emergency",
+      "비상"
+    ],
+    [
+      "block",
+      "막다"
+    ],
+    [
+      "pose a risk",
+      "위험을 야기하다"
+    ],
+    [
+      "ensure",
+      "보장하다"
+    ],
+    [
+      "remove",
+      "치우다, 제거하다"
+    ],
+    [
+      "note",
+      "유의하다"
+    ],
+    [
+      "result in",
+      "~을 낳다, ~로 이어지다"
+    ],
+    [
+      "penalty",
+      "벌금, 처벌"
+    ],
+    [
+      "cooperation",
+      "협조"
+    ],
+    [
+      "maintain",
+      "유지하다"
+    ]
+  ],
+  "summary": {
+    "en": "The apartment management asks residents to remove their personal items from the hallways by April 14th for fire safety.",
+    "ko": "아파트 관리 측은 소방 안전을 위해 주민들에게 4월 14일까지 복도에서 개인 물품을 치워 달라고 요청한다."
+  },
+  "writing": {
+    "en": "We request that any personal items placed in the hallways be removed by Monday, April 14th.",
+    "ko": "복도에 놓인 모든 개인 물품을 4월 14일 월요일까지 치워 주시기를 요청드립니다."
+  },
+  "tip": "목적 문제는 request, ask, would like to 같은 요청 표현을 찾으면 돼요. 이 공지는 'we request that ~ be removed' 한 문장이 목적이에요. small furniture, penalties 처럼 단어 하나로 만든 ②·③에 걸리지 마세요. request that 뒤 be removed(동사원형)는 어법 문제로도 잘 나와요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 18번 정답은?",
+      "⑤ '복도에 놓인 개인 물품을 치울 것을 요청하려고'예요. we request that any personal items placed in the hallways be removed 가 목적 문장이에요."
+    ],
+    [
+      "2025 3월 고2 18번은 어떤 유형인가요?",
+      "아파트 주민 대상 공지문의 목적을 고르는 유형(2점)이에요."
+    ],
+    [
+      "왜 are removed 가 아니라 be removed 인가요?",
+      "request 처럼 요청을 뜻하는 동사 뒤 that절에는 (should) + 동사원형을 써요. should 가 빠지고 be removed 만 남은 거예요."
+    ]
+  ]
+}
