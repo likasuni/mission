@@ -468,6 +468,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
 <meta property="og:description" content="{e(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{og_image or SITE + '/og.png'}">
+<meta name="robots" content="max-image-preview:large">
 <meta name="google-site-verification" content="BckdSBCPVseYvq2HonB5Q7G9pfCOG10GZvoCOIoK4sk">
 <meta name="naver-site-verification" content="7e1745db79feaa04ab25201be2de4645c4641c34">
 <link rel="icon" href="/favicon.png">
@@ -736,7 +737,11 @@ for p in POSTS:
     # 검색 결과에 정답 번호는 내지 않음 (2026-11-27 원장님: 결과만 보고 떠나지 않게 — 정답은 페이지 안 표에)
     _ld = _re.sub('^' + _re.escape(nm) + '[은는]\\s*', '', p['lead'])
     _ld = _re.sub(r'\s*[^.]*(정답은|[①②③④⑤])[^.]*\.', '', _ld).strip()
-    desc = f'{nm}({p["type"]}) 정답 근거와 오답 이유, 구문·어휘 분석. ' + _ld
+    # 줄임말 (2026-12-07 원장님: 네이버 유입 검색어 '2026 고2 10모 영어 21번' 꼴) — 설명문과 본문 첫 줄에 한 번씩, 제목은 그대로
+    _al = f'{k[2] - 1} 수능 영어 {post_no(p)}번' if k[0] == 'sn' else f'{s_year(k)} 고{k[1]} {k[3]}모 영어 {post_no(p)}번'
+    desc = f'{_al} 해설. {nm}({p["type"]}) 정답 근거와 오답 이유, 구문·어휘 분석. ' + _ld
+    _ogf = f"og/p/{p['exam']}-{post_no(p).replace('~', '-')}.jpg"  # 문항별 대표 그림 (_tools/post_og.js 가 만듦, 없으면 og.png)
+    _og = f'{SITE}/{_ogf}' if os.path.exists(os.path.join(ROOT, _ogf)) else None
     h1 = f'{nm} 해설·분석 · {p["type"]} {ans_s}'
     flow = ''.join(f'<li><b>{e(a)}</b> {e(b)}</li>' for a, b in p.get('flow', []))
     def _ev(q): return ''.join(f'<blockquote class="ev"><p class="en">{e(x["en"])}</p><p class="ko">{e(x["ko"])}</p><p class="nt">{e(x["note"])}</p></blockquote>' for x in q.get('evidence', []))
@@ -774,7 +779,7 @@ for p in POSTS:
     vcard = (f'<div class="card"><h2>{e(nm)} 변형문제</h2><p class="muted">같은 지문으로 만든 리카수니 변형문제예요. 해설로 정리한 뒤 바로 풀어 보세요.</p>'
              f'<div class="dl"><a href="{view(vid)}" target="_blank" rel="noopener">변형문제 PDF 보기</a></div></div>') if vid else ''
     body = f'''<h1 class="page-h1">{e(h1)}</h1>
-<p class="lead">{e(p["lead"])}</p>
+<p class="lead">{e(p["lead"])} <span class="alias">흔히 '{e(_al)}'으로 찾는 문항이에요.</span></p>
 <div class="card"><table class="info">
 <tr><th>시험</th><td><a href="{subj_url(k, p['subj'])}">{e(s_name(k))} {e(sn)}</a> ({s_when(k)})</td></tr>
 <tr><th>문항</th><td>{qtd}</td></tr>
@@ -798,7 +803,9 @@ for p in POSTS:
 {post_card(others, f"{s_name(k)} {sn} 다른 문항 해설") if others else ''}'''
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": h1, "description": p['lead'], "datePublished": p['date'],
            "dateModified": LASTMOD[url], "inLanguage": "ko", "keywords": ', '.join(p.get('keywords', [])), "mainEntityOfPage": SITE + url,
-           "author": {"@type": "Person", "name": "리카수니 원장"}, "publisher": {"@type": "Organization", "name": "리카수니 자료실"}}]
+           "author": {"@type": "Person", "name": "리카수니 원장"},
+           "publisher": {"@type": "Organization", "name": "리카수니 자료실", "logo": {"@type": "ImageObject", "url": SITE + "/og.png"}}}
+          | ({"image": _og} if _og else {})]
     if p.get('faq'):
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in p['faq']]})
@@ -806,7 +813,7 @@ for p in POSTS:
               (s_url(k), s_name(k)), (subj_url(k, p['subj']), sn), (url, f'{post_no(p)}번 해설')]
     page(url, f'{nm}' + (f' ({s_alias(p["k"])})' if p['k'][0] == 'sn' else '') + f' 해설·분석 | {p["type"]} 정답 근거{vtag} - 리카수니 자료실',
          desc[:150], body, crumbs, '/posts/',
-         comments=(url.strip('/'), f'{nm} 해설'), extra_ld=ld, og_type='article')
+         comments=(url.strip('/'), f'{nm} 해설'), extra_ld=ld, og_type='article', og_image=_og)
     for q in qs if multi else []:  # 세트로 합치기 전 번호별 주소(…/41/)는 세트 페이지로 넘겨 줌
         _d = os.path.join(ROOT, subj_url(k, p['subj']).strip('/'), str(q['n']))
         os.makedirs(_d, exist_ok=True)
