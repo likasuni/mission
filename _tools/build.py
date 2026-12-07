@@ -350,7 +350,7 @@ def sale_line(x):  # 영어 회차 페이지 맨 위 작은 안내 한 줄 → /
             'border:1px solid #f3d38a;border-radius:10px;background:#fffaf0;color:#7c2d12;text-decoration:none;font-size:.92rem;line-height:1.5">'
             f'<b style="color:#b42318">기다리지 않고 바로</b><span>{e(x["title"])} 전 문항 PDF ({e(x["spec"])}) — 판매교재 보기 →</span></a>\n')
 LIM_NOTE = '<p class="lim-note"><b>하루 최대 2개</b><span class="lim-pair"><span class="lim-k">모의고사 1개</span>+<span class="lim-k">부교재 1개</span></span><small>각각 1개씩만 돼요. 모의고사 2개, 부교재 2개는 안 돼요. (요청·받기 모두, 한국 시간 자정에 다시 채워져요)</small></p>'  # 2026-11-27 원장님, lib.js LIM_NOTE 와 같게
-WB_NAV = [('/workbook/', '문법 워크북'), ('/vocab/', '어휘 워크북'), ('/academy/', '학원문법자료')]  # 학원문법자료 탭 추가 (2026-12-01 원장님) · '워크북▾' 한 메뉴로 묶음 (2026-11-30 원장님: 메뉴 줄이기) — 워크북 페이지들에선 아래 줄이 탭 역할
+WB_NAV = [('/workbook/', '문법 워크북'), ('/vocab/', '어휘 워크북'), ('/academy/', '학원문법자료'), ('/translate/', '번역')]  # 번역 탭 추가 (2026-12-08 원장님)  # 학원문법자료 탭 추가 (2026-12-01 원장님) · '워크북▾' 한 메뉴로 묶음 (2026-11-30 원장님: 메뉴 줄이기) — 워크북 페이지들에선 아래 줄이 탭 역할
 MOE_NAV = [('/english/', '자료받기'), ('/variants/', '변형문제'), ('/words/', '단어'), ('/posts/', '전자책'), ('/exams/', '전과목 기출')]  # 2026-12-01 원장님: 변형문제·단어를 아래 줄에 넣고 이름을 짧게(휴대폰 한 줄). 페이지 제목은 그대로
 #  # /posts/ = 전자책 + 문항별 해설 (옛 '수업자료')
 
@@ -2011,6 +2011,97 @@ page('/academy/', '학원문법자료 PDF – 리카수니 원장이 학원 수�
      + '<p class="mt"><a href="/workbook/"><b>문법 워크북</b></a> · <a href="/vocab/"><b>어휘 워크북</b></a>도 함께 보세요.</p>',
      [('/', '홈'), ('/academy/', '학원문법자료')], '/academy/')
 
+# ---------- 번역 /translate/ (2026-12-08 원장님: 워크북 메뉴 네 번째 탭) ----------
+# 글 파일 _tools/translate/<slug>.json → /translate/<slug>/ (date 가 미래면 그날 공개). 로그인·PDF 없이 누구나 보고 복사.
+# 칸: slug·date·kind(tech 기법 / topic 주제별 표현)·name·level·tags·title·h1·sub·desc·keywords·one·sections(h·body·head·rows)
+#     ·exprs[{en, ko, ex, ex_ko, v}]·practice[{q, a}]·tip·memo(분석노트 S 줄)·faq.
+# 예문은 모두 새로 쓴 문장 (수업 노트 원문·출처 이름 쓰지 않음). [복사]: 표현 한 줄 'en → ko', 글 아래 '분석노트용 전체 복사'는 content.txt 의 S·V 줄 형식.
+_trd = os.path.join(ROOT, '_tools', 'translate')
+TRS = sorted([json.load(open(os.path.join(_trd, f), encoding='utf-8')) for f in (sorted(os.listdir(_trd)) if os.path.isdir(_trd) else []) if f.endswith('.json')], key=lambda t: (t['date'], t['slug']), reverse=True)
+TRS = [t for t in TRS if t['date'] <= TODAY]
+TR_KIND = {'tech': '번역 기법', 'topic': '주제별 표현'}
+TR_CSS = _re.sub(r'\s+', ' ', """
+.tr-tbl td.cp,.tr-tbl th.cp{width:64px;text-align:center}
+.tr-tbl .bad{color:#b91c1c} .tr-tbl .bad::after{content:" (X)";font-weight:700}
+.tr-tbl .ex{display:block;margin-top:4px;font-size:.86rem;font-weight:400;color:#475569}
+.tr-cp{font:inherit;font-size:.8rem;font-weight:700;padding:5px 10px;border-radius:8px;border:1px solid #9cc9e6;background:#e9f5fc;color:#0074b5;cursor:pointer;white-space:nowrap}
+.tr-cp:hover{background:#d6edfa} .tr-cp.ok{background:#0074b5;border-color:#0074b5;color:#fff}
+.tr-all{border:1px solid #cfe6f5;border-radius:12px;background:#f7fbfe;padding:14px 16px}
+.tr-all pre{margin:10px 0 12px;padding:12px 14px;background:#fff;border:1px solid var(--line);border-radius:10px;font-size:.86rem;line-height:1.7;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere}
+.tr-all .tr-cp{font-size:.92rem;padding:9px 16px}
+""").strip()
+TR_JS = ('<script>(function(){function cp(t,b){function ok(){var o=b.textContent;b.textContent="복사됨";b.classList.add("ok");setTimeout(function(){b.textContent=o;b.classList.remove("ok")},1500);'
+         'try{gtag("event","tr_copy",{kind:b.dataset.k||"row"})}catch(e){}}'
+         'if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(ok,function(){fb()})}else fb();'
+         'function fb(){var a=document.createElement("textarea");a.value=t;a.style.position="fixed";a.style.opacity="0";document.body.appendChild(a);a.select();try{document.execCommand("copy");ok()}catch(e){}document.body.removeChild(a)}}'
+         'document.querySelectorAll(".tr-cp").forEach(function(b){b.addEventListener("click",function(){var t=b.dataset.t;if(b.dataset.from){t=document.getElementById(b.dataset.from).textContent}cp(t,b)})})})();</script>')
+def tr_cell(c):
+    if isinstance(c, dict):
+        if 'bad' in c: return f'<span class="bad">{e(c["bad"])}</span>'
+        return f'<span class="en">{c["en"]}</span><span class="ko">{e(c["ko"])}</span>'
+    return c
+def tr_line(x): return f'{x["en"]} → {x["ko"]}'
+def tr_note(t):  # 분석노트 content.txt 에 붙일 줄: S 기법 메모 + V 표현 줄
+    return '\n'.join(([f'S {t["memo"]}'] if t.get('memo') else []) + [f'V {x.get("v") or x["en"]}: {x["ko"]}' for x in t['exprs']])
+def tr_row(i, t):
+    srch = ' '.join([t['name'], t['sub'], t.get('title', ''), TR_KIND.get(t.get('kind'), '')] + t.get('tags', []) + t.get('keywords', [])
+                    + [x['en'] for x in t['exprs']] + [x['ko'] for x in t['exprs']]).lower()
+    return (f'<li data-s="{e(srch)}"><a href="/translate/{t["slug"]}/"><span class="no">{i}</span><span class="tx"><b>{e(t["name"])}</b>'
+            f'<small>{e(t["sub"])}</small></span><span class="tg"><i>{e(TR_KIND.get(t.get("kind"), "번역"))}</i>' + ''.join(f'<i>{e(x)}</i>' for x in t.get('tags', [])[:1]) + '</span><span class="go">보기</span></a></li>')
+for t in TRS:
+    url = f'/translate/{t["slug"]}/'
+    LASTMOD[url] = t.get('updated', t['date']); PUB[url] = t['date']
+    h = [f'<style>{MEMO_CSS}{WB_CSS}{TR_CSS}</style><article class="mm card">',
+         f'<div class="mm-tags"><span class="mm-tag bk">번역</span><span class="mm-tag">{e(TR_KIND.get(t.get("kind"), "번역"))}</span>' + ''.join(f'<span class="mm-tag">{e(x)}</span>' for x in [t['level']] + t.get('tags', [])) + '</div>',
+         f'<h1>{e(t["h1"])}</h1><p class="sub">{e(t["sub"])}</p>',
+         f'<div class="mm-one"><small>한 줄 결론</small>{t["one"]}</div>']
+    for sec in t.get('sections', []):
+        h.append(f'<h2>{e(sec["h"])}</h2>' + (f'<p>{sec["body"]}</p>' if sec.get('body') else '')
+                 + '<table class="wb-tbl tr-tbl"><thead><tr>' + ''.join(f'<th>{e(x)}</th>' for x in sec['head']) + '</tr></thead><tbody>'
+                 + ''.join('<tr>' + ''.join(f'<td>{tr_cell(c)}</td>' for c in row) + '</tr>' for row in sec['rows']) + '</tbody></table>')
+    h.append(f'<h2>{e(t.get("exprs_h", "번역 표현 모음"))}</h2><p>[복사]를 누르면 <b>영어 표현 → 자연스러운 해석</b> 한 줄이 복사돼요.</p>'
+             '<table class="wb-tbl tr-tbl"><thead><tr><th>영어 표현</th><th>자연스러운 해석</th><th class="cp">복사</th></tr></thead><tbody>'
+             + ''.join(f'<tr><td><b>{e(x["en"])}</b>' + (f'<span class="ex">{e(x["ex"])}<br>{e(x.get("ex_ko", ""))}</span>' if x.get('ex') else '')
+                       + f'</td><td>{e(x["ko"])}</td><td class="cp"><button type="button" class="tr-cp" data-t="{e(tr_line(x))}">복사</button></td></tr>' for x in t['exprs'])
+             + '</tbody></table>')
+    h.append(ad(True) + '</article>')  # 설명 상자 맨 아래 1개 (워크북과 같은 자리)
+    if t.get('practice'):
+        h.append('<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">직접 번역해 보기</h2>'
+                 '<p class="muted">먼저 직접 옮겨 본 뒤 [정답 보기]로 자연스러운 번역과 비교해 보세요.</p>'
+                 + ''.join(f'<div class="mm-q"><p>{i + 1}. {e(q["q"])}</p><details><summary>정답 보기</summary><p>{e(q["a"])}</p></details></div>' for i, q in enumerate(t['practice']))
+                 + (f'<div class="wb-tip"><b>수업에서 가장 많이 틀리는 부분</b><br>{t["tip"]}</div>' if t.get('tip') else '') + '</section>')
+    h.append(f'<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">분석노트용 전체 복사</h2><div class="tr-all">'
+             '<p style="margin:0">이 글의 기법 메모(S 줄)와 표현(V 줄)을 분석노트 형식 그대로 한 번에 복사해요. 구문 줄과 어휘 칸에 붙여 쓰세요.</p>'
+             f'<pre id="tr-all-{e(t["slug"])}">{e(tr_note(t))}</pre>'
+             f'<button type="button" class="tr-cp" data-k="all" data-from="tr-all-{e(t["slug"])}">분석노트용 전체 복사</button></div></section>')
+    if t.get('faq'):
+        h.append('<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">자주 묻는 질문</h2><div class="faq">'
+                 + ''.join(f'<details><summary>{e(q["q"])}</summary><p>{e(q["a"])}</p></details>' for q in t['faq']) + '</div></section>')
+    others = [x for x in TRS if x is not t][:4]
+    if others:
+        h.append('<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">다른 번역 글 <a href="/translate/" style="font-size:.85rem;font-weight:700">전체 목록·검색 →</a></h2><ul class="wb-list">'
+                 + ''.join(tr_row(TRS.index(x) + 1, x) for x in others) + '</ul></section>')
+    h.append(TR_JS)
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": t['h1'], "description": t['desc'], "datePublished": t['date'],
+           "dateModified": LASTMOD[url], "inLanguage": "ko", "author": {"@type": "Person", "name": "리카수니"},
+           "publisher": {"@type": "Organization", "name": "리카수니 자료실"}, "keywords": ', '.join(t.get('keywords', [])), "mainEntityOfPage": SITE + url}]
+    if t.get('faq'):
+        ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q['q'], "acceptedAnswer": {"@type": "Answer", "text": q['a']}} for q in t['faq']]})
+    page(url, f'{t["title"]} | 리카수니 자료실', t['desc'], ''.join(h),
+         [('/', '홈'), ('/translate/', '번역'), (url, t['name'])], '/translate/', comments=(f'tr-{t["slug"]}', f'{t["name"]} 번역'), extra_ld=ld, og_type='article')
+page('/translate/', '영어 번역 표현·번역 기법 – 어색한 직역 대신 자연스러운 해석 | 리카수니 자료실',
+     '리카수니 원장이 정리한 영어 번역 기법과 주제별 번역 표현. 물주구문처럼 직역하면 어색한 문장을 자연스러운 우리말로 옮기는 법과 표현을 [복사] 버튼으로 바로 가져가요.',
+     f'<style>{MEMO_CSS}{WB_CSS}{TR_CSS}</style><section class="hero"><h1>번역</h1><p>직역하면 어색한 영어 문장을 <b>자연스러운 우리말</b>로 옮기는 기법과 표현을 한 주제씩 정리했어요. '
+     '표현마다 [복사] 버튼이 있고, 글 아래 <b>분석노트용 전체 복사</b>로 해석·어휘 정리에 바로 붙여 쓸 수 있어요. 로그인 없이 누구나 볼 수 있어요.</p></section>'
+     + (f'<div class="card mm"><div class="wb-search"><input id="wb-q" type="search" placeholder="번역 표현 검색 (예: allow, 물주구문, 주범)" aria-label="번역 검색"></div>'
+        + f'<p class="meta" style="margin:0 0 6px">전체 {len(TRS)}개 · 영어 표현이나 우리말 해석으로 찾을 수 있어요.</p>'
+        + '<ul class="wb-list">' + ''.join(tr_row(i + 1, t) for i, t in enumerate(TRS)) + '</ul>'
+        + '<p class="wb-empty" id="wb-empty">찾는 번역 표현이 아직 없어요. 글 아래 댓글로 알려 주시면 정리해서 올릴게요.</p></div>' + WB_JS
+        if TRS else '<div class="card"><p class="muted">곧 첫 번역 글이 올라와요.</p></div>')
+     + '<p class="mt"><a href="/workbook/"><b>문법 워크북</b></a> · <a href="/vocab/"><b>어휘 워크북</b></a>도 함께 보세요.</p>',
+     [('/', '홈'), ('/translate/', '번역')], '/translate/')
+
 # ---------- 📦 내 자료함 /my/ (2026-11-30 원장님): 로그인한 학생이 요청·받은 자료를 한곳에서 (내용은 lib.js myPage 가 그림, 검색엔진 제외) ----------
 _WBMAP = json.dumps({w['stem']: {'s': w['slug'], 'n': w['name']} for w in WBS}, ensure_ascii=False)  # 워크북 파일 이름 → 주소·자료실 제목
 page('/my/', '내 자료함 | 리카수니 자료실', '내가 요청한 분석노트·워크북과 받은 자료를 한곳에서 확인해요.',
@@ -2034,8 +2125,9 @@ def _sm_rank(p):
     q = p.strip('/').split('/')
     if p == '/': return 0
     if q[0] == 'naesin': return 1
-    if p in ('/english/', '/posts/', '/books/', '/variants/', '/words/', '/exams/', '/notes/', '/memo/', '/news/', '/workbook/', '/vocab/', '/academy/'): return 2
+    if p in ('/english/', '/posts/', '/books/', '/variants/', '/words/', '/exams/', '/notes/', '/memo/', '/news/', '/workbook/', '/vocab/', '/academy/', '/translate/'): return 2
     if q[0] == 'workbook': return 3  # 문법 워크북
+    if q[0] == 'translate': return 3  # 번역 글
     if q[0] == 'news': return 3  # 학원 소식
     if p in ('/books/news/', '/sale/'): return 2  # 신간 소개 목록 · 판매교재
     if q[0] == 'books' and len(q) == 3 and q[1] == 'news': return 3  # 교재 소식

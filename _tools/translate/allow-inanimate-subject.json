@@ -1,0 +1,73 @@
+{
+  "slug": "allow-inanimate-subject",
+  "date": "2026-12-08",
+  "kind": "tech",
+  "no": 1,
+  "name": "allow 물주구문",
+  "level": "중·고등 해석",
+  "tags": ["물주구문", "무생물 주어", "allow"],
+  "title": "allow 물주구문 번역법 – 무생물 주어 allow를 '허용하다' 대신 자연스럽게 해석하기",
+  "h1": "allow 물주구문 번역 – '허용하다'가 아니라 '덕분에 ~할 수 있게 됐다'",
+  "sub": "사물이 주어인 allow는 '허용하다'를 버리고 '~ 덕분에 ~할 수 있다'로 — enable·make it possible·pave the way까지",
+  "desc": "무생물 주어 allow(물주구문)를 '허용하다'로 직역하면 어색해요. 주어는 '~ 덕분에', 목적어는 우리말 주어로 바꾸는 3단계 번역법과 enable·make it possible·pave the way 같은 비슷한 표현, 직접 번역해 보기 4문제를 정리했어요. 표현마다 복사 버튼이 있어요.",
+  "keywords": ["allow 물주구문", "무생물 주어 해석", "물주구문 번역", "allow 해석", "enable 해석", "pave the way for 뜻", "영어 번역 기법"],
+  "one": "사람이 아닌 것이 주어일 때 allow는 '허용하다'가 아니라 <b>'(주어) 덕분에 ~할 수 있게 되었다'</b>, <b>'~하는 길이 열렸다'</b>로 옮겨요. 주어는 부사처럼, 목적어는 우리말 주어처럼 바꿔요.",
+  "memo": "물주구문 allow: 무생물 주어 → '~ 덕분에', 목적어 → 우리말 주어, to V → '~할 수 있다'",
+  "sections": [
+    {
+      "h": "① 직역과 자연스러운 번역 비교",
+      "body": "allow를 '허용하다'로 옮기면 사물이 무언가를 허락해 준 것처럼 들려요. 같은 문장을 '덕분에'로 바꾸면 우리말답게 읽혀요.",
+      "head": ["영어 문장", "어색한 직역", "자연스러운 번역"],
+      "rows": [
+        ["Online classes allowed students to study from home.", {"bad": "온라인 수업은 학생들이 집에서 공부하도록 허용했다"}, "온라인 수업 덕분에 학생들은 집에서 공부할 수 있었다."],
+        ["The new bridge allows drivers to cross the river in five minutes.", {"bad": "새 다리는 운전자들이 5분 만에 강을 건너도록 허용한다"}, "새 다리가 생겨서 이제 5분 만에 강을 건널 수 있다."],
+        ["A part-time job allowed her to pay for her own textbooks.", {"bad": "아르바이트는 그녀가 교과서 값을 내도록 허용했다"}, "아르바이트를 한 덕분에 그녀는 교과서 값을 직접 낼 수 있었다."],
+        ["Smartphones have allowed people to stay in touch anywhere.", {"bad": "스마트폰은 사람들이 어디서나 연락하도록 허용해 왔다"}, "스마트폰이 나오면서 사람들은 어디서나 연락을 주고받을 수 있게 되었다."]
+      ]
+    },
+    {
+      "h": "② 번역 순서 3단계",
+      "body": "주어·목적어·to부정사를 차례로 바꾸면 돼요. 예문 Online classes allowed students to study from home.",
+      "head": ["단계", "하는 일", "예"],
+      "rows": [
+        ["1", "주어를 부사처럼: '~ 덕분에, ~이 생겨서, ~이 나오면서'", "Online classes → 온라인 수업 덕분에"],
+        ["2", "목적어를 우리말 주어로", "students → 학생들은"],
+        ["3", "to V를 '~할 수 있다(있었다)'로", "to study from home → 집에서 공부할 수 있었다"]
+      ]
+    },
+    {
+      "h": "③ 주어가 무엇이냐에 따라 다르게",
+      "body": "사람이 주어면 '허락하다'가 맞아요. 법·규칙이 주어일 때는 '권리'로, require는 '의무'로 옮겨요.",
+      "head": ["주어", "이렇게 옮겨요", "예문"],
+      "rows": [
+        ["사람 (부모·선생님)", "~하도록 허락하다", {"en": "My parents allowed me to go camping.", "ko": "부모님이 캠핑 가는 것을 허락해 주셨다."}],
+        ["법·규칙·제도 + allow", "~할 수 있다 (권리)", {"en": "The rule allows each student to borrow three books.", "ko": "규칙상 학생 한 명당 책을 세 권까지 빌릴 수 있다."}],
+        ["법·규칙·제도 + require", "~해야 한다 (의무)", {"en": "The school requires students to wear name tags.", "ko": "이 학교 학생은 이름표를 달아야 한다."}],
+        ["사물·기술·변화 + allow", "~ 덕분에 ~할 수 있다", {"en": "Subtitles allow viewers to enjoy foreign films.", "ko": "자막 덕분에 외국 영화도 즐길 수 있다."}]
+      ]
+    }
+  ],
+  "exprs_h": "④ 같은 방법으로 옮기는 표현",
+  "exprs": [
+    {"en": "allow A to V (사물 주어)", "v": "allow A to V", "ko": "(주어) 덕분에 A가 ~할 수 있다", "ex": "Good weather allowed us to eat outside.", "ex_ko": "날씨가 좋아서 밖에서 밥을 먹을 수 있었다."},
+    {"en": "enable A to V", "ko": "(주어) 덕분에 A가 ~할 수 있다", "ex": "The app enables parents to check their child's homework.", "ex_ko": "이 앱이 있으면 부모가 아이 숙제를 확인할 수 있다."},
+    {"en": "make it possible for A to V", "ko": "(주어) 덕분에 A가 ~할 수 있게 되다", "ex": "Cheap flights have made it possible for more families to travel abroad.", "ex_ko": "저가 항공이 생기면서 해외여행을 가는 가정이 늘었다."},
+    {"en": "pave the way for ~", "ko": "~의 길을 열다, ~의 발판을 마련하다", "ex": "The discovery paved the way for new cancer treatments.", "ex_ko": "이 발견으로 새로운 암 치료법의 길이 열렸다."},
+    {"en": "set the stage for ~", "ko": "~을 위한 여건이 마련되다", "ex": "A strong first half set the stage for a record year.", "ex_ko": "상반기 실적이 좋아 사상 최고의 한 해를 맞을 여건이 마련되었다."},
+    {"en": "clear the way for ~", "ko": "~의 걸림돌을 없애다, ~이 가능해지다", "ex": "The court ruling cleared the way for the merger.", "ex_ko": "법원 판결로 합병의 걸림돌이 사라졌다."},
+    {"en": "(법·규칙) allow A to V", "v": "allow A to V (법·규칙 주어)", "ko": "A는 ~할 수 있다 (권리)", "ex": "The law allows workers to take a year of parental leave.", "ex_ko": "법에 따라 근로자는 1년 동안 육아휴직을 쓸 수 있다."},
+    {"en": "(법·규칙) require A to V", "v": "require A to V (법·규칙 주어)", "ko": "A는 ~해야 한다 (의무)", "ex": "The rule requires visitors to sign in at the front desk.", "ex_ko": "방문객은 안내 데스크에서 방문 기록을 남겨야 한다."}
+  ],
+  "practice": [
+    {"q": "Good weather allowed the team to finish the game.", "a": "날씨가 좋은 덕분에 그 팀은 경기를 끝까지 치를 수 있었다."},
+    {"q": "The scholarship allowed him to study abroad.", "a": "장학금을 받은 덕분에 그는 유학을 갈 수 있었다."},
+    {"q": "New software allows teachers to grade tests in minutes.", "a": "새 프로그램 덕분에 선생님들은 몇 분 만에 시험을 채점할 수 있다."},
+    {"q": "The new law allows students to vote at 18.", "a": "새 법에 따라 학생도 18세가 되면 투표할 수 있다."}
+  ],
+  "tip": "allow를 보자마자 '허용하다'로 옮기는 실수가 가장 많아요. 주어가 사람인지 먼저 보고, 사람이 아니면 <b>주어 → '~ 덕분에'</b>, <b>목적어 → 우리말 주어</b> 순서로 바꿔 보세요.",
+  "faq": [
+    {"q": "물주구문이 무엇인가요?", "a": "사람이 아닌 사물·사건·개념이 주어인 문장이에요. 영어에서는 흔하지만 우리말에서는 어색해서, 주어를 '~ 때문에, ~ 덕분에, ~하면'처럼 부사로 바꿔 옮겨요."},
+    {"q": "allow와 enable은 어떻게 다른가요?", "a": "사물 주어일 때는 둘 다 '덕분에 ~할 수 있다'로 옮겨요. enable은 '능력·수단을 준다'는 느낌이 더 강하고, allow는 사람 주어일 때 '허락하다'로도 써요."},
+    {"q": "분석노트용 전체 복사는 어디에 붙여 쓰나요?", "a": "S 줄은 분석노트 구문 칸에, V 줄은 어휘 칸에 붙여 쓰면 돼요. 지문에 나온 표현만 남기고 나머지는 지우세요."}
+  ]
+}
