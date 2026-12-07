@@ -1,0 +1,233 @@
+{
+  "no": 118,
+  "cat": "vocab",
+  "slug": "confusing-words-18",
+  "stem": "어휘_헷갈리는_어휘_18",
+  "date": "2026-12-08",
+  "name": "헷갈리는 어휘 ⑱ ethical·ethnic 등 8쌍",
+  "level": "중·고등 어휘",
+  "tags": [
+    "혼동 어휘",
+    "어휘",
+    "수능 어휘"
+  ],
+  "title": "혼동 어휘 워크북 PDF – ethical ethnic, eminent imminent, fragile agile, awful awesome 차이와 연습문제 20문항",
+  "h1": "혼동 어휘 워크북 PDF – ethical ethnic, priceless worthless 차이와 연습문제 20문항",
+  "sub": "철자가 비슷한 형용사 짝 + 생김새 때문에 뜻을 거꾸로 아는 형용사 짝 — 구별 요령 + 연습문제 + 정답·해설",
+  "desc": "ethical/ethnic, eminent/imminent, fragile/agile, awful/awesome, priceless/worthless, famous/infamous, restless/restful, shameful/shameless 8쌍의 뜻 차이와 구별 요령, 모의고사 어휘 문항 형식의 연습문제 20문항과 정답·해설을 담은 수업용 혼동 어휘 워크북 PDF. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "혼동 어휘 워크북",
+    "혼동 어휘 pdf",
+    "ethical ethnic 차이",
+    "eminent imminent 차이",
+    "fragile agile 차이",
+    "awful awesome 차이",
+    "priceless worthless 뜻",
+    "famous infamous 뜻",
+    "restless restful 뜻",
+    "shameful shameless 뜻"
+  ],
+  "pack_short": "A4 4쪽 · 8쌍 · 20문항",
+  "pack": [
+    "어휘 정리 1쪽 (헷갈리는 8쌍 · 뜻 · 예문 · 구별 요령)",
+    "연습문제 20문항: 알맞은 말 고르기 8 · 쓰임이 틀린 낱말 고치기 5 · 빈칸 채우기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "priceless(귀중한)·infamous(악명 높은)는 <b>생김새와 뜻이 거꾸로</b>예요. -less·in- 를 '없음·아님'으로만 읽지 말고 <b>좋은 이야기인지 나쁜 이야기인지</b>부터 보세요.",
+  "sections": [
+    {
+      "h": "① 철자가 비슷한 형용사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "ethical",
+          "윤리적인",
+          {
+            "en": "Is it <b class=\"k\">ethical</b> to test on animals?",
+            "ko": "동물 실험은 윤리적인가?"
+          }
+        ],
+        [
+          "ethnic",
+          "민족의, 인종의",
+          {
+            "en": "The city has many <b class=\"k\">ethnic</b> restaurants.",
+            "ko": "그 도시에는 여러 민족 음식점이 많다."
+          }
+        ],
+        [
+          "eminent",
+          "저명한, 뛰어난",
+          {
+            "en": "He is an <b class=\"k\">eminent</b> scientist.",
+            "ko": "그는 저명한 과학자이다."
+          }
+        ],
+        [
+          "imminent",
+          "임박한, 곧 닥칠",
+          {
+            "en": "A big storm is <b class=\"k\">imminent</b>.",
+            "ko": "큰 폭풍이 곧 닥친다."
+          }
+        ],
+        [
+          "fragile",
+          "깨지기 쉬운, 연약한",
+          {
+            "en": "Be careful; the glass is <b class=\"k\">fragile</b>.",
+            "ko": "조심해, 그 유리는 깨지기 쉬워."
+          }
+        ],
+        [
+          "agile",
+          "민첩한, 날렵한",
+          {
+            "en": "Cats are <b class=\"k\">agile</b> animals.",
+            "ko": "고양이는 민첩한 동물이다."
+          }
+        ],
+        [
+          "awful",
+          "끔찍한, 지독한",
+          {
+            "en": "The weather was <b class=\"k\">awful</b> yesterday.",
+            "ko": "어제 날씨는 끔찍했다."
+          }
+        ],
+        [
+          "awesome",
+          "굉장한, 멋진",
+          {
+            "en": "The view from the top was <b class=\"k\">awesome</b>.",
+            "ko": "꼭대기에서 본 경치는 굉장했다."
+          }
+        ]
+      ],
+      "tips": [
+        "ethical 윤리적인(ethics 윤리) / ethnic 민족의(ethnic group 민족 집단)",
+        "eminent 저명한(사람 앞) / imminent 임박한(위험·일이 곧 닥칠 때)",
+        "fragile 깨지기 쉬운(물건·건강) / agile 민첩한(몸놀림·생각)",
+        "awful 끔찍한(나쁜 쪽) / awesome 굉장한(좋은 쪽) — 둘 다 awe(경외)에서"
+      ]
+    },
+    {
+      "h": "② 생김새 때문에 뜻을 거꾸로 아는 형용사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "priceless",
+          "매우 귀중한",
+          {
+            "en": "This old painting is <b class=\"k\">priceless</b>.",
+            "ko": "이 오래된 그림은 값을 매길 수 없을 만큼 귀중하다."
+          }
+        ],
+        [
+          "worthless",
+          "가치 없는",
+          {
+            "en": "The broken watch is <b class=\"k\">worthless</b>.",
+            "ko": "고장 난 시계는 가치가 없다."
+          }
+        ],
+        [
+          "famous",
+          "유명한 (좋은 일로)",
+          {
+            "en": "She is <b class=\"k\">famous</b> for her songs.",
+            "ko": "그녀는 노래로 유명하다."
+          }
+        ],
+        [
+          "infamous",
+          "악명 높은",
+          {
+            "en": "The pirate was <b class=\"k\">infamous</b> for his crimes.",
+            "ko": "그 해적은 범죄로 악명 높았다."
+          }
+        ],
+        [
+          "restless",
+          "안절부절못하는, 불안한",
+          {
+            "en": "The kids grew <b class=\"k\">restless</b> on the long trip.",
+            "ko": "긴 여행에 아이들은 안절부절못했다."
+          }
+        ],
+        [
+          "restful",
+          "편안한, 휴식을 주는",
+          {
+            "en": "We spent a <b class=\"k\">restful</b> weekend at home.",
+            "ko": "우리는 집에서 편안한 주말을 보냈다."
+          }
+        ],
+        [
+          "shameful",
+          "부끄러운, 창피한",
+          {
+            "en": "Cheating on a test is <b class=\"k\">shameful</b>.",
+            "ko": "시험에서 부정행위를 하는 것은 부끄러운 일이다."
+          }
+        ],
+        [
+          "shameless",
+          "뻔뻔한",
+          {
+            "en": "He told a <b class=\"k\">shameless</b> lie.",
+            "ko": "그는 뻔뻔한 거짓말을 했다."
+          }
+        ]
+      ],
+      "tips": [
+        "priceless 매우 귀중한(값을 못 매길 만큼, = invaluable) / worthless 가치 없는",
+        "famous 유명한(좋은 일로) / infamous 악명 높은('유명하지 않은'이 아님)",
+        "restless 안절부절못하는(쉬지 못함) / restful 편안한(쉼을 주는)",
+        "shameful 부끄러운(그 일이 창피함) / shameless 뻔뻔한(부끄러움을 모름)"
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "Grandma's old letters mean everything to me; they are (priceless / worthless).",
+      "a": "<b>priceless</b> — 값을 매길 수 없을 만큼 '귀중한'"
+    },
+    {
+      "q": "Dark clouds gathered, and everyone felt that heavy rain was (eminent / imminent).",
+      "a": "<b>imminent</b> — 폭우가 '곧 닥칠'"
+    },
+    {
+      "q": "쓰임 고치기: The <u>fragile</u> goalkeeper jumped quickly and caught the ball.",
+      "a": "<b>fragile → agile</b> — 빠르게 뛰어오른 '민첩한' 골키퍼"
+    },
+    {
+      "q": "쓰임 고치기: The movie was so <u>awesome</u> that we walked out after twenty minutes.",
+      "a": "<b>awesome → awful</b> — 20분 만에 나올 만큼 '끔찍한' 영화"
+    }
+  ],
+  "tip": "학생들이 가장 많이 틀리는 건 <b>priceless와 worthless</b>예요. 둘 다 -less 로 끝나지만 priceless 는 <b>값을 매길 수 없을 만큼 귀중한</b>, worthless 는 <b>가치가 없는</b>이에요. 정반대예요. awful 과 awesome 도 같은 awe(경외)에서 나왔지만 awful 은 <b>나쁜 쪽</b>, awesome 은 <b>좋은 쪽</b>으로 쓰여요.",
+  "faq": [
+    {
+      "q": "priceless와 worthless는 어떻게 구별하나요?",
+      "a": "priceless는 '값을 매길 수 없을 만큼 매우 귀중한'이라는 뜻이고(= invaluable), worthless는 '가치가 없는'이라는 뜻이에요. 둘 다 -less로 끝나지만 뜻은 정반대예요."
+    },
+    {
+      "q": "eminent와 imminent는 어떻게 구별하나요?",
+      "a": "eminent는 '저명한, 뛰어난'으로 주로 사람 앞에 쓰고(an eminent scientist), imminent는 '임박한, 곧 닥칠'로 위험이나 사건에 써요(an imminent storm)."
+    },
+    {
+      "q": "워크북은 어떻게 받나요?",
+      "a": "자료실 페이지에서 카카오로 로그인한 뒤 [워크북 PDF 받기]를 누르면 카톡 '나와의 채팅'으로 A4 PDF를 보내 드려요. 문법 워크북 하루 1개, 어휘 워크북 하루 1개를 따로 받을 수 있어요."
+    }
+  ]
+}
