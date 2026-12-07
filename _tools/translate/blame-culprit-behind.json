@@ -1,0 +1,73 @@
+{
+  "slug": "blame-culprit-behind",
+  "date": "2026-12-08",
+  "kind": "topic",
+  "no": 2,
+  "name": "원인·배후 표현 (blame·culprit·behind)",
+  "level": "중·고등 해석",
+  "tags": ["원인·결과", "뉴스 표현", "blame"],
+  "title": "blame A for B 해석 – '비난하다' 대신 '원인으로 보다·배후로 지목하다' · culprit·behind 원인 표현 번역",
+  "h1": "원인·배후 번역 표현 – blame A for B는 'A를 비난하다'가 아니라 'B의 원인을 A로 보다'",
+  "sub": "blame·culprit·be behind·be to blame·claim responsibility — 뉴스에 자주 나오는 원인·배후 표현을 자연스럽게",
+  "desc": "blame A for B를 'A를 비난하다'로 직역하면 뜻이 틀어져요. 'B의 원인을 A로 보다, B의 배후로 A를 지목하다'로 옮기는 법과 the main culprit behind(주범), be to blame, be behind, claim responsibility, a leading cause of 같은 원인·배후 표현, 직접 번역해 보기 4문제를 정리했어요. 표현마다 복사 버튼이 있어요.",
+  "keywords": ["blame A for B 해석", "blame 뜻", "culprit behind 뜻", "주범 영어", "be to blame 뜻", "claim responsibility 뜻", "a leading cause of 뜻", "원인 표현 번역"],
+  "one": "blame A for B는 'A를 비난하다'가 아니라 <b>'B의 원인을 A로 보다'</b>, 사건 기사에서는 <b>'B의 배후로 A를 지목하다'</b>예요. culprit은 '범인'보다 <b>'주범'</b>, be behind는 <b>'배후다'</b>로 옮기면 자연스러워요.",
+  "memo": "원인·배후 표현: blame A for B → 'B의 원인을 A로 보다 / A를 B의 배후로 지목하다' ('비난하다' X), the main culprit behind → '주범'",
+  "sections": [
+    {
+      "h": "① 직역과 자연스러운 번역 비교",
+      "body": "blame을 '비난하다', culprit을 '범인'으로만 외우면 문장이 어색해져요. 우리말 기사에서 원인과 배후를 어떻게 말하는지 떠올려 보세요.",
+      "head": ["영어 문장", "어색한 직역", "자연스러운 번역"],
+      "rows": [
+        ["Firefighters blamed an old heater for the fire.", {"bad": "소방관들은 화재에 대해 낡은 난로를 비난했다"}, "소방 당국은 낡은 난로를 화재 원인으로 봤다."],
+        ["Officials blamed a hacker group for the attack.", {"bad": "당국은 공격에 대해 해커 집단을 비난했다"}, "당국은 해커 집단을 이번 공격의 배후로 지목했다."],
+        ["Sugary drinks are the main culprit behind tooth decay in children.", {"bad": "단 음료는 아이들의 충치 뒤에 있는 주된 범인이다"}, "단 음료가 어린이 충치의 주범이다."],
+        ["No group has claimed responsibility for the blast.", {"bad": "어떤 단체도 폭발에 대해 책임을 주장하지 않았다"}, "아직 이번 폭발이 자기들 소행이라고 밝힌 단체는 없다."]
+      ]
+    },
+    {
+      "h": "② blame의 세 가지 모양",
+      "body": "A는 원인(사람·사물), B는 나쁜 일이에요. 어순이 달라도 뜻은 같아요.",
+      "head": ["형태", "이렇게 옮겨요", "예문"],
+      "rows": [
+        ["blame A for B", "B를 A 탓으로 보다, B의 원인을 A로 보다", {"en": "Many parents blame smartphones for poor sleep.", "ko": "많은 부모가 아이들이 잠을 설치는 건 스마트폰 탓이라고 본다."}],
+        ["blame B on A", "B를 A 탓으로 돌리다 (어순만 반대)", {"en": "Many parents blame poor sleep on smartphones.", "ko": "많은 부모가 잠을 설치는 걸 스마트폰 탓으로 돌린다."}],
+        ["A is to blame (for B)", "(B는) A 때문이다, A 책임이다", {"en": "Heavy traffic was to blame for the delay.", "ko": "늦어진 건 교통 체증 때문이었다."}]
+      ]
+    },
+    {
+      "h": "③ the leading cause와 a leading cause",
+      "body": "관사 하나로 순위가 달라져요. the는 '1위', a는 '주요 원인 가운데 하나'예요.",
+      "head": ["형태", "뜻", "예문"],
+      "rows": [
+        ["the leading cause of ~", "~의 가장 큰 원인 (1위)", {"en": "Heart disease is the leading cause of death in many countries.", "ko": "많은 나라에서 사망 원인 1위는 심장병이다."}],
+        ["a leading cause of ~", "~의 주요 원인 가운데 하나", {"en": "Stress is a leading cause of headaches.", "ko": "스트레스는 두통의 주요 원인 가운데 하나다."}]
+      ]
+    }
+  ],
+  "exprs_h": "④ 원인·배후 표현 모음",
+  "exprs": [
+    {"en": "the main culprit behind ~", "ko": "~의 주범", "ex": "Plastic waste is the main culprit behind the dirty beaches.", "ex_ko": "플라스틱 쓰레기가 해변 오염의 주범이다."},
+    {"en": "blame A for B", "ko": "B의 원인을 A로 보다, A를 B의 배후로 지목하다", "ex": "Experts blame poor diets for the rise in childhood obesity.", "ex_ko": "전문가들은 소아 비만이 늘어난 원인을 나쁜 식습관으로 본다."},
+    {"en": "blame B on A", "ko": "B를 A 탓으로 돌리다", "ex": "He blamed his low score on the noisy classroom.", "ex_ko": "그는 점수가 낮은 걸 시끄러운 교실 탓으로 돌렸다."},
+    {"en": "A is to blame (for B)", "ko": "(B는) A 때문이다, A 책임이다", "ex": "Nobody knows who is to blame for the mistake.", "ex_ko": "그 실수가 누구 책임인지 아무도 모른다."},
+    {"en": "be behind ~", "ko": "~의 배후다, ~을 주도하다", "ex": "Police are trying to find out who is behind the fake messages.", "ex_ko": "경찰은 가짜 문자를 보낸 배후를 찾고 있다."},
+    {"en": "claim responsibility for ~", "ko": "~이 자기 소행이라고 밝히다", "ex": "A small group later claimed responsibility for the hacking.", "ex_ko": "나중에 한 소규모 단체가 해킹이 자기들 소행이라고 밝혔다."},
+    {"en": "be responsible for ~", "ko": "~의 원인이다 / ~을 맡고 있다", "ex": "Cold weather was responsible for the poor harvest.", "ex_ko": "흉작은 추운 날씨 때문이었다."},
+    {"en": "a leading cause of ~", "ko": "~의 주요 원인 가운데 하나", "ex": "Lack of sleep is a leading cause of car accidents.", "ex_ko": "수면 부족은 교통사고의 주요 원인 가운데 하나다."},
+    {"en": "stem from ~", "ko": "~에서 비롯되다", "ex": "The argument stemmed from a small misunderstanding.", "ex_ko": "그 말다툼은 작은 오해에서 비롯되었다."},
+    {"en": "trigger ~", "ko": "~을 촉발하다, ~의 방아쇠가 되다", "ex": "The price rise triggered protests across the city.", "ex_ko": "가격 인상으로 도시 곳곳에서 시위가 일어났다."}
+  ],
+  "practice": [
+    {"q": "Experts blame social media for the rise in loneliness among teens.", "a": "전문가들은 10대의 외로움이 늘어난 원인을 소셜미디어로 본다."},
+    {"q": "Fine dust is the main culprit behind the long coughs this spring.", "a": "올봄 기침이 오래가는 주범은 미세먼지다."},
+    {"q": "A computer error was to blame for the late trains.", "a": "열차가 늦은 건 컴퓨터 오류 때문이었다."},
+    {"q": "Nobody has claimed responsibility for the cyberattack yet.", "a": "아직 이번 사이버 공격이 자기 소행이라고 밝힌 곳은 없다."}
+  ],
+  "tip": "blame을 보자마자 '비난하다'로 옮기는 실수가 가장 많아요. <b>for 뒤가 나쁜 일, blame 바로 뒤가 원인</b>이라는 걸 먼저 확인하고 'B는 A 때문이다'로 바꿔 보세요. 사건 기사라면 '배후로 지목하다'가 더 잘 맞아요.",
+  "faq": [
+    {"q": "blame A for B와 blame B on A는 뜻이 다른가요?", "a": "뜻은 같고 어순만 달라요. for 뒤에는 나쁜 일, on 뒤에는 원인이 와요. 둘 다 'B를 A 탓으로 보다'로 옮기면 돼요."},
+    {"q": "culprit은 '범인' 아닌가요?", "a": "사람이면 '범인'도 되지만, 사물·현상이 주어일 때는 '주범'이나 '가장 큰 원인'으로 옮겨야 자연스러워요."},
+    {"q": "the leading cause와 a leading cause는 어떻게 다른가요?", "a": "the leading cause는 '가장 큰 원인(1위)', a leading cause는 '주요 원인 가운데 하나'예요. a를 1위로 옮기면 틀린 번역이에요."}
+  ]
+}
