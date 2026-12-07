@@ -1,0 +1,217 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 32,
+  "type": "빈칸",
+  "points": 2,
+  "answer": 2,
+  "topic": "식물과 접촉: 만지기만 해도 성장이 억제되는 애기장대",
+  "date": "2026-12-22",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 32번",
+    "2026 6월 고2 영어 32번 해설",
+    "고2 6월 모의고사 32번 정답",
+    "2026 고2 6모 영어 32번",
+    "고2 모의고사 빈칸 추론",
+    "Arabidopsis thaliana 지문",
+    "such ~ that 구문"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 32번은 빈칸 추론 문항이에요. 붓으로 쓰다듬기만 해도 애기장대의 유전자 발현이 바뀌고 위로 자라는 성장률이 최대 30퍼센트 줄었다는 실험이라, 접촉이 '식물의 성장을 억제할' 수 있다는 ② inhibit their growth 가 정답이에요.",
+  "flow": [
+    [
+      "도입",
+      "유전체학 혁명으로 접촉이 식물에 얼마나 큰 영향을 주는지 더 깊은 차원에서 볼 수 있게 되었다."
+    ],
+    [
+      "빈칸 문장",
+      "연구자들은 접촉이 호르몬과 유전자 발현에 매우 극적인 반응을 일으켜 [성장을 억제할] 수 있음을 보았다."
+    ],
+    [
+      "실험",
+      "부드러운 붓으로 애기장대를 쓰다듬고 유전적 반응을 분석했다. 30분 안에 게놈의 10퍼센트가 바뀌었다."
+    ],
+    [
+      "해석",
+      "식물은 교란에 대처하려고 우선순위를 다시 짜고, 키가 크는 일에서 에너지를 다른 곳으로 돌리고 있었다."
+    ],
+    [
+      "결과",
+      "여러 번 접촉되자 애기장대는 위로 자라는 성장률을 최대 30퍼센트까지 줄였다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Touched multiple times, arabidopsis cut its upward growth rate by as much as 30 percent.",
+      "ko": "여러 번 접촉되었을 때, 애기장대는 그것의 위로 자라는 성장률을 많게는 30퍼센트까지 줄였다.",
+      "note": "근거 1. 실험의 최종 결과예요. 성장률을 줄였다(cut its growth rate) = inhibit their growth."
+    },
+    {
+      "en": "Clearly, the plant was reorganizing its priorities to deal with the disturbance, and rerouting energy away from the hard work of getting taller.",
+      "ko": "분명히, 그 식물은 그 교란에 대처하기 위해 우선순위들을 재조직하고 있었으며, 더 키가 커지는 힘든 작업으로부터 에너지를 다른 곳으로 돌리고 있었다.",
+      "note": "근거 2. 키 크는 데 쓸 에너지를 다른 데로 돌린다 → 성장이 느려져요."
+    },
+    {
+      "en": "Within thirty minutes of being touched, 10 percent of the plant's genome was altered.",
+      "ko": "접촉된 지 30분 이내에, 그 식물 게놈의 10퍼센트가 변형되었다.",
+      "note": "근거 3. 빈칸 문장의 'such a dramatic response'(매우 극적인 반응)를 숫자로 보여 줘요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "impact their lifespan",
+      "ko": "그것들의 수명에 영향을 주다",
+      "why": "수명 이야기는 없어요. 실험이 잰 것은 위로 자라는 성장률이에요."
+    },
+    {
+      "en": "inhibit their growth",
+      "ko": "그것들의 성장을 억제하다",
+      "why": "정답. 키 크는 데서 에너지를 돌리고(rerouting energy away) 성장률을 30퍼센트까지 줄였어요."
+    },
+    {
+      "en": "lift their reproduction rate",
+      "ko": "그것들의 번식률을 높이다",
+      "why": "번식은 언급되지 않았어요."
+    },
+    {
+      "en": "hinder their defense capability",
+      "ko": "그것들의 방어 능력을 방해하다",
+      "why": "오히려 교란에 대처하려고(to deal with the disturbance) 우선순위를 바꾼 것이라 방향이 달라요."
+    },
+    {
+      "en": "increase their maximum height",
+      "ko": "그것들의 최대 키를 늘리다",
+      "why": "글과 정반대예요. 만질수록 위로 덜 자랐어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "make + 가목적어 it + 형용사 + to부정사 / 간접의문문",
+      "ex": "The genomics revolution made it possible to see just how impactful touch is to plants on a deeper level.",
+      "d": "it 은 가목적어, to see 가 진목적어. see 의 목적어는 how + 형용사 + 주어 + 동사 어순의 간접의문문이에요(how impactful touch is)."
+    },
+    {
+      "t": "분사구문 + 동격",
+      "ex": "Peering at the genes of Arabidopsis thaliana, a weedy plant in the mustard family and the lab rat of the plant biology world, researchers saw that ~",
+      "d": "Peering 의 주어는 researchers 라 현재분사. 콤마 뒤 a weedy plant ~ world 는 Arabidopsis thaliana 를 설명하는 동격이에요."
+    },
+    {
+      "t": "such + a + 형용사 + 명사 + that",
+      "ex": "touch quietly triggered such a dramatic response in their hormones and gene expression that it could substantially inhibit their growth.",
+      "d": "'매우 ~한 …이라서 (that 이하)하다'. such 뒤에는 명사구, so 뒤에는 형용사·부사가 와요. 빈칸이 바로 이 that 절 안에 있어요."
+    },
+    {
+      "t": "전치사 + 동명사 수동",
+      "ex": "Within thirty minutes of being touched, 10 percent of the plant's genome was altered.",
+      "d": "식물이 만져지는 쪽이라 being touched. 주어 10 percent of the plant's genome 은 of 뒤 명사(genome)에 맞춰 단수 was."
+    },
+    {
+      "t": "과거분사 분사구문",
+      "ex": "Touched multiple times, arabidopsis cut its upward growth rate by as much as 30 percent.",
+      "d": "When it was touched ~ 를 줄인 꼴. by 는 차이(~만큼), as much as 는 '많게는 ~까지'."
+    }
+  ],
+  "vocab": [
+    [
+      "genomics",
+      "유전체학"
+    ],
+    [
+      "revolution",
+      "혁명"
+    ],
+    [
+      "impactful",
+      "영향력이 큰"
+    ],
+    [
+      "peer at",
+      "~을 자세히 들여다보다"
+    ],
+    [
+      "gene",
+      "유전자"
+    ],
+    [
+      "weedy",
+      "잡초 같은"
+    ],
+    [
+      "mustard family",
+      "겨자과"
+    ],
+    [
+      "lab rat",
+      "실험용 쥐"
+    ],
+    [
+      "trigger",
+      "유발하다"
+    ],
+    [
+      "dramatic",
+      "극적인"
+    ],
+    [
+      "gene expression",
+      "유전자 발현"
+    ],
+    [
+      "substantially",
+      "상당히"
+    ],
+    [
+      "inhibit",
+      "억제하다"
+    ],
+    [
+      "stroke",
+      "쓰다듬다"
+    ],
+    [
+      "analyze",
+      "분석하다"
+    ],
+    [
+      "genome",
+      "게놈, 유전체"
+    ],
+    [
+      "alter",
+      "바꾸다, 변형하다"
+    ],
+    [
+      "priority",
+      "우선순위"
+    ],
+    [
+      "disturbance",
+      "교란, 방해"
+    ],
+    [
+      "reroute",
+      "다른 곳으로 돌리다"
+    ]
+  ],
+  "summary": {
+    "en": "Touch triggers dramatic genetic responses in plants, making them redirect energy and slow their upward growth.",
+    "ko": "접촉은 식물에게 극적인 유전적 반응을 일으켜, 에너지를 다른 곳으로 돌리고 위로 자라는 성장을 늦추게 만든다."
+  },
+  "writing": {
+    "en": "Touch triggered such a dramatic response in their hormones and gene expression that it could substantially inhibit their growth.",
+    "ko": "접촉은 그것들의 호르몬과 유전자 발현에 매우 극적인 반응을 유발해서 그것들의 성장을 상당히 억제할 수 있었다."
+  },
+  "tip": "빈칸이 글 앞쪽에 있으면 뒤의 실험 결과가 답이에요. 마지막 두 문장의 getting taller, upward growth rate 가 모두 '키·성장'이고 방향은 away from, cut 으로 '줄어든다'예요. 그래서 성장 + 줄이다 = inhibit their growth. ⑤는 같은 '키'를 말하지만 방향이 반대(increase)라서 함정이에요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 32번 정답은?",
+      "② inhibit their growth(그것들의 성장을 억제하다)예요. 여러 번 만지자 애기장대의 위로 자라는 성장률이 최대 30퍼센트 줄었어요."
+    ],
+    [
+      "2026 6월 고2 32번은 어떤 유형인가요?",
+      "빈칸에 들어갈 말을 고르는 빈칸 추론 유형(2점)이에요."
+    ],
+    [
+      "the lab rat of the plant biology world 는 무슨 뜻인가요?",
+      "식물생물학에서 실험용 쥐처럼 가장 흔히 쓰이는 실험 식물이라는 비유예요. 애기장대(Arabidopsis thaliana)를 가리켜요."
+    ]
+  ]
+}

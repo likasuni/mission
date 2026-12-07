@@ -1,0 +1,235 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 30,
+  "type": "어휘",
+  "points": 2,
+  "answer": 3,
+  "topic": "혁신적인 첨단 제품의 낮은 가격 탄력성 (초기 구매자는 가격에 덜 민감하다)",
+  "date": "2026-12-22",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 30번",
+    "2026 6월 고2 영어 30번 해설",
+    "고2 6월 모의고사 30번 정답",
+    "2026 고2 6모 영어 30번",
+    "고2 모의고사 어휘",
+    "low price elasticity 지문",
+    "high-tech products few substitutes",
+    "sensitive to price"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 30번은 혁신적인 첨단 제품의 낮은 가격 탄력성을 다룬 글의 낱말 쓰임 문항이에요. 기술 초기의 구매자는 자금이 넉넉하고 새 제품에 큰돈을 쓸 준비가 되어 있으니, 추가 성능보다 가격에 '더(more)' 민감한 것이 아니라 '덜(less)' 민감해야 해요. 정답은 ③이에요.",
+  "flow": [
+    [
+      "주제",
+      "혁신적인 첨단 제품은 가격 탄력성이 낮다. 가격이 크게 오르내려도 수요가 크게 바뀌지 않는다."
+    ],
+    [
+      "이유 1",
+      "대체품이 거의 없어서 다른 제품으로 바꾸는 비용이 높다."
+    ],
+    [
+      "이유 2",
+      "기술 초기의 구매자(혁신자·선구자)는 가격에 덜 민감하다. 자금이 넉넉하거나 새 제품에 큰돈을 쓸 준비가 되어 있다. 고급 휴대전화 제조업체가 백만장자 가구를 겨냥하는 것이 예다."
+    ],
+    [
+      "결과",
+      "경쟁사들도 같은 고객층을 쫓기 때문에 가격을 크게 내릴 생각이 없다. 높은 가격은 품질의 표시로 여겨져 회사에 대한 신뢰를 강화한다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "buyers — either innovators or forerunners — are ③ more sensitive to price than to additional performance; they often have deep pockets or are ready to spend a lot for a new innovative and outstanding product.",
+      "ko": "구매자들은, 혁신자든 선구자든, 추가 성능보다 가격에 ③ 더 민감하며, 그들은 흔히 자금력이 풍부하거나 혁신적이고 뛰어난 신제품에 많은 돈을 쓸 준비가 되어 있다.",
+      "note": "정답 근거. 세미콜론 뒤(자금이 넉넉하고 많이 쓸 준비가 됨)와 맞으려면 가격에 '덜(less)' 민감해야 해요."
+    },
+    {
+      "en": "Usually, innovative high-tech products have low price elasticity.",
+      "ko": "일반적으로, 혁신적인 첨단 기술 제품은 낮은 가격 탄력성을 지닌다.",
+      "note": "글의 주제문. 가격이 바뀌어도 수요가 잘 안 바뀐다는 뜻이라, 구매자가 가격에 민감하다는 말은 글 전체와 어긋나요."
+    },
+    {
+      "en": "because they are chasing the same categories of customers, not sensitive to price",
+      "ko": "왜냐하면 그들은 가격에 민감하지 않은, 동일한 고객층을 쫓고 있기 때문이다",
+      "note": "뒤에서 이 고객들을 not sensitive to price 라고 다시 말해요. ③이 틀렸다는 확실한 단서예요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① demand",
+      "ko": "수요",
+      "why": "적절. 가격 탄력성이 낮다는 것은 가격이 크게 변해도 '수요'가 크게 바뀌지 않는다는 뜻이에요."
+    },
+    {
+      "en": "② high",
+      "ko": "높은",
+      "why": "적절. 대체품이 거의 없으니 다른 제품으로 바꾸는 비용은 '높아요'."
+    },
+    {
+      "en": "③ more",
+      "ko": "더 → 덜(less)",
+      "why": "정답(부적절). 자금이 넉넉하고 큰돈을 쓸 준비가 된 구매자는 가격에 '덜' 민감해요."
+    },
+    {
+      "en": "④ lowering",
+      "ko": "낮추는 것",
+      "why": "적절. 가격에 민감하지 않은 고객을 쫓으니 경쟁사도 가격을 '내리는' 데 관심이 없어요."
+    },
+    {
+      "en": "⑤ reinforces",
+      "ko": "강화하다",
+      "why": "적절. 높은 가격이 품질의 표시로 여겨지니 회사에 대한 신뢰를 '강화'해요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "A as well as B (삽입) + 수 일치",
+      "ex": "high variation in price, an increase as well as a decrease, does not significantly modify demand",
+      "d": "주어는 단수 variation 이라 does. 콤마 사이는 variation 을 풀어 주는 삽입구예요."
+    },
+    {
+      "t": "few + 복수 명사 / 분사구문",
+      "ex": "These high-tech products have few substitutes, meaning that the costs to switch to another product are high.",
+      "d": "few = 거의 없는(셀 수 있는 명사). meaning 은 앞 내용 전체를 받는 분사구문. the costs 가 복수라 are."
+    },
+    {
+      "t": "비교 대상의 병렬",
+      "ex": "are less sensitive to price than to additional performance",
+      "d": "than 앞뒤로 to price 와 to additional performance 가 같은 꼴이에요. be sensitive to = ~에 민감하다."
+    },
+    {
+      "t": "목적격 관계대명사 생략 + 현재완료",
+      "ex": "customers who are ready to accept the price range the manufacturer has set",
+      "d": "the price range (that) the manufacturer has set. who 는 주격 관계대명사, 선행사 customers 가 복수라 are."
+    },
+    {
+      "t": "be interested in + 동명사",
+      "ex": "the competitors are not interested in lowering their price significantly whatsoever",
+      "d": "전치사 in 뒤라 동명사 lowering. whatsoever 는 부정문을 강조해요(전혀)."
+    },
+    {
+      "t": "수동태 + 동사 병렬",
+      "ex": "the high price of these products is often perceived as a sign of quality and reinforces a customer's confidence in the company",
+      "d": "주어 the high price(단수)에 is perceived 와 reinforces 가 and 로 병렬. be perceived as = ~로 인식되다."
+    }
+  ],
+  "vocab": [
+    [
+      "innovative",
+      "혁신적인"
+    ],
+    [
+      "high-tech",
+      "첨단 기술의"
+    ],
+    [
+      "elasticity",
+      "탄력성"
+    ],
+    [
+      "variation",
+      "변동"
+    ],
+    [
+      "significantly",
+      "크게, 상당히"
+    ],
+    [
+      "modify",
+      "바꾸다"
+    ],
+    [
+      "demand",
+      "수요"
+    ],
+    [
+      "substitute",
+      "대체품"
+    ],
+    [
+      "switch to",
+      "~로 바꾸다"
+    ],
+    [
+      "forerunner",
+      "선구자"
+    ],
+    [
+      "sensitive to",
+      "~에 민감한"
+    ],
+    [
+      "additional",
+      "추가의"
+    ],
+    [
+      "performance",
+      "성능"
+    ],
+    [
+      "have deep pockets",
+      "자금력이 풍부하다"
+    ],
+    [
+      "outstanding",
+      "뛰어난"
+    ],
+    [
+      "high-end",
+      "고급의"
+    ],
+    [
+      "manufacturer",
+      "제조업체"
+    ],
+    [
+      "household",
+      "가구"
+    ],
+    [
+      "asset",
+      "자산"
+    ],
+    [
+      "competitor",
+      "경쟁사"
+    ],
+    [
+      "whatsoever",
+      "(부정문에서) 전혀"
+    ],
+    [
+      "perceive",
+      "인식하다"
+    ],
+    [
+      "reinforce",
+      "강화하다"
+    ],
+    [
+      "confidence",
+      "신뢰"
+    ]
+  ],
+  "summary": {
+    "en": "Innovative high-tech products have low price elasticity because they have few substitutes and their early buyers are not sensitive to price.",
+    "ko": "혁신적인 첨단 제품은 대체품이 거의 없고 초기 구매자가 가격에 민감하지 않기 때문에 가격 탄력성이 낮다."
+  },
+  "writing": {
+    "en": "The high price of these products is often perceived as a sign of quality and reinforces a customer's confidence in the company.",
+    "ko": "이러한 제품의 높은 가격은 흔히 품질의 표시로 인식되고 그 회사에 대한 고객의 신뢰를 강화한다."
+  },
+  "tip": "낱말 쓰임 문제는 밑줄 바로 뒤 문장(세미콜론, because, for instance 뒤)과 방향이 맞는지 확인하세요. 이 글은 첫 문장 low price elasticity 가 기준이에요. 가격이 바뀌어도 수요가 안 바뀐다는 글에서 구매자가 가격에 '더 민감하다'고 하면 어긋나요. more/less, high/low 같은 정도 표현은 반대말을 넣어 보는 습관을 들이세요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 30번 정답은?",
+      "③ more 예요. 초기 구매자는 자금이 넉넉하고 큰돈을 쓸 준비가 되어 있어서 가격에 덜(less) 민감해요."
+    ],
+    [
+      "2026 6월 고2 30번은 어떤 유형인가요?",
+      "밑줄 친 낱말 중 문맥상 쓰임이 적절하지 않은 것을 고르는 어휘 유형(2점)이에요."
+    ],
+    [
+      "price elasticity 는 무슨 뜻인가요?",
+      "가격 탄력성이에요. 가격이 변할 때 수요가 얼마나 변하는지를 말해요. 탄력성이 낮으면 가격이 크게 올라도 수요가 별로 줄지 않아요."
+    ]
+  ]
+}

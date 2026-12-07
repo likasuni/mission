@@ -1,0 +1,213 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 20,
+  "type": "주장",
+  "points": 2,
+  "answer": 2,
+  "topic": "부모가 코치가 되어 자녀가 올바른 가치를 배우도록 직접 지도해야 한다",
+  "date": "2026-12-15",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 20번",
+    "2026 6월 고1 영어 20번 해설",
+    "고1 6월 모의고사 20번 정답",
+    "2026 고1 6모 영어 20번",
+    "고1 모의고사 필자의 주장",
+    "Children learn values much the same way",
+    "step up to the plate 뜻"
+  ],
+  "lead": "2026년 6월 고1 모의고사 영어 20번은 운전이나 요리를 누군가의 지도를 받으며 배웠듯이 아이들도 가치를 같은 방식으로 배운다는 글의 주장 문항이에요. 부모가 지도하지 않으면 아이는 미디어나 또래의 가치를 따르게 되니 직접 나서서 도우라고 해요. 정답은 ② 자녀가 올바른 가치를 배우도록 직접 지도해야 한다예요.",
+  "flow": [
+    [
+      "도입",
+      "운전이나 요리를 어떻게 배웠는가? 누군가 지도해 주는 동안 연습했고, 결국 스스로 하게 되었다."
+    ],
+    [
+      "적용",
+      "아이들도 가치를 거의 같은 방식으로 배운다. 아이들은 여러 행동을 연습하고, 부모는 코치로서 중요한 것에 주의를 모으도록 돕고 칭찬, 격려, 상냥한 조언으로 지지한다."
+    ],
+    [
+      "경고",
+      "부모가 지도하지 않으면 아이는 다른 곳에서 코치를 찾아 미디어, 또래, 관심을 끄는 누군가의 가치에 이끌린다."
+    ],
+    [
+      "주장",
+      "그러니 두려워하지 말고 나서서, 자녀가 좋은 사람이 되는 법을 차근차근 배우도록 도와라."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Children learn values much the same way.",
+      "ko": "아이들도 가치를 거의 같은 방식으로 배운다.",
+      "note": "운전·요리 이야기는 비유예요. 이 문장에서 진짜 소재(아이의 가치 학습)가 나와요."
+    },
+    {
+      "en": "If you don't coach your child, she will find her coaches elsewhere and be guided by the values of the media, her peers and anyone else who captures her interest.",
+      "ko": "만약 당신이 자녀를 지도하지 않는다면, 자녀는 다른 곳에서 자신의 지도자를 찾고 미디어, 또래 친구들 그리고 자신의 관심을 끄는 다른 누군가의 가치에 지도받게 될 것이다.",
+      "note": "지도하지 않을 때의 결과를 보여 줘요. 그러니 부모가 직접 지도해야 한다는 뜻이에요."
+    },
+    {
+      "en": "So, step up to the plate, don't be afraid and help your child learn how to be a good person, step by step.",
+      "ko": "그러므로, 행동에 나서서, 두려워하지 말고 자녀가 좋은 사람이 되는 법을 배우도록 차근차근 도와주어라.",
+      "note": "정답 근거. So + 명령문이 필자의 주장이에요. ②와 그대로 맞아요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "자녀의 정서적 독립을 위해 개입을 최소화해야 한다.",
+      "ko": "개입 최소화",
+      "why": "반대예요. 필자는 부모가 코치로 나서라고 해요."
+    },
+    {
+      "en": "자녀가 올바른 가치를 배우도록 직접 지도해야 한다.",
+      "ko": "가치를 직접 지도",
+      "why": "정답. Children learn values ~ 와 help your child learn how to be a good person 을 합친 말이에요."
+    },
+    {
+      "en": "자녀의 또래 관계를 신중하게 관찰하고 이끌어야 한다.",
+      "ko": "또래 관계 관찰",
+      "why": "peers 는 부모가 지도하지 않을 때 아이가 따르게 되는 대상의 한 예로 나올 뿐이에요."
+    },
+    {
+      "en": "성공적인 자녀 교육을 위해 학부모 교육을 받아야 한다.",
+      "ko": "학부모 교육",
+      "why": "부모가 교육을 받아야 한다는 말은 글에 없어요."
+    },
+    {
+      "en": "자녀에게 지나친 칭찬보다 객관적인 조언을 해줘야 한다.",
+      "ko": "칭찬보다 조언",
+      "why": "글은 praise, encouragement, gentle reminders 를 함께 쓰라고 해요. 칭찬을 줄이라는 말이 아니에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "분사구문 / 의문사 + to부정사 / until",
+      "ex": "You practiced while someone coached you, reminding you what to do until you were able to coach yourself and then, eventually, do it automatically.",
+      "d": "reminding 은 someone 이 하는 동작을 덧붙이는 분사구문이에요. what to do = 무엇을 해야 할지. coach 와 do 가 be able to 에 나란히 걸려요. 주어와 목적어가 같아 yourself 를 썼어요."
+    },
+    {
+      "t": "(in) much the same way",
+      "ex": "Children learn values much the same way.",
+      "d": "'거의 같은 방식으로'. way 앞의 in 이 생략된 부사구예요. much 는 the same 을 강조해요."
+    },
+    {
+      "t": "help + 동사원형 / 전치사 on 의 병렬 / 관계대명사 what",
+      "ex": "you, as coach, help focus their attention on what is important and on fine-tuning important skills",
+      "d": "help 뒤에 동사원형 focus 가 왔어요. on what ~ 과 on fine-tuning ~ 이 and 로 이어져요. what 은 '~인 것', 전치사 on 뒤라 동명사 fine-tuning 이에요."
+    },
+    {
+      "t": "조건절 + will / 수동태 병렬 / 주격 관계대명사",
+      "ex": "If you don't coach your child, she will find her coaches elsewhere and be guided by the values of the media, her peers and anyone else who captures her interest.",
+      "d": "조건의 if 절은 미래 일도 현재시제(don't coach)로 써요. find 와 be guided 가 will 에 걸려요. who 의 선행사 anyone 이 단수라 captures 예요."
+    },
+    {
+      "t": "명령문 병렬 / help + 목적어 + 동사원형 / how to",
+      "ex": "So, step up to the plate, don't be afraid and help your child learn how to be a good person, step by step.",
+      "d": "명령문 세 개가 나란히 왔어요. help your child learn 은 '자녀가 배우도록 돕다', how to be 는 '~가 되는 법'이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "coach",
+      "지도하다; 지도자"
+    ],
+    [
+      "remind",
+      "상기시키다"
+    ],
+    [
+      "eventually",
+      "결국"
+    ],
+    [
+      "automatically",
+      "자동으로"
+    ],
+    [
+      "value",
+      "가치"
+    ],
+    [
+      "much the same way",
+      "거의 같은 방식으로"
+    ],
+    [
+      "behavior",
+      "행동"
+    ],
+    [
+      "focus A on B",
+      "A를 B에 집중시키다"
+    ],
+    [
+      "attention",
+      "주의"
+    ],
+    [
+      "fine-tune",
+      "세밀하게 다듬다"
+    ],
+    [
+      "praise",
+      "칭찬"
+    ],
+    [
+      "encouragement",
+      "격려"
+    ],
+    [
+      "gentle",
+      "상냥한, 부드러운"
+    ],
+    [
+      "reminder",
+      "(상기시키는) 조언, 일깨워 주는 말"
+    ],
+    [
+      "elsewhere",
+      "다른 곳에서"
+    ],
+    [
+      "guide",
+      "이끌다, 지도하다"
+    ],
+    [
+      "peer",
+      "또래"
+    ],
+    [
+      "capture one's interest",
+      "~의 관심을 끌다"
+    ],
+    [
+      "step up to the plate",
+      "(책임지고) 나서다"
+    ],
+    [
+      "step by step",
+      "차근차근"
+    ]
+  ],
+  "summary": {
+    "en": "Just as we learn skills with a coach, children learn values through practice, so parents should coach their children themselves to help them become good people.",
+    "ko": "우리가 지도자와 함께 기술을 배우듯 아이들도 연습을 통해 가치를 배우므로, 부모는 자녀가 좋은 사람이 되도록 직접 지도해야 한다."
+  },
+  "writing": {
+    "en": "If you don't coach your child, she will find her coaches elsewhere.",
+    "ko": "만약 당신이 자녀를 지도하지 않는다면, 자녀는 다른 곳에서 자신의 지도자를 찾을 것이다."
+  },
+  "tip": "주장 문제는 명령문과 So·Therefore 뒤를 보세요. 이 글은 끝 문장 So, step up to the plate ~ help your child learn ~ 에 주장이 그대로 있어요. 앞의 운전·요리는 비유라서 그 내용으로 답을 고르면 안 돼요. ③의 '또래', ⑤의 '칭찬'처럼 지문에 한 번 나온 낱말로 만든 오답도 조심하세요.",
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 20번 정답은?",
+      "② 자녀가 올바른 가치를 배우도록 직접 지도해야 한다예요. 끝 문장 help your child learn how to be a good person, step by step 이 근거예요."
+    ],
+    [
+      "2026 6월 고1 20번은 어떤 유형인가요?",
+      "필자의 주장을 고르는 문항이에요. 부모를 코치에 빗대어 자녀의 가치 교육을 다룬 지문이에요."
+    ],
+    [
+      "step up to the plate 은 무슨 뜻인가요?",
+      "야구에서 타자가 타석(plate)에 들어서는 데서 나온 말로, '책임지고 나서다, 행동에 나서다'라는 뜻이에요. 해설지도 '판에 올라서서(행동에 나서서)'로 풀었어요."
+    ]
+  ]
+}

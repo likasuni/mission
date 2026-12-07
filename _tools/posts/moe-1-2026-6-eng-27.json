@@ -1,0 +1,209 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 27,
+  "type": "안내문 일치",
+  "points": 2,
+  "answer": 4,
+  "topic": "Junior Coding Camp 안내",
+  "date": "2026-12-16",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 27번",
+    "2026 6월 고1 영어 27번 해설",
+    "고1 6월 모의고사 27번 정답",
+    "2026 고1 6모 영어 27번",
+    "고1 모의고사 안내문 일치",
+    "Junior Coding Camp 안내문",
+    "lunch provided first-come first-served"
+  ],
+  "lead": "2026년 6월 고1 모의고사 영어 27번은 Junior Coding Camp 안내문과 일치하지 않는 것을 고르는 문항이에요. 참가비 줄에 '(lunch provided)', 곧 점심이 제공된다고 적혀 있으므로 정답은 ④ '점심 식사는 제공되지 않는다'예요.",
+  "flow": [
+    [
+      "소개",
+      "쉽고 직접 해 보는 활동으로 코딩의 세계를 탐험하는 캠프"
+    ],
+    [
+      "날짜·장소",
+      "2026년 7월 29일 수요일, Arendale Tech Center"
+    ],
+    [
+      "대상",
+      "10-13세, 초보자 대상"
+    ],
+    [
+      "일정",
+      "오전 9시~오후 12시 Coding Basics, 오후 1시~오후 4시 Game Design"
+    ],
+    [
+      "참가비·등록",
+      "1인당 100달러(점심 제공), 50명 제한, 선착순, 현장 등록"
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Participation Fee: $100 per person (lunch provided)",
+      "ko": "참가비: 1인당 100달러 (점심 제공)",
+      "note": "정답 근거. 점심이 제공돼요. ④ '제공되지 않는다'와 반대예요."
+    },
+    {
+      "en": "Ages & Level: 10-13 years old, for beginners",
+      "ko": "연령 & 수준: 10-13세, 초보자 대상",
+      "note": "② '초급자를 대상으로 한다'와 일치해요."
+    },
+    {
+      "en": "On a first-come, first-served basis",
+      "ko": "선착순으로",
+      "note": "⑤ '등록은 선착순으로 한다'와 일치해요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "하루 동안 진행된다.",
+      "ko": "하루 진행",
+      "why": "일치. 날짜가 Wednesday, July 29th, 2026 하루뿐이에요."
+    },
+    {
+      "en": "초급자를 대상으로 한다.",
+      "ko": "초급자 대상",
+      "why": "일치. for beginners."
+    },
+    {
+      "en": "게임 디자인은 오후 4시에 끝난다.",
+      "ko": "게임 디자인 오후 4시 종료",
+      "why": "일치. 1 p.m. - 4 p.m. Game Design."
+    },
+    {
+      "en": "점심 식사는 제공되지 않는다.",
+      "ko": "점심 미제공",
+      "why": "정답(불일치). (lunch provided). 점심이 제공돼요."
+    },
+    {
+      "en": "등록은 선착순으로 한다.",
+      "ko": "선착순 등록",
+      "why": "일치. On a first-come, first-served basis."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "명령문 / 전치사 through",
+      "ex": "Explore the world of coding through easy, hands-on activities!",
+      "d": "동사원형으로 시작하는 명령문이에요. through = ~을 통해. hands-on 은 '직접 해 보는'이라는 형용사예요."
+    },
+    {
+      "t": "과거분사 (be동사 생략)",
+      "ex": "Participation Fee: $100 per person (lunch provided)",
+      "d": "lunch (is) provided. 점심은 '제공되는' 쪽이라 과거분사예요. 안내문에서는 be동사를 자주 빼요."
+    },
+    {
+      "t": "be limited to",
+      "ex": "Limited to 50 students",
+      "d": "(Registration is) limited to ~ = ~로 제한되다. to 는 전치사라 뒤에 명사가 와요."
+    },
+    {
+      "t": "on a ~ basis",
+      "ex": "On a first-come, first-served basis",
+      "d": "on a first-come, first-served basis = 선착순으로. 먼저 온 사람이 먼저 대접받는다는 뜻이에요."
+    },
+    {
+      "t": "on site",
+      "ex": "Register on site.",
+      "d": "on site = 현장에서. 온라인(online)이 아니라 직접 와서 등록한다는 뜻이에요. 선택지로 자주 바뀌어 나오는 정보예요."
+    }
+  ],
+  "vocab": [
+    [
+      "junior",
+      "어린이의, 청소년의"
+    ],
+    [
+      "coding",
+      "코딩"
+    ],
+    [
+      "explore",
+      "탐험하다"
+    ],
+    [
+      "hands-on",
+      "직접 해 보는"
+    ],
+    [
+      "activity",
+      "활동"
+    ],
+    [
+      "site",
+      "장소"
+    ],
+    [
+      "level",
+      "수준"
+    ],
+    [
+      "beginner",
+      "초보자"
+    ],
+    [
+      "schedule",
+      "일정"
+    ],
+    [
+      "basics",
+      "기초"
+    ],
+    [
+      "participation fee",
+      "참가비"
+    ],
+    [
+      "per person",
+      "1인당"
+    ],
+    [
+      "provide",
+      "제공하다"
+    ],
+    [
+      "registration",
+      "등록"
+    ],
+    [
+      "be limited to",
+      "~로 제한되다"
+    ],
+    [
+      "on a first-come, first-served basis",
+      "선착순으로"
+    ],
+    [
+      "register",
+      "등록하다"
+    ],
+    [
+      "on site",
+      "현장에서"
+    ]
+  ],
+  "summary": {
+    "en": "Junior Coding Camp is a one-day coding program for beginners aged 10 to 13, with lunch provided and registration on a first-come, first-served basis.",
+    "ko": "Junior Coding Camp 는 10~13세 초보자를 위한 하루짜리 코딩 프로그램으로, 점심이 제공되고 선착순으로 등록한다."
+  },
+  "writing": {
+    "en": "Explore the world of coding through easy, hands-on activities!",
+    "ko": "쉽고 직접 해 보는 활동을 통해 코딩의 세계를 탐험하세요!"
+  },
+  "tip": "안내문 문제는 선택지 순서가 안내문 순서와 같아요. 선택지를 먼저 읽고 그 줄만 찾아 견주세요. 괄호 안이나 ※ 뒤처럼 작게 적힌 정보(lunch provided)가 답이 되는 일이 많아요. 27번은 '일치하지 않는 것', 28번은 '일치하는 것'이라 발문도 꼭 확인하세요.",
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 27번 정답은?",
+      "④ '점심 식사는 제공되지 않는다'예요. 안내문에 Participation Fee: $100 per person (lunch provided)라고 적혀 있어요."
+    ],
+    [
+      "2026 6월 고1 27번은 어떤 유형인가요?",
+      "안내문의 내용과 일치하지 않는 것을 고르는 실용문 문항이에요. Junior Coding Camp 안내문이에요."
+    ],
+    [
+      "on a first-come, first-served basis 는 무슨 뜻인가요?",
+      "'선착순으로'라는 뜻이에요. 먼저 온(first-come) 사람이 먼저 대접받는다(first-served)는 말이에요."
+    ]
+  ]
+}

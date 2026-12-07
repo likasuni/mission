@@ -1,0 +1,221 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 29,
+  "type": "어법",
+  "points": 3,
+  "answer": 4,
+  "topic": "시대를 넘어 인간 경험을 담아 전하는 문학의 지속적인 힘",
+  "date": "2026-12-16",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 29번",
+    "2026 6월 고1 영어 29번 해설",
+    "고1 6월 모의고사 29번 정답",
+    "2026 고1 6모 영어 29번",
+    "고1 모의고사 어법",
+    "동사 자리 준동사 구별",
+    "Literature enduring power 지문"
+  ],
+  "lead": "2026년 6월 고1 모의고사 영어 29번은 어법상 틀린 것을 고르는 3점 문항이에요. ④ having 이 있는 문장은 주어 authors 뒤에 동사가 없어서, 분사 having 을 동사 have 로 고쳐야 해요. 정답은 ④예요.",
+  "flow": [
+    [
+      "정의",
+      "문학은 본질적으로 인간의 창의성과 표현이 지닌 지속적인 힘의 증거다. 시간과 공간을 넘어 우리를 온갖 사람들의 생각과 감정에 이어 준다."
+    ],
+    [
+      "현재",
+      "새 기술이 떠오르고 미디어 환경이 끊임없이 바뀌어도 문학은 시대를 넘는 예술 형식으로서 적절성과 중요성을 지켜 왔다."
+    ],
+    [
+      "이유",
+      "그 힘의 한 가지 이유는 인간 경험의 복잡성을 포착하고 전달하는 능력이다. 작가들은 글로 감정의 깊이, 관계의 미묘한 차이, 인간 정신의 도전과 승리를 탐구한다."
+    ],
+    [
+      "효과",
+      "문학은 우리가 책 속에 비친 자신을 보고, 다른 인물에게 공감하고, 인간의 조건을 더 깊이 이해하게 해 준다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Through the written word, authors ④ having the unique ability to explore the depths of human emotion, the nuances of relationships, and the challenges and triumphs of the human spirit.",
+      "ko": "글을 통해, 작가들은 인간 감정의 깊이, 관계의 미묘한 차이, 그리고 인간 정신의 도전과 승리를 탐구하는 독특한 능력을 갖춘다.",
+      "note": "정답 근거. Through the written word 는 전치사구, authors 가 주어인데 뒤에 동사가 하나도 없어요. having 은 준동사라 동사 자리에 올 수 없으니 have 로 고쳐요."
+    },
+    {
+      "en": "It transcends time and space, ① connecting us with the thoughts and emotions of people from all walks of life",
+      "ko": "그것은 시간과 공간을 초월하여, 우리를 각계각층 사람들의 생각 및 감정과 연결해 준다.",
+      "note": "① 이 문장에는 동사 transcends 가 이미 있어요. 그래서 connecting 은 분사구문으로 맞아요. ④와 짝으로 견주세요."
+    },
+    {
+      "en": "Literature allows us to see ourselves ⑤ reflected in the pages of a book",
+      "ko": "문학은 우리가 책의 페이지 속에 우리 자신이 투영되는 것을 보게 한다.",
+      "note": "⑤ 지각동사 see + 목적어 + 과거분사. 우리 자신이 책에 '비치는' 쪽이라 reflected 가 맞아요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① connecting",
+      "ko": "분사구문",
+      "why": "적절. 동사 transcends 가 있고, 쉼표 뒤에서 '~하면서'라고 덧붙이는 분사구문이에요. 주어 It(문학)이 연결하는 주체라 현재분사예요."
+    },
+    {
+      "en": "② Despite",
+      "ko": "전치사 + 명사구",
+      "why": "적절. 뒤에 the rise of ~ and the ever-changing landscape of media 라는 명사구가 와요. 절이 왔다면 Although 를 써야 해요."
+    },
+    {
+      "en": "③ convey",
+      "ko": "to부정사 병렬",
+      "why": "적절. its ability to capture and (to) convey. and 로 capture 와 나란히 이어져 동사원형이에요."
+    },
+    {
+      "en": "④ having",
+      "ko": "having → have",
+      "why": "정답(틀림). 주어 authors 의 동사가 없어요. 복수 주어에 맞춰 동사 have 로 고쳐야 해요."
+    },
+    {
+      "en": "⑤ reflected",
+      "ko": "see + 목적어 + 과거분사",
+      "why": "적절. ourselves 가 책에 '비치는' 대상이라 수동의 과거분사예요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "동사 자리 vs 준동사 자리",
+      "ex": "Through the written word, authors have the unique ability to explore the depths of human emotion",
+      "d": "문장에는 동사가 꼭 하나 있어야 해요. 밑줄이 -ing 나 to부정사일 때는 그 문장에 따로 동사가 있는지 먼저 세어 보세요. 없으면 그 자리가 동사 자리예요."
+    },
+    {
+      "t": "분사구문",
+      "ex": "It transcends time and space, connecting us with the thoughts and emotions of people from all walks of life, across centuries and cultures.",
+      "d": "= and it connects us ~. connect A with B = A를 B와 연결하다. 주어가 연결하는 주체라 현재분사예요."
+    },
+    {
+      "t": "전치사 despite / 현재완료",
+      "ex": "Despite the rise of new technologies and the ever-changing landscape of media, literature has retained its relevance and significance as a timeless art form.",
+      "d": "despite + 명사(구), although + 주어 + 동사. has retained 는 지금까지 지켜 왔다는 현재완료예요."
+    },
+    {
+      "t": "명사 + to부정사 (형용사적 용법) / 병렬",
+      "ex": "One reason for literature's enduring power is its ability to capture and convey the complexities of the human experience.",
+      "d": "ability to ~ = ~하는 능력. 주어는 단수 One reason 이라 동사가 is 예요. power 에 속지 마세요."
+    },
+    {
+      "t": "allow + 목적어 + to부정사 (세 개 병렬) / see + 목적어 + p.p.",
+      "ex": "Literature allows us to see ourselves reflected in the pages of a book, to empathize with characters different from ourselves, and to gain a deeper understanding of the human condition.",
+      "d": "to see, to empathize, to gain 이 나란히 allows us 에 걸려요. 주어 us 와 목적어가 같아 ourselves 를 썼어요."
+    }
+  ],
+  "vocab": [
+    [
+      "literature",
+      "문학"
+    ],
+    [
+      "essence",
+      "본질"
+    ],
+    [
+      "testament",
+      "증거"
+    ],
+    [
+      "enduring",
+      "지속적인"
+    ],
+    [
+      "creativity",
+      "창의성"
+    ],
+    [
+      "expression",
+      "표현"
+    ],
+    [
+      "transcend",
+      "초월하다"
+    ],
+    [
+      "walks of life",
+      "각계각층"
+    ],
+    [
+      "rise",
+      "부상, 떠오름"
+    ],
+    [
+      "ever-changing",
+      "끊임없이 변화하는"
+    ],
+    [
+      "landscape",
+      "환경, 풍경"
+    ],
+    [
+      "retain",
+      "유지하다"
+    ],
+    [
+      "relevance",
+      "적절성"
+    ],
+    [
+      "significance",
+      "중요성"
+    ],
+    [
+      "timeless",
+      "시대를 초월한"
+    ],
+    [
+      "capture",
+      "포착하다"
+    ],
+    [
+      "convey",
+      "전달하다"
+    ],
+    [
+      "complexity",
+      "복잡성"
+    ],
+    [
+      "nuance",
+      "미묘한 차이"
+    ],
+    [
+      "triumph",
+      "승리"
+    ],
+    [
+      "reflect",
+      "비추다, 투영하다"
+    ],
+    [
+      "empathize with",
+      "~에게 공감하다"
+    ]
+  ],
+  "summary": {
+    "en": "Literature has kept its power across time because it captures and conveys the complexities of human experience and helps us understand ourselves and others.",
+    "ko": "문학은 인간 경험의 복잡성을 포착해 전달하고 우리가 자신과 다른 사람을 이해하도록 돕기 때문에 시대를 넘어 그 힘을 지켜 왔다."
+  },
+  "writing": {
+    "en": "One reason for literature's enduring power is its ability to capture and convey the complexities of the human experience.",
+    "ko": "문학의 지속적인 힘에 대한 한 가지 이유는 인간 경험의 복잡성을 포착하고 전달하는 그것의 능력이다."
+  },
+  "tip": "어법 문제에서 밑줄이 -ing 면 가장 먼저 '이 문장의 동사가 어디 있나'를 찾으세요. ①은 transcends 가 있어서 분사가 맞고, ④는 동사가 없어서 틀려요. 같은 -ing 인데 답이 갈리는 까닭이에요. 문장 앞 전치사구(Through the written word)는 주어가 아니라는 것도 기억하세요.",
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 29번 정답은?",
+      "④ having 이에요. 주어 authors 뒤에 동사가 없으므로 have 로 고쳐야 해요. 해설지도 having → have 로 밝혀요."
+    ],
+    [
+      "① connecting 은 왜 맞나요?",
+      "그 문장에는 동사 transcends 가 이미 있어요. 쉼표 뒤 connecting 은 '~하면서'라는 뜻을 덧붙이는 분사구문이에요."
+    ],
+    [
+      "② Despite 자리에 Although 를 쓸 수 있나요?",
+      "쓸 수 없어요. 뒤에 주어 + 동사가 아니라 명사구(the rise of new technologies and the ever-changing landscape of media)가 오기 때문이에요. despite 는 전치사, although 는 접속사예요."
+    ]
+  ]
+}

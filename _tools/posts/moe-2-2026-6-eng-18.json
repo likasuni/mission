@@ -1,0 +1,218 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 18,
+  "type": "목적",
+  "points": 2,
+  "answer": 4,
+  "topic": "Riverdale 과학 박람회 참가 신청 독려",
+  "date": "2026-12-19",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 18번",
+    "2026 6월 고2 영어 18번 해설",
+    "고2 6월 모의고사 18번 정답",
+    "2026 고2 6모 영어 18번",
+    "고2 모의고사 글의 목적",
+    "Riverdale Science Fair 지문",
+    "encourage more of you to take part"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 18번은 과학 교사가 학생들에게 보낸 편지의 목적을 묻는 문항이에요. 과학 박람회 등록이 예상보다 저조해서 더 많은 학생이 참가하도록 권하는 글이라 정답은 ④ '과학 박람회 참가 신청을 독려하려고'예요.",
+  "flow": [
+    [
+      "행사 소개",
+      "연례 Riverdale 과학 박람회가 7월 18일 '지속 가능한 미래'라는 주제로 열린다."
+    ],
+    [
+      "문제 상황",
+      "지난달에 공지했지만 학생 등록이 예상보다 저조하다."
+    ],
+    [
+      "목적(Therefore)",
+      "그래서 더 많은 학생이 참가하기를 권한다. 환경 보전이나 재생 가능 에너지와 관련된 프로젝트·실험·모델을 발표할 수 있다."
+    ],
+    [
+      "신청 방법",
+      "관심이 있으면 6월 25일까지 작품에 대한 간단한 설명을 제출한다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Although we announced the fair last month, student registration is still lower than we expected.",
+      "ko": "지난달에 박람회를 공지했음에도 학생 등록이 여전히 우리가 예상했던 것보다 저조합니다.",
+      "note": "근거 1. 편지를 쓰게 된 배경이에요. 등록이 적다는 문제를 먼저 말해요."
+    },
+    {
+      "en": "Therefore, we would like to encourage more of you to take part.",
+      "ko": "따라서 더 많은 여러분이 참가하도록 독려하고 싶습니다.",
+      "note": "근거 2. Therefore 뒤가 글의 목적이에요. encourage ~ to take part = 참가 독려."
+    },
+    {
+      "en": "If you are interested, please submit a brief description of your work by June 25.",
+      "ko": "관심이 있다면 6월 25일까지 여러분의 작품에 대한 간단한 설명을 제출해 주세요.",
+      "note": "근거 3. 신청 방법과 기한을 알려 주며 참가를 다시 권해요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "환경 보호 캠페인을 홍보하려고",
+      "ko": "환경 보호 캠페인 홍보",
+      "why": "environmental conservation 은 박람회 출품 주제로 나올 뿐이에요. 캠페인 홍보가 아니에요."
+    },
+    {
+      "en": "과학 경진대회 수상자를 발표하려고",
+      "ko": "수상자 발표",
+      "why": "박람회는 아직 열리지 않았어요(will be held on July 18). 수상자 이야기는 없어요."
+    },
+    {
+      "en": "변경된 실험 안전 규칙을 공지하려고",
+      "ko": "실험 안전 규칙 공지",
+      "why": "experiment 라는 단어만 가져온 선택지예요. 안전 규칙은 글에 없어요."
+    },
+    {
+      "en": "과학 박람회 참가 신청을 독려하려고",
+      "ko": "과학 박람회 참가 독려",
+      "why": "정답. we would like to encourage more of you to take part 가 글의 목적이에요."
+    },
+    {
+      "en": "과학 동아리 신규 부원을 모집하려고",
+      "ko": "과학 동아리 부원 모집",
+      "why": "과학 교사가 쓴 글이지만 동아리가 아니라 박람회 참가자를 모으는 글이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "미래 수동태",
+      "ex": "The annual Riverdale Science Fair will be held on July 18",
+      "d": "will be + p.p. 박람회는 '개최되는' 쪽이라 수동태예요. hold-held-held."
+    },
+    {
+      "t": "접속사 although",
+      "ex": "Although we announced the fair last month, student registration is still lower than we expected.",
+      "d": "although + 주어 + 동사(비록 ~이지만). despite 는 전치사라 뒤에 명사가 와요."
+    },
+    {
+      "t": "비교급 + than + 절",
+      "ex": "student registration is still lower than we expected",
+      "d": "than 뒤에 주어 + 동사가 와서 '우리가 예상했던 것보다'. still 은 '여전히'예요."
+    },
+    {
+      "t": "encourage + 목적어 + to부정사",
+      "ex": "we would like to encourage more of you to take part",
+      "d": "encourage A to V = A가 ~하도록 권하다. 수동태는 be invited to present 처럼 be p.p. + to V."
+    },
+    {
+      "t": "과거분사 후치 수식",
+      "ex": "a project, experiment, or model related to environmental conservation or renewable energy",
+      "d": "related to ~ 가 앞 명사들을 꾸며요. (which is) related 로 보면 돼요."
+    },
+    {
+      "t": "look forward to + 명사",
+      "ex": "We look forward to your participation.",
+      "d": "to 는 전치사라 뒤에 명사나 동명사가 와요. to participate 는 틀려요."
+    }
+  ],
+  "vocab": [
+    [
+      "annual",
+      "연례의, 매년의"
+    ],
+    [
+      "be held",
+      "개최되다"
+    ],
+    [
+      "theme",
+      "주제"
+    ],
+    [
+      "sustainable",
+      "지속 가능한"
+    ],
+    [
+      "announce",
+      "공지하다"
+    ],
+    [
+      "registration",
+      "등록"
+    ],
+    [
+      "encourage",
+      "독려하다, 권하다"
+    ],
+    [
+      "take part",
+      "참가하다"
+    ],
+    [
+      "present",
+      "발표하다, 선보이다"
+    ],
+    [
+      "experiment",
+      "실험"
+    ],
+    [
+      "related to",
+      "~와 관련된"
+    ],
+    [
+      "environmental conservation",
+      "환경 보전"
+    ],
+    [
+      "renewable energy",
+      "재생 가능 에너지"
+    ],
+    [
+      "opportunity",
+      "기회"
+    ],
+    [
+      "showcase",
+      "선보이다"
+    ],
+    [
+      "peer",
+      "또래, 동료 학생"
+    ],
+    [
+      "submit",
+      "제출하다"
+    ],
+    [
+      "brief description",
+      "간단한 설명"
+    ],
+    [
+      "look forward to",
+      "~을 기대하다"
+    ],
+    [
+      "participation",
+      "참가"
+    ]
+  ],
+  "summary": {
+    "en": "A science teacher encourages more students to sign up for the Riverdale Science Fair because registration is lower than expected.",
+    "ko": "과학 교사가 등록이 예상보다 저조해서 더 많은 학생에게 Riverdale 과학 박람회에 참가 신청을 하라고 권한다."
+  },
+  "writing": {
+    "en": "Although we announced the fair last month, student registration is still lower than we expected.",
+    "ko": "지난달에 박람회를 공지했음에도 학생 등록이 여전히 우리가 예상했던 것보다 저조합니다."
+  },
+  "tip": "목적 문제는 Therefore, So, However 같은 연결어 뒤와 would like to, please 가 든 문장을 먼저 보세요. 이 글은 '등록이 저조하다 → Therefore → 더 많이 참가해 달라'로 이어져요. 환경(①)·실험(③) 같은 낱말은 출품 주제를 설명하는 데만 쓰였으니 속지 마세요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 18번 정답은?",
+      "④ '과학 박람회 참가 신청을 독려하려고'예요. 등록이 예상보다 적어서 더 많은 학생의 참가를 권하는 글이에요."
+    ],
+    [
+      "2026 6월 고2 18번은 어떤 유형인가요?",
+      "글의 목적으로 가장 적절한 것을 고르는 유형(2점)이에요."
+    ],
+    [
+      "①번은 왜 틀렸나요?",
+      "환경 보전은 박람회에 낼 수 있는 프로젝트 주제로 나올 뿐이고, 글 전체는 박람회 참가를 권하는 내용이에요."
+    ]
+  ]
+}

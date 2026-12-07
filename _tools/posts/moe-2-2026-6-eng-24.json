@@ -1,0 +1,215 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 24,
+  "type": "제목",
+  "points": 2,
+  "answer": 4,
+  "topic": "별빛은 과거의 모습이라 우주의 역사를 보여 준다",
+  "date": "2026-12-20",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 24번",
+    "2026 6월 고2 영어 24번 해설",
+    "고2 6월 모의고사 24번 정답",
+    "2026 고2 6모 영어 24번",
+    "고2 모의고사 제목 찾기",
+    "Starlight as a Window into the History of the Universe",
+    "looking back in time 지문",
+    "Betelgeuse Orion"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 24번은 별빛을 다룬 제목 문항이에요. 별빛이 우리에게 닿는 데 오랜 시간이 걸리기 때문에 별을 보는 것은 과거를 보는 것이고, 그래서 우주의 역사를 이해할 기회가 생긴다는 글이에요. 정답은 ④ Starlight as a Window into the History of the Universe(우주의 역사를 들여다보는 창으로서의 별빛)예요.",
+  "flow": [
+    [
+      "도입",
+      "가장 가까운 별의 빛도 우리에게 닿는 데 4년이 걸린다. 별을 볼 때 우리는 과거를 돌아보고 있는 것이다."
+    ],
+    [
+      "원리",
+      "더 멀리서 온 빛을 모을수록 더 먼 과거를 볼 수 있다."
+    ],
+    [
+      "예시",
+      "Betelgeuse 의 붉은 빛은 중세에 출발했고(600년 이상 전), Orion 벨트의 별빛은 적어도 1,000년을 이동해 왔다."
+    ],
+    [
+      "결론",
+      "우주의 먼 부분을 과거 모습 그대로 볼 수 있어서, 우리는 우주의 역사를 이해할 기회를 갖는다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "When we look at the stars, we are looking back in time.",
+      "ko": "우리가 별들을 바라볼 때, 우리는 과거의 시간을 돌아보고 있다.",
+      "note": "근거 1. 별빛 = 과거를 보는 일. 제목의 Window 에 해당해요."
+    },
+    {
+      "en": "The further we can collect light from, the further back in time we can look.",
+      "ko": "우리가 더 멀리서 온 빛을 모을 수 있을수록, 우리는 더 먼 과거를 되돌아볼 수 있다.",
+      "note": "근거 2. 빛이 과거를 보여 주는 원리예요."
+    },
+    {
+      "en": "This means we have a chance of understanding the history of the universe because we can see the more distant parts of it as they were in the past",
+      "ko": "이는 우리가 우주의 더 먼 부분들을 과거의 모습대로 볼 수 있기 때문에 우주의 역사를 이해할 기회를 가진다는 것을 의미한다",
+      "note": "근거 3. 결론 문장. the history of the universe 가 제목에 그대로 들어가요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "Imagination Brings Us Closer to Understanding the Universe",
+      "ko": "상상력은 우리를 우주 이해에 더 가까이 데려간다",
+      "why": "우주 이해는 맞지만 수단이 상상력이 아니라 별빛이에요."
+    },
+    {
+      "en": "How Long Does It Take for Stars to Burn Out in Space?",
+      "ko": "별이 우주에서 다 타 버리는 데는 얼마나 걸릴까?",
+      "why": "시간 이야기는 빛이 도달하는 데 걸리는 시간이에요. 별의 수명은 나오지 않아요."
+    },
+    {
+      "en": "Life Beyond Earth: The Search for Unidentified Species",
+      "ko": "지구 밖 생명체: 미확인 종을 찾아서",
+      "why": "외계 생명체 이야기는 없어요."
+    },
+    {
+      "en": "Starlight as a Window into the History of the Universe",
+      "ko": "우주의 역사를 들여다보는 창으로서의 별빛",
+      "why": "정답. 별빛으로 과거를 보고 우주의 역사를 이해한다는 내용을 담았어요."
+    },
+    {
+      "en": "Why Stars in the Sky Look Like They're Moving",
+      "ko": "하늘의 별은 왜 움직이는 것처럼 보일까",
+      "why": "별의 움직임을 다룬 글이 아니에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "It takes 시간 to V 구문",
+      "ex": "The light from even our nearest stellar neighbour takes four years to reach us.",
+      "d": "take + 시간 + to V = ~하는 데 시간이 걸리다. reach 는 타동사라 전치사 없이 us 가 와요."
+    },
+    {
+      "t": "접속사 as (~대로)",
+      "ex": "We can see parts of space, parts of our universe, as they were many years ago.",
+      "d": "as they were = 그것들이 있던 모습 그대로. 과거 사실이라 were 예요."
+    },
+    {
+      "t": "the 비교급, the 비교급",
+      "ex": "The further we can collect light from, the further back in time we can look.",
+      "d": "더 ~할수록 더 …하다. 앞 절 끝의 전치사 from 을 빠뜨리지 마세요."
+    },
+    {
+      "t": "관계대명사 계속적 용법",
+      "ex": "the bright star Betelgeuse, which glows in the Orion constellation",
+      "d": "콤마 뒤 which 가 Betelgeuse 를 덧붙여 설명해요. 콤마 뒤에는 that 을 쓸 수 없어요."
+    },
+    {
+      "t": "주어 + 삽입구 + 동사 (수 일치)",
+      "ex": "Their light, familiar to generations of humans, has travelled at least 1,000 years to reach us.",
+      "d": "주어 Their light 가 단수라 has. 콤마 사이 형용사구는 light 를 설명해요."
+    },
+    {
+      "t": "전치사 of + 동명사",
+      "ex": "we have a chance of understanding the history of the universe",
+      "d": "a chance of + 동명사 = ~할 기회. because 뒤 it 은 the universe 를 가리켜요."
+    }
+  ],
+  "vocab": [
+    [
+      "stellar",
+      "별의"
+    ],
+    [
+      "neighbour",
+      "이웃 (영국식 철자)"
+    ],
+    [
+      "reach",
+      "~에 도달하다"
+    ],
+    [
+      "look back in time",
+      "과거를 돌아보다"
+    ],
+    [
+      "incredible",
+      "놀라운, 믿기 어려운"
+    ],
+    [
+      "universe",
+      "우주"
+    ],
+    [
+      "collect",
+      "모으다"
+    ],
+    [
+      "glow",
+      "빛나다; 빛"
+    ],
+    [
+      "constellation",
+      "별자리"
+    ],
+    [
+      "wind back",
+      "되감다, 거슬러 올라가다"
+    ],
+    [
+      "reddish",
+      "불그스름한"
+    ],
+    [
+      "journey",
+      "여정"
+    ],
+    [
+      "the Middle Ages",
+      "중세"
+    ],
+    [
+      "belt",
+      "벨트, 띠"
+    ],
+    [
+      "familiar to",
+      "~에게 익숙한"
+    ],
+    [
+      "generation",
+      "세대"
+    ],
+    [
+      "at least",
+      "적어도"
+    ],
+    [
+      "distant",
+      "먼"
+    ],
+    [
+      "billions of",
+      "수십억의"
+    ]
+  ],
+  "summary": {
+    "en": "Because starlight takes a long time to reach us, looking at the stars lets us see the past and understand the history of the universe.",
+    "ko": "별빛이 우리에게 닿는 데 오랜 시간이 걸리기 때문에, 별을 보는 것은 우리가 과거를 보고 우주의 역사를 이해하게 해 준다."
+  },
+  "writing": {
+    "en": "The further we can collect light from, the further back in time we can look.",
+    "ko": "우리가 더 멀리서 온 빛을 모을 수 있을수록, 우리는 더 먼 과거를 되돌아볼 수 있다."
+  },
+  "tip": "제목 문제는 글 처음의 핵심(looking back in time)과 마지막 결론(the history of the universe)을 둘 다 담은 선택지를 고르세요. 마지막 문장이 This means 로 시작하면 글 전체를 정리하는 자리예요. ①처럼 뒷부분(Understanding the Universe)만 맞고 앞(Imagination)이 다른 선택지를 조심하세요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 24번 정답은?",
+      "④ Starlight as a Window into the History of the Universe 예요. 별빛은 과거의 모습이라 우주의 역사를 보여 준다는 글이에요."
+    ],
+    [
+      "2026 6월 고2 24번은 어떤 유형인가요?",
+      "글의 제목으로 가장 적절한 것을 고르는 유형(2점)이에요."
+    ],
+    [
+      "①번은 왜 답이 아닌가요?",
+      "우주를 이해한다는 부분은 맞지만, 글에서 그 수단은 상상력이 아니라 멀리서 온 별빛이에요."
+    ]
+  ]
+}

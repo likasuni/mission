@@ -1,0 +1,230 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 39,
+  "type": "문장 삽입",
+  "points": 3,
+  "answer": 3,
+  "topic": "삼림 벌채와 지구 온난화: 나무는 이산화탄소의 자연 조절자",
+  "date": "2026-12-18",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 39번",
+    "2026 6월 고1 영어 39번 해설",
+    "고1 6월 모의고사 39번 정답",
+    "2026 고1 6모 영어 39번",
+    "고1 모의고사 문장 삽입 3점",
+    "deforestation carbon cycle 지문",
+    "prevent A from -ing"
+  ],
+  "lead": "2026년 6월 고1 모의고사 영어 39번은 3점 문장 삽입 문항이에요. 주어진 문장은 '불행하게도 삼림 벌채가 이 과정이 온전히 이루어지는 것을 막고 있다'예요. this process 는 나무가 많아지면 이산화탄소가 줄고 산소가 늘어나는 과정이라, 그 문장 뒤이고 '지구 삼림의 절반이 사라지면서'로 이어지는 문장 앞인 ③에 들어가요.",
+  "flow": [
+    [
+      "도입",
+      "전 세계 온실가스 배출의 약 15~20%는 환경 악화와 삼림 벌채 때문이다. 나무는 탄소 순환에서 큰 역할을 한다."
+    ],
+    [
+      "나무의 역할",
+      "나무는 광합성으로 공기 중 이산화탄소를 산소로 바꾸어, 이산화탄소의 자연 조절자로 여겨진다."
+    ],
+    [
+      "긍정적 과정",
+      "나무가 더 많으면 대기 중 이산화탄소는 줄고 산소는 늘어난다."
+    ],
+    [
+      "주어진 문장 (③)",
+      "불행하게도, 삼림 벌채가 이 과정이 온전히 이루어지는 것을 막고 있다."
+    ],
+    [
+      "현실",
+      "지구 삼림의 절반이 사라지면서 이산화탄소의 양이 점점 늘고 있다."
+    ],
+    [
+      "결과",
+      "이산화탄소가 많아지면 태양 복사 에너지가 지구로 다시 반사되어 평균 기온이 오른다. 따라서 삼림 벌채는 지구 온난화의 주요 문제다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Unfortunately, deforestation is preventing this process from being fully accomplished.",
+      "ko": "불행하게도, 삼림 벌채는 이러한 과정이 온전히 이루어지는 것을 막고 있다.",
+      "note": "주어진 문장. Unfortunately 는 좋은 내용에서 나쁜 내용으로 바뀌는 자리의 표시예요. this process 가 가리킬 과정이 바로 앞에 있어야 해요."
+    },
+    {
+      "en": "The existence of a larger amount of trees will no doubt lead to the reduced presence of carbon dioxide in the atmosphere and the increased existence of oxygen.",
+      "ko": "더 많은 양의 나무의 존재는 의심할 여지 없이 대기 중 이산화탄소의 감소와 산소의 증가로 이어질 것이다.",
+      "note": "③ 앞 문장. 나무가 많으면 이산화탄소가 준다는 좋은 과정 = this process."
+    },
+    {
+      "en": "And with half of the Earth's forests gone, the amount of carbon dioxide is progressively rising.",
+      "ko": "그리고 지구 삼림의 절반이 사라지면서, 이산화탄소의 양은 점점 증가하고 있다.",
+      "note": "③ 뒤 문장. And 로 나쁜 내용을 덧붙여요. 주어진 문장이 없으면 '이산화탄소 감소' 바로 뒤에 And '증가'가 와서 흐름이 끊겨요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "Trees play a huge role in the carbon cycle. ( ① )",
+      "ko": "나무의 역할 소개 뒤",
+      "why": "아직 어떤 과정인지 설명되지 않았어요. 뒤 문장의 They 가 Trees 를 바로 받아야 해요."
+    },
+    {
+      "en": "They convert the CO2 in the air to oxygen through the process of photosynthesis, and consequently, they are viewed as a natural regulator of carbon dioxide. ( ② )",
+      "ko": "광합성 설명 뒤",
+      "why": "process 라는 낱말이 있어 헷갈리지만, 여기 넣으면 '삼림 벌채가 막는다' 뒤에 '나무가 많으면 이산화탄소가 준다'는 긍정 문장이 다시 오고, 그 뒤 And 문장과도 이어지지 않아요."
+    },
+    {
+      "en": "The existence of a larger amount of trees will no doubt lead to the reduced presence of carbon dioxide in the atmosphere and the increased existence of oxygen. ( ③ )",
+      "ko": "나무가 많으면 이산화탄소가 준다는 문장 뒤",
+      "why": "정답. 좋은 과정(이산화탄소 감소) → 불행하게도 삼림 벌채가 막음 → 그리고 삼림 절반이 사라져 이산화탄소 증가."
+    },
+    {
+      "en": "And with half of the Earth's forests gone, the amount of carbon dioxide is progressively rising. ( ④ )",
+      "ko": "이산화탄소 증가 뒤",
+      "why": "이미 나쁜 결과로 넘어갔어요. 바로 앞에는 Unfortunately 로 뒤집을 긍정 내용도, this process 가 가리킬 과정도 없어요."
+    },
+    {
+      "en": "With more carbon dioxide in the atmosphere, more of the sun's radiation is being reflected back to Earth instead of being released into space, and this is causing the planet's average temperature to rise. ( ⑤ )",
+      "ko": "기온 상승 뒤",
+      "why": "여기서 this process 는 기온 상승 과정을 가리키게 돼요. 삼림 벌채가 그것을 '막는다'면 글과 정반대예요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "prevent A from -ing + 동명사의 수동태",
+      "ex": "deforestation is preventing this process from being fully accomplished.",
+      "d": "A가 ~하는 것을 막다. 과정은 '이루어지는' 쪽이라 being accomplished. 서술형으로 내기 좋아요."
+    },
+    {
+      "t": "수동태 be caused by",
+      "ex": "Approximately 15-20% of global greenhouse gas emissions are caused by degradation and deforestation.",
+      "d": "퍼센트 + of + 명사는 of 뒤 명사에 수를 맞춰요. emissions(복수)라 are."
+    },
+    {
+      "t": "convert A to B / be viewed as",
+      "ex": "They convert the CO2 in the air to oxygen ..., and consequently, they are viewed as a natural regulator of carbon dioxide.",
+      "d": "A를 B로 바꾸다. view A as B 의 수동태가 be viewed as B(~로 여겨지다)."
+    },
+    {
+      "t": "with + 명사 + 형용사(gone)",
+      "ex": "And with half of the Earth's forests gone, the amount of carbon dioxide is progressively rising.",
+      "d": "~이 사라진 채로(사라지면서). the amount of ~ 는 단수 취급이라 is. 수 일치 단골이에요."
+    },
+    {
+      "t": "현재진행 수동태 / instead of + 동명사 수동",
+      "ex": "more of the sun's radiation is being reflected back to Earth instead of being released into space",
+      "d": "be being p.p. = ~되고 있다. 전치사 instead of 뒤라 동명사, 방출'되는' 쪽이라 being released."
+    },
+    {
+      "t": "cause + 목적어 + to부정사",
+      "ex": "this is causing the planet's average temperature to rise.",
+      "d": "cause A to V = A가 ~하게 하다. rise 는 자동사(오르다), raise 는 타동사(올리다)예요."
+    }
+  ],
+  "vocab": [
+    [
+      "approximately",
+      "대략"
+    ],
+    [
+      "greenhouse gas",
+      "온실가스"
+    ],
+    [
+      "emission",
+      "배출"
+    ],
+    [
+      "degradation",
+      "(환경) 악화"
+    ],
+    [
+      "deforestation",
+      "삼림 벌채"
+    ],
+    [
+      "carbon cycle",
+      "탄소 순환"
+    ],
+    [
+      "convert",
+      "전환하다"
+    ],
+    [
+      "oxygen",
+      "산소"
+    ],
+    [
+      "photosynthesis",
+      "광합성"
+    ],
+    [
+      "consequently",
+      "그 결과"
+    ],
+    [
+      "regulator",
+      "조절자"
+    ],
+    [
+      "carbon dioxide",
+      "이산화탄소"
+    ],
+    [
+      "existence",
+      "존재"
+    ],
+    [
+      "no doubt",
+      "의심할 여지 없이"
+    ],
+    [
+      "atmosphere",
+      "대기"
+    ],
+    [
+      "accomplish",
+      "이루다"
+    ],
+    [
+      "progressively",
+      "점점"
+    ],
+    [
+      "radiation",
+      "복사 (에너지)"
+    ],
+    [
+      "reflect",
+      "반사하다"
+    ],
+    [
+      "release",
+      "방출하다"
+    ],
+    [
+      "when it comes to",
+      "~에 관해서는"
+    ]
+  ],
+  "summary": {
+    "en": "Trees naturally reduce carbon dioxide, but deforestation prevents this, raising the planet's temperature.",
+    "ko": "나무는 자연적으로 이산화탄소를 줄이지만, 삼림 벌채가 이를 막아 지구의 기온을 올린다."
+  },
+  "writing": {
+    "en": "Deforestation is preventing this process from being fully accomplished.",
+    "ko": "삼림 벌채는 이러한 과정이 온전히 이루어지는 것을 막고 있다."
+  },
+  "tip": "주어진 문장에 this + 명사와 Unfortunately 가 함께 있으면 두 가지를 찾으세요. (1) this process 가 가리킬 '좋은 과정', (2) 글의 분위기가 좋음(+)에서 나쁨(−)으로 바뀌는 자리. ③ 앞은 이산화탄소 감소(+), ③ 뒤는 삼림 절반 소실·이산화탄소 증가(−)예요. ② 앞에도 process 가 있지만 ② 뒤 문장이 여전히 (+)라 ②는 답이 아니에요. And 로 시작하는 문장은 앞에 같은 방향의 문장이 하나 더 있어야 한다는 것도 단서예요.",
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 39번 정답은?",
+      "③이에요. 나무가 많으면 이산화탄소가 준다는 문장 뒤, And with half of the Earth's forests gone 앞에 들어가요."
+    ],
+    [
+      "2026 6월 고1 39번은 어떤 유형인가요?",
+      "주어진 문장이 들어가기에 가장 적절한 곳을 고르는 문장 삽입 유형(3점)이에요."
+    ],
+    [
+      "this process 는 무엇을 가리키나요?",
+      "나무가 광합성으로 이산화탄소를 산소로 바꾸어, 대기 중 이산화탄소가 줄고 산소가 늘어나는 과정을 가리켜요."
+    ]
+  ]
+}

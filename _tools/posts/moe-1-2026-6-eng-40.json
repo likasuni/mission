@@ -1,0 +1,222 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 40,
+  "type": "요약문",
+  "points": 2,
+  "answer": 1,
+  "topic": "무의식적 '위험 감지기': 감정으로 먼저 결정하고 이유는 나중에 만든다",
+  "date": "2026-12-19",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 40번",
+    "2026 6월 고1 영어 40번 해설",
+    "고1 6월 모의고사 40번 정답",
+    "2026 고1 6모 영어 40번",
+    "고1 모의고사 요약문",
+    "danger detector 지문",
+    "automatic support"
+  ],
+  "lead": "2026년 6월 고1 모의고사 영어 40번은 요약문 완성 문항이에요. 우리는 의식적으로 판단하기도 전에 무의식적인 '위험 감지기'로 안전한지를 판단하고, 감정으로 내린 결정을 정당화할 사실을 나중에 모은다는 글이에요. 그래서 위험에 대한 (A) automatic(자동적인) 평가를 하고, 결정을 (B) support(뒷받침)할 이유를 만든다는 ①이 정답이에요.",
+  "flow": [
+    [
+      "도입",
+      "우리는 매일 무엇이 안전하고 적절한지 결정을 내린다."
+    ],
+    [
+      "위험 감지기",
+      "의식적으로 판단하기도 전에 안전한지를 판단하는 것은 Joseph LeDoux가 말한 무의식적인 '위험 감지기'다."
+    ],
+    [
+      "반응",
+      "위험하다고 평가되면 '싸움 또는 도피'라는 공포 반응이 일어난다."
+    ],
+    [
+      "합리화",
+      "의식 수준에서 오류를 고칠 수도 있지만, 흔히 그것이 왜 정확했는지 이유를 만들어 내기 시작한다."
+    ],
+    [
+      "정리",
+      "결정이 이성적이라고 믿지만 대부분 감정으로 결정하고, 그 뒤에 정당화할 사실을 모으거나 만든다. '생각'하기도 전에 이미 내면에서 행동을 시작한다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "an unconscious \"danger detector\" that determines whether or not something or someone is safe before we can even begin to consciously make a determination.",
+      "ko": "우리가 의식적으로 판단하기를 시작하기도 전에 어떤 것이나 사람이 안전한지 아닌지를 판단하는 무의식적인 '위험 감지기'",
+      "note": "(A) 근거 1. unconscious, before we can even begin to consciously ~ → 의식 없이 저절로 = automatic."
+    },
+    {
+      "en": "most human decisions are made emotionally, and then we collect or generate the facts to justify these decisions.",
+      "ko": "대부분의 인간 결정은 감정적으로 이루어지고, 그 후에 이러한 결정을 정당화할 사실을 모으거나 만들어낸다.",
+      "note": "(B) 근거. justify(정당화하다) = support(뒷받침하다). 요약문의 emotion-based decisions first and then generating reasons 와 그대로 겹쳐요."
+    },
+    {
+      "en": "we have already launched into action internally before we have even started \"thinking.\"",
+      "ko": "우리는 심지어 '생각'을 시작하기도 전에 이미 내면적으로 행동을 시작해 버린다.",
+      "note": "(A) 근거 2. 요약문의 before conscious thinking 과 같은 말이에요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① automatic …… support",
+      "ko": "자동적인 …… 뒷받침하다",
+      "why": "정답. 무의식적인 위험 감지기 = 자동적인 평가, 결정을 정당화(justify) = 뒷받침."
+    },
+    {
+      "en": "② purposeful …… challenge",
+      "ko": "의도적인 …… 이의를 제기하다",
+      "why": "둘 다 반대예요. 평가는 무의식적이고, 이유는 결정을 뒤집으려는 게 아니라 지키려고 만들어요."
+    },
+    {
+      "en": "③ analytical …… confirm",
+      "ko": "분석적인 …… 확인하다",
+      "why": "(B)는 될 것 같지만 (A)가 틀려요. 분석은 의식적인 사고인데 평가는 생각하기 전에 일어나요."
+    },
+    {
+      "en": "④ detailed …… explain",
+      "ko": "상세한 …… 설명하다",
+      "why": "평가는 생각하기도 전에 무의식으로 이루어져요. 상세하다는 내용은 없어요."
+    },
+    {
+      "en": "⑤ immediate …… alter",
+      "ko": "즉각적인 …… 바꾸다",
+      "why": "(A)는 될 것 같지만 (B)가 반대예요. 결정을 바꾸는 게 아니라 정당화해요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "It is what ~ + 삽입절",
+      "ex": "It is what psychologist Joseph LeDoux has suggested is an unconscious \"danger detector\" that determines whether or not something or someone is safe",
+      "d": "what (LeDoux has suggested) is ~ 처럼 삽입절을 괄호로 묶으면 구조가 보여요. that 은 detector 를 꾸미는 주격 관계대명사, whether or not = ~인지 아닌지."
+    },
+    {
+      "t": "관계대명사 계속적 용법 + 현재완료 수동태",
+      "ex": "a fear response, which has been called \"fight or flight,\" occurs.",
+      "d": "콤마 사이 which 절이 response 를 덧붙여 설명해요. 문장의 동사는 occurs(자동사라 수동태 불가)."
+    },
+    {
+      "t": "be assessed to be",
+      "ex": "When the object, animal, or person is assessed to be dangerous",
+      "d": "assess A to be B 의 수동태. '위험하다고 평가되다'."
+    },
+    {
+      "t": "reasons for why + 간접의문문",
+      "ex": "we simply begin to generate reasons for why it was accurate in the first place.",
+      "d": "why 뒤는 주어 + 동사 순서. it 은 '위험 감지기'(의 판단)를 가리켜요."
+    },
+    {
+      "t": "be convinced that / 수동태 + 부사",
+      "ex": "We are generally convinced that our decisions are \"rational,\" but in reality, most human decisions are made emotionally",
+      "d": "be convinced that = ~라고 확신하다. 동사 are made 를 꾸미니 부사 emotionally."
+    },
+    {
+      "t": "현재완료 + before",
+      "ex": "we have already launched into action internally before we have even started \"thinking.\"",
+      "d": "already 와 함께 완료를 나타내요. 생각보다 행동이 먼저라는 순서가 요약문의 before conscious thinking 이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "appropriate",
+      "적절한"
+    ],
+    [
+      "psychologist",
+      "심리학자"
+    ],
+    [
+      "unconscious",
+      "무의식적인"
+    ],
+    [
+      "detector",
+      "감지기"
+    ],
+    [
+      "determine",
+      "판단하다, 결정하다"
+    ],
+    [
+      "consciously",
+      "의식적으로"
+    ],
+    [
+      "make a determination",
+      "판단을 내리다"
+    ],
+    [
+      "assess",
+      "평가하다"
+    ],
+    [
+      "fear response",
+      "공포 반응"
+    ],
+    [
+      "fight or flight",
+      "싸움 또는 도피"
+    ],
+    [
+      "generate",
+      "만들어 내다"
+    ],
+    [
+      "accurate",
+      "정확한"
+    ],
+    [
+      "in the first place",
+      "애초에"
+    ],
+    [
+      "be convinced that",
+      "~라고 확신하다"
+    ],
+    [
+      "rational",
+      "이성적인"
+    ],
+    [
+      "justify",
+      "정당화하다"
+    ],
+    [
+      "launch into",
+      "~을 시작하다"
+    ],
+    [
+      "internally",
+      "내면적으로"
+    ],
+    [
+      "automatic",
+      "자동적인"
+    ],
+    [
+      "assessment",
+      "평가"
+    ]
+  ],
+  "summary": {
+    "en": "We perform an automatic assessment of danger before conscious thinking, making emotion-based decisions first and then generating reasons to support them.",
+    "ko": "우리는 의식적인 사고에 앞서 위험에 대한 자동적인 평가를 수행하는데, 감정에 기반한 결정들을 먼저 내리고 나서 그것들을 뒷받침할 이유들을 만들어낸다."
+  },
+  "writing": {
+    "en": "Most human decisions are made emotionally, and then we collect or generate the facts to justify these decisions.",
+    "ko": "대부분의 인간 결정은 감정적으로 이루어지고, 그 후에 우리는 이러한 결정을 정당화할 사실을 모으거나 만들어낸다."
+  },
+  "tip": "요약문은 먼저 읽고 본문에서 같은 구조의 문장을 찾으세요. 요약문 뒷부분 'making emotion-based decisions first and then generating reasons to (B) them'은 본문의 'decisions are made emotionally, and then we collect or generate the facts to justify these decisions'를 거의 그대로 옮긴 거예요. justify 자리가 (B)이니 support. (A)는 unconscious, before ~ consciously 를 한 낱말로 바꾼 automatic 이에요. ③과 ⑤는 한쪽만 맞는 선택지라, 두 칸을 모두 확인해야 해요.",
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 40번 정답은?",
+      "① automatic …… support 예요. 의식적 사고 전에 위험을 자동으로 평가하고, 감정으로 내린 결정을 뒷받침할 이유를 나중에 만든다는 내용이에요."
+    ],
+    [
+      "2026 6월 고1 40번은 어떤 유형인가요?",
+      "글의 내용을 한 문장으로 요약할 때 빈칸 (A)(B)에 들어갈 말을 고르는 요약문 완성 유형(2점)이에요."
+    ],
+    [
+      "⑤ immediate …… alter 는 왜 안 되나요?",
+      "(A) immediate(즉각적인)는 가능해 보이지만, (B) alter(바꾸다)가 틀려요. 우리는 결정을 바꾸는 게 아니라 정당화(justify)할 이유를 만들어요."
+    ]
+  ]
+}

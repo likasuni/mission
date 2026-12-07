@@ -1,0 +1,217 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 31,
+  "type": "빈칸",
+  "points": 2,
+  "answer": 1,
+  "topic": "미래에도 살아남는 도시 거리와 광장: 같은 기반 시설, 바뀌는 쓰임새",
+  "date": "2026-12-22",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 31번",
+    "2026 6월 고2 영어 31번 해설",
+    "고2 6월 모의고사 31번 정답",
+    "2026 고2 6모 영어 31번",
+    "고2 모의고사 빈칸 추론",
+    "future-proof 지문",
+    "The same infrastructure supports"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 31번은 빈칸 추론 문항이에요. 도시의 거리와 광장은 파는 물건이 바뀌어도 여전히 쓰이는 '미래에도 통하는' 공간이라는 글이라, 같은 기반 시설이 지원하는 것은 '진화하는 용도들'이에요. 정답은 ① evolving uses 예요.",
+  "flow": [
+    [
+      "주제",
+      "도시의 거리나 광장에서 쉽게 과소평가되는 특징은 '미래를 견뎌 내는' 속성이다."
+    ],
+    [
+      "예 1",
+      "Marrakesh와 Siena의 중세 광장은 파는 물건은 바뀌었어도 여전히 매일 물건이 팔리는 곳이다."
+    ],
+    [
+      "예 2",
+      "마차 채찍과 타자기를 팔던 같은 가게가 지금은 전화기를 고치고 버블티를 팔 수 있다."
+    ],
+    [
+      "빈칸 문장",
+      "같은 기반 시설이 [진화하는 용도들]을 지원한다."
+    ],
+    [
+      "뒷받침",
+      "Jane Jacobs가 지적했듯 도시 건축의 큰 이점은 용도의 변화를 지원하는 능력이고, 그녀는 도시의 지속을 정확히 예측했다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "For example, the same physical store that once sold buggy whips and typewriters might now repair damaged phones and sell bubble tea.",
+      "ko": "예를 들어, 한때 마차 채찍과 타자기를 팔았던 동일한 물리적 상점이 지금은 손상된 전화기들을 수리하고 버블티를 팔지도 모른다.",
+      "note": "근거 1. 빈칸 바로 앞 문장. 가게(기반 시설)는 같은데 하는 일(용도)이 바뀌었어요. 빈칸은 이 예를 한 줄로 정리한 말이에요."
+    },
+    {
+      "en": "the great advantage of a city architecture is its ability to support change in uses",
+      "ko": "도시 건축의 큰 이점은 용도들의 변화를 지원하는 그것의 능력이다",
+      "note": "근거 2. 빈칸 문장을 다시 말한 부분이에요. support 가 그대로 나오고, change in uses = evolving uses."
+    },
+    {
+      "en": "The ancient medieval squares in places like Marrakesh and Siena are still places where stuff is sold every day, even if the stuff itself has changed over the last five hundred years.",
+      "ko": "Marrakesh와 Siena 같은 장소들의 먼 옛날 중세 광장들은, 비록 물건 자체가 지난 오백 년 동안 바뀌었을지라도, 여전히 매일 물건이 팔리는 장소들이다.",
+      "note": "근거 3. 장소는 그대로, 내용물은 바뀐다는 같은 구조예요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "evolving uses",
+      "ko": "진화하는 용도들",
+      "why": "정답. 같은 가게가 채찍·타자기 판매에서 전화기 수리·버블티 판매로 바뀌었어요. 뒤의 change in uses 와 같은 말이에요."
+    },
+    {
+      "en": "social connections",
+      "ko": "사회적 연결",
+      "why": "광장에서 사람들이 만난다는 이야기는 없어요. 글은 '무엇에 쓰이느냐'가 바뀐다는 점만 말해요."
+    },
+    {
+      "en": "limited functions",
+      "ko": "제한된 기능들",
+      "why": "글과 반대예요. 쓰임새가 계속 바뀌며 넓어진다는 내용이에요."
+    },
+    {
+      "en": "architectural innovation",
+      "ko": "건축의 혁신",
+      "why": "건축(기반 시설)은 same, 곧 그대로예요. 바뀌는 것은 건물이 아니라 용도예요."
+    },
+    {
+      "en": "collaborative work",
+      "ko": "협업",
+      "why": "함께 일한다는 내용은 글에 없어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "관계부사 where / even if",
+      "ex": "are still places where stuff is sold every day, even if the stuff itself has changed over the last five hundred years.",
+      "d": "where 뒤에 완전한 절(수동태 is sold). even if = 비록 ~일지라도. over the last ~ years 와 함께 현재완료 has changed."
+    },
+    {
+      "t": "as + 동사 + 주어 (도치)",
+      "ex": "The city square is a fairly future-proof technology, as is the shopping street",
+      "d": "as is the shopping street = 쇼핑 거리도 그렇듯이. as 뒤에서 주어와 동사가 도치됐고 is 뒤에 a future-proof technology 가 생략됐어요."
+    },
+    {
+      "t": "주격 관계대명사 + 동사 병렬",
+      "ex": "the same physical store that once sold buggy whips and typewriters might now repair damaged phones and sell bubble tea.",
+      "d": "that ~ typewriters 가 store 를 꾸며요. 문장의 동사는 might repair 와 (might) sell 이 and 로 병렬."
+    },
+    {
+      "t": "동격 / make much of",
+      "ex": "Jane Jacobs, the great prophet of the city economy, made much of this fact in her books",
+      "d": "콤마 사이는 Jane Jacobs 를 설명하는 동격. make much of = ~을 중시하다."
+    },
+    {
+      "t": "those who + 목적어절 that 생략",
+      "ex": "unlike those who predicted the rise of the Internet would mean the death of the city.",
+      "d": "those who = ~한 사람들. predicted 뒤에 접속사 that 이 생략됐고, 그 절의 주어는 the rise, 동사는 would mean."
+    }
+  ],
+  "vocab": [
+    [
+      "underappreciated",
+      "과소평가된"
+    ],
+    [
+      "feature",
+      "특징"
+    ],
+    [
+      "square",
+      "광장"
+    ],
+    [
+      "future-proof",
+      "미래에도 통하는, 미래를 견뎌 내는"
+    ],
+    [
+      "ancient",
+      "먼 옛날의"
+    ],
+    [
+      "medieval",
+      "중세의"
+    ],
+    [
+      "stuff",
+      "물건"
+    ],
+    [
+      "fairly",
+      "상당히"
+    ],
+    [
+      "physical",
+      "물리적인"
+    ],
+    [
+      "buggy whip",
+      "마차 채찍"
+    ],
+    [
+      "typewriter",
+      "타자기"
+    ],
+    [
+      "infrastructure",
+      "기반 시설"
+    ],
+    [
+      "evolve",
+      "진화하다"
+    ],
+    [
+      "prophet",
+      "예언자"
+    ],
+    [
+      "make much of",
+      "~을 중시하다"
+    ],
+    [
+      "point out",
+      "지적하다"
+    ],
+    [
+      "architecture",
+      "건축"
+    ],
+    [
+      "persistence",
+      "지속(성)"
+    ],
+    [
+      "predict",
+      "예측하다"
+    ],
+    [
+      "rise",
+      "부상, 떠오름"
+    ]
+  ],
+  "summary": {
+    "en": "City streets and squares are future-proof because the same infrastructure can support uses that keep changing over time.",
+    "ko": "도시의 거리와 광장은 같은 기반 시설이 시간이 지나며 계속 바뀌는 용도를 지원할 수 있기 때문에 미래에도 살아남는다."
+  },
+  "writing": {
+    "en": "The great advantage of a city architecture is its ability to support change in uses.",
+    "ko": "도시 건축의 큰 이점은 용도들의 변화를 지원하는 그것의 능력이다."
+  },
+  "tip": "빈칸 문장이 짧을 때는 바로 앞 예시와 뒤의 다시 말하기를 함께 보세요. 앞: 같은 가게(the same physical store)가 파는 것만 바뀜. 뒤: support change in uses. 빈칸 문장의 The same infrastructure supports 와 동사 support 가 겹치니, 빈칸은 change in uses 를 바꿔 말한 evolving uses 예요. ④ architectural innovation 은 '건물이 바뀐다'는 뜻이라 same 과 어긋나요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 31번 정답은?",
+      "① evolving uses(진화하는 용도들)예요. 같은 기반 시설이 바뀌는 쓰임새를 지원한다는 내용이에요."
+    ],
+    [
+      "2026 6월 고2 31번은 어떤 유형인가요?",
+      "빈칸에 들어갈 말을 고르는 빈칸 추론 유형(2점)이에요."
+    ],
+    [
+      "future-proof 는 무슨 뜻인가요?",
+      "시간이 지나 세상이 바뀌어도 쓸모를 잃지 않는다는 뜻이에요. 글에서는 온라인 쇼핑 시대에도 살아남는 도시 광장과 쇼핑 거리를 가리켜요."
+    ]
+  ]
+}

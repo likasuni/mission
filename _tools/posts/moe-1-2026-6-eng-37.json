@@ -1,0 +1,210 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 37,
+  "type": "순서",
+  "points": 3,
+  "answer": 5,
+  "topic": "작업 기억과 장기 기억: 작업 기억으로 불러와야 인식한다",
+  "date": "2026-12-18",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 37번",
+    "2026 6월 고1 영어 37번 해설",
+    "고1 6월 모의고사 37번 정답",
+    "2026 고1 6모 영어 37번",
+    "고1 모의고사 글의 순서 3점",
+    "working memory long-term memory 지문",
+    "seven items or chunks"
+  ],
+  "lead": "2026년 6월 고1 모의고사 영어 37번은 3점 글의 순서 문항이에요. 장기 기억의 정보에는 직접 접근할 수 없다(주어진 글) → 작업 기억으로 불러와야 접근한다, 지금 당신은 본 적 있는 배우를 모두 인식하고 있지 않다(C) → 하지만 배우를 열거하라고 하면 작업 기억으로 하나씩 꺼낸다(B) → 다만 작업 기억은 일곱 항목이 한계다(A). 정답은 ⑤ (C)-(B)-(A)예요.",
+  "flow": [
+    [
+      "주어진 글",
+      "작업 기억의 정보는 명시적으로 인식하지만, 장기 기억의 정보에는 직접 접근할 수 없다."
+    ],
+    [
+      "(C) 방법과 예",
+      "정보를 작업 기억으로 불러와 장기 기억에 접근한다. 예를 들어 지금 당신은 본 적 있는 모든 배우를 인식하고 있지 않다. 그들은 의식 밖 장기 기억에 저장되어 있다."
+    ],
+    [
+      "(B) 예의 전개",
+      "하지만 모든 배우를 열거하라고 하면 작업 기억을 써서 하나씩 생각해 내 술술 말할 것이다. 작업 기억은 장기 기억에 접근해 기억을 인식으로 가져온다."
+    ],
+    [
+      "(A) 한계",
+      "하지만 작업 기억에는 일곱 항목(덩어리)이라는 한계가 있다. 아는 배우를 모두 떠올리려 해도 한 번에 몇 명만 인식한다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "We access long-term memory by bringing the information into working memory.",
+      "ko": "우리는 정보를 작업 기억으로 불러옴으로써 장기 기억에 접근한다.",
+      "note": "(C). 주어진 글 끝 '직접 접근할 수 없다'에 대해 '그럼 어떻게 접근하나'를 답해요. For example 로 배우(actors) 예가 처음 나와요."
+    },
+    {
+      "en": "However, if I asked you to list all the actors, you would use your working memory to retrieve them one by one and reel them off.",
+      "ko": "하지만, 만약 내가 당신에게 모든 배우들을 열거하라고 요청하면, 당신은 작업 기억을 활용해 그들을 하나씩 생각해 내서 술술 말하게 될 것이다.",
+      "note": "(B). the actors 는 (C)에서 소개된 배우들. (C) 끝 '의식 밖에 저장되어 있다'를 However 로 뒤집어요."
+    },
+    {
+      "en": "But remember it has a limit of seven items or chunks. Each actor would be an item.",
+      "ko": "하지만 그것은 7개 항목 또는 덩어리라는 한계가 있다는 것을 기억하라. 각 배우는 하나의 항목이 될 것이다.",
+      "note": "(A). it 은 (B) 끝 문장의 주어 Your working memory 예요. 접근할 수 있다(B) → 하지만 한계가 있다(A)."
+    }
+  ],
+  "choices": [
+    {
+      "en": "(A) － (C) － (B)",
+      "ko": "한계 → 방법과 예 → 예의 전개",
+      "why": "(A)의 it(작업 기억), Each actor 가 가리킬 내용이 주어진 글 바로 뒤에는 없어요. 배우 예가 먼저 나와야 해요."
+    },
+    {
+      "en": "(B) － (A) － (C)",
+      "ko": "예의 전개 → 한계 → 방법과 예",
+      "why": "(B)의 all the actors 는 (C)의 For example 에서 배우가 소개된 뒤에 와야 해요."
+    },
+    {
+      "en": "(B) － (C) － (A)",
+      "ko": "예의 전개 → 방법과 예 → 한계",
+      "why": "역시 (B)가 맨 앞에 올 수 없어요. For example 이 예의 한가운데에 끼게 돼요."
+    },
+    {
+      "en": "(C) － (A) － (B)",
+      "ko": "방법과 예 → 한계 → 예의 전개",
+      "why": "(C)까지는 맞지만 (C) 끝은 장기 기억 이야기라, (A)의 it 이 작업 기억을 가리킬 수 없어요. 한계를 말한 뒤에 다시 '접근할 수 있다'가 오는 것도 어색해요."
+    },
+    {
+      "en": "(C) － (B) － (A)",
+      "ko": "방법과 예 → 예의 전개 → 한계",
+      "why": "정답. 작업 기억으로 불러와 접근(C) → 배우를 하나씩 꺼냄(B) → 하지만 일곱 항목이 한계(A)."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "The difference ... is that 절",
+      "ex": "The big difference between working and long-term memory is that we are explicitly aware of the information in working memory, but we are not able to directly access the information",
+      "d": "주어의 핵심은 difference 라 동사는 단수 is. that 절이 보어예요. be aware of = ~을 인식하다."
+    },
+    {
+      "t": "by + 동명사",
+      "ex": "We access long-term memory by bringing the information into working memory.",
+      "d": "~함으로써. access 는 타동사라 전치사 없이 바로 목적어가 와요(access to ✗)."
+    },
+    {
+      "t": "관계대명사 생략 + 현재완료 경험",
+      "ex": "you are not aware of all the actors you have ever seen.",
+      "d": "actors (that) you have ever seen. ever 와 함께 경험을 나타내는 현재완료예요."
+    },
+    {
+      "t": "가정법 과거",
+      "ex": "if I asked you to list all the actors, you would use your working memory to retrieve them one by one",
+      "d": "If + 주어 + 과거동사, 주어 + would + 동사원형. 실제로 묻는 게 아니라 가정이에요. ask + 목적어 + to부정사."
+    },
+    {
+      "t": "구동사 + 대명사 목적어",
+      "ex": "retrieve them one by one and reel them off.",
+      "d": "대명사 목적어는 동사와 부사 사이에 와요(reel off them ✗). retrieve 와 reel 이 and 로 병렬."
+    },
+    {
+      "t": "관계대명사 생략 / a few",
+      "ex": "Try and hold all the actors you know in your explicit awareness. ... you still would only be aware of a few actors at any one time.",
+      "d": "actors (that) you know. try and V 는 try to V 의 구어체. a few + 복수 명사 = 몇몇."
+    }
+  ],
+  "vocab": [
+    [
+      "working memory",
+      "작업 기억"
+    ],
+    [
+      "long-term memory",
+      "장기 기억"
+    ],
+    [
+      "explicitly",
+      "명시적으로"
+    ],
+    [
+      "be aware of",
+      "~을 인식하다"
+    ],
+    [
+      "access",
+      "접근하다"
+    ],
+    [
+      "limit",
+      "한계"
+    ],
+    [
+      "item",
+      "항목"
+    ],
+    [
+      "chunk",
+      "덩어리"
+    ],
+    [
+      "explicit",
+      "명시적인"
+    ],
+    [
+      "awareness",
+      "인식"
+    ],
+    [
+      "visualize",
+      "시각화하다"
+    ],
+    [
+      "at any one time",
+      "한 번에"
+    ],
+    [
+      "list",
+      "열거하다"
+    ],
+    [
+      "retrieve",
+      "생각해 내다"
+    ],
+    [
+      "one by one",
+      "하나씩"
+    ],
+    [
+      "reel off",
+      "술술 말하다"
+    ],
+    [
+      "store",
+      "저장하다"
+    ],
+    [
+      "consciousness",
+      "의식"
+    ]
+  ],
+  "summary": {
+    "en": "We can access long-term memory only by bringing information into working memory, which can hold just a few items at a time.",
+    "ko": "우리는 정보를 작업 기억으로 불러옴으로써만 장기 기억에 접근할 수 있는데, 작업 기억은 한 번에 몇 개의 항목만 담을 수 있다."
+  },
+  "writing": {
+    "en": "If I asked you to list all the actors, you would use your working memory to retrieve them one by one.",
+    "ko": "만약 내가 당신에게 모든 배우들을 열거하라고 요청하면, 당신은 작업 기억을 활용해 그들을 하나씩 생각해 낼 것이다."
+  },
+  "tip": "예시가 들어 있는 순서 문제는 For example 이 있는 단락이 예의 시작이에요. 배우(actors) 예는 (C)에서 시작하니 (A)와 (B)는 (C) 뒤예요. 남은 것은 (A)와 (B)의 순서인데, (A)의 it has a limit 에서 it 이 무엇인지 찾으세요. (B) 끝 문장의 주어가 Your working memory 이고 (C) 끝은 long-term memory 이야기라, (B) → (A)예요. However 와 But 이 연달아 나와도 '의식 밖 → 꺼낼 수 있다 → 한계가 있다'로 방향이 두 번 바뀌는 거예요.",
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 37번 정답은?",
+      "⑤ (C)-(B)-(A)예요."
+    ],
+    [
+      "2026 6월 고1 37번은 어떤 유형인가요?",
+      "주어진 글 다음에 이어질 글의 순서를 고르는 유형(3점)이에요."
+    ],
+    [
+      "working memory 와 long-term memory 는 어떻게 다른가요?",
+      "작업 기억의 정보는 우리가 지금 명시적으로 인식하지만, 장기 기억의 정보는 의식 밖에 저장되어 있어 작업 기억으로 불러와야 인식할 수 있어요. 글에서는 작업 기억의 한계를 일곱 항목이라고 해요."
+    ]
+  ]
+}

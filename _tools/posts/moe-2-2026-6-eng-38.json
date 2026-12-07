@@ -1,0 +1,238 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 38,
+  "type": "문장 삽입",
+  "points": 2,
+  "answer": 5,
+  "topic": "폭력적인 비디오 게임과 공감: 탈감각에서 공감 감소로",
+  "date": "2026-12-23",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 38번",
+    "2026 6월 고2 영어 38번 해설",
+    "고2 6월 모의고사 38번 정답",
+    "2026 고2 6모 영어 38번",
+    "고2 모의고사 문장 삽입",
+    "desensitization 지문",
+    "주어진 문장 위치"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 38번은 문장 삽입 문항이에요. 주어진 문장은 '이 문제적인 과정의 다음 단계는 폭력에 대한 정서적 반응이 줄어드는 것이고, 이는 공감 감소로 이어진다'는 내용이에요. 정상 반응이 무뎌지는 탈감각을 설명한 문장 뒤, 연구 결과로 마무리하는 문장 앞인 ⑤에 들어가요.",
+  "flow": [
+    [
+      "도입",
+      "비디오 게임은 공감과 관련해 가장 많이 연구된 기술 중 하나다."
+    ],
+    [
+      "배경",
+      "폭력적인 게임이 청소년에게 미치는 영향에 대한 우려 때문에 지난 이삼십 년 동안 많은 연구가 이루어졌다."
+    ],
+    [
+      "설명 시작",
+      "과학자들은 게임이 어떻게 공감에 영향을 줄 수 있는지 신뢰할 만한 설명을 내놓았다."
+    ],
+    [
+      "1단계",
+      "폭력을 목격하면 부정적 감정과 생리적 각성을 느끼는 것이 정상 반응이다."
+    ],
+    [
+      "2단계",
+      "폭력에 반복 노출되면 이 정상 반응이 무뎌질 수 있다. 이것이 탈감각이다."
+    ],
+    [
+      "주어진 문장 (⑤)",
+      "이 문제적인 과정의 다음 단계는 폭력에 대한 정서적 반응이 줄어드는 것이고, 이는 공감 감소로 이어진다."
+    ],
+    [
+      "결론",
+      "상당한 연구가 폭력적 게임을 많이 하는 것과 공감 감소 사이의 연관성을 보여 준다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "The next step in this problematic process would be having diminished emotional responses to violence, which could also interfere with the ability to recognize and/or to sympathize with others, leading to reduced empathy.",
+      "ko": "이 문제적인 과정의 다음 단계는 폭력에 대한 감소된 정서적 반응들을 가지는 것일 것이며, 이는 또한 다른 사람들을 인식하고/인식하거나 공감하는 능력을 방해할 수 있어서, 감소된 공감으로 이어진다.",
+      "note": "주어진 문장. The next step 은 앞에 이미 단계가 하나 이상 나왔다는 뜻이고, this problematic process 는 앞에서 문제가 되는 과정이 설명됐다는 뜻이에요."
+    },
+    {
+      "en": "With repeated exposure to violent events — such as what might happen when a person plays violent video games — this normal reaction might become blunted, a phenomenon known as desensitization.",
+      "ko": "폭력적인 사건들에 대한 반복된 노출과 함께 — 한 사람이 폭력적인 비디오 게임들을 할 때 일어날 수 있는 것과 같은 — 이러한 정상적인 반응은 무뎌질 수 있는데, 탈감각이라고 알려진 현상이다.",
+      "note": "⑤ 앞 문장. 정상 반응이 무뎌지는 것이 '문제적인 과정'의 시작이에요. 그 다음 단계가 주어진 문장이에요."
+    },
+    {
+      "en": "A significant body of work shows an association between extensive violent video gaming and reduced empathy in people.",
+      "ko": "일단의 상당한 연구가 사람들에게서 광범위한 폭력적 비디오 게임을 하는 것과 감소된 공감 사이의 연관성을 보여 준다.",
+      "note": "⑤ 뒤 문장. 주어진 문장 끝의 reduced empathy 가 그대로 이어져요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① Video gaming is one of the most studied technologies with regard to empathy. ( ① )",
+      "ko": "첫 문장 뒤",
+      "why": "아직 화제를 꺼냈을 뿐이에요. '이 문제적인 과정'이라고 부를 과정이 없어요."
+    },
+    {
+      "en": "② Because there have been long-standing concerns about the impact of violent video games on youth, much research has been conducted over the last couple of decades on the topic. ( ② )",
+      "ko": "연구 배경 뒤",
+      "why": "연구가 많이 이루어졌다는 배경이에요. 단계 설명은 아직 시작되지 않았어요."
+    },
+    {
+      "en": "③ While measuring and documenting the impact of video game violence, scientists have formulated credible explanations of how video gaming could affect empathy. ( ③ )",
+      "ko": "설명을 내놓았다는 문장 뒤",
+      "why": "설명이 있다고만 했어요. 첫 단계(정상 반응)가 나오기 전이라 The next step 을 쓸 수 없어요."
+    },
+    {
+      "en": "④ Part of a normal, healthy reaction to witnessing violent events is to feel negative emotions, and to experience physiological arousal that is connected to fear or disgust. ( ④ )",
+      "ko": "정상 반응 설명 뒤",
+      "why": "여기는 정상적이고 건강한 반응이에요. problematic(문제적인)이라고 부를 수 없고, 뒤 문장의 this normal reaction 과도 끊겨요."
+    },
+    {
+      "en": "⑤ With repeated exposure to violent events — such as what might happen when a person plays violent video games — this normal reaction might become blunted, a phenomenon known as desensitization. ( ⑤ )",
+      "ko": "탈감각 설명 뒤",
+      "why": "정답. 반응이 무뎌짐(탈감각) → 다음 단계: 정서적 반응 감소·공감 감소 → 연구가 공감 감소와의 연관성을 보여 줌."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "one of the + 최상급 + 복수명사",
+      "ex": "Video gaming is one of the most studied technologies with regard to empathy.",
+      "d": "one of 뒤에는 복수명사(technologies). 주어는 one 이라 단수 is. with regard to = ~와 관련하여."
+    },
+    {
+      "t": "현재완료 / 현재완료 수동태",
+      "ex": "Because there have been long-standing concerns ..., much research has been conducted over the last couple of decades on the topic.",
+      "d": "concerns 가 복수라 have been. research 는 셀 수 없는 명사라 much + 단수 has been conducted. over the last ~ 와 현재완료가 함께 쓰여요."
+    },
+    {
+      "t": "접속사 + 분사 / 간접의문문",
+      "ex": "While measuring and documenting the impact of video game violence, scientists have formulated credible explanations of how video gaming could affect empathy.",
+      "d": "While (they were) measuring ~. how + 주어 + 동사 어순의 간접의문문이 of 의 목적어예요."
+    },
+    {
+      "t": "주어 Part of ~ + 단수 동사 / to부정사 보어 병렬",
+      "ex": "Part of a normal, healthy reaction to witnessing violent events is to feel negative emotions, and to experience physiological arousal that is connected to fear or disgust.",
+      "d": "주어의 핵심 reaction 이 단수라 is. reaction to 의 to 는 전치사라 witnessing. 보어 to feel 과 to experience 가 병렬이에요."
+    },
+    {
+      "t": "동격 + 과거분사",
+      "ex": "this normal reaction might become blunted, a phenomenon known as desensitization.",
+      "d": "콤마 뒤 a phenomenon 은 앞 절 전체를 다시 말하는 동격. known as = ~로 알려진."
+    },
+    {
+      "t": "계속적 용법 which / 분사구문",
+      "ex": "having diminished emotional responses to violence, which could also interfere with the ability to recognize and/or to sympathize with others, leading to reduced empathy.",
+      "d": "which 는 앞 내용(정서적 반응이 줄어드는 것)을 받아요. leading to ~ 는 결과를 덧붙이는 분사구문. 보어 자리의 having 은 동명사예요."
+    }
+  ],
+  "vocab": [
+    [
+      "with regard to",
+      "~와 관련하여"
+    ],
+    [
+      "empathy",
+      "공감"
+    ],
+    [
+      "long-standing",
+      "오랫동안 지속된"
+    ],
+    [
+      "concern",
+      "우려"
+    ],
+    [
+      "conduct",
+      "수행하다"
+    ],
+    [
+      "decade",
+      "10년"
+    ],
+    [
+      "document",
+      "기록하다"
+    ],
+    [
+      "formulate",
+      "명확하게 내놓다, 만들어 내다"
+    ],
+    [
+      "credible",
+      "신뢰할 만한"
+    ],
+    [
+      "witness",
+      "목격하다"
+    ],
+    [
+      "physiological",
+      "생리(학)적인"
+    ],
+    [
+      "arousal",
+      "각성"
+    ],
+    [
+      "disgust",
+      "혐오"
+    ],
+    [
+      "exposure",
+      "노출"
+    ],
+    [
+      "blunt",
+      "무디게 하다"
+    ],
+    [
+      "desensitization",
+      "탈감각, 둔감화"
+    ],
+    [
+      "problematic",
+      "문제가 되는"
+    ],
+    [
+      "diminished",
+      "감소된"
+    ],
+    [
+      "interfere with",
+      "~을 방해하다"
+    ],
+    [
+      "sympathize with",
+      "~에 공감하다"
+    ],
+    [
+      "association",
+      "연관성"
+    ],
+    [
+      "extensive",
+      "광범위한"
+    ]
+  ],
+  "summary": {
+    "en": "Repeated exposure to violent video games can blunt normal emotional reactions to violence, which may lead to reduced empathy.",
+    "ko": "폭력적인 비디오 게임에 반복적으로 노출되면 폭력에 대한 정상적인 정서 반응이 무뎌질 수 있고, 이는 공감 감소로 이어질 수 있다."
+  },
+  "writing": {
+    "en": "With repeated exposure to violent events, this normal reaction might become blunted, a phenomenon known as desensitization.",
+    "ko": "폭력적인 사건들에 반복적으로 노출되면, 이러한 정상적인 반응은 무뎌질 수 있는데, 이는 탈감각이라고 알려진 현상이다."
+  },
+  "tip": "주어진 문장의 The next step in this problematic process 에 단서가 두 개 있어요. next step → 앞에 앞 단계가 있어야 하고, problematic → 그 앞 단계가 '문제'여야 해요. ④ 앞은 normal, healthy(정상) 반응이라 문제가 아니에요. 정상 반응이 blunted(무뎌짐)되는 ⑤ 앞 문장부터가 문제의 시작이에요. 또 주어진 문장 끝 reduced empathy 가 마지막 문장에 그대로 나오는 것도 확인하세요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 38번 정답은?",
+      "⑤예요. 탈감각(desensitization)을 설명한 문장 뒤, 연구 결과를 말하는 마지막 문장 앞에 들어가요."
+    ],
+    [
+      "2026 6월 고2 38번은 어떤 유형인가요?",
+      "주어진 문장이 들어가기에 가장 적절한 곳을 고르는 문장 삽입 유형(2점)이에요."
+    ],
+    [
+      "desensitization 은 무슨 뜻인가요?",
+      "폭력에 반복해서 노출되면서 원래 느끼던 부정적 감정과 각성 같은 정상 반응이 무뎌지는 현상이에요."
+    ]
+  ]
+}

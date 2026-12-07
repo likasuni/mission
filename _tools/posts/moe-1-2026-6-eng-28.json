@@ -1,0 +1,209 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 28,
+  "type": "안내문 일치",
+  "points": 2,
+  "answer": 4,
+  "topic": "Food Truck Festival 안내",
+  "date": "2026-12-16",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 28번",
+    "2026 6월 고1 영어 28번 해설",
+    "고1 6월 모의고사 28번 정답",
+    "2026 고1 6모 영어 28번",
+    "고1 모의고사 안내문 일치",
+    "Food Truck Festival 안내문",
+    "cookie-making classes for children"
+  ],
+  "lead": "2026년 6월 고1 모의고사 영어 28번은 Food Truck Festival 안내문과 일치하는 것을 고르는 문항이에요. 축제 하이라이트에 'Cookie-making classes for children'이 있으므로 정답은 ④ '어린이를 위한 쿠키 만들기 수업이 있다'예요.",
+  "flow": [
+    [
+      "소개",
+      "20대가 넘는 트럭이 함께하는 연례 푸드 트럭 축제"
+    ],
+    [
+      "일시·장소",
+      "8월 16일 오전 11시~오후 9시, Emton Park"
+    ],
+    [
+      "하이라이트",
+      "오후 2시~3시 무료 시식, 축제 내내 라이브 음악 공연, 어린이를 위한 쿠키 만들기 수업"
+    ],
+    [
+      "안내",
+      "입장료 없음, 주차 무료, 전체 일정은 웹사이트에서 확인"
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Cookie-making classes for children",
+      "ko": "어린이를 위한 쿠키 만들기 수업",
+      "note": "정답 근거. ④와 그대로 일치해요."
+    },
+    {
+      "en": "Free sample tastings between 2 p.m. and 3 p.m.",
+      "ko": "오후 2시와 오후 3시 사이에 무료 시식",
+      "note": "③의 함정. 2시부터 3시까지라 3시간이 아니라 1시간이에요. 숫자 3만 보고 고르면 안 돼요."
+    },
+    {
+      "en": "There is no entry fee.",
+      "ko": "입장료는 없습니다.",
+      "note": "⑤의 함정. 입장료를 내지 않아요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "2년에 한 번 열리는 축제이다.",
+      "ko": "2년마다 개최",
+      "why": "불일치. our annual food truck festival. 해마다 열려요."
+    },
+    {
+      "en": "오전 9시부터 시작한다.",
+      "ko": "오전 9시 시작",
+      "why": "불일치. from 11 a.m. to 9 p.m. 오전 11시에 시작하고 오후 9시에 끝나요."
+    },
+    {
+      "en": "무료 시식은 3시간 동안 진행된다.",
+      "ko": "무료 시식 3시간",
+      "why": "불일치. between 2 p.m. and 3 p.m. 1시간이에요."
+    },
+    {
+      "en": "어린이를 위한 쿠키 만들기 수업이 있다.",
+      "ko": "어린이 쿠키 만들기 수업",
+      "why": "정답(일치). Cookie-making classes for children."
+    },
+    {
+      "en": "입장료를 지불해야 한다.",
+      "ko": "입장료 있음",
+      "why": "불일치. There is no entry fee. 입장료가 없어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "명령문 + 형용사 (상태 보어)",
+      "ex": "Come hungry and leave happy!",
+      "d": "'배고픈 채로 와서 행복한 채로 가세요'. 형용사 hungry·happy 가 올 때와 갈 때 주어의 상태를 나타내요. 부사(hungrily)가 아니에요."
+    },
+    {
+      "t": "전치사 with / over + 숫자",
+      "ex": "Join our annual food truck festival with over 20 trucks.",
+      "d": "with = ~이 있는. over 20 = 20이 넘는. annual 은 '해마다 열리는'이에요."
+    },
+    {
+      "t": "between A and B / from A to B",
+      "ex": "Free sample tastings between 2 p.m. and 3 p.m.",
+      "d": "between A and B = A와 B 사이에. 행사 시간은 from 11 a.m. to 9 p.m.(~부터 …까지)으로 썼어요. 시작과 끝 시각을 따로 확인하세요."
+    },
+    {
+      "t": "전치사 throughout",
+      "ex": "Live music performances throughout the festival",
+      "d": "throughout = ~ 내내. 축제가 열리는 동안 계속된다는 뜻이에요."
+    },
+    {
+      "t": "There is no + 명사 / be available",
+      "ex": "There is no entry fee. / Parking is available for free.",
+      "d": "no + 명사 = ~이 없다. for free = 무료로. available 은 '이용할 수 있는'이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "food truck",
+      "푸드 트럭"
+    ],
+    [
+      "festival",
+      "축제"
+    ],
+    [
+      "hungry",
+      "배고픈"
+    ],
+    [
+      "annual",
+      "연례의, 해마다의"
+    ],
+    [
+      "highlight",
+      "하이라이트, 주요 행사"
+    ],
+    [
+      "free",
+      "무료의"
+    ],
+    [
+      "sample",
+      "시식용 음식, 견본"
+    ],
+    [
+      "tasting",
+      "시식"
+    ],
+    [
+      "between A and B",
+      "A와 B 사이에"
+    ],
+    [
+      "live",
+      "라이브의, 실황의"
+    ],
+    [
+      "performance",
+      "공연"
+    ],
+    [
+      "throughout",
+      "~ 내내"
+    ],
+    [
+      "cookie-making",
+      "쿠키 만들기"
+    ],
+    [
+      "note",
+      "안내 사항"
+    ],
+    [
+      "entry fee",
+      "입장료"
+    ],
+    [
+      "parking",
+      "주차"
+    ],
+    [
+      "available",
+      "이용할 수 있는"
+    ],
+    [
+      "for free",
+      "무료로"
+    ],
+    [
+      "full schedule",
+      "전체 일정"
+    ]
+  ],
+  "summary": {
+    "en": "The annual Food Truck Festival at Emton Park offers free tastings, live music, and cookie-making classes for children, with no entry fee.",
+    "ko": "Emton Park 에서 열리는 연례 Food Truck Festival 은 입장료 없이 무료 시식, 라이브 음악, 어린이 쿠키 만들기 수업을 제공한다."
+  },
+  "writing": {
+    "en": "Join our annual food truck festival with over 20 trucks.",
+    "ko": "20대가 넘는 트럭이 함께하는 연례 푸드 트럭 축제에 참여하세요."
+  },
+  "tip": "'일치하는 것'을 묻는 문항이라 네 개가 틀린 선택지예요. 틀린 선택지는 지문의 숫자를 섞어 만들어요. ②의 '9시'는 끝나는 시각(9 p.m.)에서, ③의 '3'은 3 p.m.에서 가져왔어요. 숫자가 보이면 그 숫자가 무엇을 말하는지까지 확인하세요.",
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 28번 정답은?",
+      "④ '어린이를 위한 쿠키 만들기 수업이 있다'예요. Festival Highlights 에 Cookie-making classes for children 이 있어요."
+    ],
+    [
+      "2026 6월 고1 28번은 어떤 유형인가요?",
+      "안내문의 내용과 일치하는 것을 고르는 실용문 문항이에요. Food Truck Festival 안내문이에요."
+    ],
+    [
+      "③ 무료 시식 3시간은 왜 틀리나요?",
+      "무료 시식은 between 2 p.m. and 3 p.m., 곧 오후 2시부터 3시까지 1시간 동안이에요. 3 p.m.의 숫자 3을 '3시간'으로 바꾼 함정이에요."
+    ]
+  ]
+}

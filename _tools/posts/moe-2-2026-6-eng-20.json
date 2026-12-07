@@ -1,0 +1,222 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 20,
+  "type": "주장",
+  "points": 2,
+  "answer": 3,
+  "topic": "구성의 오류: 좋은 부분이 모였다고 전체가 좋은 것은 아니다",
+  "date": "2026-12-20",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 20번",
+    "2026 6월 고2 영어 20번 해설",
+    "고2 6월 모의고사 20번 정답",
+    "2026 고2 6모 영어 20번",
+    "고2 모의고사 필자의 주장",
+    "fallacy of composition 지문",
+    "check the overall view as well as the individuals"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 20번은 '구성의 오류(fallacy of composition)'를 다룬 주장 문항이에요. 구성원 하나하나가 뛰어나도 서로 어떻게 맞물리는지를 놓치면 전체가 잘 돌아가지 않을 수 있으니, 팀을 꾸릴 때는 개개인뿐 아니라 전체적인 관점도 확인하라는 글이에요. 정답은 ③ '팀을 구성할 때는 부분뿐만 아니라 전체를 고려해야 한다'예요.",
+  "flow": [
+    [
+      "통념",
+      "우리는 전체가 각 부분만큼 좋을 것이라고 가정하곤 한다."
+    ],
+    [
+      "예시와 반박",
+      "스타트업의 모든 구성원이 생산적이고 효율적이면 회사도 그럴 것 같지만, 꼭 그렇지는 않다."
+    ],
+    [
+      "이유",
+      "구성의 오류는 '부분'들이 서로 어떻게 상호작용하는지를 고려하지 못한다. 두 담당자가 서로 상대가 맡았다고 생각하면 문제가 생긴다."
+    ],
+    [
+      "주장",
+      "공동의 목표를 가진 팀을 꾸릴 때는 개개인뿐 아니라 전체적인 관점도 항상 확인하라."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "It might seem logical to assume that, as a result, the startup will be productive and efficient, too — but this isn't necessarily true.",
+      "ko": "그 결과 스타트업 역시 생산적이고 효율적일 것이라고 가정하는 것이 논리적으로 보일 수 있지만, 이것이 꼭 사실은 아니다.",
+      "note": "근거 1. but 뒤에서 통념을 뒤집어요. 부분이 좋다고 전체가 좋은 것은 아니라는 말이에요."
+    },
+    {
+      "en": "The fallacy of composition fails to allow for how the different \"parts\" interact with each other",
+      "ko": "구성의 오류는 서로 다른 '부분'들이 어떻게 서로 상호작용하는지를 고려하지 못한다",
+      "note": "근거 2. 부분만 보면 놓치는 것(상호작용)을 짚어요."
+    },
+    {
+      "en": "When assembling a team with a common goal, always check the overall view as well as the individuals involved.",
+      "ko": "공동의 목표를 가진 팀을 구성할 때, 관련된 개개인뿐만 아니라 전체적인 관점도 항상 확인하라.",
+      "note": "근거 3. 마지막 명령문이 필자의 주장이에요. ③과 그대로 맞아요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "성공 가능성이 가장 높은 프로젝트에 집중해야 한다.",
+      "ko": "성공 가능성 높은 프로젝트에 집중",
+      "why": "doomed project 에서 만든 함정이에요. 어떤 프로젝트를 고를지에 대한 글이 아니에요."
+    },
+    {
+      "en": "개인의 뛰어난 업무 성과에 대해 충분히 보상해야 한다.",
+      "ko": "개인 성과 보상",
+      "why": "보상 이야기는 글에 없어요."
+    },
+    {
+      "en": "팀을 구성할 때는 부분뿐만 아니라 전체를 고려해야 한다.",
+      "ko": "부분뿐 아니라 전체 고려",
+      "why": "정답. always check the overall view as well as the individuals involved 를 우리말로 옮긴 선택지예요."
+    },
+    {
+      "en": "리더는 개개인이 능력을 발휘하도록 팀을 이끌어야 한다.",
+      "ko": "개개인이 능력을 발휘하게",
+      "why": "글은 개개인이 이미 뛰어나도 전체가 문제일 수 있다고 해요. 초점이 개인이 아니라 전체예요."
+    },
+    {
+      "en": "팀의 성과를 위해 비효율적인 회의 방식을 개선해야 한다.",
+      "ko": "회의 방식 개선",
+      "why": "efficient 라는 낱말만 가져온 선택지예요. 회의 이야기는 없어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "as + 원급 + as",
+      "ex": "the whole will be as good as each of its parts",
+      "d": "as good as ~ = ~만큼 좋은. each of + 복수 명사(its parts)."
+    },
+    {
+      "t": "목적격 관계대명사 생략",
+      "ex": "everyone you've brought on board is productive and efficient",
+      "d": "everyone (that) you've brought on board. 주어 everyone 은 단수라 동사가 is 예요."
+    },
+    {
+      "t": "가주어 it ~ to부정사",
+      "ex": "It might seem logical to assume that ... the startup will be productive and efficient, too",
+      "d": "It 은 가주어, to assume 이하가 진주어예요. seem 뒤 보어는 형용사 logical."
+    },
+    {
+      "t": "fail to V + 간접의문문",
+      "ex": "The fallacy of composition fails to allow for how the different \"parts\" interact with each other",
+      "d": "allow for = ~을 고려하다. how + 주어 + 동사 어순(간접의문문)이에요."
+    },
+    {
+      "t": "each + 단수 동사",
+      "ex": "your efficient administrator and your highly skilled head of IT each assumes the other is in charge of ...",
+      "d": "each 가 '각자'의 뜻으로 쓰여 동사가 assumes 예요. the other = (둘 중) 상대방."
+    },
+    {
+      "t": "분사구문 + B as well as A",
+      "ex": "When assembling a team with a common goal, always check the overall view as well as the individuals involved.",
+      "d": "When (you are) assembling. B as well as A = A뿐만 아니라 B도. involved 는 뒤에서 individuals 를 꾸며요."
+    }
+  ],
+  "vocab": [
+    [
+      "assume",
+      "가정하다, 생각하다"
+    ],
+    [
+      "the whole",
+      "전체"
+    ],
+    [
+      "be in charge of",
+      "~을 책임지다, 담당하다"
+    ],
+    [
+      "bring ~ on board",
+      "~를 합류시키다"
+    ],
+    [
+      "productive",
+      "생산적인"
+    ],
+    [
+      "efficient",
+      "효율적인"
+    ],
+    [
+      "logical",
+      "논리적인"
+    ],
+    [
+      "not necessarily",
+      "반드시 ~인 것은 아닌"
+    ],
+    [
+      "fallacy",
+      "오류"
+    ],
+    [
+      "composition",
+      "구성"
+    ],
+    [
+      "allow for",
+      "~을 고려하다"
+    ],
+    [
+      "interact",
+      "상호작용하다"
+    ],
+    [
+      "administrator",
+      "행정 담당자"
+    ],
+    [
+      "highly skilled",
+      "고도로 숙련된"
+    ],
+    [
+      "collate",
+      "대조 확인하다"
+    ],
+    [
+      "prototype",
+      "시제품"
+    ],
+    [
+      "composed of",
+      "~로 구성된"
+    ],
+    [
+      "doomed",
+      "운이 다한"
+    ],
+    [
+      "stable",
+      "안정적인"
+    ],
+    [
+      "assemble",
+      "구성하다, 모으다"
+    ],
+    [
+      "overall",
+      "전체적인"
+    ]
+  ],
+  "summary": {
+    "en": "Because good parts do not guarantee a good whole, we should check the overall picture as well as the individuals when building a team.",
+    "ko": "좋은 부분이 좋은 전체를 보장하지는 않으므로, 팀을 꾸릴 때는 개개인뿐 아니라 전체적인 그림도 확인해야 한다."
+  },
+  "writing": {
+    "en": "When assembling a team with a common goal, always check the overall view as well as the individuals involved.",
+    "ko": "공동의 목표를 가진 팀을 구성할 때, 관련된 개개인뿐만 아니라 전체적인 관점도 항상 확인하라."
+  },
+  "tip": "주장 문제는 명령문과 should, must, always 가 든 문장을 찾으세요. 이 글은 마지막 문장이 명령문(always check ~)이라 그대로 답이 돼요. '통념(We can sometimes assume) → but this isn't necessarily true → 주장' 구조도 함께 익혀 두세요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 20번 정답은?",
+      "③ '팀을 구성할 때는 부분뿐만 아니라 전체를 고려해야 한다'예요. 마지막 문장 always check the overall view as well as the individuals involved 가 근거예요."
+    ],
+    [
+      "2026 6월 고2 20번은 어떤 유형인가요?",
+      "필자가 주장하는 바로 가장 적절한 것을 고르는 유형(2점)이에요."
+    ],
+    [
+      "fallacy of composition 은 무슨 뜻인가요?",
+      "'구성의 오류'예요. 부분이 각각 좋으면 그것들이 모인 전체도 좋을 것이라고 잘못 생각하는 것을 말해요."
+    ]
+  ]
+}

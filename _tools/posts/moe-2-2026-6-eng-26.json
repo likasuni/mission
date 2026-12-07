@@ -1,0 +1,209 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 26,
+  "type": "내용 일치",
+  "points": 2,
+  "answer": 3,
+  "topic": "아프리카계 미국인의 역사와 삶을 그린 화가 Jacob Lawrence의 일생",
+  "date": "2026-12-21",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 26번",
+    "2026 6월 고2 영어 26번 해설",
+    "고2 6월 모의고사 26번 정답",
+    "2026 고2 6모 영어 26번",
+    "고2 모의고사 내용 일치",
+    "Jacob Lawrence 지문",
+    "The Migration Series"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 26번은 미국 화가 Jacob Lawrence의 일생을 다룬 내용 일치 문항이에요. 2차 세계대전 동안 미국 해안 경비대에서 복무하며 많은 그림을 그렸다고 했으니, '그림 그리기를 중단했다'는 ③이 일치하지 않아요. 정답은 ③이에요.",
+  "flow": [
+    [
+      "소개",
+      "Jacob Lawrence 는 아프리카계 미국인의 역사와 일상을 생생하게 그린 미국 화가다. 1917년 Atlantic City 에서 태어나 13세에 Harlem 으로 이주해 미술을 공부했다."
+    ],
+    [
+      "화풍과 대표작",
+      "밝은 색채와 단순화된 형태를 썼고, 걸작으로 여겨지는 The Migration Series 로 전국적인 인정을 받았다."
+    ],
+    [
+      "전쟁과 교직",
+      "2차 세계대전 동안 미국 해안 경비대에서 복무하며 많은 그림을 그렸지만 대부분 소실되었다. 이후 Washington 대학교에서 16년 동안 가르쳤다."
+    ],
+    [
+      "말년",
+      "Harvard 를 포함한 여러 대학에서 명예 학위를 받았고, 사망 몇 주 전까지 그림으로 아프리카계 미국인의 삶을 탐구했다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "During World War II, he served in the U.S. Coast Guard and produced many paintings, but most of them were lost.",
+      "ko": "제2차 세계대전 동안, 그는 미국 해안 경비대에서 복무했으며 많은 그림을 제작했지만, 그것들 중 대부분이 소실되었다.",
+      "note": "전쟁 중에도 많은 그림을 그렸어요(produced many paintings). ③ '중단했다'와 반대라서 정답이에요. 없어진 것은 그림이지 그리는 일이 아니에요."
+    },
+    {
+      "en": "He used bright colors and simplified shapes in his paintings.",
+      "ko": "그는 그의 그림들에 밝은 색채와 단순화된 형태를 사용했다.",
+      "note": "② 일치. bright colors = 밝은 색채."
+    },
+    {
+      "en": "Later, he taught at the University of Washington for 16 years.",
+      "ko": "이후, 그는 Washington 대학교에서 16년 동안 가르쳤다.",
+      "note": "④ 일치. 숫자(16 years)를 그대로 맞춰 보세요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "1917년에 Atlantic City에서 태어났다.",
+      "ko": "출생",
+      "why": "일치. Born in Atlantic City in 1917."
+    },
+    {
+      "en": "그림에 밝은 색채를 사용했다.",
+      "ko": "화풍",
+      "why": "일치. He used bright colors and simplified shapes in his paintings."
+    },
+    {
+      "en": "2차 세계대전 동안 그림 그리기를 중단했다.",
+      "ko": "2차 세계대전",
+      "why": "정답(불일치). 전쟁 중에도 많은 그림을 제작했어요(produced many paintings). 다만 대부분이 소실되었어요."
+    },
+    {
+      "en": "Washington 대학교에서 16년 동안 가르쳤다.",
+      "ko": "교직",
+      "why": "일치. he taught at the University of Washington for 16 years."
+    },
+    {
+      "en": "Harvard 대학교로부터 명예 학위를 받았다.",
+      "ko": "명예 학위",
+      "why": "일치. he received honorary degrees from several universities, including Harvard."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "과거분사 후치 수식",
+      "ex": "an American painter known for vivid scenes of African-American history and daily life",
+      "d": "known for ~ 가 painter 를 꾸며요. be known for = ~로 알려지다."
+    },
+    {
+      "t": "분사구문 (수동)",
+      "ex": "Born in Atlantic City in 1917, he moved to Harlem at 13 and studied art",
+      "d": "(Being) Born ~. 주어 he 가 '태어난' 쪽이라 과거분사로 시작해요. moved 와 studied 는 병렬."
+    },
+    {
+      "t": "삽입된 분사구 + 수 일치",
+      "ex": "The Migration Series, widely regarded as Jacob Lawrence's masterpiece, brought him national recognition.",
+      "d": "주어는 The Migration Series, 동사는 brought. 작품 이름은 -s 로 끝나도 단수 취급해요. bring + 간접목적어 + 직접목적어."
+    },
+    {
+      "t": "most of + 복수 명사 + 복수 동사",
+      "ex": "he served in the U.S. Coast Guard and produced many paintings, but most of them were lost",
+      "d": "most of 뒤 명사(them = paintings)에 수를 맞춰 were. 그림이 '잃어버려진' 쪽이라 수동태예요."
+    },
+    {
+      "t": "continue + to부정사",
+      "ex": "Until a few weeks before his death, he continued to explore the lives of African-Americans through his painting.",
+      "d": "continue 는 to부정사와 동명사를 모두 목적어로 써요. Until = ~까지 (계속)."
+    }
+  ],
+  "vocab": [
+    [
+      "painter",
+      "화가"
+    ],
+    [
+      "known for",
+      "~로 알려진"
+    ],
+    [
+      "vivid",
+      "생생한"
+    ],
+    [
+      "scene",
+      "장면"
+    ],
+    [
+      "daily life",
+      "일상생활"
+    ],
+    [
+      "simplified",
+      "단순화된"
+    ],
+    [
+      "shape",
+      "형태"
+    ],
+    [
+      "widely",
+      "널리"
+    ],
+    [
+      "regard A as B",
+      "A를 B로 여기다"
+    ],
+    [
+      "masterpiece",
+      "걸작"
+    ],
+    [
+      "recognition",
+      "인정"
+    ],
+    [
+      "serve",
+      "복무하다"
+    ],
+    [
+      "Coast Guard",
+      "해안 경비대"
+    ],
+    [
+      "produce",
+      "제작하다"
+    ],
+    [
+      "throughout",
+      "~ 동안 내내"
+    ],
+    [
+      "lifetime",
+      "생애"
+    ],
+    [
+      "honorary degree",
+      "명예 학위"
+    ],
+    [
+      "including",
+      "~을 포함하여"
+    ],
+    [
+      "explore",
+      "탐구하다"
+    ]
+  ],
+  "summary": {
+    "en": "Jacob Lawrence was an American painter who portrayed African-American history and daily life with bright colors and simplified shapes until shortly before his death.",
+    "ko": "Jacob Lawrence 는 죽기 얼마 전까지 밝은 색채와 단순화된 형태로 아프리카계 미국인의 역사와 일상을 그린 미국 화가였다."
+  },
+  "writing": {
+    "en": "The Migration Series, widely regarded as Jacob Lawrence's masterpiece, brought him national recognition.",
+    "ko": "Jacob Lawrence 의 걸작으로 널리 여겨지는 The Migration Series 는 그가 전국적인 인정을 받게 해 주었다."
+  },
+  "tip": "인물 내용 일치는 선택지 순서가 글 순서와 같아요. 선택지의 숫자·고유명사(1917, World War II, 16 years, Harvard)를 글에서 찾아 그 문장만 대조하세요. 이 문항은 but 뒤 most of them were lost(대부분 소실)를 '그리기를 중단했다'로 바꿔 놓은 함정이에요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 26번 정답은?",
+      "③ '2차 세계대전 동안 그림 그리기를 중단했다'예요. 글에서는 전쟁 중에도 많은 그림을 제작했다고 해요."
+    ],
+    [
+      "2026 6월 고2 26번은 어떤 유형인가요?",
+      "Jacob Lawrence에 관한 글의 내용과 일치하지 않는 것을 고르는 내용 일치 유형(2점)이에요."
+    ],
+    [
+      "The Migration Series 는 무엇인가요?",
+      "글에서 Jacob Lawrence 의 걸작으로 널리 여겨진다고 소개한 작품이에요. 이 작품으로 그는 전국적인 인정을 받았어요."
+    ]
+  ]
+}

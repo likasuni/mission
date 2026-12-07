@@ -1,0 +1,230 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 36,
+  "type": "순서",
+  "points": 3,
+  "answer": 2,
+  "topic": "동물과 초기 인류의 생존 투쟁, 그리고 사냥 기술이 가져온 여유",
+  "date": "2026-12-23",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 36번",
+    "2026 6월 고2 영어 36번 해설",
+    "고2 6월 모의고사 36번 정답",
+    "2026 고2 6모 영어 36번",
+    "고2 모의고사 글의 순서 3점",
+    "brain not brawn 지문",
+    "struggle to survive"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 36번은 3점 글의 순서 문항이에요. 동물은 살아남는 데 모든 시간을 쓴다(주어진 글) → 남는 시간에는 쉬고, 초기 조상도 마찬가지였다(B) → 하지만 효율적인 사냥꾼으로 진화하며 상황이 바뀌어 풍부함을 누렸다(A) → 먹잇감이 풍부하고 기술이 발전해 번영을 경험했다(C). 정답은 ② (B)-(A)-(C)예요.",
+  "flow": [
+    [
+      "주어진 글",
+      "대부분의 동물에게 생존을 위한 고투는 모든 시간을 차지한다. 먹이 찾기, 포식자 피하기, 번식 등이 모든 에너지를 쓴다."
+    ],
+    [
+      "(B) 동물 → 조상",
+      "남는 시간이 있으면 쉬거나 잔다. 아주 어린 동물만 놀이를 할 잉여 에너지가 있다. 우리의 초기 조상들도 마찬가지였다."
+    ],
+    [
+      "(A) 전환",
+      "그러나 그들이 점점 더 효율적인 사냥꾼으로 진화하면서 상황이 달라졌다. 지능 덕분에 사냥 시대 끝에는 어느 정도 풍부함을 누렸다."
+    ],
+    [
+      "(C) 구체화",
+      "특정 지역, 특정 시기에는 먹잇감이 풍부하고 사냥 기술이 발전해 놀라운 번영을 경험했다. 그들은 시간이 남았다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "If they do have any time to spare, they spend it resting or sleeping.",
+      "ko": "만약 그들이 아낀 시간이 조금이라도 있다면, 그들은 그것을 쉬거나 잠자는 데에 쓴다.",
+      "note": "(B). 주어진 글의 '모든 시간·모든 에너지를 쓴다'를 받아 '혹시 남는 시간이 있다 해도'로 이어요. they 는 주어진 글의 most animals 예요."
+    },
+    {
+      "en": "This was also true for our early ancestors. The constant search for food would have put heavy demands upon them. / But as they slowly evolved into more and more efficient hunters, the situation changed.",
+      "ko": "이는 우리의 초기 조상들에게도 또한 사실이었다. 끊임없는 식량 찾기는 그들에게 큰 부담을 주었을 것이다. / 그러나 그들이 점점 더 효율적인 사냥꾼으로 서서히 진화함에 따라, 상황은 달라졌다.",
+      "note": "(B) → (A). (A)의 they 는 사냥꾼으로 진화하는 존재라 동물이 아니라 (B) 끝의 our early ancestors 예요. But 은 '큰 부담'과 '상황이 달라졌다'를 뒤집어요."
+    },
+    {
+      "en": "they were already enjoying some degree of affluence. / In certain regions, at particular times of year, the prey was sufficiently plentiful and their hunting techniques sufficiently advanced",
+      "ko": "그들은 이미 어느 정도의 풍부함을 누리고 있었다. / 특정 지역들에서는, 한 해의 특정 시기에, 먹잇감은 충분히 풍부했고 그들의 사냥 기술들이 충분히 발전했다",
+      "note": "(A) → (C). (A) 끝의 affluence(풍부함)를 (C)가 지역·시기·먹잇감으로 구체화하고 prosperity(번영)로 받아요. (C)의 their hunting techniques 도 (A)의 hunters 뒤라야 해요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "(A) － (C) － (B)",
+      "ko": "전환 → 구체화 → 동물·조상",
+      "why": "(A)의 But 과 they(사냥꾼)가 주어진 글의 동물을 받게 돼요. 조상이 소개되기 전이라 맞지 않아요."
+    },
+    {
+      "en": "(B) － (A) － (C)",
+      "ko": "동물·조상 → 전환 → 구체화",
+      "why": "정답. 남는 시간엔 쉰다·조상도 같았다(B) → 사냥꾼으로 진화해 상황이 바뀜(A) → 번영과 남는 시간(C)."
+    },
+    {
+      "en": "(B) － (C) － (A)",
+      "ko": "동물·조상 → 구체화 → 전환",
+      "why": "(B) 끝은 '큰 부담'인데 (C)가 바로 오면 전환 없이 갑자기 번영을 말해요. (A)의 But ~ the situation changed 가 사이에 있어야 해요."
+    },
+    {
+      "en": "(C) － (A) － (B)",
+      "ko": "구체화 → 전환 → 동물·조상",
+      "why": "(C)의 their hunting techniques 가 가리킬 사냥꾼이 주어진 글에 없어요."
+    },
+    {
+      "en": "(C) － (B) － (A)",
+      "ko": "구체화 → 동물·조상 → 전환",
+      "why": "역시 (C)가 맨 앞에 올 수 없어요. 번영 이야기가 생존 투쟁 바로 뒤에 올 수 없어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "동명사 주어 병렬 + 복수 동사",
+      "ex": "Finding food and drink, keeping warm and clean, avoiding predators, migrating and reproducing use up all their energies.",
+      "d": "동명사 여러 개가 and 로 묶인 주어라 복수 동사 use. 동명사 하나면 단수 취급이지만 여러 행동을 나열하면 복수예요."
+    },
+    {
+      "t": "강조의 do / spend + 목적어 + -ing",
+      "ex": "If they do have any time to spare, they spend it resting or sleeping.",
+      "d": "do have = 정말로 가지고 있다. spend + 시간 + -ing = ~하는 데 시간을 쓰다. to spare 는 time 을 꾸며요."
+    },
+    {
+      "t": "enough + 명사 + to부정사",
+      "ex": "Only very young animals, under the protection of their parents, have enough surplus energy to engage in lively bouts of play.",
+      "d": "enough 는 명사 앞에 와요. 주어는 animals, 동사는 have. 콤마 사이는 삽입된 전치사구예요."
+    },
+    {
+      "t": "would have p.p.",
+      "ex": "The constant search for food would have put heavy demands upon them.",
+      "d": "과거에 대한 추측(~했을 것이다). put demands upon = ~에게 부담을 주다."
+    },
+    {
+      "t": "접속사 as / 비교급 and 비교급",
+      "ex": "But as they slowly evolved into more and more efficient hunters, the situation changed.",
+      "d": "as = ~함에 따라. more and more efficient = 점점 더 효율적인."
+    },
+    {
+      "t": "be 동사 생략 / for + 의미상 주어 + to부정사",
+      "ex": "the prey was sufficiently plentiful and their hunting techniques sufficiently advanced for them to experience a remarkable degree of prosperity.",
+      "d": "techniques 뒤에 were 가 생략됐어요(앞 절과 같은 구조). for them 은 to experience 의 의미상 주어예요."
+    }
+  ],
+  "vocab": [
+    [
+      "struggle",
+      "고투, 투쟁"
+    ],
+    [
+      "take up",
+      "(시간·공간을) 차지하다"
+    ],
+    [
+      "predator",
+      "포식자"
+    ],
+    [
+      "migrate",
+      "이동하다"
+    ],
+    [
+      "reproduce",
+      "번식하다"
+    ],
+    [
+      "use up",
+      "다 써 버리다"
+    ],
+    [
+      "spare",
+      "(시간을) 내다, 아끼다"
+    ],
+    [
+      "surplus",
+      "잉여의, 남는"
+    ],
+    [
+      "engage in",
+      "~에 참여하다"
+    ],
+    [
+      "bout",
+      "한 차례"
+    ],
+    [
+      "ancestor",
+      "조상"
+    ],
+    [
+      "constant",
+      "끊임없는"
+    ],
+    [
+      "demand",
+      "부담, 요구"
+    ],
+    [
+      "evolve into",
+      "~로 진화하다"
+    ],
+    [
+      "efficient",
+      "효율적인"
+    ],
+    [
+      "intelligence",
+      "지능"
+    ],
+    [
+      "brawn",
+      "근육, 체력"
+    ],
+    [
+      "prey",
+      "먹잇감"
+    ],
+    [
+      "affluence",
+      "풍부함"
+    ],
+    [
+      "sufficiently",
+      "충분히"
+    ],
+    [
+      "plentiful",
+      "풍부한"
+    ],
+    [
+      "prosperity",
+      "번영"
+    ],
+    [
+      "have time on one's hands",
+      "시간이 남다"
+    ]
+  ],
+  "summary": {
+    "en": "Like most animals, early humans spent all their time surviving, but greater intelligence made them efficient hunters with time to spare.",
+    "ko": "대부분의 동물처럼 초기 인류도 살아남는 데 모든 시간을 썼지만, 더 뛰어난 지능이 그들을 시간이 남는 효율적인 사냥꾼으로 만들었다."
+  },
+  "writing": {
+    "en": "They used brain not brawn to kill their prey.",
+    "ko": "그들은 먹잇감을 죽이기 위해 근육이 아니라 두뇌를 사용했다."
+  },
+  "tip": "대명사 they 가 누구인지를 단락마다 확인하세요. (B)의 they 는 쉬거나 자는 동물, (A)의 they 는 사냥꾼으로 진화한 조상이에요. 조상은 (B) 끝에서 처음 나오니 (B) → (A)예요. (C)는 (A) 끝의 affluence 를 prosperity 로 받아 구체적으로 풀고, 마지막 문장 They had time on their hands 가 주어진 글의 '모든 시간을 차지한다'와 대비되며 끝나요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 36번 정답은?",
+      "② (B)-(A)-(C)예요."
+    ],
+    [
+      "2026 6월 고2 36번은 어떤 유형인가요?",
+      "주어진 글 다음에 이어질 글의 순서를 고르는 유형이고 3점 문항이에요."
+    ],
+    [
+      "(B) 다음에 (C)가 오면 왜 안 되나요?",
+      "(B)는 조상들이 식량 찾기로 큰 부담을 겪었다는 말로 끝나요. 번영을 말하는 (C)로 가려면 '그러나 상황이 달라졌다'는 (A)가 먼저 있어야 해요."
+    ]
+  ]
+}

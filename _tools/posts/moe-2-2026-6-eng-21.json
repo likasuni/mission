@@ -1,0 +1,223 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 21,
+  "type": "함축 의미",
+  "points": 3,
+  "answer": 1,
+  "topic": "상상이 실제만큼 생생하지 않게 한 진화의 지혜",
+  "date": "2026-12-20",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 21번",
+    "2026 6월 고2 영어 21번 해설",
+    "고2 6월 모의고사 21번 정답",
+    "2026 고2 6모 영어 21번",
+    "고2 모의고사 함축 의미",
+    "a wise bit of self-restraint on your genes' part",
+    "visual imagery 지문",
+    "evolution has seen to it that"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 21번은 밑줄 친 a wise bit of self-restraint on your genes' part 의 뜻을 묻는 3점 함축 의미 문항이에요. 상상이 실제와 똑같이 생생하다면 배고플 때 잔치를 상상만 하다 굶어 죽을 테니, 진화가 상상을 실제만큼 진짜 같지는 않게 막아 두었다는 글이에요. 정답은 ① evolution's clever limiting of how realistic your imagination is 예요.",
+  "flow": [
+    [
+      "능력",
+      "인간은 시각적 심상에 뛰어나다. 뇌는 위험 없이 다가올 행동을 미리 연습할 수 있는 내적 모델을 만드는 능력을 진화시켰다."
+    ],
+    [
+      "연구",
+      "뇌는 장면을 상상할 때 실제로 볼 때와 같은 영역을 쓴다는 단서도 있다."
+    ],
+    [
+      "전환(But)",
+      "그러나 진화는 내적으로 만들어진 표상이 결코 실제만큼 진짜 같지는 않도록 해 두었다. 이것이 유전자의 지혜로운 자기 절제다."
+    ],
+    [
+      "이유",
+      "상상이 완벽한 대체물이라면 배고플 때마다 잔치를 상상하기만 하고, 실제 음식을 찾을 동기가 없어 곧 굶어 죽을 것이다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "But evolution has seen to it that such internally generated representations are never as authentic as the real thing.",
+      "ko": "그러나 진화는 그러한 내적으로 생성된 표상들이 결코 실제만큼 진짜 같지는 않도록 해 왔다.",
+      "note": "근거 1. 밑줄 바로 앞 문장. This 가 가리키는 내용이에요. 상상의 생생함에 한계를 둔 것 = limiting."
+    },
+    {
+      "en": "If your internal model of the world were a perfect substitute, then anytime you felt hungry you could simply imagine yourself at a banquet, consuming a feast.",
+      "ko": "만약 세계에 대한 당신의 내적 모델이 완벽한 대체물이라면, 배고픔을 느낄 때마다 당신은 연회에서 진수성찬을 먹는 자신을 그저 상상할 수 있을 것이다.",
+      "note": "근거 2. 한계가 없다면 어떻게 될지 가정해요."
+    },
+    {
+      "en": "You would have no incentive to find real food and would soon starve to death.",
+      "ko": "당신은 실제 음식을 찾을 동기가 전혀 없게 되고 곧 굶어 죽게 될 것이다.",
+      "note": "근거 3. 그 한계가 왜 '지혜로운(wise)'지 알려 줘요. 생존에 도움이 되기 때문이에요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "evolution's clever limiting of how realistic your imagination is",
+      "ko": "상상이 얼마나 현실적인지를 진화가 영리하게 제한한 것",
+      "why": "정답. self-restraint = limiting, wise = clever, genes = evolution 으로 바꿔 쓴 선택지예요."
+    },
+    {
+      "en": "visible evidence of human failure to evolve into logical beings",
+      "ko": "인간이 논리적 존재로 진화하지 못했다는 눈에 보이는 증거",
+      "why": "글은 이 제한을 실패가 아니라 지혜로운 것으로 봐요. 논리적 존재 이야기도 없어요."
+    },
+    {
+      "en": "an unnecessary constraint on what you are able to envision",
+      "ko": "상상할 수 있는 것에 대한 불필요한 제약",
+      "why": "제약(constraint)은 맞지만 '불필요한'이 틀려요. 굶어 죽지 않게 해 주는 꼭 필요한 제약이에요."
+    },
+    {
+      "en": "a smart genetic strategy to help you ignore real hunger",
+      "ko": "실제 배고픔을 무시하도록 돕는 영리한 유전적 전략",
+      "why": "반대예요. 배고픔을 무시하지 못하고 실제 음식을 찾게 하려는 장치예요."
+    },
+    {
+      "en": "an ingenious way your brain categorizes mental images",
+      "ko": "뇌가 정신적 이미지를 분류하는 기발한 방식",
+      "why": "이미지를 분류한다는 내용은 글에 없어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "전치사 + 관계대명사",
+      "ex": "an internal mental picture or model of the world in which we can rehearse forthcoming actions",
+      "d": "in which 뒤에는 완전한 절이 와요. 선행사는 picture or model of the world."
+    },
+    {
+      "t": "현재분사 후치 수식",
+      "ex": "hints from brain-imaging studies ... showing that your brain uses the same regions to imagine a scene as when you actually view one",
+      "d": "showing 이 hints 를 꾸며요. the same A as B = B와 같은 A. one = a scene."
+    },
+    {
+      "t": "see to it that ~",
+      "ex": "evolution has seen to it that such internally generated representations are never as authentic as the real thing",
+      "d": "see to it that = 반드시 ~하도록 하다. it 은 가목적어, that 절이 진짜 내용이에요."
+    },
+    {
+      "t": "가정법 과거",
+      "ex": "If your internal model of the world were a perfect substitute, then anytime you felt hungry you could simply imagine yourself at a banquet",
+      "d": "If + 주어 + were, 주어 + could + 동사원형. 사실과 반대되는 가정이라 was 가 아니라 were."
+    },
+    {
+      "t": "재귀대명사 + 분사구문",
+      "ex": "you could simply imagine yourself at a banquet, consuming a feast",
+      "d": "주어와 목적어가 같아 yourself. consuming 은 '먹으면서'라는 분사구문이에요."
+    },
+    {
+      "t": "would 병렬",
+      "ex": "You would have no incentive to find real food and would soon starve to death.",
+      "d": "would have 와 would starve 가 and 로 병렬. 가정법의 결과가 이어지는 문장이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "excel at",
+      "~에 뛰어나다"
+    ],
+    [
+      "visual imagery",
+      "시각적 심상"
+    ],
+    [
+      "evolve",
+      "진화시키다, 진화하다"
+    ],
+    [
+      "internal",
+      "내적인"
+    ],
+    [
+      "rehearse",
+      "예행연습하다"
+    ],
+    [
+      "forthcoming",
+      "다가오는"
+    ],
+    [
+      "penalty",
+      "불이익, 벌"
+    ],
+    [
+      "hint",
+      "단서"
+    ],
+    [
+      "region",
+      "영역"
+    ],
+    [
+      "see to it that",
+      "~하도록 하다"
+    ],
+    [
+      "representation",
+      "표상"
+    ],
+    [
+      "authentic",
+      "진짜인"
+    ],
+    [
+      "self-restraint",
+      "자기 절제"
+    ],
+    [
+      "substitute",
+      "대체물"
+    ],
+    [
+      "banquet",
+      "연회"
+    ],
+    [
+      "consume",
+      "먹다, 소비하다"
+    ],
+    [
+      "feast",
+      "진수성찬"
+    ],
+    [
+      "incentive",
+      "동기"
+    ],
+    [
+      "starve to death",
+      "굶어 죽다"
+    ],
+    [
+      "cloy",
+      "배부르게 하다"
+    ],
+    [
+      "appetite",
+      "식욕"
+    ]
+  ],
+  "summary": {
+    "en": "Evolution has wisely made our mental images less real than reality so that we still seek real things such as food.",
+    "ko": "진화는 우리의 정신적 이미지를 현실보다 덜 생생하게 만들어, 우리가 음식 같은 실제 대상을 여전히 찾도록 했다."
+  },
+  "writing": {
+    "en": "If your internal model of the world were a perfect substitute, you would have no incentive to find real food.",
+    "ko": "만약 세계에 대한 당신의 내적 모델이 완벽한 대체물이라면, 당신은 실제 음식을 찾을 동기가 전혀 없을 것이다."
+  },
+  "tip": "함축 의미 문제에서 밑줄에 This, That 이 걸려 있으면 바로 앞 문장이 답의 재료예요. 여기서 This = 상상이 실제만큼 진짜 같지 않게 한 것. 그리고 밑줄 뒤 If 문장이 '왜 지혜로운지'를 설명해요. ③은 constraint 까지는 맞고 unnecessary 한 단어가 틀린 선택지라, 형용사까지 꼼꼼히 보세요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 21번 정답은?",
+      "① evolution's clever limiting of how realistic your imagination is 예요. 진화가 상상을 실제만큼 생생하지는 않게 막아 두었다는 뜻이에요."
+    ],
+    [
+      "2026 6월 고2 21번은 어떤 유형인가요?",
+      "밑줄 친 부분이 글에서 의미하는 바를 고르는 함축 의미 유형(3점)이에요."
+    ],
+    [
+      "④번은 왜 틀렸나요?",
+      "smart, genetic 은 맞아 보이지만 내용이 반대예요. 이 장치는 배고픔을 무시하게 하는 것이 아니라, 상상만으로는 배가 차지 않아 실제 음식을 찾게 만들어요."
+    ]
+  ]
+}

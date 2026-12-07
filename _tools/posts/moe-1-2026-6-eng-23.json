@@ -1,0 +1,213 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 23,
+  "type": "주제",
+  "points": 2,
+  "answer": 3,
+  "topic": "수치심은 파괴적이지만 죄책감은 사과와 행동 변화를 이끄는 긍정적 동기가 된다",
+  "date": "2026-12-15",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 23번",
+    "2026 6월 고1 영어 23번 해설",
+    "고1 6월 모의고사 23번 정답",
+    "2026 고1 6모 영어 23번",
+    "고1 모의고사 글의 주제",
+    "guilt and shame 죄책감 수치심 지문",
+    "guilt is most often the motivator"
+  ],
+  "lead": "2026년 6월 고1 모의고사 영어 23번은 수치심(shame)과 죄책감(guilt)을 비교한 글의 주제 문항이에요. 죄책감은 불편하지만 사과하고 보상하고 행동을 바꾸게 하는 동기가 되어 효과가 긍정적인 반면, 수치심은 파괴적이라고 해요. 정답은 ③ constructive impact of guilt compared with shame이에요.",
+  "flow": [
+    [
+      "구별",
+      "수치심은 우리가 누구인가에 관한 것이고, 죄책감은 우리의 행동에 관한 것이다."
+    ],
+    [
+      "죄책감",
+      "한 일이나 하지 못한 일을 되고 싶은 사람의 모습에 견줄 때 죄책감을 느낀다. 불편하지만 도움이 되는 감정이다. 사과, 보상, 행동 변화의 동기는 대개 죄책감이다."
+    ],
+    [
+      "대조",
+      "죄책감은 수치심만큼 강력하지만, 효과는 종종 긍정적이다. 수치심은 종종 파괴적이다."
+    ],
+    [
+      "마무리",
+      "필자의 연구에서 수치심은 우리가 변하고 더 나아질 수 있다고 믿는 부분을 좀먹는다는 것을 발견했다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "It's an uncomfortable feeling, but one that's helpful.",
+      "ko": "그것은 불편한 감정이지만, 도움이 되는 것이다.",
+      "note": "죄책감을 '도움이 되는' 감정으로 평가해요. ③의 constructive 와 이어져요."
+    },
+    {
+      "en": "Guilt is just as powerful as shame, but its effect is often positive while shame often is destructive.",
+      "ko": "죄책감은 수치심만큼이나 강력하지만, 수치심은 종종 파괴적인 데 반해 그것의 효과는 종종 긍정적이다.",
+      "note": "정답 근거. 죄책감(positive)과 수치심(destructive)을 한 문장에서 견줘요. ③ 'compared with shame'과 그대로 맞아요."
+    },
+    {
+      "en": "When we see people apologize, make amends, or replace negative behaviors with more positive ones, guilt is often the motivator, not shame.",
+      "ko": "우리는 누군가가 사과하거나, 보상하거나, 부정적 행동을 더 긍정적인 행동으로 바꾸는 것을 볼 때, 죄책감은 종종 동기 요인이 되지만, 수치심은 아니다.",
+      "note": "좋은 변화를 이끄는 것은 수치심이 아니라 죄책감이라고 다시 말해요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "guilt and shame as barriers to personal growth",
+      "ko": "개인적 성장의 장벽인 죄책감과 수치심",
+      "why": "수치심은 장벽이 맞지만 죄책감은 오히려 변화를 돕는다고 했어요. 둘을 한데 묶으면 틀려요."
+    },
+    {
+      "en": "methods to address feelings of guilt and shame",
+      "ko": "죄책감과 수치심을 다루는 방법",
+      "why": "감정을 다루는 방법은 나오지 않아요. 두 감정의 효과 차이를 말하는 글이에요."
+    },
+    {
+      "en": "constructive impact of guilt compared with shame",
+      "ko": "수치심과 비교한 죄책감의 건설적인 영향",
+      "why": "정답. its effect is often positive while shame often is destructive 를 줄인 말이에요."
+    },
+    {
+      "en": "behavioral changes promoting healthier relationships",
+      "ko": "더 건강한 관계를 촉진하는 행동 변화",
+      "why": "행동 변화는 죄책감이 낳는 결과의 예일 뿐이에요. 관계 이야기는 중심이 아니에요."
+    },
+    {
+      "en": "various effects of individual attitudes on feeling guilty",
+      "ko": "개인의 태도가 죄책감을 느끼는 것에 미치는 다양한 영향",
+      "why": "방향이 반대예요. 글은 죄책감이 우리에게 미치는 영향을 말해요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "의문사절 (전치사의 목적어)",
+      "ex": "Shame is about who we are, and guilt is about our behaviors.",
+      "d": "who we are = 우리가 누구인가. 전치사 about 뒤에 '의문사 + 주어 + 동사' 어순으로 와요."
+    },
+    {
+      "t": "hold up A against B / 관계사 생략",
+      "ex": "We feel guilty when we hold up something we've done or failed to do against the kind of person we want to be.",
+      "d": "hold up A against B = A를 B에 견주다. something 뒤와 person 뒤에 목적격 관계대명사가 생략됐어요. feel 뒤에는 형용사 guilty 가 와요."
+    },
+    {
+      "t": "부정대명사 one + 주격 관계대명사",
+      "ex": "It's an uncomfortable feeling, but one that's helpful.",
+      "d": "one = a feeling. 같은 명사를 되풀이하지 않으려고 써요. that 은 주격 관계대명사예요."
+    },
+    {
+      "t": "원급 비교 / 접속사 while (대조)",
+      "ex": "Guilt is just as powerful as shame, but its effect is often positive while shame often is destructive.",
+      "d": "as + 형용사 원급 + as = ~만큼 …한. while 은 '~인 반면'이라는 대조예요. its 는 guilt 를 가리켜요."
+    },
+    {
+      "t": "지각동사 + 목적어 + 동사원형 / 대명사 ones",
+      "ex": "When we see people apologize, make amends, or replace negative behaviors with more positive ones, guilt is often the motivator, not shame.",
+      "d": "see 의 목적격보어로 동사원형 세 개가 나란히 왔어요. ones = behaviors. replace A with B = A를 B로 바꾸다."
+    }
+  ],
+  "vocab": [
+    [
+      "shame",
+      "수치심"
+    ],
+    [
+      "guilt",
+      "죄책감"
+    ],
+    [
+      "behavior",
+      "행동"
+    ],
+    [
+      "feel guilty",
+      "죄책감을 느끼다"
+    ],
+    [
+      "hold up A against B",
+      "A를 B에 견주다"
+    ],
+    [
+      "fail to",
+      "~하지 못하다"
+    ],
+    [
+      "uncomfortable",
+      "불편한"
+    ],
+    [
+      "helpful",
+      "도움이 되는"
+    ],
+    [
+      "apologize",
+      "사과하다"
+    ],
+    [
+      "make amends",
+      "보상하다"
+    ],
+    [
+      "motivator",
+      "동기 요인"
+    ],
+    [
+      "powerful",
+      "강력한"
+    ],
+    [
+      "effect",
+      "효과"
+    ],
+    [
+      "positive",
+      "긍정적인"
+    ],
+    [
+      "destructive",
+      "파괴적인"
+    ],
+    [
+      "replace A with B",
+      "A를 B로 바꾸다"
+    ],
+    [
+      "negative",
+      "부정적인"
+    ],
+    [
+      "research",
+      "연구"
+    ],
+    [
+      "corrode",
+      "좀먹다, 약화시키다"
+    ],
+    [
+      "constructive",
+      "건설적인"
+    ]
+  ],
+  "summary": {
+    "en": "Unlike shame, which is often destructive, guilt has a positive effect because it motivates us to apologize and change our behavior.",
+    "ko": "종종 파괴적인 수치심과 달리, 죄책감은 우리가 사과하고 행동을 바꾸도록 동기를 주기 때문에 긍정적인 효과가 있다."
+  },
+  "writing": {
+    "en": "Guilt is just as powerful as shame, but its effect is often positive while shame often is destructive.",
+    "ko": "죄책감은 수치심만큼이나 강력하지만, 수치심은 종종 파괴적인 데 반해 그것의 효과는 종종 긍정적이다."
+  },
+  "tip": "두 대상을 견주는 글은 A(guilt)와 B(shame)에 붙은 평가 낱말을 나눠 적으세요. guilt: helpful, motivator, positive / shame: destructive, corrodes. 그러면 둘을 똑같이 나쁘게 본 ①이 바로 지워져요. 주제 선택지는 영어라서 constructive(건설적인) = positive·helpful 같은 바꿔 말하기를 알아봐야 해요.",
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 23번 정답은?",
+      "③ constructive impact of guilt compared with shame 이에요. Guilt is just as powerful as shame, but its effect is often positive while shame often is destructive 가 근거예요."
+    ],
+    [
+      "2026 6월 고1 23번은 어떤 유형인가요?",
+      "글의 주제를 고르는 문항이에요. 수치심과 죄책감의 차이를 다룬 지문이에요."
+    ],
+    [
+      "글에서 shame 과 guilt 는 어떻게 다른가요?",
+      "shame(수치심)은 '우리가 누구인가'에 관한 감정이고 guilt(죄책감)는 '우리의 행동'에 관한 감정이에요. 글은 죄책감이 사과와 행동 변화의 동기가 되고, 수치심은 변할 수 있다는 믿음을 약하게 한다고 해요."
+    ]
+  ]
+}

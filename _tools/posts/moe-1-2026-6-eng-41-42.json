@@ -1,0 +1,293 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 41,
+  "n2": 42,
+  "type": "장문 (제목·어휘)",
+  "points": 2,
+  "topic": "스포츠의 예측 불가능성: 관중을 끄는 힘이자 품질 변동의 원인",
+  "date": "2026-12-19",
+  "lead": "2026년 6월 고1 모의고사 영어 41~42번은 스포츠 경기의 예측 불가능성을 다룬 장문이에요. 결과를 예측할 수 없어야 관중과 수익이 늘지만, 그 때문에 경기의 질이 들쭉날쭉해져 마케팅 담당자들이 이를 극복하려 한다는 글이라 41번 제목은 ③ Unpredictability in Sports: A Blessing and a Challenge, 42번은 (c) presence 를 absence 로 고쳐야 해서 ③이에요.",
+  "flow": [
+    [
+      "대조",
+      "상업적 기업은 제품 품질에서 예측 가능성과 확실성을 추구한다. 하지만 스포츠계에서는 그것이 늘 가치 있게 여겨지지는 않는다."
+    ],
+    [
+      "좋은 점",
+      "관중에게 스포츠는 예측할 수 없을 때 더 좋다. 결과를 예측할 수 없을 때 관중도, 리그의 수익도 늘어난다."
+    ],
+    [
+      "어려운 점",
+      "그러나 예측 가능성이 없으면 경기 수행의 질도 크게 달라진다. 날씨, 부상, 경기장, 상대의 실력, 점수 차, 관중 규모가 원인이다."
+    ],
+    [
+      "문제",
+      "크리켓 경기는 짜릿할 수도, 지루할 수도, 좌절감을 줄 수도 있지만 팬은 같은 값을 낸다."
+    ],
+    [
+      "대응",
+      "마케팅 담당자들은 스타 선수, 프리미엄 좌석, 다른 오락거리와 시설로 상품을 '개선'해 이를 극복하려 한다."
+    ],
+    [
+      "마무리",
+      "경기의 불확실성은 전체 경험의 한 요소일 뿐이지만, 재정적 성공에 중요한 요소다."
+    ]
+  ],
+  "tip": "장문 제목은 글 가운데의 However 를 기준으로 앞뒤를 한 줄씩 정리하세요. 앞: 예측 불가능성 덕분에 관중·수익 증가(좋은 점). 뒤: 그 때문에 경기 질이 들쭉날쭉(어려운 점). 둘을 모두 담은 것이 ③ A Blessing and a Challenge 예요. 어휘는 However 뒤 문장이 가장 위험해요. 앞에서 계속 '예측 불가능'을 말했으니 (c)는 예측 가능성의 '존재'가 아니라 '없음(absence)'이어야 뒤의 variability(변동성)와 맞아요.",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 41~42번",
+    "2026 6월 고1 영어 41~42번 해설",
+    "고1 6월 모의고사 41번 정답",
+    "고1 6월 모의고사 42번 정답",
+    "2026 고1 6모 영어 41번",
+    "2026 고1 6모 영어 42번",
+    "predictability and certainty 지문",
+    "고1 모의고사 장문 독해"
+  ],
+  "qs": [
+    {
+      "n": 41,
+      "type": "제목",
+      "points": 2,
+      "answer": 3,
+      "evidence": [
+        {
+          "en": "When the results of games cannot be predicted, attendances at sporting contests are likely to be higher, as are the profits of leagues.",
+          "ko": "경기 결과가 예측될 수 없을 때, 스포츠 경기의 관중은 더 늘어날 가능성이 있으며, 리그의 수익도 그렇다.",
+          "note": "예측 불가능성의 좋은 점. 제목의 A Blessing(축복)에 해당해요."
+        },
+        {
+          "en": "However, the absence of predictability also leads to significant variability in the quality of sporting performances.",
+          "ko": "그러나, 예측 가능성의 결여는 또한 스포츠 수행의 질에 있어 상당한 변동성으로 이어진다.",
+          "note": "예측 불가능성의 어려운 점. 제목의 a Challenge(난제)에 해당해요. (문제지에는 absence 자리에 (c) presence 로 나와요.)"
+        },
+        {
+          "en": "The uncertain nature of sport contests is just one element of a total experience, although it is an important element for financial success.",
+          "ko": "스포츠 경기의 불확실한 속성은 전체 경험의 단지 한 요소일 뿐이지만, 재정적 성공을 위한 중요한 요소이다.",
+          "note": "마지막 문장도 양면을 함께 말해요."
+        }
+      ],
+      "choices": [
+        {
+          "en": "Grab Unpredictable Opportunities in Commercial Businesses",
+          "ko": "상업적 기업에서 예측 불가능한 기회를 잡아라",
+          "why": "상업적 기업은 스포츠와 대조하려고 첫 문장에만 나왔어요. 글의 중심은 스포츠예요."
+        },
+        {
+          "en": "Do Sports Fans Really Want the Uncertainty of an Outcome?",
+          "ko": "스포츠 팬들은 정말로 결과의 불확실성을 원할까?",
+          "why": "글은 의심하지 않아요. 관중은 예측할 수 없을 때 더 좋아한다고 분명히 말해요."
+        },
+        {
+          "en": "Unpredictability in Sports: A Blessing and a Challenge",
+          "ko": "스포츠에서의 예측 불가능성: 축복이자 난제",
+          "why": "정답. 관중과 수익을 늘리는 좋은 점과 경기 질이 들쭉날쭉해지는 어려운 점을 모두 담았어요."
+        },
+        {
+          "en": "When Luck Takes the Field, Predictions Fall Apart",
+          "ko": "운이 경기장에 나서면 예측은 무너진다",
+          "why": "운이나 예측이 빗나가는 이야기가 아니라, 예측 불가능성이 스포츠 사업에 주는 영향을 말해요."
+        },
+        {
+          "en": "How Athletes Can Effectively Manage Uncertainty",
+          "ko": "선수들이 불확실성을 효과적으로 관리하는 법",
+          "why": "불확실성에 대응하는 사람은 선수가 아니라 스포츠 마케팅 담당자예요."
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "type": "어휘",
+      "points": 3,
+      "answer": 3,
+      "evidence": [
+        {
+          "en": "However, the (c) presence of predictability also leads to significant variability in the quality of sporting performances.",
+          "ko": "그러나, 예측 가능성의 (c) 존재는 또한 스포츠 수행의 질에 있어 상당한 변동성으로 이어진다.",
+          "note": "예측할 수 있는데 질이 들쭉날쭉해진다는 것은 모순이에요. 앞에서 스포츠는 예측 불가능성에 의존한다고 했으니 presence → absence(결여)."
+        },
+        {
+          "en": "Sport events actually depend on that unpredictability in order to (b) attract people to the game.",
+          "ko": "실제로 스포츠 경기는 사람들을 경기로 (b) 끌어들이기 위해 그 예측 불가능성에 의존한다.",
+          "note": "스포츠에 있는 것은 '예측 불가능성'이에요. (c)가 틀렸다는 근거이고, (b) attract 는 적절해요."
+        },
+        {
+          "en": "Many factors can contribute to the variability of the sport product, including the weather, player injuries, the venue",
+          "ko": "날씨, 선수 부상, 경기장을 포함하여, 많은 요인들이 스포츠 상품의 변동성의 원인이 될 수 있다.",
+          "note": "뒤 문장도 예측할 수 없는 요인들을 늘어놓아요. 변동성은 예측 가능성이 '없어서' 생겨요."
+        }
+      ],
+      "choices": [
+        {
+          "en": "(a) valued",
+          "ko": "가치 있게 여겨지는",
+          "why": "적절. 기업과 달리 스포츠계에서는 예측 가능성이 늘 가치 있게 여겨지지는 않아요(not always)."
+        },
+        {
+          "en": "(b) attract",
+          "ko": "끌어들이다",
+          "why": "적절. 예측할 수 없어야 사람들이 경기를 보러 와요. 뒤에 관중이 늘어난다는 말이 이어져요."
+        },
+        {
+          "en": "(c) presence",
+          "ko": "존재 → absence(결여)",
+          "why": "정답(부적절). 경기 질의 변동성을 낳는 것은 예측 가능성이 있어서가 아니라 없어서예요."
+        },
+        {
+          "en": "(d) overcome",
+          "ko": "극복하다",
+          "why": "적절. 지루한 경기에도 같은 값을 내야 하는 문제를 스타 선수·좌석·오락거리로 극복하려 해요."
+        },
+        {
+          "en": "(e) financial",
+          "ko": "재정적인",
+          "why": "적절. 앞에서 예측 불가능할 때 리그의 수익(profits)이 늘어난다고 했어요."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "t": "when it comes to",
+      "ex": "especially when it comes to product quality / especially when it comes to the delivery of professional sport competitions.",
+      "d": "~에 관해서는. to 가 전치사라 뒤에 명사나 동명사가 와요."
+    },
+    {
+      "t": "부분 부정 not always",
+      "ex": "predictability and certainty are not always valued in the sporting world",
+      "d": "항상 ~인 것은 아니다. 주어가 A and B 라 복수 동사 are, 가치 있게 '여겨지는' 쪽이라 수동태."
+    },
+    {
+      "t": "접속사 + 형용사 (주어·be동사 생략)",
+      "ex": "the sport experience is better experienced when unpredictable.",
+      "d": "when (it is) unpredictable. 주절과 주어가 같을 때 주어와 be동사를 생략할 수 있어요."
+    },
+    {
+      "t": "as + 동사 + 주어 도치",
+      "ex": "attendances at sporting contests are likely to be higher, as are the profits of leagues.",
+      "d": "'~도 그렇다'. as 뒤에서 주어와 동사가 도치됐어요. are 뒤에 likely to be higher 가 생략된 거예요."
+    },
+    {
+      "t": "including + 명사 나열",
+      "ex": "Many factors can contribute to the variability of the sport product, including the weather, player injuries, the venue, ...",
+      "d": "including 은 '~을 포함하여'라는 전치사. contribute to = ~의 원인이 되다."
+    },
+    {
+      "t": "by + 동명사 / such as + 동명사 병렬",
+      "ex": "by 'improving' the product in systematic ways, such as including a star player, offering premium seating or providing other forms of entertainment",
+      "d": "including, offering, providing 이 or 로 병렬. 여기서 including 은 동명사(포함시키기)예요."
+    }
+  ],
+  "vocab": [
+    [
+      "commercial",
+      "상업적인"
+    ],
+    [
+      "aim for",
+      "~을 추구하다"
+    ],
+    [
+      "predictability",
+      "예측 가능성"
+    ],
+    [
+      "certainty",
+      "확실성"
+    ],
+    [
+      "value",
+      "가치 있게 여기다"
+    ],
+    [
+      "delivery",
+      "운영, 제공"
+    ],
+    [
+      "spectator",
+      "관중"
+    ],
+    [
+      "perspective",
+      "관점"
+    ],
+    [
+      "unpredictable",
+      "예측할 수 없는"
+    ],
+    [
+      "attendance",
+      "관중 수, 참석"
+    ],
+    [
+      "profit",
+      "수익"
+    ],
+    [
+      "significant",
+      "상당한"
+    ],
+    [
+      "variability",
+      "변동성"
+    ],
+    [
+      "contribute to",
+      "~의 원인이 되다"
+    ],
+    [
+      "injury",
+      "부상"
+    ],
+    [
+      "venue",
+      "(경기) 장소"
+    ],
+    [
+      "opponent",
+      "상대"
+    ],
+    [
+      "exhilarating",
+      "짜릿한"
+    ],
+    [
+      "frustrating",
+      "좌절감을 주는"
+    ],
+    [
+      "overcome",
+      "극복하다"
+    ],
+    [
+      "systematic",
+      "체계적인"
+    ],
+    [
+      "facility",
+      "시설"
+    ]
+  ],
+  "summary": {
+    "en": "Unpredictability attracts spectators and raises profits in sports, but it also makes the quality of the sport product vary.",
+    "ko": "예측 불가능성은 스포츠에서 관중을 끌어들이고 수익을 높이지만, 스포츠 상품의 질을 들쭉날쭉하게 만들기도 한다."
+  },
+  "writing": {
+    "en": "When the results of games cannot be predicted, attendances at sporting contests are likely to be higher, as are the profits of leagues.",
+    "ko": "경기 결과가 예측될 수 없을 때, 스포츠 경기의 관중은 더 늘어날 가능성이 있으며, 리그의 수익도 그렇다."
+  },
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 41번 정답은?",
+      "③ Unpredictability in Sports: A Blessing and a Challenge(스포츠에서의 예측 불가능성: 축복이자 난제)예요."
+    ],
+    [
+      "2026년 6월 고1 모의고사 영어 42번 정답은?",
+      "③ (c)예요. presence(존재)를 absence(결여)로 고쳐야 해요. 3점 문항이에요."
+    ],
+    [
+      "왜 스포츠에서는 예측 불가능성이 중요한가요?",
+      "글에 따르면 관중은 결과를 예측할 수 없을 때 경기를 더 즐기고, 그럴 때 관중 수와 리그의 수익이 늘어날 가능성이 있기 때문이에요."
+    ]
+  ]
+}

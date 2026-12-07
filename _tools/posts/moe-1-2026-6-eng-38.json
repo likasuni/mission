@@ -1,0 +1,222 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 38,
+  "type": "문장 삽입",
+  "points": 2,
+  "answer": 3,
+  "topic": "제스처를 하며 말하면 더 잘 기억한다",
+  "date": "2026-12-18",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 38번",
+    "2026 6월 고1 영어 38번 해설",
+    "고1 6월 모의고사 38번 정답",
+    "2026 고1 6모 영어 38번",
+    "고1 모의고사 문장 삽입",
+    "gesture while describing 지문",
+    "주어진 문장 위치"
+  ],
+  "lead": "2026년 6월 고1 모의고사 영어 38번은 문장 삽입 문항이에요. 주어진 문장은 '제스처를 하라고 들은 성인이 하지 말라고 들은 성인보다 더 많이 기억했다'는 첫 실험의 결과예요. 기억을 테스트했다는 문장 뒤, '같은 결과가 나오는지 보려고 연구를 다시 했다'는 문장 앞인 ③에 들어가요.",
+  "flow": [
+    [
+      "질문",
+      "사건을 묘사하면서 제스처를 하면 그 사건을 더 잘 떠올릴 수 있을까?"
+    ],
+    [
+      "실험 방법",
+      "성인들에게 장난감 물체·동물·사람이 다양한(때로는 기이한) 행동을 하는 영상을 보여 주었다."
+    ],
+    [
+      "테스트",
+      "묘사 직후와 3주 뒤에 그 사건들에 대한 기억을 테스트했다."
+    ],
+    [
+      "주어진 문장 (③)",
+      "제스처를 하라고 들은 성인이 하지 말라고 들은 성인보다 더 많이 기억했고, 몇 주 뒤에 특히 그랬다."
+    ],
+    [
+      "두 번째 연구",
+      "스스로 제스처를 할 때도 같은 결과가 나오는지 보려고, 이번에는 아무 지시 없이 연구를 다시 했다."
+    ],
+    [
+      "결과와 결론",
+      "같은 양상이었다. 자발적으로 제스처를 한 항목을 더 잘 기억했다. 말과 함께 하는 제스처는 그 정보를 기억에 남게 한다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Adults who were told to gesture while describing the events remembered more than adults who were told not to gesture, particularly several weeks later.",
+      "ko": "사건을 묘사하면서 제스처를 하라고 들은 성인들은 제스처를 하지 말라고 들은 성인들보다 더 많은 것을 기억했으며, 특히 몇 주 후에 더 그러했다.",
+      "note": "주어진 문장. 첫 실험의 '결과'예요. several weeks later 는 앞의 three weeks later 를 받아요."
+    },
+    {
+      "en": "We then tested the adults' memories of these events immediately after the descriptions and three weeks later.",
+      "ko": "그다음에 우리는 이 사건들에 대한 그 성인들의 기억을 묘사 직후와 3주 후에 테스트했다.",
+      "note": "③ 앞 문장. 테스트했다 → (결과) 순서예요. 테스트하기 전에는 결과가 나올 수 없어요."
+    },
+    {
+      "en": "To see if we'd get the same effects if people gestured on their own, we did the study again, but this time we gave the adults no instructions about gesture.",
+      "ko": "사람들이 스스로 제스처를 하는 경우에도 동일한 결과를 얻을 수 있는지 확인하기 위해, 우리는 연구를 다시 수행했지만, 이번에는 성인들에게 제스처에 관해 아무런 지시도 하지 않았다.",
+      "note": "③ 뒤 문장. the same effects 는 앞에 결과가 나와 있어야 쓸 수 있어요. on their own / no instructions 는 주어진 문장의 were told to 와 대비돼요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "If you gesture while describing an event, do you think you'll be able to recall that event better than if you don't gesture? ( ① )",
+      "ko": "첫 질문 뒤",
+      "why": "아직 실험이 시작되지 않았어요. the events 가 가리킬 사건도 없어요."
+    },
+    {
+      "en": "We had adults watch videos of toy objects, animals, and people performing various, sometimes odd, actions ... ( ② )",
+      "ko": "영상 시청 뒤",
+      "why": "영상만 봤고 기억을 테스트하기 전이에요. 뒤 문장의 We then tested 가 바로 이어져야 해요."
+    },
+    {
+      "en": "We then tested the adults' memories of these events immediately after the descriptions and three weeks later. ( ③ )",
+      "ko": "기억 테스트 뒤",
+      "why": "정답. 테스트했다 → 지시를 받은 쪽이 더 많이 기억했다(결과) → 같은 결과가 나오는지 다시 연구했다."
+    },
+    {
+      "en": "To see if we'd get the same effects if people gestured on their own, we did the study again, but this time we gave the adults no instructions about gesture. ( ④ )",
+      "ko": "두 번째 연구 설명 뒤",
+      "why": "두 번째 연구는 지시를 하지 않았는데, 주어진 문장은 '하라고·하지 말라고 들은' 성인이에요. 뒤의 We found the same patterns 와도 끊겨요."
+    },
+    {
+      "en": "We found the same patterns: people remembered items on which they had gestured spontaneously better than items on which they had not gestured. ( ⑤ )",
+      "ko": "두 번째 연구 결과 뒤",
+      "why": "이미 두 번째 연구의 결과까지 나왔어요. 첫 실험 결과가 여기 오면 순서가 뒤집혀요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "tell + 목적어 + to부정사의 수동태",
+      "ex": "Adults who were told to gesture while describing the events remembered more than adults who were told not to gesture",
+      "d": "be told to V = ~하라고 듣다. to부정사의 부정은 not to V. 문장의 동사는 remembered 예요."
+    },
+    {
+      "t": "사역동사 have + 목적어 + 동사원형",
+      "ex": "We had adults watch videos of toy objects, animals, and people performing various, sometimes odd, actions",
+      "d": "have + 목적어 + 동사원형 = ~하게 하다. performing ~ 은 앞 명사들을 꾸미는 현재분사."
+    },
+    {
+      "t": "명사 + 현재분사 (콜론 뒤 예시)",
+      "ex": "a chicken sliding to a policeman, a jogger bending down to touch his toes, a fence swinging shut on its own.",
+      "d": "세 개가 모두 '명사 + -ing' 꼴로 나란히 놓였어요. on its own = 저절로."
+    },
+    {
+      "t": "if (~인지) / if (~라면)",
+      "ex": "To see if we'd get the same effects if people gestured on their own",
+      "d": "첫 if 는 '~인지'(명사절), 둘째 if 는 '~라면'(조건절)이에요. To see 는 목적."
+    },
+    {
+      "t": "전치사 + 관계대명사 / 과거완료",
+      "ex": "people remembered items on which they had gestured spontaneously better than items on which they had not gestured.",
+      "d": "gesture on items 에서 on 이 앞으로 나왔어요. 기억한 것보다 제스처를 한 것이 먼저라 had gestured."
+    },
+    {
+      "t": "동명사 주어 + make + 목적어 + 형용사",
+      "ex": "Producing gesture along with speech makes the information encoded in that speech memorable.",
+      "d": "동명사 주어라 단수 동사 makes. encoded ~ 는 information 을 꾸미는 과거분사, memorable 이 목적격보어예요."
+    }
+  ],
+  "vocab": [
+    [
+      "gesture",
+      "제스처(를 하다)"
+    ],
+    [
+      "describe",
+      "묘사하다"
+    ],
+    [
+      "recall",
+      "기억해 내다"
+    ],
+    [
+      "perform",
+      "하다, 수행하다"
+    ],
+    [
+      "various",
+      "다양한"
+    ],
+    [
+      "odd",
+      "기이한"
+    ],
+    [
+      "slide",
+      "미끄러지다"
+    ],
+    [
+      "bend down",
+      "몸을 굽히다"
+    ],
+    [
+      "swing shut",
+      "흔들리며 닫히다"
+    ],
+    [
+      "on one's own",
+      "스스로, 저절로"
+    ],
+    [
+      "immediately",
+      "즉시"
+    ],
+    [
+      "description",
+      "묘사"
+    ],
+    [
+      "effect",
+      "결과, 효과"
+    ],
+    [
+      "instruction",
+      "지시"
+    ],
+    [
+      "pattern",
+      "양상"
+    ],
+    [
+      "spontaneously",
+      "자발적으로"
+    ],
+    [
+      "along with",
+      "~와 함께"
+    ],
+    [
+      "encode",
+      "부호화하다"
+    ],
+    [
+      "memorable",
+      "기억할 만한"
+    ]
+  ],
+  "summary": {
+    "en": "Gesturing while speaking, whether instructed or spontaneous, helps people remember the information better.",
+    "ko": "지시를 받았든 자발적이든, 말하면서 제스처를 하는 것은 사람들이 그 정보를 더 잘 기억하도록 돕는다."
+  },
+  "writing": {
+    "en": "Producing gesture along with speech makes the information encoded in that speech memorable.",
+    "ko": "말과 함께 제스처를 하는 것은 그 말 속에 부호화된 정보를 기억할 만하게 만든다."
+  },
+  "tip": "실험 글의 문장 삽입은 '방법 → 테스트 → 결과 → 다음 실험' 순서를 떠올리세요. 주어진 문장은 remembered more(결과)라 테스트 문장 뒤예요. 결정적인 단서는 ③ 뒤 문장의 the same effects 예요. '같은 결과'라고 하려면 앞에 결과가 한 번 나와야 하는데, 주어진 문장이 없으면 결과가 하나도 없어요. three weeks later 와 several weeks later 가 이어지는 것도 확인하세요.",
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 38번 정답은?",
+      "③이에요. 기억을 테스트했다는 문장 뒤, To see if we'd get the same effects 앞에 들어가요."
+    ],
+    [
+      "2026 6월 고1 38번은 어떤 유형인가요?",
+      "주어진 문장이 들어가기에 가장 적절한 곳을 고르는 문장 삽입 유형(2점)이에요."
+    ],
+    [
+      "두 실험은 무엇이 다른가요?",
+      "첫 실험은 제스처를 하라고 또는 하지 말라고 지시했고, 두 번째는 아무 지시도 하지 않았어요. 두 번 모두 제스처를 한 쪽이 더 잘 기억했어요."
+    ]
+  ]
+}
