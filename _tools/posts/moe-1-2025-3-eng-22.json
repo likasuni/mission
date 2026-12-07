@@ -1,0 +1,218 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 22,
+  "type": "요지",
+  "points": 2,
+  "answer": 1,
+  "topic": "과학은 지식을 모으기보다 아는 것의 불확실함을 줄여 가는 과정이다",
+  "date": "2026-12-25",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 22번",
+    "2025 3월 고1 영어 22번 해설",
+    "고1 3월 모의고사 22번 정답",
+    "2025 고1 3모 영어 22번",
+    "고1 모의고사 글의 요지",
+    "reducing the uncertainties",
+    "The process of science"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 22번은 글의 요지를 묻는 문항이에요. 학교에서 배우는 과학 '사실'도 많은 추론으로 어렵게 얻은 것이며, 과학의 과정은 지식 조각을 모으는 것보다 아는 것의 불확실함을 줄이는 것이라는 글이라 정답은 ① '과학은 현재의 지식에 대한 불확실함을 줄이는 과정이다'예요.",
+  "flow": [
+    [
+      "통념",
+      "초등학교에서 배우는 과학은 자연에 대한 확실한 것들의 모음이다."
+    ],
+    [
+      "깨달음",
+      "과학의 실제를 배우면 그 '사실'들이 관찰·실험에 근거한 추론으로 어렵게 얻어졌음을 안다."
+    ],
+    [
+      "핵심",
+      "과학의 과정은 지식 조각 수집보다 아는 것의 불확실함을 줄이는 것이다."
+    ],
+    [
+      "예시",
+      "사과가 떨어지는 방식은 꽤 확실하지만, 난류 유동은 한 세기가 지나도 연구 중이다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "The process of science is less about collecting pieces of knowledge than it is about reducing the uncertainties in what we know.",
+      "ko": "과학의 과정은 지식의 조각을 모으는 것보다는 우리가 알고 있는 것에서 불확실함을 줄이는 것에 대한 것이다.",
+      "note": "근거 1. 요지 문장이에요. less A than B 에서 필자가 강조하는 건 B(불확실함 줄이기)예요."
+    },
+    {
+      "en": "each of these “facts” was hard won through a succession of logical inferences based upon many observations or experiments.",
+      "ko": "이러한 각각의 '사실'이 많은 관찰이나 실험을 바탕으로 한 연속적인 논리적 추론을 통해 어렵게 얻어졌다.",
+      "note": "근거 2. 사실도 처음부터 확실했던 게 아니라 과정을 거쳐 확실해졌다는 말이에요."
+    },
+    {
+      "en": "our understanding of the turbulent fluid flow remains a work in progress after more than a century of effort.",
+      "ko": "난류 유동에 대한 우리의 이해는 한 세기가 넘는 노력 후에도 여전히 진행 중인 연구로 남아 있다.",
+      "note": "근거 3. 불확실함이 아직 큰 예시예요. 과학은 그것을 줄여 가는 중이에요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "과학은 현재의 지식에 대한 불확실함을 줄이는 과정이다.",
+      "ko": "불확실함을 줄이는 과정",
+      "why": "정답. reducing the uncertainties in what we know 를 그대로 옮긴 말이에요."
+    },
+    {
+      "en": "관찰과 실험 과정에서 우연히 얻어진 과학적 사실이 많다.",
+      "ko": "우연히 얻은 사실",
+      "why": "사실은 우연이 아니라 논리적 추론으로 '어렵게(hard won)' 얻어졌다고 해요."
+    },
+    {
+      "en": "학생들에게 다양한 연구 방법을 가르치는 것이 중요하다.",
+      "ko": "연구 방법 교육",
+      "why": "grade school 이 나오지만 교육 방법을 주장하는 글이 아니에요."
+    },
+    {
+      "en": "과학 연구에서는 정확한 실험 과정 설계가 핵심이다.",
+      "ko": "실험 설계가 핵심",
+      "why": "experiments 가 나오지만 실험 설계를 강조하지 않아요."
+    },
+    {
+      "en": "과학은 분산된 지식을 수집하여 통합하는 학문이다.",
+      "ko": "지식 수집·통합",
+      "why": "필자가 '그것보다는(less about)'이라고 밀어낸 쪽이에요. 반대 함정이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "Only when ~ 도치",
+      "ex": "Only when you start to learn the practice of science do you realize that each of these “facts” was hard won",
+      "d": "Only + 부사절이 앞에 오면 주절이 도치돼요: do you realize."
+    },
+    {
+      "t": "each of + 복수명사 → 단수 동사",
+      "ex": "each of these “facts” was hard won",
+      "d": "주어는 each 라 단수 was. facts 에 맞춰 were 로 쓰면 틀려요."
+    },
+    {
+      "t": "less A than B",
+      "ex": "The process of science is less about collecting pieces of knowledge than it is about reducing the uncertainties",
+      "d": "A라기보다는 B. 전치사 about 뒤라 collecting, reducing 모두 동명사예요."
+    },
+    {
+      "t": "관계대명사 what",
+      "ex": "reducing the uncertainties in what we know",
+      "d": "what = the thing(s) which. 전치사 in 의 목적어절을 이끌어요."
+    },
+    {
+      "t": "depending upon + 의문사절",
+      "ex": "depending upon where we are in that process",
+      "d": "depending on/upon ~ = ~에 따라. where 절이 전치사의 목적어예요."
+    },
+    {
+      "t": "be certain of + 의문사절",
+      "ex": "today we are quite certain of how an apple will fall from a tree",
+      "d": "how 절이 of 의 목적어. 평서문 어순(an apple will fall)이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "grade school",
+      "초등학교"
+    ],
+    [
+      "collection",
+      "모음, 수집"
+    ],
+    [
+      "certainty",
+      "확실함, 확실한 것"
+    ],
+    [
+      "go around",
+      "~의 주위를 돌다"
+    ],
+    [
+      "carry",
+      "담고 있다, 지니다"
+    ],
+    [
+      "organism",
+      "유기체"
+    ],
+    [
+      "practice",
+      "실제, 실천"
+    ],
+    [
+      "realize",
+      "깨닫다"
+    ],
+    [
+      "hard won",
+      "어렵게 얻은"
+    ],
+    [
+      "succession",
+      "연속"
+    ],
+    [
+      "logical",
+      "논리적인"
+    ],
+    [
+      "inference",
+      "추론"
+    ],
+    [
+      "observation",
+      "관찰"
+    ],
+    [
+      "experiment",
+      "실험"
+    ],
+    [
+      "process",
+      "과정"
+    ],
+    [
+      "uncertainty",
+      "불확실함"
+    ],
+    [
+      "depending upon",
+      "~에 따라"
+    ],
+    [
+      "turbulent fluid flow",
+      "난류 유동"
+    ],
+    [
+      "remain",
+      "남아 있다"
+    ],
+    [
+      "work in progress",
+      "진행 중인 일"
+    ]
+  ],
+  "summary": {
+    "en": "Science is not a set of fixed facts but a process of reducing the uncertainties in what we know.",
+    "ko": "과학은 고정된 사실의 모음이 아니라 우리가 아는 것의 불확실함을 줄여 가는 과정이다."
+  },
+  "writing": {
+    "en": "The process of science is less about collecting pieces of knowledge than it is about reducing the uncertainties in what we know.",
+    "ko": "과학의 과정은 지식의 조각을 모으는 것보다는 우리가 알고 있는 것에서 불확실함을 줄이는 것에 대한 것이다."
+  },
+  "tip": "요지 문제에서 less A than B, not A but B 같은 비교 문장이 나오면 B 쪽이 필자의 생각이에요. 이 글은 A(지식 모으기)를 그대로 옮긴 ⑤가 함정이에요. 선택지에 지문 단어가 보인다고 고르지 말고, 필자가 밀어낸 쪽인지 확인하세요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 22번 정답은?",
+      "① '과학은 현재의 지식에 대한 불확실함을 줄이는 과정이다'예요."
+    ],
+    [
+      "2025 3월 고1 22번은 어떤 유형인가요?",
+      "글의 요지를 고르는 유형(2점)이에요."
+    ],
+    [
+      "⑤번은 왜 틀렸나요?",
+      "지식 조각을 모으는 것은 필자가 '그것보다는(less about)'이라고 밀어낸 쪽이라 글과 반대예요."
+    ]
+  ]
+}

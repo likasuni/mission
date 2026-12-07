@@ -1,0 +1,208 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 18,
+  "type": "목적",
+  "points": 2,
+  "answer": 3,
+  "topic": "Crafts Art Fair 올해의 예술가에게 작품 전시 테이블(7번) 안내",
+  "date": "2026-12-24",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 18번",
+    "2025 3월 고1 영어 18번 해설",
+    "고1 3월 모의고사 18번 정답",
+    "2025 고1 3모 영어 18번",
+    "고1 모의고사 글의 목적",
+    "Crafts Art Fair",
+    "assigned table number seven"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 18번은 글의 목적을 묻는 문항이에요. 공예 박람회 주최 측이 올해의 예술가로 뽑힌 Miranda에게 작품이 7번 지정 테이블에 전시된다고 알리는 편지라서 정답은 ③ '작품이 전시될 지정 테이블을 알려 주려고'예요.",
+  "flow": [
+    [
+      "인사",
+      "Crafts Art Fair 참여에 감사한다."
+    ],
+    [
+      "선정 소식",
+      "올해의 예술가로 뽑혀 수공예 바구니를 지역 사회에 소개하기를 기대한다."
+    ],
+    [
+      "핵심(목적)",
+      "전시 배치의 일환으로 작품이 7번 지정 테이블에 전시된다고 알린다."
+    ],
+    [
+      "덧붙임",
+      "입구 근처라 찾기 쉽고, 특별한 요구 사항은 미리 연락해 달라."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "As part of organizing the exhibition plan, we are happy to inform you that your artworks will be exhibited at the assigned table, number seven.",
+      "ko": "전시 배치도를 조직하는 것의 일환으로, 당신의 작품이 지정된 7번 테이블에 전시될 예정임을 알려 드리게 되어 기쁩니다.",
+      "note": "근거 1. inform you that 뒤가 편지를 쓴 이유예요. 전시 테이블 번호를 알려 줘요."
+    },
+    {
+      "en": "Visitors can easily find your artworks located near the entrance.",
+      "ko": "방문객들이 입구 근처에 위치한 당신의 작품을 쉽게 찾을 수 있습니다.",
+      "note": "근거 2. 테이블 위치를 덧붙여 설명해요. 안내의 연장이에요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "공예품 구매 희망자를 소개하려고",
+      "ko": "구매 희망자 소개",
+      "why": "작품을 사려는 사람 이야기는 없어요. introduce 는 작품을 지역 사회에 소개한다는 뜻이에요."
+    },
+    {
+      "en": "비상시 박람회장 대피 동선을 안내하려고",
+      "ko": "대피 동선 안내",
+      "why": "entrance(입구)가 나오지만 대피가 아니라 작품 위치를 말해요."
+    },
+    {
+      "en": "작품이 전시될 지정 테이블을 알려 주려고",
+      "ko": "전시 테이블 안내",
+      "why": "정답. your artworks will be exhibited at the assigned table, number seven."
+    },
+    {
+      "en": "올해의 공예가 선정 투표 방식을 공지하려고",
+      "ko": "선정 투표 방식 공지",
+      "why": "이미 뽑혔다(we've chosen you)는 말만 있고 투표 방식은 없어요."
+    },
+    {
+      "en": "박람회에 참여할 새로운 공예가를 모집하려고",
+      "ko": "공예가 모집",
+      "why": "이미 참여한 작가 한 명에게 보내는 편지예요. 모집 글이 아니에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "접속사 since (이유)",
+      "ex": "Since we've chosen you as one of the 'Artists of This Year', we are looking forward to introducing your unique handmade baskets",
+      "d": "since = ~이기 때문에. 시간의 since(~이후로)와 구별해요."
+    },
+    {
+      "t": "look forward to + -ing",
+      "ex": "we are looking forward to introducing your unique handmade baskets to our community",
+      "d": "to 는 전치사라 뒤에 동명사 introducing. introduce 원형은 틀려요."
+    },
+    {
+      "t": "inform A that ~",
+      "ex": "we are happy to inform you that your artworks will be exhibited",
+      "d": "inform + 사람 + that절 = ~에게 …을 알리다. happy to inform 은 감정의 원인 to부정사예요."
+    },
+    {
+      "t": "조동사 수동태",
+      "ex": "your artworks will be exhibited at the assigned table",
+      "d": "작품은 '전시되는' 쪽이라 will be + p.p."
+    },
+    {
+      "t": "과거분사 뒤 수식",
+      "ex": "Visitors can easily find your artworks located near the entrance.",
+      "d": "located(위치한)가 artworks 를 뒤에서 꾸며요. (which are) located 로 보면 쉬워요."
+    }
+  ],
+  "vocab": [
+    [
+      "participate in",
+      "~에 참여하다"
+    ],
+    [
+      "craft",
+      "공예"
+    ],
+    [
+      "fair",
+      "박람회"
+    ],
+    [
+      "look forward to",
+      "~을 기대하다"
+    ],
+    [
+      "introduce",
+      "소개하다"
+    ],
+    [
+      "unique",
+      "독특한, 특별한"
+    ],
+    [
+      "handmade",
+      "수공예의, 손으로 만든"
+    ],
+    [
+      "community",
+      "지역 사회"
+    ],
+    [
+      "organize",
+      "조직하다, 준비하다"
+    ],
+    [
+      "exhibition",
+      "전시"
+    ],
+    [
+      "inform",
+      "알리다"
+    ],
+    [
+      "artwork",
+      "작품"
+    ],
+    [
+      "exhibit",
+      "전시하다"
+    ],
+    [
+      "assigned",
+      "지정된, 배정된"
+    ],
+    [
+      "located",
+      "위치한"
+    ],
+    [
+      "entrance",
+      "입구"
+    ],
+    [
+      "requirement",
+      "요구 사항"
+    ],
+    [
+      "further",
+      "추가적인"
+    ],
+    [
+      "assistance",
+      "도움"
+    ],
+    [
+      "in advance",
+      "미리"
+    ]
+  ],
+  "summary": {
+    "en": "The fair organizer tells Miranda, one of this year's artists, that her baskets will be shown at table number seven near the entrance.",
+    "ko": "박람회 주최 측이 올해의 예술가 Miranda에게 그녀의 바구니가 입구 근처 7번 테이블에 전시된다고 알린다."
+  },
+  "writing": {
+    "en": "We are happy to inform you that your artworks will be exhibited at the assigned table, number seven.",
+    "ko": "당신의 작품이 지정된 7번 테이블에 전시될 예정임을 알려 드리게 되어 기쁩니다."
+  },
+  "tip": "목적 문제는 감사 인사·선정 소식 같은 앞부분에 속지 말고, inform you that / we would like to 처럼 '알리려는 내용'이 나오는 문장을 찾으세요. 이 편지는 중간의 inform you that 문장이 목적이고, 그 뒤 입구 근처라는 말은 덧붙인 설명이에요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 18번 정답은?",
+      "③ '작품이 전시될 지정 테이블을 알려 주려고'예요. 작품이 7번 지정 테이블에 전시된다고 알리는 편지예요."
+    ],
+    [
+      "2025 3월 고1 18번은 어떤 유형인가요?",
+      "글의 목적을 고르는 유형(2점)이에요."
+    ],
+    [
+      "④번은 왜 틀렸나요?",
+      "올해의 예술가로 이미 선정됐다는 말은 있지만, 선정 투표 방식을 알리는 내용은 없어서 틀려요."
+    ]
+  ]
+}

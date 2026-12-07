@@ -1,0 +1,214 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 25,
+  "type": "도표",
+  "points": 2,
+  "answer": 4,
+  "topic": "2023년 미국인의 패스트푸드 섭취 빈도",
+  "date": "2026-12-26",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 25번",
+    "2025 3월 고1 영어 25번 해설",
+    "고1 3월 모의고사 25번 정답",
+    "2025 고1 3모 영어 25번",
+    "고1 모의고사 도표",
+    "how often people in America consumed fast food",
+    "도표 불일치 풀이"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 25번은 도표와 일치하지 않는 문장을 고르는 문항이에요. 2023년 미국인의 패스트푸드 섭취 빈도 도표에서, 두 달에 한 번 먹은 사람의 비율이 매일 먹은 사람보다 많다고 한 ④가 도표와 맞지 않아 정답은 ④예요.",
+  "flow": [
+    [
+      "도표 소개",
+      "2023년 미국인이 패스트푸드를 얼마나 자주 먹었는지 빈도순으로 보여 준다."
+    ],
+    [
+      "①",
+      "일주일에 한 번 이상 먹은 사람이 50%를 넘는다."
+    ],
+    [
+      "②③",
+      "가장 많은 응답은 일주일에 몇 번(36%), 두 번째는 한 달에 몇 번(18%)."
+    ],
+    [
+      "④⑤",
+      "두 달에 한 번과 매일의 비교, 거의 또는 전혀 안 먹은 사람의 합."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "The percentage of people who ate fast food once every couple of months was more than that of those who consumed it daily.",
+      "ko": "패스트푸드를 두 달에 한 번 먹었던 사람들의 비율은 패스트푸드를 매일 먹었던 사람들의 비율보다 많았다.",
+      "note": "④ 문장. 도표에서 두 달에 한 번 항목은 매일 항목보다 많지 않아요. more than 이 틀린 곳이에요."
+    },
+    {
+      "en": "The most highly reported pattern of consumption was a few times a week, which was 36 percent of the total.",
+      "ko": "가장 많이 응답된 섭취 패턴은 일주일에 몇 번이었고, 이는 전체의 36퍼센트였다.",
+      "note": "최상급 문장은 가장 긴 막대 하나만 확인하면 돼요. 도표와 일치해요."
+    },
+    {
+      "en": "The combined share of those who rarely or never ate fast food was less than 10 percent.",
+      "ko": "패스트푸드를 거의 혹은 전혀 먹지 않았던 사람들을 합친 몫은 10퍼센트 미만이었다.",
+      "note": "합 문장은 두 항목을 더해 봐야 해요. 도표와 일치해요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "More than 50 percent of individuals consumed fast food once a week or more frequently.",
+      "ko": "주 1회 이상 먹은 사람이 50% 초과",
+      "why": "일치. 일주일에 한 번 이상인 항목들을 더하면 절반을 넘어요."
+    },
+    {
+      "en": "The most highly reported pattern of consumption was a few times a week, which was 36 percent of the total.",
+      "ko": "최다 응답은 주 몇 회(36%)",
+      "why": "일치. 가장 큰 항목이 일주일에 몇 번이에요."
+    },
+    {
+      "en": "The second most highly reported pattern was a few times a month, accounting for 18 percent of the total.",
+      "ko": "두 번째는 월 몇 회(18%)",
+      "why": "일치. 두 번째로 큰 항목이에요."
+    },
+    {
+      "en": "The percentage of people who ate fast food once every couple of months was more than that of those who consumed it daily.",
+      "ko": "두 달에 한 번 > 매일",
+      "why": "정답(불일치). 도표에서 두 달에 한 번 비율은 매일 먹은 비율보다 많지 않아요."
+    },
+    {
+      "en": "The combined share of those who rarely or never ate fast food was less than 10 percent.",
+      "ko": "거의·전혀 안 먹음 합 10% 미만",
+      "why": "일치. 두 항목을 더해도 10%가 안 돼요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "간접의문문",
+      "ex": "The above graph shows how often people in America consumed fast food in 2023",
+      "d": "how often + 주어 + 동사(평서문 어순)가 shows 의 목적어예요."
+    },
+    {
+      "t": "과거분사 분사구문",
+      "ex": "sorted according to frequency of consumption",
+      "d": "(being) sorted. 자료가 '분류되는' 쪽이라 과거분사예요."
+    },
+    {
+      "t": "계속적 용법 which",
+      "ex": "a few times a week, which was 36 percent of the total",
+      "d": "앞 명사구를 받아 정보를 덧붙여요. which 앞 쉼표 필수, that 은 못 써요."
+    },
+    {
+      "t": "분사구문 accounting for",
+      "ex": "a few times a month, accounting for 18 percent of the total",
+      "d": "account for = (비율을) 차지하다. 능동이라 현재분사예요."
+    },
+    {
+      "t": "대명사 that / those who",
+      "ex": "was more than that of those who consumed it daily",
+      "d": "that = the percentage(단수 반복 피하기), those who = ~하는 사람들이에요."
+    },
+    {
+      "t": "주어-동사 수 일치",
+      "ex": "The combined share of those who rarely or never ate fast food was less than 10 percent.",
+      "d": "주어는 share(단수)라 was. 바로 앞 fast food 나 those 에 속지 마세요."
+    }
+  ],
+  "vocab": [
+    [
+      "consume",
+      "먹다, 소비하다"
+    ],
+    [
+      "fast food",
+      "패스트푸드"
+    ],
+    [
+      "sort",
+      "분류하다"
+    ],
+    [
+      "according to",
+      "~에 따라"
+    ],
+    [
+      "frequency",
+      "빈도"
+    ],
+    [
+      "consumption",
+      "섭취, 소비"
+    ],
+    [
+      "individual",
+      "개인, 사람"
+    ],
+    [
+      "frequently",
+      "자주"
+    ],
+    [
+      "highly",
+      "매우, 많이"
+    ],
+    [
+      "report",
+      "응답하다, 보고하다"
+    ],
+    [
+      "pattern",
+      "패턴, 양식"
+    ],
+    [
+      "total",
+      "전체"
+    ],
+    [
+      "account for",
+      "(비율을) 차지하다"
+    ],
+    [
+      "percentage",
+      "비율"
+    ],
+    [
+      "once every couple of months",
+      "두 달에 한 번"
+    ],
+    [
+      "daily",
+      "매일"
+    ],
+    [
+      "combined",
+      "합친"
+    ],
+    [
+      "share",
+      "몫, 비율"
+    ],
+    [
+      "rarely",
+      "거의 ~ 않다"
+    ]
+  ],
+  "summary": {
+    "en": "The graph shows how often Americans ate fast food in 2023, with \"a few times a week\" being the most common answer.",
+    "ko": "도표는 2023년 미국인의 패스트푸드 섭취 빈도를 보여 주며, '일주일에 몇 번'이 가장 많은 응답이다."
+  },
+  "writing": {
+    "en": "The most highly reported pattern of consumption was a few times a week, which was 36 percent of the total.",
+    "ko": "가장 많이 응답된 섭취 패턴은 일주일에 몇 번이었고, 이는 전체의 36퍼센트였다."
+  },
+  "tip": "도표 문제는 비교(more than, less than)와 합(combined)이 든 문장을 먼저 의심하세요. 이 문항도 두 항목을 비교한 ④가 답이에요. once every couple of months(두 달에 한 번)와 daily(매일)처럼 빈도 표현을 도표 항목과 정확히 짝지어야 해요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 25번 정답은?",
+      "④예요. 두 달에 한 번 먹은 사람의 비율이 매일 먹은 사람보다 많다고 했지만 도표와 맞지 않아요."
+    ],
+    [
+      "2025 3월 고1 25번은 어떤 유형인가요?",
+      "도표의 내용과 일치하지 않는 것을 고르는 유형(2점)이에요."
+    ],
+    [
+      "once every couple of months 는 무슨 뜻인가요?",
+      "'두 달에 한 번'이에요. a couple of = 두 개의, every = ~마다예요."
+    ]
+  ]
+}

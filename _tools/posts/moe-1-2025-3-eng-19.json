@@ -1,0 +1,213 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 19,
+  "type": "심경",
+  "points": 2,
+  "answer": 3,
+  "topic": "어두운 헛간에서 움직이는 그림자에 겁먹었다가 토끼임을 알고 안심한다",
+  "date": "2026-12-24",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 19번",
+    "2025 3월 고1 영어 19번 해설",
+    "고1 3월 모의고사 19번 정답",
+    "2025 고1 3모 영어 19번",
+    "고1 모의고사 심경 변화",
+    "frightened relieved",
+    "shed rabbit 지문"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 19번은 'I'의 심경 변화를 묻는 문항이에요. 어두운 헛간에서 움직이는 그림자에 목소리가 떨릴 만큼 겁에 질렸다가, 그 형체가 토끼인 것을 알고 웃으며 편안해지는 글이라 정답은 ③ frightened → relieved(겁먹은 → 안도한)예요.",
+  "flow": [
+    [
+      "배경",
+      "춥고 습한 어두운 헛간, 그림자 속에서 무언가 움직인다."
+    ],
+    [
+      "두려움",
+      "\"거기 누구세요?\" 목소리가 떨리고, 그림자가 다가오자 심장이 빨리 뛴다."
+    ],
+    [
+      "반전",
+      "틈새로 들어온 빛 속에 들어선 형체는 토끼였다."
+    ],
+    [
+      "안도",
+      "웃음이 나오고 \"너 때문에 놀랐잖아\"라며 기분이 훨씬 나아져 편안해진다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "“Who’s there?” I ask, my voice shaking with fear.",
+      "ko": "\"거기 누구세요?\" 목소리가 두려움에 떨리며, 나는 묻는다.",
+      "note": "앞 심경. shaking with fear 가 그대로 '겁먹은(frightened)'이에요."
+    },
+    {
+      "en": "The shadow moves closer, and my heart is beating fast",
+      "ko": "그림자가 점점 가까이 다가오고, 나의 심장은 점점 빠르게 뛰고 있다.",
+      "note": "앞 심경을 더 굳혀 줘요. 심장이 빨리 뛰는 건 두려움의 신호예요."
+    },
+    {
+      "en": "“You scared me,” I say, feeling much better. ... I start to feel at ease.",
+      "ko": "\"너 때문에 놀랐잖아.\" 훨씬 나아진 기분을 느끼며, 나는 말한다. ... 나의 마음이 편안해지기 시작한다.",
+      "note": "뒤 심경. feeling much better, at ease = '안도한(relieved)'이에요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "envious → hopeful",
+      "ko": "부러워하는 → 희망에 찬",
+      "why": "부러워할 대상이 없어요. 앞 심경부터 틀려요."
+    },
+    {
+      "en": "anxious → angry",
+      "ko": "불안한 → 화난",
+      "why": "앞은 비슷하지만 뒤가 틀려요. 토끼를 보고 웃으며 편안해져요."
+    },
+    {
+      "en": "frightened → relieved",
+      "ko": "겁먹은 → 안도한",
+      "why": "정답. 떨리는 목소리·빨리 뛰는 심장(겁) → 웃음·at ease(안도)."
+    },
+    {
+      "en": "curious → regretful",
+      "ko": "호기심 있는 → 후회하는",
+      "why": "curious 는 토끼의 눈을 묘사한 말이에요. 나의 심경이 아니고, 후회하는 장면도 없어요."
+    },
+    {
+      "en": "excited → disappointed",
+      "ko": "신난 → 실망한",
+      "why": "어두운 헛간에서 떨고 있으니 신난 게 아니에요. 끝도 실망이 아니라 안심이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "독립분사구문 (being 생략)",
+      "ex": "The shed is cold and damp, the air thick with the smell of old wood and earth.",
+      "d": "the air (being) thick with ~. 주어가 주절(The shed)과 달라서 the air 를 남긴 분사구문이에요."
+    },
+    {
+      "t": "독립분사구문 (주어 + -ing)",
+      "ex": "“Who’s there?” I ask, my voice shaking with fear.",
+      "d": "my voice 가 '떨리는' 쪽이라 현재분사 shaking. 주절 주어 I 와 달라 my voice 를 써요."
+    },
+    {
+      "t": "간접의문문 (의문사 주어)",
+      "ex": "I can’t make out what’s moving in the shadows.",
+      "d": "what 이 주어라 의문사 + 동사 순서 그대로예요. make out = 알아보다."
+    },
+    {
+      "t": "현재분사 뒤 수식",
+      "ex": "a faint beam of light breaking through a crack in the wall",
+      "d": "breaking ~ 이 beam of light 를 뒤에서 꾸며요(틈새로 새어 들어오는 빛)."
+    },
+    {
+      "t": "be left + 분사",
+      "ex": "I’m left smiling.",
+      "d": "leave + O + -ing 의 수동태. '미소 짓는 채로 남겨지다'예요."
+    }
+  ],
+  "vocab": [
+    [
+      "shed",
+      "헛간"
+    ],
+    [
+      "damp",
+      "습기 찬"
+    ],
+    [
+      "thick with",
+      "~로 가득한, 짙은"
+    ],
+    [
+      "earth",
+      "흙"
+    ],
+    [
+      "make out",
+      "알아보다, 식별하다"
+    ],
+    [
+      "shadow",
+      "그림자"
+    ],
+    [
+      "shake",
+      "떨리다"
+    ],
+    [
+      "fear",
+      "두려움"
+    ],
+    [
+      "beat",
+      "(심장이) 뛰다"
+    ],
+    [
+      "figure",
+      "형체, 형상"
+    ],
+    [
+      "faint",
+      "희미한"
+    ],
+    [
+      "beam",
+      "빛줄기"
+    ],
+    [
+      "crack",
+      "틈새"
+    ],
+    [
+      "escape",
+      "(웃음 등이) 새어 나오다"
+    ],
+    [
+      "stare at",
+      "~을 바라보다"
+    ],
+    [
+      "curious",
+      "호기심 많은"
+    ],
+    [
+      "scare",
+      "겁주다, 놀라게 하다"
+    ],
+    [
+      "pause",
+      "잠시 멈추다"
+    ],
+    [
+      "hop",
+      "깡충 뛰다"
+    ],
+    [
+      "at ease",
+      "편안한"
+    ]
+  ],
+  "summary": {
+    "en": "Scared by a moving shadow in a dark shed, the narrator feels relieved and laughs when it turns out to be a rabbit.",
+    "ko": "어두운 헛간에서 움직이는 그림자에 겁먹었던 '나'는 그것이 토끼임을 알고 웃으며 안도한다."
+  },
+  "writing": {
+    "en": "“You scared me,” I say, feeling much better.",
+    "ko": "\"너 때문에 놀랐잖아.\" 훨씬 나아진 기분을 느끼며, 나는 말한다."
+  },
+  "tip": "심경 변화 문제는 앞부분과 뒷부분에서 감정 단어 하나씩을 찾아 짝을 지으세요. 앞은 shaking with fear, heart is beating fast, 뒤는 feeling much better, at ease. 지문의 curious 는 토끼의 눈을 꾸민 말이라 '나'의 감정으로 고르면 안 돼요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 19번 정답은?",
+      "③ frightened → relieved(겁먹은 → 안도한)예요. 그림자에 겁먹었다가 토끼인 걸 알고 편안해져요."
+    ],
+    [
+      "2025 3월 고1 19번은 어떤 유형인가요?",
+      "글에 드러난 'I'의 심경 변화를 고르는 유형(2점)이에요."
+    ],
+    [
+      "④ curious → regretful 은 왜 틀렸나요?",
+      "curious 는 토끼의 눈(wide, curious eyes)을 묘사한 말이고, 글 끝에 후회하는 장면도 없어서 틀려요."
+    ]
+  ]
+}

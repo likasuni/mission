@@ -1,0 +1,213 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 26,
+  "type": "내용 불일치",
+  "points": 2,
+  "answer": 3,
+  "topic": "광물학자 Friedrich Mohs의 일생 (모스 굳기계를 만든 사람)",
+  "date": "2026-12-31",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 26번",
+    "2025 3월 고2 영어 26번 해설",
+    "고2 3월 모의고사 26번 정답",
+    "2025 고2 3모 영어 26번",
+    "고2 모의고사 내용 일치",
+    "Friedrich Mohs 지문",
+    "Mohs Scale of Mineral Hardness"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 26번은 광물학자 Friedrich Mohs의 일생을 다룬 내용 불일치 문항이에요. 그의 새로운 분류 체계가 전통적인 방식을 따르는 많은 광물학자들과 갈등(conflicts)을 낳았다고 하니 '협력했다'는 ③이 일치하지 않아요. 정답은 ③이에요.",
+  "flow": [
+    [
+      "출생",
+      "1773년 1월 29일 독일 Gernrode에서 태어났고 어릴 때부터 과학에 뚜렷한 흥미를 보였다."
+    ],
+    [
+      "공부",
+      "University of Halle에서 화학·수학·물리학을, Mining Academy에서 광물학을 공부했다."
+    ],
+    [
+      "활동",
+      "20대 후반 오스트리아로 가서 물리적 속성으로 광물을 분류했고, 이 새 분류 체계는 전통 방식을 따르는 광물학자들과 갈등을 낳았다."
+    ],
+    [
+      "업적",
+      "1812년 Joanneum 광물학 교수가 되어 모스 굳기계를 개발했다."
+    ],
+    [
+      "말년",
+      "Leoben의 Mining University에서 경력을 마치고 이탈리아에서 66세에 세상을 떠났다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "This new classification system of his led to conflicts with many mineralogists who followed the conventional methods.",
+      "ko": "그의 이러한 새로운 분류 체계는 전통적인 방식을 따르는 많은 광물학자들과의 갈등으로 이어졌다.",
+      "note": "정답 근거. conflicts(갈등)예요. ③ '협력했다'와 반대라서 정답이에요."
+    },
+    {
+      "en": "In 1812, Mohs was appointed Professor of Mineralogy at the Joanneum, where he developed the Mohs Scale of Mineral Hardness.",
+      "ko": "1812년에 Mohs는 Joanneum의 광물학 교수로 임명되었고, 그곳에서 모스 굳기계를 개발했다.",
+      "note": "④ 일치. 연도와 기관 이름을 함께 맞춰 보세요."
+    },
+    {
+      "en": "Mohs ended his remarkable career at the Mining University in Leoben and died at the age of 66 in Italy.",
+      "ko": "그는 Leoben의 Mining University에서 그의 훌륭한 경력을 마무리했고 이탈리아에서 66세의 나이로 사망했다.",
+      "note": "⑤ 일치. 경력을 마친 곳(Leoben)과 죽은 곳(Italy)을 헷갈리지 마세요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "어린 시절 과학에 뚜렷한 흥미를 보였다.",
+      "ko": "어린 시절",
+      "why": "일치. He displayed a marked interest in science at an early age."
+    },
+    {
+      "en": "University of Halle에서 화학, 수학, 물리학을 공부했다.",
+      "ko": "University of Halle",
+      "why": "일치. He studied chemistry, mathematics, and physics at the University of Halle."
+    },
+    {
+      "en": "전통적인 방식을 따르는 많은 광물학자들과 협력했다.",
+      "ko": "전통 방식 광물학자들과 협력",
+      "why": "정답(불일치). 협력이 아니라 갈등(led to conflicts with many mineralogists)이에요."
+    },
+    {
+      "en": "1812년에 Joanneum의 광물학 교수로 임명되었다.",
+      "ko": "1812년",
+      "why": "일치. In 1812, Mohs was appointed Professor of Mineralogy at the Joanneum."
+    },
+    {
+      "en": "이탈리아에서 66세의 나이로 사망했다.",
+      "ko": "66세 사망",
+      "why": "일치. died at the age of 66 in Italy."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "동격 콤마",
+      "ex": "Friedrich Mohs, a well-known mineralogist, was born on January 29, 1773",
+      "d": "콤마 사이 a well-known mineralogist 가 주어를 다시 설명해요. 동사는 was born."
+    },
+    {
+      "t": "이중 소유격",
+      "ex": "This new classification system of his",
+      "d": "this·a 같은 한정사와 소유격을 함께 쓸 때 'of + 소유대명사'로 써요. his this system 은 틀려요."
+    },
+    {
+      "t": "lead to + 명사",
+      "ex": "led to conflicts with many mineralogists who followed the conventional methods",
+      "d": "~로 이어지다. to 는 전치사예요. who 의 선행사는 복수 mineralogists 라 동사 followed(과거)."
+    },
+    {
+      "t": "계속적 용법 관계부사 where",
+      "ex": "was appointed Professor of Mineralogy at the Joanneum, where he developed the Mohs Scale",
+      "d": "where = and there. 뒤가 완전한 절이에요. 관직 이름 앞에 관사가 없는 것도 확인하세요."
+    },
+    {
+      "t": "by + 기준",
+      "ex": "classified minerals by their physical attributes",
+      "d": "by = ~에 따라. classify A by B = B에 따라 A를 분류하다."
+    }
+  ],
+  "vocab": [
+    [
+      "well-known",
+      "잘 알려진"
+    ],
+    [
+      "mineralogist",
+      "광물학자"
+    ],
+    [
+      "display",
+      "보이다, 드러내다"
+    ],
+    [
+      "marked",
+      "뚜렷한"
+    ],
+    [
+      "at an early age",
+      "어린 나이에"
+    ],
+    [
+      "chemistry",
+      "화학"
+    ],
+    [
+      "physics",
+      "물리학"
+    ],
+    [
+      "mineralogy",
+      "광물학"
+    ],
+    [
+      "in one's late twenties",
+      "20대 후반에"
+    ],
+    [
+      "classify",
+      "분류하다"
+    ],
+    [
+      "mineral",
+      "광물"
+    ],
+    [
+      "physical",
+      "물리적인"
+    ],
+    [
+      "attribute",
+      "속성, 특성"
+    ],
+    [
+      "classification",
+      "분류"
+    ],
+    [
+      "conflict",
+      "갈등"
+    ],
+    [
+      "conventional",
+      "전통적인, 관습적인"
+    ],
+    [
+      "appoint",
+      "임명하다"
+    ],
+    [
+      "hardness",
+      "굳기, 단단함"
+    ],
+    [
+      "remarkable",
+      "훌륭한, 주목할 만한"
+    ]
+  ],
+  "summary": {
+    "en": "Friedrich Mohs, a German mineralogist, classified minerals by their physical attributes and developed the Mohs Scale of Mineral Hardness.",
+    "ko": "독일 광물학자 Friedrich Mohs는 물리적 속성에 따라 광물을 분류했고 모스 굳기계를 개발했다."
+  },
+  "writing": {
+    "en": "This new classification system of his led to conflicts with many mineralogists who followed the conventional methods.",
+    "ko": "그의 새로운 분류 체계는 전통적인 방식을 따르던 많은 광물학자들과의 갈등으로 이어졌다."
+  },
+  "tip": "인물 내용 일치 문제는 선택지가 글 순서대로 나와요. 선택지 하나를 읽고 해당 문장을 찾아 한 단어씩 맞춰 보세요. ③은 conflicts(갈등)를 '협력'으로 바꾼 함정이에요. 연도·나이·장소(⑤ Italy, Leoben)는 숫자와 고유명사를 꼭 대조해요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 26번 정답은?",
+      "③ '전통적인 방식을 따르는 많은 광물학자들과 협력했다'예요. 글에서는 갈등(conflicts)이 생겼다고 해요."
+    ],
+    [
+      "2025 3월 고2 26번은 어떤 유형인가요?",
+      "Friedrich Mohs에 관한 글의 내용과 일치하지 않는 것을 고르는 유형(2점)이에요."
+    ],
+    [
+      "Mohs Scale of Mineral Hardness 는 무엇인가요?",
+      "광물의 단단한 정도를 비교하는 모스 굳기계예요. Mohs가 Joanneum 교수로 있을 때 만들었어요."
+    ]
+  ]
+}

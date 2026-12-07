@@ -1,0 +1,222 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 23,
+  "type": "주제",
+  "points": 2,
+  "answer": 5,
+  "topic": "동기 부여에서 배려하고 연결된 관계의 중요성",
+  "date": "2026-12-25",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 23번",
+    "2025 3월 고1 영어 23번 해설",
+    "고1 3월 모의고사 23번 정답",
+    "2025 고1 3모 영어 23번",
+    "고1 모의고사 주제 찾기",
+    "importance of building connected relationships in motivation",
+    "need for relatedness"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 23번은 글의 주제를 묻는 문항이에요. 사람은 관여하고 배려해 주는 관계 속에서 더 행복하고 동기가 생기며, 다른 사람과의 유대감이 오래 지속하는 힘이 된다는 글이라 정답은 ⑤ importance of building connected relationships in motivation(동기 부여에서 연결된 관계를 맺는 것의 중요성)이에요.",
+  "flow": [
+    [
+      "근거 제시",
+      "부모·교사·상사·코치가 관여하고 배려한다고 느낄 때 사람들은 더 행복하고 동기가 생긴다."
+    ],
+    [
+      "확장",
+      "권력 있는 사람만이 아니라 또래·동료에게서도 존중받는다고 느껴야 한다."
+    ],
+    [
+      "핵심",
+      "관계성 욕구가 채워지면 동기와 내면화가 자극된다. 남을 동기 부여할 때도 배려하는 관계가 기반이다."
+    ],
+    [
+      "적용",
+      "스스로 동기를 높이려면 유대감을 키워라: 친구와 운동하고, 어려울 때 전화하고, 남의 버팀목이 되어라."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "There is a wealth of evidence that when parents, teachers, supervisors, and coaches are perceived as involved and caring, people feel happier and more motivated.",
+      "ko": "부모, 교사, 상사, 그리고 코치가 관여되어 있고 배려한다고 여겨질 때, 사람들은 더 행복하고 더 동기가 부여된다는 수많은 증거가 있다.",
+      "note": "근거 1. 배려하는 관계 → 동기. 글 전체의 출발이에요."
+    },
+    {
+      "en": "If we are trying to motivate others, a caring relationship is a crucial basis from which to begin.",
+      "ko": "만약 우리가 다른 사람들에게 동기를 부여하려고 한다면, 배려하는 관계는 그곳에서 시작할 수 있는 중요한 기반이 된다.",
+      "note": "근거 2. 관계가 동기 부여의 '기반'이라고 분명히 말해요."
+    },
+    {
+      "en": "doing things to enhance a sense of connectedness to others can be crucial to long-term persistence.",
+      "ko": "타인과의 유대감을 강화하기 위한 일을 하는 것은 장기적인 지속에 중요할 수 있다.",
+      "note": "근거 3. connectedness 가 선택지 ⑤의 connected relationships 와 이어져요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "ways of getting out of dependent relationships",
+      "ko": "의존적인 관계에서 벗어나는 방법",
+      "why": "관계에서 벗어나라는 게 아니라 관계를 강화하라는 글이에요. 반대예요."
+    },
+    {
+      "en": "necessity of independent decision-making for happier life",
+      "ko": "더 행복한 삶을 위한 독립적 의사결정의 필요성",
+      "why": "오히려 어려운 결정을 할 때 누군가에게 전화하라고 해요."
+    },
+    {
+      "en": "key factors required for boosting a competitive atmosphere",
+      "ko": "경쟁적인 분위기를 높이는 데 필요한 핵심 요소",
+      "why": "경쟁이 아니라 배려와 유대감 이야기예요."
+    },
+    {
+      "en": "challenges in maintaining lasting bonds with family members",
+      "ko": "가족과의 지속적인 유대를 유지하는 데 있어서의 어려움",
+      "why": "부모가 예로 나올 뿐, 가족 관계를 유지하는 어려움은 다루지 않아요."
+    },
+    {
+      "en": "importance of building connected relationships in motivation",
+      "ko": "동기 부여에서 연결된 관계를 맺는 것의 중요성",
+      "why": "정답. 배려하는 관계·유대감이 동기와 지속의 기반이라는 글 전체를 담았어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "동격 that",
+      "ex": "There is a wealth of evidence that when parents ... are perceived as involved and caring, people feel happier",
+      "d": "that 이하가 evidence 의 내용이에요. that 뒤가 완전한 절(people feel ~)이에요."
+    },
+    {
+      "t": "be perceived as",
+      "ex": "parents, teachers, supervisors, and coaches are perceived as involved and caring",
+      "d": "perceive A as B 의 수동태 = A가 B로 여겨지다. as 뒤 형용사 involved, caring 이 병렬이에요."
+    },
+    {
+      "t": "feel + p.p. (감정·상태)",
+      "ex": "we need to feel valued and respected by peers and coworkers.",
+      "d": "우리가 '소중히 여겨지는' 쪽이라 과거분사 valued, respected 예요."
+    },
+    {
+      "t": "전치사 + 관계대명사 + to부정사",
+      "ex": "a caring relationship is a crucial basis from which to begin.",
+      "d": "from which to begin = 그곳에서 시작할. begin from a basis 에서 나온 구조예요."
+    },
+    {
+      "t": "동명사 주어 → 단수 동사",
+      "ex": "doing things to enhance a sense of connectedness to others can be crucial to long-term persistence.",
+      "d": "주어는 doing things ~ 전체라 단수 취급. to enhance 는 목적의 to부정사예요."
+    },
+    {
+      "t": "명령문 병렬",
+      "ex": "So exercise with a friend, call someone when you have a difficult decision to make, and be there as a support for others",
+      "d": "동사원형 exercise, call, be 가 병렬이에요. a difficult decision to make 는 to부정사 형용사적 용법이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "a wealth of",
+      "수많은, 풍부한"
+    ],
+    [
+      "evidence",
+      "증거"
+    ],
+    [
+      "supervisor",
+      "상사"
+    ],
+    [
+      "perceive",
+      "여기다, 인식하다"
+    ],
+    [
+      "involved",
+      "관여하는"
+    ],
+    [
+      "caring",
+      "배려하는"
+    ],
+    [
+      "motivated",
+      "동기가 부여된"
+    ],
+    [
+      "valued",
+      "소중히 여겨지는"
+    ],
+    [
+      "peer",
+      "또래"
+    ],
+    [
+      "coworker",
+      "직장 동료"
+    ],
+    [
+      "relatedness",
+      "관계성"
+    ],
+    [
+      "internalization",
+      "내면화"
+    ],
+    [
+      "fuel",
+      "자극하다, 연료를 공급하다"
+    ],
+    [
+      "provided that",
+      "~라면"
+    ],
+    [
+      "autonomy",
+      "자율성"
+    ],
+    [
+      "competence",
+      "유능함"
+    ],
+    [
+      "crucial",
+      "중요한"
+    ],
+    [
+      "enhance",
+      "강화하다"
+    ],
+    [
+      "connectedness",
+      "유대감, 연결됨"
+    ],
+    [
+      "persistence",
+      "지속, 끈기"
+    ],
+    [
+      "take on",
+      "(도전에) 맞서다"
+    ]
+  ],
+  "summary": {
+    "en": "People are more motivated in caring relationships, so building connections with others is key to motivating others and ourselves.",
+    "ko": "사람들은 배려하는 관계 속에서 더 동기가 생기므로, 남과 자신을 동기 부여하려면 다른 사람과 연결된 관계를 맺는 것이 중요하다."
+  },
+  "writing": {
+    "en": "If we are trying to motivate others, a caring relationship is a crucial basis from which to begin.",
+    "ko": "만약 우리가 다른 사람들에게 동기를 부여하려고 한다면, 배려하는 관계는 그곳에서 시작할 수 있는 중요한 기반이 된다."
+  },
+  "tip": "주제 문제는 글에서 되풀이되는 말을 묶어 보세요. caring, relatedness, caring relationship, connectedness 가 모두 '관계'이고 motivated, motivation, motivate 가 '동기'예요. 두 말을 모두 담은 선택지가 ⑤뿐이에요. ①②는 관계에서 벗어나거나 혼자 하라는 반대 방향이에요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 23번 정답은?",
+      "⑤ importance of building connected relationships in motivation(동기 부여에서 연결된 관계를 맺는 것의 중요성)이에요."
+    ],
+    [
+      "2025 3월 고1 23번은 어떤 유형인가요?",
+      "글의 주제를 고르는 유형(2점)이에요."
+    ],
+    [
+      "④번은 왜 틀렸나요?",
+      "부모가 예시로 나올 뿐 가족과의 유대를 유지하는 어려움을 다룬 글이 아니라서 틀려요. 또래·동료·친구까지 넓은 관계가 동기를 만든다는 글이에요."
+    ]
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 24,
+  "type": "제목",
+  "points": 2,
+  "answer": 5,
+  "topic": "미국 시트콤의 유머가 진보적 가치의 수용을 도왔다",
+  "date": "2026-12-30",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 24번",
+    "2025 3월 고2 영어 24번 해설",
+    "고2 3월 모의고사 24번 정답",
+    "2025 고2 3모 영어 24번",
+    "고2 모의고사 제목 찾기",
+    "Humour in Sitcoms Helps Acceptance of Progressive Values",
+    "U.S. television sitcoms 지문"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 24번은 미국 텔레비전 시트콤의 유머를 다룬 제목 문항이에요. 시트콤이 사회 갈등을 유머로 다루면서 편견이 심한 인물을 우스워 보이게 해 진보적 가치를 받아들이게 도왔다는 글이라 정답은 ⑤ Humour in Sitcoms Helps Acceptance of Progressive Values(시트콤의 유머는 진보적 가치의 수용을 돕는다)예요.",
+  "flow": [
+    [
+      "도입",
+      "1950년대 초 시작된 이래 미국 시트콤은 시민권·여성 권리·아동권·이민·다문화주의·가족 개념 같은 사회 갈등을 보여 주었다."
+    ],
+    [
+      "핵심",
+      "이 쟁점들은 유머를 통해 다뤄져, 더 진보적인 가치를 전보다 받아들이기 쉽게 만들었다."
+    ],
+    [
+      "방법",
+      "흔히 편견이 심한 인물이 변화에 저항하다가 우스워 보이게 되고, 자기 어리석음이나 남의 꾸지람으로 깎아내려졌다."
+    ],
+    [
+      "결론",
+      "시트콤의 유머는 더 다원적이고 관용적인 사회를 받아들이게 하는 비용 효율적인 수단이었다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Each of these issues has been addressed through humour in a way that has helped to make more progressive values more acceptable than previously.",
+      "ko": "이 각각의 쟁점은 유머를 통해 보다 진보적인 가치들이 이전보다 더 수용 가능하도록 하는 데 도움을 주는 방식으로 다루어져 왔다.",
+      "note": "근거 1. humour + progressive values + acceptable 이 모두 ⑤에 들어 있어요."
+    },
+    {
+      "en": "Often a character, usually someone marked as a bigot, resisted one or more of these developments and was then made to appear ridiculous.",
+      "ko": "종종 등장인물 한 명, 대개는 편견이 아주 심한 사람이라고 특징지어졌던 누군가가 이러한 발전 중 하나 이상에 저항하고 나서 어리석어 보이게 되었다.",
+      "note": "근거 2. 진보적 가치에 반대하는 쪽이 웃음거리가 돼요. ①과 반대예요."
+    },
+    {
+      "en": "In this way, the humour of sitcoms acted as a cost-effective means to encourage acceptance of a more pluralistic and tolerant society.",
+      "ko": "이러한 방식으로, 시트콤의 유머는 더 다원적이고 관용적인 사회의 수용을 장려하는 비용 효율적인 수단으로 작용했다.",
+      "note": "근거 3. In this way 결론 문장이에요. cost-effective 만 보고 ④를 고르면 안 돼요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① Why Do Sitcoms Criticize Progressive Ideas?",
+      "ko": "시트콤은 왜 진보적 생각을 비판하는가?",
+      "why": "반대예요. 시트콤이 웃음거리로 만든 건 진보에 저항하는 편견 심한 인물이에요."
+    },
+    {
+      "en": "② Acceptability of Humour in Multicultural Society",
+      "ko": "다문화 사회에서 유머의 수용 가능성",
+      "why": "받아들여지는 건 유머가 아니라 진보적 가치예요. 주어와 목적어가 뒤바뀐 함정이에요."
+    },
+    {
+      "en": "③ The Decline of U.S. Sitcoms along with Social Change",
+      "ko": "사회 변화에 따른 미국 시트콤의 쇠퇴",
+      "why": "시트콤이 쇠퇴했다는 내용은 없어요."
+    },
+    {
+      "en": "④ Production Costs: Why TV Commercials Are Necessary",
+      "ko": "제작 비용: TV 광고가 필요한 이유",
+      "why": "cost-effective 에서 단어만 빌렸어요. 광고 이야기는 없어요."
+    },
+    {
+      "en": "⑤ Humour in Sitcoms Helps Acceptance of Progressive Values",
+      "ko": "시트콤의 유머는 진보적 가치의 수용을 돕는다",
+      "why": "정답. 유머가 진보적 가치를 더 받아들일 만하게(more acceptable) 만들었다는 글 전체 내용이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "현재완료 수동태",
+      "ex": "Each of these issues has been addressed through humour",
+      "d": "each of + 복수 명사는 단수 취급이라 has. 쟁점이 '다뤄진' 쪽이라 been addressed."
+    },
+    {
+      "t": "help (to) + 동사원형 / make + 목적어 + 형용사",
+      "ex": "has helped to make more progressive values more acceptable than previously",
+      "d": "help 뒤엔 to V 와 동사원형 둘 다 가능해요. make A acceptable 에서 acceptable 은 목적격보어."
+    },
+    {
+      "t": "사역동사 make 의 수동태",
+      "ex": "was then made to appear ridiculous",
+      "d": "능동 make A appear 가 수동태가 되면 to 가 살아나 be made to V 가 돼요. 시험 단골이에요."
+    },
+    {
+      "t": "과거분사 후치 수식 (marked as)",
+      "ex": "usually someone marked as a bigot",
+      "d": "someone 이 '~로 특징지어진' 쪽이라 과거분사 marked."
+    },
+    {
+      "t": "either A or B 변형 (either A, B, or both)",
+      "ex": "either through their own stupidity, a brief scolding from others, or both",
+      "d": "either 뒤에 둘 이상을 나열하고 or both 로 끝냈어요. 전치사 through 가 셋 모두에 걸려요."
+    }
+  ],
+  "vocab": [
+    [
+      "sitcom",
+      "시트콤"
+    ],
+    [
+      "chart",
+      "보여 주다, 기록하다"
+    ],
+    [
+      "conflict",
+      "갈등"
+    ],
+    [
+      "civil rights",
+      "시민권"
+    ],
+    [
+      "workplace",
+      "직장"
+    ],
+    [
+      "immigration",
+      "이민"
+    ],
+    [
+      "multiculturalism",
+      "다문화주의"
+    ],
+    [
+      "evolve",
+      "진화하다, 발전하다"
+    ],
+    [
+      "conception",
+      "개념"
+    ],
+    [
+      "address",
+      "다루다"
+    ],
+    [
+      "progressive",
+      "진보적인"
+    ],
+    [
+      "acceptable",
+      "받아들일 수 있는"
+    ],
+    [
+      "previously",
+      "이전에"
+    ],
+    [
+      "bigot",
+      "편견이 아주 심한 사람"
+    ],
+    [
+      "resist",
+      "저항하다"
+    ],
+    [
+      "ridiculous",
+      "우스운, 어리석은"
+    ],
+    [
+      "cut down",
+      "깎아내리다"
+    ],
+    [
+      "scolding",
+      "꾸지람"
+    ],
+    [
+      "cost-effective",
+      "비용 효율적인"
+    ],
+    [
+      "tolerant",
+      "관용적인"
+    ]
+  ],
+  "summary": {
+    "en": "U.S. sitcoms used humour to make progressive values more acceptable by making bigoted characters look ridiculous.",
+    "ko": "미국 시트콤은 편견이 심한 인물을 우스워 보이게 함으로써 유머로 진보적 가치를 더 받아들일 만하게 만들었다."
+  },
+  "writing": {
+    "en": "Often a character, usually someone marked as a bigot, resisted one or more of these developments and was then made to appear ridiculous.",
+    "ko": "종종 한 등장인물, 대개 편견이 심한 사람으로 그려진 인물이 이런 발전에 저항하다가 우스워 보이게 되었다."
+  },
+  "tip": "제목 문제는 글의 핵심어 세 개(sitcoms, humour, progressive values)가 모두 들어 있는 선택지를 고르세요. ②는 humour 가 '받아들여지는' 쪽으로 바뀌었고, ④는 cost-effective 한 단어로 만든 함정이에요. was made to appear(사역동사 수동태)는 어법 문제로 꼭 다시 보세요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 24번 정답은?",
+      "⑤ Humour in Sitcoms Helps Acceptance of Progressive Values 예요. 유머로 진보적 가치를 더 받아들일 만하게 만들었다는 글이에요."
+    ],
+    [
+      "2025 3월 고2 24번은 어떤 유형인가요?",
+      "글의 제목을 고르는 유형(2점)이에요. 미국 텔레비전 시트콤과 사회 변화를 다룬 지문이에요."
+    ],
+    [
+      "was made to appear 는 왜 to 가 있나요?",
+      "사역동사 make 는 능동에서 'make + 목적어 + 동사원형'이지만, 수동태가 되면 'be made to + 동사원형'으로 to 가 붙어요."
+    ]
+  ]
+}

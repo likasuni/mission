@@ -1,0 +1,200 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 27,
+  "type": "안내문 불일치",
+  "points": 2,
+  "answer": 2,
+  "topic": "Blackwood Zoo 이용 안내 (운영 시간·티켓·계절 안내·셔틀버스)",
+  "date": "2026-12-26",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 27번",
+    "2025 3월 고1 영어 27번 해설",
+    "고1 3월 모의고사 27번 정답",
+    "2025 고1 3모 영어 27번",
+    "고1 모의고사 안내문 불일치",
+    "Blackwood Zoo",
+    "Last admission at 3:30 p.m."
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 27번은 Blackwood Zoo 안내문과 일치하지 않는 것을 고르는 문항이에요. 운영 시간은 오후 4시 30분까지이고 오후 3시 30분은 마지막 입장 시간이라서, '운영 시간은 오후 3시 30분까지'라고 한 ②가 정답이에요.",
+  "flow": [
+    [
+      "소개",
+      "10 km 보행로에서 놀라운 동물들을 볼 수 있다."
+    ],
+    [
+      "운영 시간",
+      "1년 내내 매일, 오전 9:30~오후 4:30 (마지막 입장 오후 3:30)"
+    ],
+    [
+      "티켓",
+      "13~64세 30달러, 3~12세 20달러, 그 외 무료"
+    ],
+    [
+      "계절 안내",
+      "아직 추워서 뱀·거북 같은 일부 동물은 실내에만 있다."
+    ],
+    [
+      "교통",
+      "무료 셔틀버스가 Blackwood 지하철역에서 30분마다 출발"
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "9:30 a.m. - 4:30 p.m. (Last admission at 3:30 p.m.)",
+      "ko": "오전 9:30 ~ 오후 4:30 (오후 3:30에 마지막 입장)",
+      "note": "정답 근거. 운영은 4:30 까지예요. 3:30 은 마지막 입장(Last admission) 시간이에요."
+    },
+    {
+      "en": "Since the weather is still cold, some animals like snakes and turtles will stay only indoors.",
+      "ko": "날씨가 여전히 추워서, 뱀과 거북이 같은 일부 동물은 실내에만 머무를 것입니다.",
+      "note": "④ 일치. Seasonal Note 칸의 내용 그대로예요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "10 km의 보행로에서 동물들을 볼 수 있다.",
+      "ko": "10 km 보행로",
+      "why": "일치. You can watch amazing animals on our 10 km walking path."
+    },
+    {
+      "en": "운영 시간은 오후 3시 30분까지이다.",
+      "ko": "운영 오후 3:30 까지",
+      "why": "정답(불일치). 운영은 오후 4:30 까지, 3:30 은 마지막 입장 시간이에요."
+    },
+    {
+      "en": "3세부터 12세까지의 티켓 가격은 20달러이다.",
+      "ko": "3~12세 20달러",
+      "why": "일치. Age 3 - 12: $20"
+    },
+    {
+      "en": "날씨가 여전히 추워서 일부 동물은 실내에만 머무를 것이다.",
+      "ko": "일부 동물 실내",
+      "why": "일치. some animals like snakes and turtles will stay only indoors."
+    },
+    {
+      "en": "무료 셔틀버스가 30분마다 출발한다.",
+      "ko": "셔틀 30분마다",
+      "why": "일치. Free shuttle bus departs ... every 30 minutes."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "get ready to + 동사원형",
+      "ex": "Get ready to explore!",
+      "d": "get ready to V = ~할 준비를 하다. 명령문이라 동사원형 Get 으로 시작해요."
+    },
+    {
+      "t": "현재분사 형용사 (감정)",
+      "ex": "You can watch amazing animals on our 10 km walking path.",
+      "d": "동물이 놀라움을 '주는' 쪽이라 amazing. 사람이 놀라면 amazed 예요."
+    },
+    {
+      "t": "접속사 since (이유)",
+      "ex": "Since the weather is still cold, some animals like snakes and turtles will stay only indoors.",
+      "d": "since = ~이기 때문에. like 는 전치사로 '~ 같은'(예시)이에요."
+    },
+    {
+      "t": "every + 시간 (~마다)",
+      "ex": "Free shuttle bus departs from Blackwood Subway Station every 30 minutes.",
+      "d": "every 30 minutes = 30분마다. 주어 bus 가 단수라 departs 예요."
+    },
+    {
+      "t": "all year round",
+      "ex": "Every day, all year round!",
+      "d": "all year round = 1년 내내. 운영 일정을 말할 때 자주 써요."
+    }
+  ],
+  "vocab": [
+    [
+      "explore",
+      "탐험하다"
+    ],
+    [
+      "amazing",
+      "놀라운"
+    ],
+    [
+      "walking path",
+      "보행로"
+    ],
+    [
+      "hours of operation",
+      "운영 시간"
+    ],
+    [
+      "all year round",
+      "1년 내내"
+    ],
+    [
+      "admission",
+      "입장"
+    ],
+    [
+      "last admission",
+      "마지막 입장"
+    ],
+    [
+      "ticket price",
+      "티켓 가격"
+    ],
+    [
+      "free",
+      "무료의"
+    ],
+    [
+      "seasonal",
+      "계절에 따른"
+    ],
+    [
+      "note",
+      "안내, 주의 사항"
+    ],
+    [
+      "still",
+      "여전히"
+    ],
+    [
+      "turtle",
+      "거북"
+    ],
+    [
+      "indoors",
+      "실내에"
+    ],
+    [
+      "shuttle bus",
+      "셔틀버스"
+    ],
+    [
+      "depart",
+      "출발하다"
+    ],
+    [
+      "subway station",
+      "지하철역"
+    ]
+  ],
+  "summary": {
+    "en": "Blackwood Zoo is open every day from 9:30 a.m. to 4:30 p.m., with last admission at 3:30 p.m. and a free shuttle bus.",
+    "ko": "Blackwood 동물원은 매일 오전 9:30부터 오후 4:30까지 운영하며 마지막 입장은 오후 3:30이고 무료 셔틀버스가 있다."
+  },
+  "writing": {
+    "en": "Since the weather is still cold, some animals will stay only indoors.",
+    "ko": "날씨가 여전히 추워서, 일부 동물은 실내에만 머무를 것입니다."
+  },
+  "tip": "안내문 문제에서 시간이 두 개 나오면 무엇의 시간인지 구별하세요. 운영 종료(4:30)와 마지막 입장(Last admission, 3:30)은 달라요. 괄호 안 작은 글씨가 함정이 되는 경우가 많아요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 27번 정답은?",
+      "② '운영 시간은 오후 3시 30분까지이다'예요. 운영은 오후 4시 30분까지이고 3시 30분은 마지막 입장 시간이에요."
+    ],
+    [
+      "2025 3월 고1 27번은 어떤 유형인가요?",
+      "안내문의 내용과 일치하지 않는 것을 고르는 유형(2점)이에요."
+    ],
+    [
+      "Last admission 은 무슨 뜻인가요?",
+      "'마지막 입장'이에요. 그 시간 뒤에는 들어갈 수 없지만, 안에 있는 사람은 운영 종료 시간까지 머물 수 있어요."
+    ]
+  ]
+}
