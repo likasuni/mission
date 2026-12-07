@@ -1,0 +1,205 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 22,
+  "type": "요지",
+  "points": 2,
+  "answer": 2,
+  "topic": "식사 중 온라인 활동을 멈추고 먹는 데 집중하기",
+  "date": "2026-12-12",
+  "keywords": [
+    "2026년 9월 고2 모의고사 영어 22번",
+    "2026 9월 고2 영어 22번 해설",
+    "고2 9월 모의고사 22번 정답",
+    "2026 고2 9모 영어 22번",
+    "고2 모의고사 글의 요지",
+    "always on 지문",
+    "multitasking while eating"
+  ],
+  "lead": "2026년 9월 고2 모의고사 영어 22번은 글의 요지를 묻는 문항이에요. 항상 접속된 채로 먹으면서 온라인 콘텐츠까지 '섭취'하면 과부하가 걸려 오해를 부르는 문자와 소화 불량이 생긴다며, 먼저 먹고 그다음에 문자를 보내라고 하는 글이라 정답은 ②예요.",
+  "flow": [
+    [
+      "현상",
+      "'항상 접속된' 상태에서 우리는 알림 읽기, 이메일 확인, 게시물 올리기 등으로 끊임없이 콘텐츠를 섭취한다."
+    ],
+    [
+      "문제 제기",
+      "먹으면서 그렇게 하면 멀티태스킹이 과부하를 준다. 가상 콘텐츠를 소화하려는 동안 힘이 음식에서 분산된다."
+    ],
+    [
+      "예시",
+      "통화하면서 샌드위치를 1분 만에 먹고, 급하게 먹으면서 성의 없는 줄임 문자를 쓴다."
+    ],
+    [
+      "결과",
+      "다시 설명해야 하는 오해 섞인 문자와 신경성 소화 불량이 시작된다."
+    ],
+    [
+      "요지(명령문)",
+      "샌드위치를 먹어라. 맛을 느껴라. 내려가게 하라. 그러고 나서 문자를 보내라."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "If we do it while we are eating, our multitasking is overloading us.",
+      "ko": "우리가 먹는 동안 그것을 한다면, 우리의 멀티태스킹은 우리에게 과부하를 주고 있는 것이다.",
+      "note": "근거 1. 식사 중 온라인 활동이 문제라는 필자의 판단이에요. it = 끊임없이 콘텐츠를 섭취하는 것."
+    },
+    {
+      "en": "The result can be a misunderstood text with the need for further clarifying texts and the beginnings of nervous indigestion.",
+      "ko": "그 결과는 더 설명하는 문자가 필요한 오해 섞인 문자와 신경성 소화 불량의 시작일 수 있다.",
+      "note": "근거 2. 두 가지를 한꺼번에 하면 문자도 음식도 다 망친다는 결과예요."
+    },
+    {
+      "en": "Eat your sandwich. Taste it. Let it go down. Then text.",
+      "ko": "샌드위치를 먹어라. 맛을 느껴라. 내려가게 하라. 그러고 나서 문자를 보내라.",
+      "note": "근거 3. 마지막 명령문 네 개가 요지예요. 먹는 것 먼저, 온라인은 그다음."
+    }
+  ],
+  "choices": [
+    {
+      "en": "규칙적인 식사는 건강한 식습관 형성에 필수적이다.",
+      "ko": "규칙적인 식사",
+      "why": "먹는 이야기지만 식사 시간의 규칙성은 글에 없어요."
+    },
+    {
+      "en": "식사 중 온라인 활동을 삼가고 음식 섭취에 집중해야 한다.",
+      "ko": "식사 중 온라인 활동 삼가기",
+      "why": "정답. while we are eating 의 멀티태스킹이 과부하라는 문제 제기와 마지막 명령문(Eat ~ Then text)을 합친 내용이에요."
+    },
+    {
+      "en": "소셜 미디어를 통한 적극적인 소통은 스트레스 해소에 유익하다.",
+      "ko": "소셜 미디어 소통의 이점",
+      "why": "글과 반대 방향이에요. 끊임없는 접속이 과부하를 준다고 해요."
+    },
+    {
+      "en": "이메일 작성 시 내용을 구체적이고 명확하게 쓰는 것이 중요하다.",
+      "ko": "이메일을 명확하게",
+      "why": "clarifying texts 에서 만든 함정이에요. 글쓰기 요령이 아니라 먹으면서 쓰지 말라는 글이에요."
+    },
+    {
+      "en": "온라인에서 얻은 식품 관련 정보를 맹신하지 않도록 주의해야 한다.",
+      "ko": "온라인 식품 정보 맹신 주의",
+      "why": "'온라인'과 '음식'을 엉뚱하게 합친 선택지예요. 식품 정보 이야기는 없어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "동명사 나열",
+      "ex": "reading alerts and texts, liking, checking emails, downloading, uploading, ... and posting",
+      "d": "대시(—) 뒤에서 content 를 섭취하는 방법을 동명사로 길게 늘어놓았어요. 모두 -ing 로 형태를 맞춰요."
+    },
+    {
+      "t": "접속사 As + 수동태",
+      "ex": "As our will attempts to digest the virtual content its forces are diverted from the physical content, our food.",
+      "d": "As = ~함에 따라. 힘이 분산되는 쪽이라 are diverted. the physical content 와 our food 는 동격이에요."
+    },
+    {
+      "t": "가주어 it + to부정사",
+      "ex": "It's easy to eat a sandwich in a minute while talking on the phone.",
+      "d": "It 은 가주어, to eat 이 진주어. while talking 은 while we are talking 에서 줄인 꼴."
+    },
+    {
+      "t": "be skilled at + 동명사",
+      "ex": "Some people are skilled at doing both at the same time.",
+      "d": "전치사 at 뒤라 동명사 doing. Some ~ Others ~ 로 두 부류를 나눠요."
+    },
+    {
+      "t": "사역동사 let + 목적어 + 동사원형",
+      "ex": "Let it go down.",
+      "d": "let 뒤 목적격보어는 동사원형. to go 나 going 은 안 돼요."
+    }
+  ],
+  "vocab": [
+    [
+      "ingest",
+      "섭취하다"
+    ],
+    [
+      "constantly",
+      "끊임없이"
+    ],
+    [
+      "alert",
+      "알림"
+    ],
+    [
+      "submit",
+      "제출하다"
+    ],
+    [
+      "multitasking",
+      "멀티태스킹"
+    ],
+    [
+      "overload",
+      "과부하를 주다"
+    ],
+    [
+      "will",
+      "의지"
+    ],
+    [
+      "attempt to",
+      "~하려고 시도하다"
+    ],
+    [
+      "digest",
+      "소화하다"
+    ],
+    [
+      "virtual",
+      "가상의"
+    ],
+    [
+      "divert",
+      "(다른 데로) 돌리다, 분산시키다"
+    ],
+    [
+      "halfhearted",
+      "성의 없는"
+    ],
+    [
+      "shorthand",
+      "줄여 쓴"
+    ],
+    [
+      "hurriedly",
+      "급하게"
+    ],
+    [
+      "misunderstood",
+      "오해받은"
+    ],
+    [
+      "clarify",
+      "명확히 설명하다"
+    ],
+    [
+      "indigestion",
+      "소화 불량"
+    ]
+  ],
+  "summary": {
+    "en": "Doing online activities while eating overloads us, so we should focus on our food first and text afterwards.",
+    "ko": "먹으면서 온라인 활동을 하면 과부하가 걸리므로, 먼저 음식에 집중하고 그 뒤에 문자를 보내야 한다."
+  },
+  "writing": {
+    "en": "As our will attempts to digest the virtual content its forces are diverted from the physical content, our food.",
+    "ko": "우리의 의지가 가상 콘텐츠를 소화하려 함에 따라 그 힘은 물리적 내용물, 곧 우리의 음식에서 분산된다."
+  },
+  "tip": "요지 문제에서 글 끝에 명령문이 나오면 그게 답이에요. 'Eat your sandwich. Taste it. Let it go down. Then text.' 를 우리말로 바꾸면 '먹는 데 집중하고 온라인은 나중에'가 돼요. content(콘텐츠/내용물), digest(소화하다)를 두 가지 뜻으로 쓰는 말장난도 눈여겨보세요.",
+  "faq": [
+    [
+      "2026년 9월 고2 모의고사 영어 22번 정답은?",
+      "② '식사 중 온라인 활동을 삼가고 음식 섭취에 집중해야 한다'예요."
+    ],
+    [
+      "2026 9월 고2 22번은 어떤 유형인가요?",
+      "글의 요지로 가장 적절한 것을 고르는 유형(2점)이에요."
+    ],
+    [
+      "지문의 'always on'은 무슨 뜻인가요?",
+      "기기와 인터넷에 항상 접속되어 있는 상태를 말해요."
+    ]
+  ]
+}

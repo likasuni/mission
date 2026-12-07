@@ -1,0 +1,213 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 36,
+  "type": "순서",
+  "points": 2,
+  "answer": 4,
+  "topic": "동물의 서식지 선택: 미래의 필요까지 내다본다",
+  "date": "2026-12-14",
+  "keywords": [
+    "2026년 9월 고2 모의고사 영어 36번",
+    "2026 9월 고2 영어 36번 해설",
+    "고2 9월 모의고사 36번 정답",
+    "2026 고2 9모 영어 36번",
+    "고2 모의고사 글의 순서",
+    "black-throated green warbler 지문",
+    "not only 도치"
+  ],
+  "lead": "2026년 9월 고2 모의고사 영어 36번은 글의 순서 문항이에요. 서식지를 고르는 능력이 중요하다(주어진 글) → 동물은 미래의 필요까지 예측한다(C) → 예: 솔새는 먹이가 적은 붉은 가문비나무에 자리 잡는다(A) → 하지만 나중에 새끼를 키울 때는 그곳이 더 낫다(B). 정답은 ④ (C)-(A)-(B)예요.",
+  "flow": [
+    [
+      "주어진 글",
+      "먹이·은신처·짝에 알맞은 환경을 고르는 능력은 생물학적 성공의 가장 중요한 결정 요소 중 하나다."
+    ],
+    [
+      "(C) 일반 진술",
+      "많은 연구에 따르면 동물은 최적의 장소를 찾을 뿐 아니라 환경이 미래의 필요를 어떻게 채울지 예측할 수 있다."
+    ],
+    [
+      "(A) 예시",
+      "예를 들어 검은가슴푸른솔새는 초여름에 먹이가 더 적은 붉은 가문비나무 쪽에 영역을 잡는다."
+    ],
+    [
+      "(B) 예시의 뒷부분",
+      "하지만 나중에 새끼가 먹이를 필요로 할 때는 붉은 가문비나무 숲이 더 쉽게 먹이를 준다. 솔새는 미래의 양육에 맞는 곳에 자리 잡은 것이다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Many studies have shown that not only do animals have a remarkable ability to seek out the best available locations ..., but that they are able to anticipate how a setting will serve their future needs.",
+      "ko": "많은 연구는 동물이 최적의 장소를 찾아내는 놀라운 능력을 갖추고 있을 뿐 아니라, 환경이 미래의 필요를 어떻게 충족시킬지 예측할 수 있다는 것을 보여 주었다.",
+      "note": "(C). 주어진 글의 The ability to select ~ 를 a remarkable ability 로 받고, future needs 라는 새 내용을 꺼내요. 예시보다 앞에 와야 해요."
+    },
+    {
+      "en": "For example, the black-throated green warbler ... establishes territories preferentially among the red spruce trees early in the summer months, even though these trees offer less food",
+      "ko": "예를 들어 검은가슴푸른솔새는 붉은 가문비나무가 먹이를 덜 제공함에도 이른 여름에 우선적으로 그 나무들 사이에 영역을 잡는다.",
+      "note": "(A). For example 은 (C)의 일반 진술 뒤에 와요. early in the summer(이른 여름)가 시간의 출발점이에요."
+    },
+    {
+      "en": "Later, though, when nests are built and hungry baby birds need nourishment, it is the red spruce forest that offers the easier pickings.",
+      "ko": "그러나 나중에 둥지가 지어지고 배고픈 어린 새들이 먹이가 필요할 때, 더 쉽게 먹이를 제공하는 곳은 바로 붉은 가문비나무 숲이다.",
+      "note": "(B). Later, though 가 (A)의 early in the summer / less food 와 맞서요. the warbler, the red spruce forest 도 (A)에서 처음 소개된 뒤라야 the 를 쓸 수 있어요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "(A) － (C) － (B)",
+      "ko": "예시 → 일반 진술 → 예시 뒷부분",
+      "why": "(A)의 For example 이 주어진 글 바로 뒤에 오면, '먹이가 적은 곳을 고른다'는 예가 '알맞은 환경을 고르는 능력'의 예로 맞지 않아요. 미래의 필요(C)가 먼저 나와야 해요."
+    },
+    {
+      "en": "(B) － (A) － (C)",
+      "ko": "예시 뒷부분 → 예시 → 일반 진술",
+      "why": "(B)의 Later, the warbler, the red spruce forest 가 가리킬 내용이 주어진 글에 없어요."
+    },
+    {
+      "en": "(B) － (C) － (A)",
+      "ko": "예시 뒷부분 → 일반 진술 → 예시",
+      "why": "역시 (B)가 맨 앞에 올 수 없어요. 솔새가 소개되기 전이에요."
+    },
+    {
+      "en": "(C) － (A) － (B)",
+      "ko": "일반 진술 → 예시 → 예시 뒷부분",
+      "why": "정답. 미래를 예측한다(C) → 초여름에 먹이 적은 곳에 자리 잡는다(A) → 나중에 그곳이 양육에 더 좋다(B)."
+    },
+    {
+      "en": "(C) － (B) － (A)",
+      "ko": "일반 진술 → 예시 뒷부분 → 예시",
+      "why": "(C)까지는 맞지만 Later(나중에)가 early in the summer(이른 여름)보다 먼저 나와 시간 순서가 뒤집혀요. For example 도 예가 끝난 뒤에 오게 돼요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "긴 주어 + 단수 동사",
+      "ex": "The ability to select a set of surroundings suitable for foraging, shelter from predators, and the availability of mates is one of ~",
+      "d": "주어의 핵심은 The ability, 동사는 is. 사이의 to select ~ mates 가 모두 ability 를 꾸며요. 수 일치 문제로 내기 좋은 문장이에요."
+    },
+    {
+      "t": "not only 도치",
+      "ex": "not only do animals have a remarkable ability ..., but that they are able to anticipate ~",
+      "d": "부정어 not only 가 절 앞에 나와 do + 주어 + 동사원형으로 도치됐어요. 서술형 단골이에요."
+    },
+    {
+      "t": "동격 + 주격 관계대명사",
+      "ex": "the black-throated green warbler, a small songbird that nests in spruce forests of eastern North America, establishes ~",
+      "d": "콤마 사이는 동격 설명. 문장의 동사는 establishes 예요."
+    },
+    {
+      "t": "it is ~ that 강조 구문",
+      "ex": "it is the red spruce forest that offers the easier pickings.",
+      "d": "the red spruce forest 를 강조해요. that 뒤 동사 offers 는 강조된 단수 명사에 맞춰요."
+    },
+    {
+      "t": "수동태 현재완료 + 비교",
+      "ex": "the warbler has been guided to settle in locations that will suit its future parenting needs better than its present ones.",
+      "d": "ones = needs. 미래의 필요와 현재의 필요를 비교해요."
+    }
+  ],
+  "vocab": [
+    [
+      "surroundings",
+      "환경"
+    ],
+    [
+      "suitable for",
+      "~에 알맞은"
+    ],
+    [
+      "forage",
+      "먹이를 찾아다니다"
+    ],
+    [
+      "shelter",
+      "은신처"
+    ],
+    [
+      "predator",
+      "포식자, 천적"
+    ],
+    [
+      "mate",
+      "짝"
+    ],
+    [
+      "determinant",
+      "결정 요소"
+    ],
+    [
+      "reproductive",
+      "번식의"
+    ],
+    [
+      "offspring",
+      "새끼, 자손"
+    ],
+    [
+      "remarkable",
+      "놀라운"
+    ],
+    [
+      "seek out",
+      "찾아내다"
+    ],
+    [
+      "necessity",
+      "필수 요소"
+    ],
+    [
+      "anticipate",
+      "예측하다"
+    ],
+    [
+      "warbler",
+      "솔새"
+    ],
+    [
+      "spruce",
+      "가문비나무"
+    ],
+    [
+      "territory",
+      "영역"
+    ],
+    [
+      "preferentially",
+      "우선적으로"
+    ],
+    [
+      "neighboring",
+      "인접한"
+    ],
+    [
+      "nourishment",
+      "영양분, 먹이"
+    ],
+    [
+      "pickings",
+      "채집물, 얻을 것"
+    ]
+  ],
+  "summary": {
+    "en": "Animals choose habitats not just for their present needs but by anticipating how the place will serve their future needs.",
+    "ko": "동물은 현재의 필요만이 아니라 그 장소가 미래의 필요를 어떻게 채워 줄지를 예측하여 서식지를 고른다."
+  },
+  "writing": {
+    "en": "Not only do animals have a remarkable ability to seek out the best available locations, but they are able to anticipate how a setting will serve their future needs.",
+    "ko": "동물은 이용 가능한 최적의 장소를 찾아내는 놀라운 능력이 있을 뿐 아니라, 환경이 미래의 필요를 어떻게 충족시킬지 예측할 수 있다."
+  },
+  "tip": "순서 문제는 각 단락 첫머리의 연결어와 지시어부터 표시하세요. (A) For example → 앞에 일반 진술 필요. (B) Later, though / the warbler → 앞에 '이른 시기'와 솔새 소개 필요. 그러면 (A) → (B)가 한 덩어리로 묶이고, 그 앞에 올 일반 진술은 (C)뿐이에요. 시간 표현 early in the summer → Later 가 결정적인 단서예요.",
+  "faq": [
+    [
+      "2026년 9월 고2 모의고사 영어 36번 정답은?",
+      "④ (C)-(A)-(B)예요."
+    ],
+    [
+      "2026 9월 고2 36번은 어떤 유형인가요?",
+      "주어진 글 다음에 이어질 글의 순서를 고르는 유형(2점)이에요."
+    ],
+    [
+      "(A)가 주어진 글 바로 뒤에 오면 왜 안 되나요?",
+      "먹이가 더 적은 나무를 고른다는 예는 '미래의 필요를 예측한다'는 (C)가 먼저 나와야 예시로 성립해요."
+    ]
+  ]
+}

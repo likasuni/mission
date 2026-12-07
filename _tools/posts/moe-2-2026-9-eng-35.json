@@ -1,0 +1,221 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 35,
+  "type": "무관한 문장",
+  "points": 2,
+  "answer": 4,
+  "topic": "디지털 트윈: 실시간 데이터로 더 정확해지는 디지털 복제본",
+  "date": "2026-12-13",
+  "keywords": [
+    "2026년 9월 고2 모의고사 영어 35번",
+    "2026 9월 고2 영어 35번 해설",
+    "고2 9월 모의고사 35번 정답",
+    "2026 고2 9모 영어 35번",
+    "고2 모의고사 무관한 문장",
+    "digital twins 지문",
+    "흐름과 관계 없는 문장"
+  ],
+  "lead": "2026년 9월 고2 모의고사 영어 35번은 전체 흐름과 관계 없는 문장을 고르는 문항이에요. 글은 실시간 데이터 덕분에 디지털 트윈이 더 상세하고 정확해진다는 장점을 말하는데, ④만 감정적·문화적 요소를 담지 못한다는 한계를 말해서 정답은 ④예요.",
+  "flow": [
+    [
+      "정의",
+      "디지털 트윈은 모델링과 센서로 만든 자산·활동의 디지털 복제본이다."
+    ],
+    [
+      "배경",
+      "새로운 것은 아니다. 엔지니어링 팀은 여러 해 동안 3D 렌더링과 시뮬레이션을 써 왔다."
+    ],
+    [
+      "① 전환",
+      "하지만 더 빠른 무선 네트워크와 실시간 데이터가 훨씬 상세하고 역동적인 디지털 표현을 가능하게 한다."
+    ],
+    [
+      "②③ 설명",
+      "센서 데이터가 디지털 트윈을 계속 업데이트해서, 물리적 객체의 실시간 정확한 복사본이 된다."
+    ],
+    [
+      "④ (무관)",
+      "마찬가지로 디지털 트윈은 감정적·문화적 요소를 담지 못한다."
+    ],
+    [
+      "⑤ 예시",
+      "발전 터빈, 제트 엔진, 기차 엔진 같은 값비싼 자산의 디지털 트윈이 흔해지고 있다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "However, faster wireless networks and the resulting availability of real-time data enable much more detailed and dynamic digital representations.",
+      "ko": "그러나 더 빠른 무선 네트워크와 그로 인한 실시간 데이터의 가용성은 훨씬 더 상세하고 역동적인 디지털 표현을 가능하게 한다.",
+      "note": "글의 중심 문장. 실시간 데이터 → 더 정확한 디지털 트윈. 뒤 문장들은 모두 이 내용을 풀어요."
+    },
+    {
+      "en": "The digital twin becomes a real-time accurate copy of a physical object's properties and states.",
+      "ko": "디지털 트윈은 물리적 객체의 속성과 상태에 대한 정확한 실시간 복사본이 된다.",
+      "note": "③. 이 문장 뒤에 바로 ⑤의 For instance(물리적 자산의 예)가 이어져야 자연스러워요."
+    },
+    {
+      "en": "Similarly, the twin fails to capture emotional or cultural factors, limiting discussions beyond strictly technical contexts.",
+      "ko": "유사하게, 디지털 트윈은 엄격하게 기술적인 맥락을 벗어난 논의를 제한하며 감정적이거나 문화적인 요소를 포착하지 못한다.",
+      "note": "④. 앞에 '한계'가 나온 적이 없는데 Similarly(마찬가지로)로 한계를 말해요. 연결어도 내용도 맞지 않아요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① However, faster wireless networks and the resulting availability of real-time data enable much more detailed and dynamic digital representations.",
+      "ko": "실시간 데이터가 더 상세한 디지털 표현을 가능하게 함",
+      "why": "적절. '새로운 것은 아니다'라는 앞 문장을 However 로 받아, 달라진 점(실시간 데이터)을 말해요."
+    },
+    {
+      "en": "② When sensors collect data from a connected device, the sensor data can be used to continuously update the digital twin.",
+      "ko": "센서 데이터로 디지털 트윈을 계속 업데이트",
+      "why": "적절. ①의 real-time data 가 어떻게 쓰이는지 설명해요."
+    },
+    {
+      "en": "③ The digital twin becomes a real-time accurate copy of a physical object's properties and states.",
+      "ko": "물리적 객체의 실시간 정확한 복사본이 됨",
+      "why": "적절. ②의 결과예요. 계속 업데이트되니 정확한 복사본이 돼요."
+    },
+    {
+      "en": "④ Similarly, the twin fails to capture emotional or cultural factors, limiting discussions beyond strictly technical contexts.",
+      "ko": "감정적·문화적 요소를 포착하지 못함",
+      "why": "정답(무관). 글은 디지털 트윈의 발전과 쓰임을 말하는데 이 문장만 한계를 말해요. twin 이라는 같은 단어로 눈속임했어요."
+    },
+    {
+      "en": "⑤ For instance, digital twins of physical assets such as power-generation turbines, jet engines, and train engines are becoming common when the assets are very valuable and when downtime would be very costly.",
+      "ko": "터빈·제트 엔진 등 값비싼 자산에서 흔해짐",
+      "why": "적절. ③의 a physical object 를 터빈·엔진이라는 구체적 예로 이어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "현재분사 후치 수식",
+      "ex": "digital replicas of assets or activities using modeling and sensors to create digital representations",
+      "d": "using ~ 이 replicas 를 꾸며요. to create 는 목적(~하기 위해)."
+    },
+    {
+      "t": "현재완료 + for",
+      "ex": "engineering teams in various industries have used 3D renderings ... for years.",
+      "d": "for years(여러 해 동안)와 함께 계속을 나타내는 현재완료."
+    },
+    {
+      "t": "긴 주어 + 복수 동사",
+      "ex": "faster wireless networks and the resulting availability of real-time data enable ~",
+      "d": "주어가 A and B 라 복수 동사 enable. much 는 비교급 more detailed 를 강조해요."
+    },
+    {
+      "t": "be used to + 동사원형",
+      "ex": "the sensor data can be used to continuously update the digital twin.",
+      "d": "~하는 데 사용되다(수동태 + 목적의 to부정사). be used to -ing(~에 익숙하다)와 구별하세요."
+    },
+    {
+      "t": "분사구문",
+      "ex": "the twin fails to capture emotional or cultural factors, limiting discussions ~",
+      "d": "앞 절 전체의 결과를 덧붙이는 분사구문. fail to V = ~하지 못하다."
+    }
+  ],
+  "vocab": [
+    [
+      "digital twin",
+      "디지털 트윈"
+    ],
+    [
+      "replica",
+      "복제본"
+    ],
+    [
+      "asset",
+      "자산"
+    ],
+    [
+      "representation",
+      "표현, 재현"
+    ],
+    [
+      "rendering",
+      "렌더링"
+    ],
+    [
+      "simulation",
+      "시뮬레이션"
+    ],
+    [
+      "wireless",
+      "무선의"
+    ],
+    [
+      "resulting",
+      "그 결과로 생기는"
+    ],
+    [
+      "availability",
+      "이용 가능성"
+    ],
+    [
+      "real-time",
+      "실시간의"
+    ],
+    [
+      "dynamic",
+      "역동적인"
+    ],
+    [
+      "continuously",
+      "지속적으로"
+    ],
+    [
+      "accurate",
+      "정확한"
+    ],
+    [
+      "property",
+      "속성"
+    ],
+    [
+      "state",
+      "상태"
+    ],
+    [
+      "capture",
+      "포착하다"
+    ],
+    [
+      "strictly",
+      "엄격하게"
+    ],
+    [
+      "turbine",
+      "터빈"
+    ],
+    [
+      "downtime",
+      "비가동 시간"
+    ],
+    [
+      "costly",
+      "비용이 큰"
+    ]
+  ],
+  "summary": {
+    "en": "Thanks to faster networks and real-time sensor data, digital twins have become accurate, constantly updated copies of physical assets.",
+    "ko": "더 빠른 네트워크와 실시간 센서 데이터 덕분에 디지털 트윈은 물리적 자산의 정확하고 계속 업데이트되는 복사본이 되었다."
+  },
+  "writing": {
+    "en": "When sensors collect data from a connected device, the sensor data can be used to continuously update the digital twin.",
+    "ko": "연결된 기기로부터 센서가 데이터를 수집할 때, 그 센서 데이터는 디지털 트윈을 지속적으로 업데이트하는 데 사용될 수 있다."
+  },
+  "tip": "무관한 문장 문제는 ① 앞의 글에서 주제를 먼저 잡고, 각 문장에 '+'(주제 편)인지 '−'(반대·딴 얘기)인지 표시하세요. 이 글은 '디지털 트윈이 더 정확해진다(+)'인데 ④만 fails to capture(−)예요. 연결어도 확인하세요. Similarly 는 앞과 같은 방향일 때만 쓸 수 있어요. ④를 빼면 ③ → ⑤(For instance)가 바로 이어져요.",
+  "faq": [
+    [
+      "2026년 9월 고2 모의고사 영어 35번 정답은?",
+      "④예요. 디지털 트윈의 발전을 말하는 글에서 혼자 한계(감정적·문화적 요소를 담지 못함)를 말해요."
+    ],
+    [
+      "2026 9월 고2 35번은 어떤 유형인가요?",
+      "전체 흐름과 관계 없는 문장을 고르는 유형(2점)이에요."
+    ],
+    [
+      "digital twin 은 무엇인가요?",
+      "센서와 모델링으로 실제 자산이나 활동을 디지털로 똑같이 만든 복제본이에요."
+    ]
+  ]
+}

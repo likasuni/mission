@@ -1,0 +1,197 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 18,
+  "type": "목적",
+  "points": 2,
+  "answer": 3,
+  "topic": "학교 홍보 책자 인쇄 비용 문의",
+  "date": "2026-12-12",
+  "keywords": [
+    "2026년 9월 고2 모의고사 영어 18번",
+    "2026 9월 고2 영어 18번 해설",
+    "고2 9월 모의고사 18번 정답",
+    "2026 고2 9모 영어 18번",
+    "고2 모의고사 글의 목적",
+    "인쇄 비용 문의 편지",
+    "school promotional brochure 지문"
+  ],
+  "lead": "2026년 9월 고2 모의고사 영어 18번은 글의 목적을 묻는 문항이에요. 고등학교 교사가 인쇄 업체에 새 학교 홍보 책자를 만들 계획을 설명한 뒤 인쇄 비용이 얼마인지 묻는 편지라서 정답은 ③ '학교 홍보 책자 인쇄 비용을 문의하려고'예요.",
+  "flow": [
+    [
+      "자기 소개·상황",
+      "Pendington 고등학교 교사이고, 새 학교 홍보 책자를 준비하고 있다."
+    ],
+    [
+      "배경",
+      "디자인을 새로 하고 싶어 새 인쇄 업체를 알아보는 중인데, 이 업체의 디자인과 인쇄 형식이 잘 맞아 보인다."
+    ],
+    [
+      "구체적 조건",
+      "4쪽짜리 책자를 컬러로 500부 인쇄하려고 한다."
+    ],
+    [
+      "목적",
+      "진행하기 전에 비용이 얼마나 드는지 묻고 싶다. 예산과 일정을 정하는 데 도움이 된다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Before proceeding, we would like to ask you how much it would cost.",
+      "ko": "진행하기에 앞서, 비용이 얼마나 들지 여쭙고 싶습니다.",
+      "note": "근거 1. would like to ask 가 목적을 직접 밝혀요. how much it would cost = 인쇄 비용."
+    },
+    {
+      "en": "We intend to make a four-paged brochure and print 500 copies in full color.",
+      "ko": "저희는 4쪽짜리 책자를 만들어 컬러로 500부 인쇄하려고 합니다.",
+      "note": "근거 2. 견적을 받으려고 조건(쪽수·부수·컬러)을 알려 주는 문장이에요. 수량을 바꿔 달라는 말이 아니에요."
+    },
+    {
+      "en": "This will greatly help us in setting our budget and schedule more effectively.",
+      "ko": "이는 저희가 예산과 일정을 더 효과적으로 정하는 데 크게 도움이 될 것입니다.",
+      "note": "근거 3. 비용을 묻는 이유예요. 예산을 짜려고 가격을 알아보는 단계예요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "책자 인쇄 수량 변경을 요청하려고",
+      "ko": "인쇄 수량 변경 요청",
+      "why": "500 copies 는 처음 알리는 조건이에요. 이미 맡긴 수량을 바꾸는 내용이 아니에요."
+    },
+    {
+      "en": "디자인 업체 선정 기준을 공지하려고",
+      "ko": "업체 선정 기준 공지",
+      "why": "업체를 고르는 중이라는 말은 있지만 기준을 알리는 글이 아니에요. 한 업체에 보내는 문의예요."
+    },
+    {
+      "en": "학교 홍보 책자 인쇄 비용을 문의하려고",
+      "ko": "홍보 책자 인쇄 비용 문의",
+      "why": "정답. we would like to ask you how much it would cost 가 글의 목적이에요."
+    },
+    {
+      "en": "인쇄 마감 기한의 준수를 당부하려고",
+      "ko": "마감 기한 준수 당부",
+      "why": "schedule 이라는 단어는 나오지만 아직 계약 전이라 마감 기한 이야기는 없어요."
+    },
+    {
+      "en": "학교 설명회 참여를 독려하려고",
+      "ko": "학교 설명회 참여 독려",
+      "why": "학교 홍보 책자에서 떠올리기 쉬운 함정이에요. 설명회는 글에 없어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "consider + 동명사",
+      "ex": "we are considering working with a new printing company.",
+      "d": "consider 는 목적어로 동명사(-ing)를 써요. to work 는 안 돼요."
+    },
+    {
+      "t": "접속사 + 분사구문",
+      "ex": "While reviewing several options, we felt that ~",
+      "d": "While we were reviewing 에서 주어와 be동사가 빠진 꼴. 검토하는 주체가 we 라서 현재분사 reviewing."
+    },
+    {
+      "t": "seem + to부정사",
+      "ex": "your design style and printing formats seemed to suit our needs well.",
+      "d": "seem to V = ~하는 것처럼 보이다. 주어가 A and B 복수예요."
+    },
+    {
+      "t": "간접의문문 어순",
+      "ex": "we would like to ask you how much it would cost.",
+      "d": "ask A + 의문사절. 의문사(how much) + 주어(it) + 동사(would cost) 순서예요. how much would it cost 로 쓰면 틀려요."
+    },
+    {
+      "t": "help A in -ing",
+      "ex": "This will greatly help us in setting our budget and schedule more effectively.",
+      "d": "전치사 in 뒤라 동명사 setting. setting 의 목적어는 our budget and schedule."
+    }
+  ],
+  "vocab": [
+    [
+      "To whom it may concern",
+      "관계자분께"
+    ],
+    [
+      "currently",
+      "현재"
+    ],
+    [
+      "promotional",
+      "홍보의"
+    ],
+    [
+      "brochure",
+      "소책자"
+    ],
+    [
+      "overall",
+      "전반적인"
+    ],
+    [
+      "printing company",
+      "인쇄 업체"
+    ],
+    [
+      "review",
+      "검토하다"
+    ],
+    [
+      "option",
+      "선택지"
+    ],
+    [
+      "format",
+      "형식"
+    ],
+    [
+      "suit",
+      "~에 맞다"
+    ],
+    [
+      "intend to",
+      "~하려고 하다"
+    ],
+    [
+      "copy",
+      "(인쇄물) 부"
+    ],
+    [
+      "proceed",
+      "진행하다"
+    ],
+    [
+      "budget",
+      "예산"
+    ],
+    [
+      "assistance",
+      "도움"
+    ],
+    [
+      "look forward to",
+      "~을 기다리다"
+    ]
+  ],
+  "summary": {
+    "en": "A teacher writes to a printing company to ask how much it would cost to print a new school brochure.",
+    "ko": "한 교사가 새 학교 책자를 인쇄하는 데 비용이 얼마나 드는지 묻기 위해 인쇄 업체에 편지를 쓴다."
+  },
+  "writing": {
+    "en": "Before proceeding, we would like to ask you how much it would cost.",
+    "ko": "진행하기에 앞서, 비용이 얼마나 들지 여쭙고 싶습니다."
+  },
+  "tip": "목적 문제는 뒤쪽의 would like to, ask, request, hope 같은 표현을 먼저 찾으세요. 이 글은 앞부분이 모두 상황 설명이고, 'we would like to ask you how much it would cost' 한 문장이 목적이에요. 500 copies, schedule 같은 단어 하나로 만든 ①·④에 걸리지 마세요.",
+  "faq": [
+    [
+      "2026년 9월 고2 모의고사 영어 18번 정답은?",
+      "③ '학교 홍보 책자 인쇄 비용을 문의하려고'예요. 인쇄 업체에 비용이 얼마인지 묻는 편지예요."
+    ],
+    [
+      "2026 9월 고2 18번은 어떤 유형인가요?",
+      "글의 목적으로 가장 적절한 것을 고르는 유형(2점)이에요."
+    ],
+    [
+      "①번은 왜 틀렸나요?",
+      "500부는 견적을 받으려고 처음 알려 주는 조건이에요. 이미 정한 수량을 바꿔 달라는 내용은 없어요."
+    ]
+  ]
+}

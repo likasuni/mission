@@ -1,0 +1,201 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 19,
+  "type": "심경",
+  "points": 2,
+  "answer": 1,
+  "topic": "밴드 오디션 결과: 떨어진 줄 알았다가 합격 소식을 듣는다",
+  "date": "2026-12-12",
+  "keywords": [
+    "2026년 9월 고2 모의고사 영어 19번",
+    "2026 9월 고2 영어 19번 해설",
+    "고2 9월 모의고사 19번 정답",
+    "2026 고2 9모 영어 19번",
+    "고2 모의고사 심경 변화",
+    "disappointed delighted",
+    "A Happy Accident 지문"
+  ],
+  "lead": "2026년 9월 고2 모의고사 영어 19번은 'I'의 심경 변화를 묻는 문항이에요. 오디션에서 떨어진 줄 알고 눈물을 참던 'I'가, 우승한 밴드가 바로 자기 밴드였다는 걸 알고 기쁨에 차는 글이라 정답은 ① disappointed → delighted(실망한 → 기쁜)예요.",
+  "flow": [
+    [
+      "상황",
+      "숨을 헐떡이며 음악실에 뛰어 들어가니 부원들이 시무룩한 얼굴이고, Immy 가 고개를 젓는다."
+    ],
+    [
+      "앞 심경: 실망",
+      "의자에 주저앉는다. 오디션이 완벽했다고 믿었기에 마음이 무겁고 눈물을 참는다."
+    ],
+    [
+      "전환",
+      "우승 밴드 이름이 'A Happy Accident'라고 듣는데, 잠시 뒤 Immy 가 활짝 웃고 부원들이 환호한다. 그 밴드가 바로 우리다."
+    ],
+    [
+      "뒤 심경: 기쁨",
+      "늦게 와서 장난을 친 것. 기쁨으로 가득 차 서로 껴안고 심장이 흥분으로 뛴다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "My chest felt heavy as I asked, \"So, who won?\" I was holding back my tears.",
+      "ko": "\"그래서 누가 우승했어?\"라고 물으며 가슴이 무거웠다. 나는 눈물을 참고 있었다.",
+      "note": "근거 1. 앞 심경. 가슴이 무겁고 눈물을 참는다 = 실망(disappointed)."
+    },
+    {
+      "en": "I had truly believed we would make it; our audition had been flawless.",
+      "ko": "나는 정말로 우리가 해낼 거라고 믿었다. 우리 오디션은 완벽했으니까.",
+      "note": "근거 2. 믿었던 만큼 실망이 커요. 과거완료(had believed)라 '지금은 그 믿음이 깨졌다'는 느낌이에요."
+    },
+    {
+      "en": "I was filled with joy. We jumped up and hugged each other. My heart was racing with excitement.",
+      "ko": "나는 기쁨으로 가득 찼다. 우리는 벌떡 일어나 서로를 껴안았다. 내 심장은 흥분으로 뛰고 있었다.",
+      "note": "근거 3. 뒤 심경. joy, excitement = 기쁨(delighted)."
+    }
+  ],
+  "choices": [
+    {
+      "en": "disappointed → delighted",
+      "ko": "실망한 → 기쁜",
+      "why": "정답. 떨어진 줄 알고 눈물을 참다가(실망), 합격을 알고 기쁨에 차요."
+    },
+    {
+      "en": "nervous → indifferent",
+      "ko": "긴장한 → 무관심한",
+      "why": "결과를 이미 나쁘게 받아들인 상태라 긴장이 아니에요. 뒤는 무관심이 아니라 크게 기뻐해요."
+    },
+    {
+      "en": "confident → confused",
+      "ko": "자신 있는 → 혼란스러운",
+      "why": "오디션 때는 자신 있었지만 글의 첫 장면은 이미 낙담한 뒤예요. 'Wait, what?'의 놀람은 잠깐이고 끝은 기쁨이에요."
+    },
+    {
+      "en": "bored → thrilled",
+      "ko": "지루한 → 몹시 신난",
+      "why": "뒤는 비슷하지만 앞이 틀려요. 숨차게 뛰어와 눈물을 참는 장면은 지루함이 아니에요."
+    },
+    {
+      "en": "proud → embarrassed",
+      "ko": "자랑스러운 → 당황한",
+      "why": "앞뒤가 모두 맞지 않아요. 장난에 속았지만 창피해하지 않고 함께 기뻐해요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "분사구문 (동시 동작)",
+      "ex": "I ran into the music room, breathing heavily.",
+      "d": "뛰어 들어가면서 동시에 숨을 헐떡였다. 주어 I 가 숨을 쉬는 주체라 현재분사 breathing."
+    },
+    {
+      "t": "과거완료",
+      "ex": "I had truly believed we would make it; our audition had been flawless.",
+      "d": "음악실에 들어온 시점(과거)보다 더 앞선 일이라 had p.p. make it = 해내다, 합격하다."
+    },
+    {
+      "t": "접속사 as (~하면서)",
+      "ex": "My chest felt heavy as I asked, \"So, who won?\"",
+      "d": "as 가 동시 동작을 나타내요. feel + 형용사(heavy)도 함께 봐 두세요."
+    },
+    {
+      "t": "과거분사 수식",
+      "ex": "A band called A Happy Accident",
+      "d": "'~라고 불리는' 밴드. 밴드가 이름으로 '불리는' 쪽이라 과거분사 called."
+    },
+    {
+      "t": "be filled with / race with",
+      "ex": "I was filled with joy. / My heart was racing with excitement.",
+      "d": "be filled with = ~으로 가득 차다. with + 감정 명사로 이유를 나타내요."
+    }
+  ],
+  "vocab": [
+    [
+      "breathe heavily",
+      "숨을 헐떡이다"
+    ],
+    [
+      "long face",
+      "시무룩한 얼굴"
+    ],
+    [
+      "shake one's head",
+      "고개를 젓다"
+    ],
+    [
+      "sink into",
+      "~에 주저앉다"
+    ],
+    [
+      "make it",
+      "해내다, 성공하다"
+    ],
+    [
+      "audition",
+      "오디션"
+    ],
+    [
+      "flawless",
+      "완벽한, 흠 없는"
+    ],
+    [
+      "hold back",
+      "(눈물을) 참다"
+    ],
+    [
+      "calmly",
+      "차분하게"
+    ],
+    [
+      "spread across",
+      "~에 번지다"
+    ],
+    [
+      "cheer",
+      "환호하다"
+    ],
+    [
+      "play a joke on",
+      "~에게 장난치다"
+    ],
+    [
+      "be filled with",
+      "~으로 가득 차다"
+    ],
+    [
+      "race",
+      "(심장이) 빠르게 뛰다"
+    ],
+    [
+      "disappointed",
+      "실망한"
+    ],
+    [
+      "delighted",
+      "기쁜"
+    ],
+    [
+      "indifferent",
+      "무관심한"
+    ]
+  ],
+  "summary": {
+    "en": "The narrator felt disappointed thinking the band had failed the audition, but became delighted on learning that they had actually won.",
+    "ko": "화자는 밴드가 오디션에서 떨어졌다고 생각해 실망했지만, 사실은 우승했다는 것을 알고 기뻐했다."
+  },
+  "writing": {
+    "en": "I had truly believed we would make it; our audition had been flawless.",
+    "ko": "나는 정말로 우리가 해낼 거라고 믿었다. 우리 오디션은 완벽했으니까."
+  },
+  "tip": "심경 변화는 앞부분과 끝부분의 감정 표현만 따로 표시하세요. 앞: sank into a chair, chest felt heavy, holding back my tears → 실망. 끝: filled with joy, racing with excitement → 기쁨. 중간의 'Wait, what?'(놀람)은 지나가는 감정이라 ③ confused 로 가면 안 돼요.",
+  "faq": [
+    [
+      "2026년 9월 고2 모의고사 영어 19번 정답은?",
+      "① disappointed → delighted(실망한 → 기쁜)예요."
+    ],
+    [
+      "2026 9월 고2 19번은 어떤 유형인가요?",
+      "글에 드러난 'I'의 심경 변화를 고르는 유형(2점)이에요."
+    ],
+    [
+      "③ confident → confused 는 왜 틀렸나요?",
+      "글이 시작될 때 이미 떨어졌다고 생각해 낙담한 상태이고, 마지막 감정은 혼란이 아니라 기쁨이에요."
+    ]
+  ]
+}

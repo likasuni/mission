@@ -1,0 +1,209 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 33,
+  "type": "빈칸",
+  "points": 3,
+  "answer": 1,
+  "topic": "애도(grief)의 두 가지 힘: 슬픔과 행동의 동기",
+  "date": "2026-12-13",
+  "keywords": [
+    "2026년 9월 고2 모의고사 영어 33번",
+    "2026 9월 고2 영어 33번 해설",
+    "고2 9월 모의고사 33번 정답",
+    "2026 고2 9모 영어 33번",
+    "고2 모의고사 빈칸 추론 3점",
+    "grief work 지문",
+    "grieving our losses"
+  ],
+  "lead": "2026년 9월 고2 모의고사 영어 33번은 3점 빈칸 추론 문항이에요. 애도는 상실의 슬픔을 존중하면서 동시에 남은 것에 대한 사랑과 헌신을 키우고 피해를 고치려는 욕구까지 만든다는 글이라, 빈칸에는 ① make us both very sad and very motivated to act(우리를 매우 슬프게도, 행동하도록 강하게 동기 부여하게도 한다)가 들어가요.",
+  "flow": [
+    [
+      "주제",
+      "심리학 이론들은 상실을 애도하는 것이 중요하다는 데 동의한다."
+    ],
+    [
+      "기능 1",
+      "애도는 우리와 타인의 연약함·덧없음·죽음을 직시하게 하고, 큰 상실 뒤 삶의 에너지를 회복하게 한다."
+    ],
+    [
+      "기능 2",
+      "애도 작업은 상실과 슬픔을 존중하는 한편 자기 변화와 삶의 지속을 위한 바탕을 마련한다."
+    ],
+    [
+      "전개",
+      "잃은 것을 애도하면 남은 것에 대한 사랑과 헌신이 강해지고, 피해를 고치거나 보상하려는 욕구가 생길 수 있다."
+    ],
+    [
+      "빈칸(결론)",
+      "애도는 우리를 매우 슬프게 만들면서 동시에 행동하도록 강하게 동기를 부여할 수 있다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Grief work honours the loss, the sadness and the experience of diminishment or absence, while also setting up the ground for self-transformation and the continuation of life.",
+      "ko": "애도 작업은 상실, 슬픔, 그리고 위축이나 부재의 경험을 존중하는 한편, 자기 변화와 삶의 지속을 위한 기반을 마련하기도 한다.",
+      "note": "근거 1. while also 로 두 면을 나란히 말해요. 슬픔(sad) + 앞으로 나아감(motivated)."
+    },
+    {
+      "en": "In time this may build a desire to make good from the loss by repairing as many damages as we can and/or compensating for them.",
+      "ko": "시간이 지나면 이것은 할 수 있는 한 많은 피해를 고치고/고치거나 보상함으로써 상실로부터 이로움을 만들어 내려는 욕구를 형성할 수도 있다.",
+      "note": "근거 2. 빈칸 바로 앞. a desire to ~ = 행동하려는 동기(motivated to act)."
+    },
+    {
+      "en": "it supports us to both face into our own and others' vulnerability, transience and mortality, and to repair life energy after significant loss.",
+      "ko": "그것은 우리 자신과 타인의 연약함, 덧없음, 죽음을 직시하는 것도, 중대한 상실 이후 삶의 에너지를 회복하는 것도 지원한다.",
+      "note": "근거 3. both A and B 구조가 선택지 ①의 both very sad and very motivated 와 같은 틀이에요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "make us both very sad and very motivated to act",
+      "ko": "우리를 매우 슬프게도, 행동하도록 강하게 동기 부여하게도 한다",
+      "why": "정답. 슬픔을 존중하는 면과 피해를 고치려는 욕구를 만드는 면을 둘 다 담았어요."
+    },
+    {
+      "en": "cause us to underestimate the importance of loss",
+      "ko": "상실의 중요성을 과소평가하게 한다",
+      "why": "반대예요. 애도는 상실을 존중한다(honours the loss)고 했어요."
+    },
+    {
+      "en": "prevent any possibility of personal growth and change",
+      "ko": "개인의 성장과 변화의 가능성을 막는다",
+      "why": "반대예요. 자기 변화(self-transformation)의 바탕을 마련한다고 했어요."
+    },
+    {
+      "en": "help us self-reflect and distance ourselves from others",
+      "ko": "자기 성찰을 돕고 타인과 거리를 두게 한다",
+      "why": "뒷부분이 틀려요. 남은 것에 대한 사랑과 헌신이 강해진다고 했으니 멀어지는 게 아니에요."
+    },
+    {
+      "en": "ensure that we won't experience the same hardship again",
+      "ko": "같은 고난을 다시 겪지 않도록 보장한다",
+      "why": "상실을 다시 겪지 않는다는 보장은 글에 없어요. 연약함과 죽음을 직시하게 한다고 했어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "agree on + 동명사",
+      "ex": "agree on the importance of grieving our losses",
+      "d": "전치사 of 뒤라 동명사 grieving. from A through to B = A 에서 B 에 이르기까지."
+    },
+    {
+      "t": "형용사구 후치 수식",
+      "ex": "a dynamic emotional process essential to consciousness",
+      "d": "process (which is) essential to ~. 형용사 뒤에 딸린 말이 있으면 명사 뒤에서 꾸며요."
+    },
+    {
+      "t": "both A and B (to부정사 병렬)",
+      "ex": "to both face into ... mortality, and to repair life energy",
+      "d": "A 와 B 자리에 to부정사가 나란히 와요. 사이가 길어도 and to repair 를 찾아 묶으세요."
+    },
+    {
+      "t": "while + 분사구문",
+      "ex": "while also setting up the ground for self-transformation",
+      "d": "while it also sets up 을 줄인 꼴. 주어가 Grief work 로 같아서 생략됐어요."
+    },
+    {
+      "t": "by + 동명사 병렬 / as ~ as 주어 can",
+      "ex": "by repairing as many damages as we can and/or compensating for them",
+      "d": "by 뒤 repairing 과 compensating 이 병렬. as many ~ as we can = 할 수 있는 한 많은."
+    }
+  ],
+  "vocab": [
+    [
+      "grieve",
+      "애도하다, 슬퍼하다"
+    ],
+    [
+      "grief",
+      "애도, 깊은 슬픔"
+    ],
+    [
+      "collective",
+      "집단적인"
+    ],
+    [
+      "dynamic",
+      "역동적인"
+    ],
+    [
+      "consciousness",
+      "의식"
+    ],
+    [
+      "vulnerability",
+      "연약함"
+    ],
+    [
+      "transience",
+      "덧없음"
+    ],
+    [
+      "mortality",
+      "죽을 운명, 죽음"
+    ],
+    [
+      "significant",
+      "중대한"
+    ],
+    [
+      "honour",
+      "존중하다, 기리다"
+    ],
+    [
+      "diminishment",
+      "위축, 줄어듦"
+    ],
+    [
+      "absence",
+      "부재"
+    ],
+    [
+      "transformation",
+      "변화, 변신"
+    ],
+    [
+      "devotion",
+      "헌신"
+    ],
+    [
+      "compassion",
+      "연민"
+    ],
+    [
+      "commitment",
+      "헌신, 전념"
+    ],
+    [
+      "compensate for",
+      "~을 보상하다"
+    ],
+    [
+      "motivated",
+      "동기가 부여된"
+    ]
+  ],
+  "summary": {
+    "en": "Grieving a loss not only lets us feel deep sadness but also motivates us to repair the damage and care for what remains.",
+    "ko": "상실을 애도하는 것은 깊은 슬픔을 느끼게 할 뿐 아니라 피해를 고치고 남은 것을 돌보도록 동기를 부여한다."
+  },
+  "writing": {
+    "en": "When we grieve for what is lost, it clears the way towards a strengthening of love and commitment for what remains.",
+    "ko": "우리가 잃어버린 것을 애도할 때, 그것은 남아 있는 것에 대한 사랑과 헌신을 강화하는 길을 열어 준다."
+  },
+  "tip": "빈칸이 글의 맨 끝이면 글 전체의 결론이에요. 이 글은 처음부터 끝까지 '슬픔 + 앞으로 나아감' 두 면을 짝으로 말해요(both A and B / while also / for what is lost ~ for what remains). 두 면을 다 담은 선택지는 ①뿐이에요. ②③은 한쪽을 부정하고, ④는 distance 가 글과 반대예요.",
+  "faq": [
+    [
+      "2026년 9월 고2 모의고사 영어 33번 정답은?",
+      "① make us both very sad and very motivated to act 예요. 애도는 슬픔과 행동의 동기를 함께 준다는 내용이에요."
+    ],
+    [
+      "2026 9월 고2 33번은 어떤 유형인가요?",
+      "빈칸에 들어갈 말을 고르는 빈칸 추론 유형(3점)이에요."
+    ],
+    [
+      "grief work 는 무슨 뜻인가요?",
+      "애도 작업. 상실을 충분히 슬퍼하고 받아들이는 심리적 과정을 말해요."
+    ]
+  ]
+}

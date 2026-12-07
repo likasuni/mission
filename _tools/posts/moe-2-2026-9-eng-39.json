@@ -1,0 +1,217 @@
+{
+  "exam": "moe-2-2026-9",
+  "n": 39,
+  "type": "문장 삽입",
+  "points": 2,
+  "answer": 3,
+  "topic": "조직 내 배제: 적응하지 못하면 배제가 더 커진다",
+  "date": "2026-12-14",
+  "keywords": [
+    "2026년 9월 고2 모의고사 영어 39번",
+    "2026 9월 고2 영어 39번 해설",
+    "고2 9월 모의고사 39번 정답",
+    "2026 고2 9모 영어 39번",
+    "고2 모의고사 문장 삽입",
+    "organizational exclusion 지문",
+    "주어진 문장 위치"
+  ],
+  "lead": "2026년 9월 고2 모의고사 영어 39번은 문장 삽입 문항이에요. 주어진 문장은 'However, 집단에 적응하지 못하면 더 많은 배제를 겪을 수 있다'예요. 적응하려는 사람은 배제될 가능성이 줄어든다는 문장 뒤, 배제된 사람의 기여가 줄어든다는 문장 앞인 ③에 들어가요.",
+  "flow": [
+    [
+      "문제 제기",
+      "배제는 조직 심리학자들이 간과하는 상태라서 예방 조치가 취해지지 않을 수 있다."
+    ],
+    [
+      "반응",
+      "사람들은 위협받는 기본 욕구를 강화하려고 노력하며 조직 내 배제에 반응한다."
+    ],
+    [
+      "긍정적 경우",
+      "긍정적인 사회적 행동은 소속감과 자기 존중을 키우고, 적응하려는 사람은 배제될 가능성이 줄어든다."
+    ],
+    [
+      "주어진 문장 (③)",
+      "그러나 집단에 적응하지 못하면 더 많은 배제에 직면할 수 있다."
+    ],
+    [
+      "부정적 결과",
+      "배제된 사람이 소통과 사회 활동에서 멀어지면 조직에 대한 기여가 줄고, 배제는 더 늘어 성과에 나쁜 영향을 준다."
+    ],
+    [
+      "결론",
+      "조직 내 배제에 대한 예방 조치가 필요하다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "However, individuals may be faced with more exclusion when they cannot adapt to a group.",
+      "ko": "그러나 개인들이 집단에 적응하지 못할 때 그들은 더 많은 배제를 직면하게 될 수도 있다.",
+      "note": "주어진 문장. However 로 방향이 바뀌어요. 앞에는 적응하는 경우(배제 감소), 뒤에는 배제가 커지는 경우가 와야 해요."
+    },
+    {
+      "en": "The likelihood that individuals who try to adapt to positive social behaviors will experience organizational exclusion decreases.",
+      "ko": "긍정적인 사회적 행동에 적응하려고 노력하는 개인들이 조직 내 배제를 경험할 가능성은 낮아진다.",
+      "note": "③ 앞 문장. try to adapt → 배제 감소. 주어진 문장의 cannot adapt → more exclusion 과 정확히 맞서요."
+    },
+    {
+      "en": "When excluded individuals grow away from communication and social activities, their contribution to the organization they are in may decrease.",
+      "ko": "배제된 개인들이 의사소통 및 사회 활동과 멀어질 때, 그들이 속한 조직에 대한 기여도는 감소할 수도 있다.",
+      "note": "③ 뒤 문장. excluded individuals(배제된 개인들)는 주어진 문장에서 배제를 겪은 사람들을 받아요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① Individuals react to organizational exclusion by trying to strengthen their basic needs, which are threatened. ( ① )",
+      "ko": "배제에 대한 반응 뒤",
+      "why": "아직 적응에 관한 이야기가 나오기 전이에요. However 로 뒤집을 내용이 없어요."
+    },
+    {
+      "en": "② Positive social behaviors develop belonging and selfrespect. ( ② )",
+      "ko": "긍정적 사회 행동의 효과 뒤",
+      "why": "②와 그 뒤 문장은 둘 다 긍정적 행동의 효과라 붙어 있어야 해요. 사이에 끼면 흐름이 끊겨요."
+    },
+    {
+      "en": "③ The likelihood that individuals who try to adapt to positive social behaviors will experience organizational exclusion decreases. ( ③ )",
+      "ko": "적응하면 배제 가능성 감소 뒤",
+      "why": "정답. 적응하면 배제가 줄어든다 → (However) 적응 못 하면 배제가 늘어난다 → 배제된 사람은 기여가 준다."
+    },
+    {
+      "en": "④ When excluded individuals grow away from communication and social activities, their contribution to the organization they are in may decrease. ( ④ )",
+      "ko": "배제된 개인의 기여 감소 뒤",
+      "why": "뒤 문장의 this situation 은 기여가 줄어드는 상황을 바로 받아야 해요. 사이에 끼면 this 가 가리키는 것이 달라져요."
+    },
+    {
+      "en": "⑤ When this situation is not avoided, exclusion increases even more and strongly affects the performance of the employee in a negative way. ( ⑤ )",
+      "ko": "배제가 더 커지는 결과 뒤",
+      "why": "이미 배제가 훨씬 더 늘어난다(even more)고 말한 뒤라 순서가 늦어요. 뒤는 결론 문장이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "수동태 be ignored by",
+      "ex": "Exclusion is a state that is ignored by the organization psychologists.",
+      "d": "주격 관계대명사 that + 수동태. 배제가 간과되는 쪽이에요."
+    },
+    {
+      "t": "by + 동명사 / 계속적 용법 which",
+      "ex": "by trying to strengthen their basic needs, which are threatened",
+      "d": "by -ing = ~함으로써. which 의 선행사는 복수 needs 라 are."
+    },
+    {
+      "t": "동격 that + 긴 주어의 수 일치",
+      "ex": "The likelihood that individuals who try to adapt ... will experience organizational exclusion decreases.",
+      "d": "주어는 The likelihood, 동사는 맨 끝의 decreases. that 절은 likelihood 의 내용을 말하는 동격절이고, 그 안에 who 절이 또 들어 있어요. 내신 수 일치 단골이에요."
+    },
+    {
+      "t": "be faced with",
+      "ex": "individuals may be faced with more exclusion when they cannot adapt to a group.",
+      "d": "be faced with = ~에 직면하다. face 를 능동으로 쓰면 전치사 없이 face more exclusion."
+    },
+    {
+      "t": "목적격 관계대명사 생략",
+      "ex": "their contribution to the organization they are in may decrease.",
+      "d": "the organization (which) they are in. 전치사 in 의 목적어가 빠져 있어요."
+    }
+  ],
+  "vocab": [
+    [
+      "exclusion",
+      "배제"
+    ],
+    [
+      "state",
+      "상태"
+    ],
+    [
+      "ignore",
+      "간과하다, 무시하다"
+    ],
+    [
+      "precaution",
+      "예방 조치"
+    ],
+    [
+      "regarding",
+      "~에 관한"
+    ],
+    [
+      "organizational",
+      "조직의"
+    ],
+    [
+      "react to",
+      "~에 반응하다"
+    ],
+    [
+      "strengthen",
+      "강화하다"
+    ],
+    [
+      "threaten",
+      "위협하다"
+    ],
+    [
+      "belonging",
+      "소속감"
+    ],
+    [
+      "self-respect",
+      "자기 존중"
+    ],
+    [
+      "likelihood",
+      "가능성"
+    ],
+    [
+      "adapt to",
+      "~에 적응하다"
+    ],
+    [
+      "be faced with",
+      "~에 직면하다"
+    ],
+    [
+      "grow away from",
+      "~에서 멀어지다"
+    ],
+    [
+      "contribution",
+      "기여"
+    ],
+    [
+      "avoid",
+      "피하다"
+    ],
+    [
+      "affect",
+      "영향을 미치다"
+    ],
+    [
+      "performance",
+      "성과"
+    ]
+  ],
+  "summary": {
+    "en": "People who adapt through positive social behaviors are less likely to be excluded, but those who cannot adapt face more exclusion, which hurts their performance.",
+    "ko": "긍정적인 사회적 행동으로 적응하는 사람은 배제될 가능성이 낮지만, 적응하지 못하는 사람은 더 많은 배제를 겪고 이는 성과를 해친다."
+  },
+  "writing": {
+    "en": "The likelihood that individuals who try to adapt to positive social behaviors will experience organizational exclusion decreases.",
+    "ko": "긍정적인 사회적 행동에 적응하려고 노력하는 개인들이 조직 내 배제를 경험할 가능성은 낮아진다."
+  },
+  "tip": "주어진 문장이 However 로 시작하면 '앞과 반대'인 자리를 찾으세요. 주어진 문장의 cannot adapt / more exclusion 과 짝이 되는 말은 ③ 앞의 try to adapt / exclusion decreases 예요. 그리고 ③ 뒤에서 처음으로 excluded individuals 라는 말이 나와요. 긍정(+)에서 부정(−)으로 넘어가는 경계가 ③이에요.",
+  "faq": [
+    [
+      "2026년 9월 고2 모의고사 영어 39번 정답은?",
+      "③이에요. 적응하려는 사람은 배제될 가능성이 줄어든다는 문장 뒤에 들어가요."
+    ],
+    [
+      "2026 9월 고2 39번은 어떤 유형인가요?",
+      "주어진 문장이 들어가기에 가장 적절한 곳을 고르는 문장 삽입 유형이에요."
+    ],
+    [
+      "④에 넣으면 왜 안 되나요?",
+      "④ 뒤 문장의 this situation 이 기여가 줄어드는 상황을 바로 받아야 해서, 그 사이에 다른 문장이 끼면 흐름이 끊겨요."
+    ]
+  ]
+}
