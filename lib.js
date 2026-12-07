@@ -185,7 +185,7 @@ function recentComments() {
     const all = cache || [];
     const reqs = all.filter(isReq);
     const cnt = k => k === 'all' ? reqs.length : reqs.filter(c => gradeOf(c) === k).length;
-    const chips = [['all', '전체'], ['1', '고1'], ['2', '고2'], ['3', '고3'], ['b', '부교재'], ['e', '기타']].filter(([k]) => k === 'all' || k === 'e' || cnt(k))  // '기타'는 0개여도 보여 줌 (요청할 수 있다는 걸 알리게)
+    const chips = [['all', '전체'], ['1', '고1'], ['2', '고2'], ['3', '고3'], ['b', '부교재']].filter(([k]) => k === 'all' || cnt(k))  // '기타' 칩은 뺌 (2026-12-07 원장님: 단어는 위 '모의고사 단어' 버튼으로)
       .map(([k, t]) => `<button class="rq-chip${gf === k ? ' on' : ''}" data-g="${k}">${t} <small>${cnt(k)}</small></button>`).join('');
     const rf = reqs.filter(c => gf === 'all' || gradeOf(c) === gf);
     // 두 칸 (블로그 위젯과 같게): 만드는 중(진행 중) · 받을 수 있어요(준비 완료 → 카톡 발송), 줄마다 상태 뱃지
