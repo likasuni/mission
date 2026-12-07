@@ -50,6 +50,8 @@
 <div class="push-ask gt-push" id="pa" style="display:none"><span>새 회차 해설이 올라오면 알려 드릴까요?</span><button type="button" class="btn btn-navy btn-sm push-btn">알림 켜기</button></div>
 </div>
 
+<!-- 광고 1개: '이어서 공부하기'가 보일 때만 그 아래에 (PDF 열기 버튼 바로 밑에는 두지 않음, 2026-12-08) -->
+<div class="ad-slot gt-ad" id="gt-ad" style="display:none"></div>
 
 <div class="card">
 <h3>다른 자료도 둘러보기</h3>
@@ -143,6 +145,12 @@
     document.getElementById('links').innerHTML = html;
     if (sub) document.getElementById('next-sub').textContent = sub;
     document.getElementById('next').style.display = '';
+    var ad = document.getElementById('gt-ad');
+    if (ad && !ad.firstChild) {
+      ad.style.display = '';
+      ad.innerHTML = '<ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3951386769813957" data-ad-slot="8157681795" data-ad-format="auto" data-full-width-responsive="true"></ins>';
+      try { (window.adsbygoogle = window.adsbygoogle || []).push({}); } catch (e) {}
+    }
   }
   document.addEventListener('click', function (e) {
     var a = e.target.closest && e.target.closest('a[data-go]');
