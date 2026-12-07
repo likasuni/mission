@@ -1,0 +1,289 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 41,
+  "n2": 42,
+  "type": "장문 (제목·어휘)",
+  "points": 2,
+  "topic": "위협받는 석유: 엔진 효율과 연료전지 기술이 바꾸는 에너지 지형",
+  "date": "2026-12-24",
+  "lead": "2026년 6월 고2 모의고사 영어 41~42번은 석유와 자동차 기술을 다룬 장문이에요. 엔진 효율이 높아지고 연료전지 기술에 돌파구가 생기면 석유 가격이 급락할 수 있어서, 석유 회사와 산유국이 다른 수입원을 찾고 있다는 글이에요. 41번 제목은 ① Oil Under Threat: Innovation Reshapes the Energy Landscape, 42번은 (e) exclude 를 develop 으로 고쳐야 해서 ⑤예요.",
+  "flow": [
+    [
+      "전제",
+      "석유의 주요 소비자는 운송이다. 지난 30여 년 동안 내연기관 기술에 무슨 일이 있었는지 보자."
+    ],
+    [
+      "효율",
+      "석유가 비싸서 오늘날 자동차 엔진은 1972년보다 연료 소모에서 훨씬 효율적이고 오염도 훨씬 적다."
+    ],
+    [
+      "연료전지",
+      "석유 가격이 더 오르면 연료전지 기술이 또 한 번 탄력을 받는다. 대형 자동차 회사들은 이미 시제품을 만들었고 가격을 낮추려 경쟁 중이다."
+    ],
+    [
+      "가정",
+      "연료전지 기술에 돌파구가 생기면 석유 가격은 급락하고, 석유 회사와 OPEC 산유국은 많은 수입을 잃게 된다."
+    ],
+    [
+      "대응",
+      "이 위협이 실재하기 때문에 생산자들은 대체 수입원을 찾는다. 석유 메이저는 에너지 기업이 되었고 OPEC 국가들은 다른 산업을 개발하려 한다."
+    ]
+  ],
+  "tip": "장문 제목은 두 단락을 한 줄씩 줄여 붙이면 돼요. 첫 단락: 엔진 효율·연료전지 기술(혁신). 둘째 단락: 석유 가격 급락 위협과 생산자들의 변신(석유가 위협받고 에너지 지형이 바뀜). 둘을 합친 것이 ①이에요. 어휘는 같은 문장 안에서 and 로 묶인 앞부분과 방향을 맞춰 보세요. 석유 메이저가 사업을 다각화했다(diversified)고 했으니, OPEC 국가들도 다른 산업을 '배제'가 아니라 '개발'해야 대체 수입원을 찾는다는 앞 문장과 맞아요.",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 41~42번",
+    "2026 6월 고2 영어 41~42번 해설",
+    "고2 6월 모의고사 41번 정답",
+    "고2 6월 모의고사 42번 정답",
+    "2026 고2 6모 영어 41번",
+    "2026 고2 6모 영어 42번",
+    "fuel cell technology 지문",
+    "고2 모의고사 장문 독해"
+  ],
+  "qs": [
+    {
+      "n": 41,
+      "type": "제목",
+      "points": 2,
+      "answer": 1,
+      "evidence": [
+        {
+          "en": "Because oil is expensive, car engines today are far more efficient in their consumption of fuel (and far less polluting) than they were in 1972.",
+          "ko": "석유가 비싸기 때문에, 오늘날 자동차 엔진들은 1972년에 그랬던 것보다 연료 소모에 있어서 훨씬 더 효율적이다(그리고 오염도 훨씬 더 적다).",
+          "note": "기술 혁신의 첫 번째 모습이에요. 제목의 Innovation 과 연결돼요."
+        },
+        {
+          "en": "Imagine now if there is a breakthrough in fuel cell technology. What would happen to oil prices? They would fall dramatically",
+          "ko": "이제 연료전지 기술에 획기적인 발전이 있다고 상상해 보자. 무슨 일이 석유 가격들에 일어날까? 그것들은 급락할 것이다",
+          "note": "혁신이 석유를 위협한다는 내용이에요. 제목의 Oil Under Threat."
+        },
+        {
+          "en": "The fact that this threat is real is driving the producers to look for alternative sources of income.",
+          "ko": "이 위협이 실재한다는 사실은 생산자들이 대체 수입원들을 찾도록 몰아가고 있다.",
+          "note": "threat 가 그대로 나와요. 석유 회사가 에너지 기업으로 바뀌는 것이 Reshapes the Energy Landscape 예요."
+        }
+      ],
+      "choices": [
+        {
+          "en": "Oil Under Threat: Innovation Reshapes the Energy Landscape",
+          "ko": "위협받는 석유: 혁신이 에너지 지형을 다시 짠다",
+          "why": "정답. 엔진 효율·연료전지 기술(혁신) 때문에 석유가 위협받고, 생산자들이 에너지 기업으로 변신한다는 글 전체를 담았어요."
+        },
+        {
+          "en": "Suppliers' Strategies Overwhelmed by Consumer Power",
+          "ko": "소비자의 힘에 압도된 공급자의 전략",
+          "why": "석유를 위협하는 것은 소비자의 힘이 아니라 기술 혁신이에요."
+        },
+        {
+          "en": "Lost Compass in the Jungle of Energy Competition",
+          "ko": "에너지 경쟁의 정글에서 잃어버린 나침반",
+          "why": "생산자들은 길을 잃은 게 아니라 다각화라는 분명한 방향으로 움직이고 있어요."
+        },
+        {
+          "en": "Competition for Efficiency Harms Product Quality",
+          "ko": "효율 경쟁이 제품의 질을 해친다",
+          "why": "글과 반대예요. 엔진은 더 효율적이고 오염도 적어졌어요."
+        },
+        {
+          "en": "Common Cycle: How Oil Prices Go Up and Down",
+          "ko": "흔한 순환: 석유 가격은 어떻게 오르내리는가",
+          "why": "가격이 오르내리는 원리를 설명하는 글이 아니에요. 가격 급락은 기술 돌파구를 가정한 결과로만 나와요."
+        }
+      ]
+    },
+    {
+      "n": 42,
+      "type": "어휘",
+      "points": 2,
+      "answer": 5,
+      "evidence": [
+        {
+          "en": "The 'oil majors' have diversified and are now more energy companies than oil companies these days and the OPEC countries are urgently attempting to (e) exclude other industries.",
+          "ko": "'석유 메이저들'은 사업을 다각화하여 오늘날에는 석유 회사라기보다 에너지 기업들이 되었으며, OPEC 국가들은 다른 산업들을 (e) 배제하고자 긴급하게 시도하는 중이다.",
+          "note": "석유 메이저가 다각화했다면 OPEC 국가들도 같은 방향이어야 해요. 다른 산업을 배제하면 석유에만 더 기대게 돼요. exclude → develop(개발하다)."
+        },
+        {
+          "en": "The fact that this threat is real is driving the producers to look for (d) alternative sources of income.",
+          "ko": "이 위협이 실재한다는 사실은 생산자들이 (d) 대체 수입원들을 찾도록 몰아가고 있다.",
+          "note": "대체 수입원을 찾는다고 했으니 다른 산업을 키워야 해요. (d) alternative 는 적절하고, (e)가 이 문장과 어긋나요."
+        },
+        {
+          "en": "oil companies and OPEC oil producers would stand to (c) lose much income.",
+          "ko": "석유 회사들과 OPEC 산유국들은 막대한 수입을 (c) 잃게 될 것이다.",
+          "note": "석유 가격이 급락하면 수입이 줄어요. (c) lose 는 적절해요."
+        }
+      ],
+      "choices": [
+        {
+          "en": "(a) efficient",
+          "ko": "효율적인",
+          "why": "적절. 석유가 비싸니 엔진은 연료를 덜 쓰는 쪽, 곧 더 효율적으로 발전했어요."
+        },
+        {
+          "en": "(b) receive",
+          "ko": "받다",
+          "why": "적절. 석유 가격이 더 오르면 연료전지 기술이 또 한 번 탄력(momentum)을 받아요."
+        },
+        {
+          "en": "(c) lose",
+          "ko": "잃다",
+          "why": "적절. 석유 가격이 급락하면 석유 회사와 산유국은 수입을 잃어요."
+        },
+        {
+          "en": "(d) alternative",
+          "ko": "대체의",
+          "why": "적절. 석유 수입이 위협받으니 다른 수입원을 찾아요."
+        },
+        {
+          "en": "(e) exclude",
+          "ko": "배제하다 → develop(개발하다)",
+          "why": "정답(부적절). 대체 수입원을 찾고 사업을 다각화하는 문맥이라 다른 산업을 배제하는 게 아니라 개발해야 해요."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "t": "간접의문문 / 현재완료",
+      "ex": "But consider what has happened over the last 30 years or so to the technology involved in producing the internal combustion engine.",
+      "d": "what 이 주어인 간접의문문이라 바로 동사 has happened. involved in ~ 은 technology 를 꾸미는 과거분사예요."
+    },
+    {
+      "t": "비교급 강조 far / 대동사 were",
+      "ex": "car engines today are far more efficient in their consumption of fuel (and far less polluting) than they were in 1972.",
+      "d": "far 는 비교급 강조(much, even, a lot 과 같음). very 는 쓸 수 없어요. were 뒤에 efficient 가 생략됐어요."
+    },
+    {
+      "t": "not anything like / 대명사 those",
+      "ex": "The cars that Asia buys tomorrow will certainly not be anything like those Americans use today.",
+      "d": "those = the cars. those 뒤에 목적격 관계대명사가 생략됐어요. 주어 The cars 에 맞춰 복수 those."
+    },
+    {
+      "t": "강조의 does / 조건절 현재시제",
+      "ex": "if the price of oil does rise much further then fuel cell technology (which produces energy from water!) will receive yet another momentum.",
+      "d": "does rise = 정말로 오른다면. 조건 부사절이라 미래의 일도 현재시제. which 는 주격 관계대명사."
+    },
+    {
+      "t": "가정법 과거 / stand to V",
+      "ex": "They would fall dramatically — signalling much less demand than supply — and oil companies and OPEC oil producers would stand to lose much income.",
+      "d": "앞의 Imagine ~ 에 이어 would 로 가정의 결과를 말해요. signalling 은 분사구문. stand to V = ~하게 될 처지이다."
+    },
+    {
+      "t": "동격 that + 단수 동사 / drive + 목적어 + to부정사",
+      "ex": "The fact that this threat is real is driving the producers to look for alternative sources of income.",
+      "d": "that 절은 The fact 의 내용을 말하는 동격절(완전한 절). 주어 The fact 에 맞춰 is driving. drive A to V = A 가 ~하도록 몰아가다."
+    }
+  ],
+  "vocab": [
+    [
+      "consumer",
+      "소비자"
+    ],
+    [
+      "transport",
+      "운송"
+    ],
+    [
+      "internal combustion engine",
+      "내연기관"
+    ],
+    [
+      "efficient",
+      "효율적인"
+    ],
+    [
+      "consumption",
+      "소비, 소모"
+    ],
+    [
+      "polluting",
+      "오염시키는"
+    ],
+    [
+      "fuel cell",
+      "연료전지"
+    ],
+    [
+      "momentum",
+      "탄력, 추진력"
+    ],
+    [
+      "multinational",
+      "다국적 기업"
+    ],
+    [
+      "prototype",
+      "시제품"
+    ],
+    [
+      "performance",
+      "성능"
+    ],
+    [
+      "profit",
+      "이익"
+    ],
+    [
+      "breakthrough",
+      "획기적인 발전, 돌파구"
+    ],
+    [
+      "dramatically",
+      "급격히"
+    ],
+    [
+      "signal",
+      "나타내다, 신호를 보내다"
+    ],
+    [
+      "demand",
+      "수요"
+    ],
+    [
+      "supply",
+      "공급"
+    ],
+    [
+      "stand to",
+      "~하게 될 처지이다"
+    ],
+    [
+      "alternative",
+      "대체의"
+    ],
+    [
+      "diversify",
+      "(사업을) 다각화하다"
+    ],
+    [
+      "urgently",
+      "긴급하게"
+    ],
+    [
+      "exclude",
+      "배제하다"
+    ]
+  ],
+  "summary": {
+    "en": "As engines become more efficient and fuel cell technology advances, oil producers face a real threat and are diversifying their sources of income.",
+    "ko": "엔진이 더 효율적이 되고 연료전지 기술이 발전함에 따라, 석유 생산자들은 실제 위협에 직면해 수입원을 다각화하고 있다."
+  },
+  "writing": {
+    "en": "The fact that this threat is real is driving the producers to look for alternative sources of income.",
+    "ko": "이 위협이 실재한다는 사실은 생산자들이 대체 수입원들을 찾도록 몰아가고 있다."
+  },
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 41번 정답은?",
+      "① Oil Under Threat: Innovation Reshapes the Energy Landscape(위협받는 석유: 혁신이 에너지 지형을 다시 짠다)예요."
+    ],
+    [
+      "2026년 6월 고2 모의고사 영어 42번 정답은?",
+      "⑤ (e)예요. exclude(배제하다)를 develop(개발하다)으로 고쳐야 해요."
+    ],
+    [
+      "석유 가격이 오르면 왜 연료전지 기술이 탄력을 받나요?",
+      "석유가 비쌀수록 석유를 덜 쓰는 기술의 가치가 커지기 때문이에요. 글에서 엔진 효율이 높아진 이유도 같은 논리(Because oil is expensive)로 설명해요."
+    ]
+  ]
+}

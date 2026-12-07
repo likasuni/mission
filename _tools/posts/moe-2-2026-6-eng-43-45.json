@@ -1,0 +1,339 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 43,
+  "n2": 45,
+  "type": "장문 (순서·지칭·내용 일치)",
+  "points": 2,
+  "topic": "Anna의 편지와 Pike 부인의 허브 정원",
+  "date": "2026-12-24",
+  "lead": "2026년 6월 고2 모의고사 영어 43~45번은 친절 프로젝트로 시골 마을의 Pike 부인에게 편지를 쓴 고등학생 Anna의 이야기를 담은 장문 세트예요. 편지를 받은 Pike 부인은 남편이 세상을 떠난 뒤 그만두었던 정원 일을 다시 시작해 허브를 심고 직접 만든 잼을 보내요. 43번 순서는 (A) → (D) → (B) → (C), 44번은 (e)만 Pike 부인, 45번은 '잼을 발견하지 못했다'가 불일치예요. 정답은 43번 ④, 44번 ⑤, 45번 ⑤예요.",
+  "flow": [
+    [
+      "(A)",
+      "친절 프로젝트로 Anna는 Pike 부인에게 편지를 쓴다. 발코니 정원 이야기와 꽃 그림을 넣고, 부인도 멋진 정원이 있기를 바란다고 적는다. 한 달 뒤 집에 소포가 도착한다."
+    ],
+    [
+      "(D)",
+      "문 앞의 상자를 열자 접힌 편지와 직접 만든 딸기민트 잼이 들어 있다. Pike 부인은 남편이 죽은 뒤 심기를 멈췄지만 Anna의 편지 덕분에 허브를 심었다고 쓴다."
+    ],
+    [
+      "(B)",
+      "답장에 감동한 Anna는 학급이 마을을 방문하게 되어 신이 난다. Pike 부인은 두 팔 벌려 맞이하며 허브를 보여 주고, 둘은 씨앗을 심으며 하루를 보낸다."
+    ],
+    [
+      "(C)",
+      "방문 뒤에도 Anna는 매달 편지를 쓰고 정원 가꾸기 동아리를 시작한다. 빈 잼 병에 심은 로즈마리가 창가에서 자라며 따뜻한 마음을 떠올리게 한다."
+    ]
+  ],
+  "tip": "43번: (A) 끝 '소포가 도착했다' → (D) '그 상자(the box)를 발견했다', (D)의 Pike 부인 편지 → (B) 'Pike 부인의 답변에 감동', (B)의 마을 방문 → (C) 'After the visit'처럼 단락 끝과 첫 문장의 낱말을 이어 보세요. (C)의 the empty jam jar 도 (D)의 잼이 먼저 나와야 해요. 44번: 편지 장면에서는 '받은 사람'과 '쓴 사람'을 나눠 보세요. 45번: 선택지 순서가 글의 (A)(B)(B)(C)(D) 순서라 해당 단락만 찾아 대조하면 돼요.",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 43~45번",
+    "2026 6월 고2 영어 43~45번 해설",
+    "고2 6월 모의고사 43번 정답",
+    "고2 6월 모의고사 44번 정답",
+    "고2 6월 모의고사 45번 정답",
+    "고2 모의고사 장문 독해",
+    "Anna Mrs. Pike herb garden 지문"
+  ],
+  "qs": [
+    {
+      "n": 43,
+      "type": "장문 순서",
+      "points": 2,
+      "answer": 4,
+      "evidence": [
+        {
+          "en": "(A) … Anna forgot about it until a month later when a package arrived at her home. / (D) Anna noticed the box in front of her door.",
+          "ko": "(A) … Anna는 한 달 뒤 그녀의 집에 소포 하나가 도착할 때까지 그것에 대해 잊고 있었다. / (D) Anna는 문 앞에서 그 상자를 발견했다.",
+          "note": "소포(a package)가 도착 → 그 상자(the box)를 발견. (A) → (D)."
+        },
+        {
+          "en": "(D) … The letter was signed, \"Love, Mrs. Pike.\" / (B) Anna was deeply moved by Mrs. Pike's response.",
+          "ko": "(D) … 그 편지는 '사랑을 담아, Pike 부인'이라고 서명되어 있었다. / (B) Anna는 Pike 부인의 답변에 몹시 감동 받았다.",
+          "note": "Pike 부인의 편지를 읽음 → 그 답변에 감동. (D) → (B)."
+        },
+        {
+          "en": "(B) … Together, they spent the day planting seeds. / (C) After the visit, Anna continued writing to Mrs. Pike every month.",
+          "ko": "(B) … 함께, 그들은 씨앗을 심으며 그날을 보냈다. / (C) 방문 후, Anna는 매달 Pike 부인에게 편지를 계속 썼다.",
+          "note": "마을 방문 → 방문 후(After the visit). (B) → (C)."
+        }
+      ],
+      "choices": [
+        {
+          "en": "① (B) - (D) - (C)",
+          "ko": "",
+          "why": "(B)의 'Pike 부인의 답변'은 (D)에서 답장을 받은 뒤라야 해요."
+        },
+        {
+          "en": "② (C) - (B) - (D)",
+          "ko": "",
+          "why": "(C)의 After the visit 은 (B)의 방문 뒤라야 해요."
+        },
+        {
+          "en": "③ (C) - (D) - (B)",
+          "ko": "",
+          "why": "(C)가 맨 앞에 올 수 없어요. 방문도 잼 병도 아직 나오지 않았어요."
+        },
+        {
+          "en": "④ (D) - (B) - (C)",
+          "ko": "",
+          "why": "정답. 상자를 열어 답장과 잼을 받음(D) → 감동하고 마을을 방문함(B) → 방문 뒤 편지와 동아리, 로즈마리(C)."
+        },
+        {
+          "en": "⑤ (D) - (C) - (B)",
+          "ko": "",
+          "why": "(D)까지는 맞지만 (C)의 After the visit 이 (B)의 방문보다 먼저 나오게 돼요."
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "type": "지칭 대상",
+      "points": 2,
+      "answer": 5,
+      "evidence": [
+        {
+          "en": "Anna mentioned that despite having limited space, she enjoyed taking care of (a) her plants.",
+          "ko": "Anna는 제한된 공간을 가지고 있음에도, 그녀는 (a) 그녀의 식물들을 돌보는 것을 즐긴다고 언급했다.",
+          "note": "발코니 정원의 식물을 돌보는 사람은 Anna. (a) = Anna."
+        },
+        {
+          "en": "(d) She walked closer and saw it was addressed to her.",
+          "ko": "(d) 그녀는 더 가까이 걸어갔고, 그것이 자신에게 보내어진 것임을 알았다.",
+          "note": "문 앞의 상자로 다가간 사람은 Anna. (d) = Anna."
+        },
+        {
+          "en": "(e) She wrote, \"Your words made me smile. I used to have a garden, but when my husband died, I stopped planting.\"",
+          "ko": "(e) 그녀는 '너의 말이 나를 미소 짓게 했어. 나는 정원이 있었지만, 나의 남편이 죽었을 때, 심기를 멈추었지.'라고 썼다.",
+          "note": "상자 속 편지를 쓴 사람은 Pike 부인이에요. 남편 이야기와 끝의 서명 'Love, Mrs. Pike'로 확인돼요. (e) = Mrs. Pike."
+        }
+      ],
+      "choices": [
+        {
+          "en": "(a) her",
+          "ko": "Anna",
+          "why": "발코니 정원에서 자기 식물을 돌보는 사람은 Anna예요."
+        },
+        {
+          "en": "(b) her",
+          "ko": "Anna",
+          "why": "학급의 마을 방문을 발표한 선생님은 Anna의 선생님이에요."
+        },
+        {
+          "en": "(c) she",
+          "ko": "Anna",
+          "why": "창가의 로즈마리를 보며 따뜻한 감정을 느낀 사람은 Anna예요."
+        },
+        {
+          "en": "(d) She",
+          "ko": "Anna",
+          "why": "상자에 가까이 다가가 자기 앞으로 온 것임을 안 사람은 Anna예요."
+        },
+        {
+          "en": "(e) She",
+          "ko": "Mrs. Pike",
+          "why": "정답. 상자에 든 편지에 '너의 말이 나를 미소 짓게 했어'라고 쓴 사람은 Pike 부인이에요."
+        }
+      ]
+    },
+    {
+      "n": 45,
+      "type": "내용 불일치",
+      "points": 2,
+      "answer": 5,
+      "evidence": [
+        {
+          "en": "She shared about her balcony garden at home and included drawings of flowers.",
+          "ko": "그녀는 자신의 집에 있는 발코니 정원에 대해 말하며 꽃 그림을 넣었다.",
+          "note": "① 일치."
+        },
+        {
+          "en": "Mrs. Pike even gave Anna some herbs to take home.",
+          "ko": "Pike 부인은 심지어 Anna에게 집에 가져갈 약간의 허브들을 주었다.",
+          "note": "③ 일치."
+        },
+        {
+          "en": "When Anna opened it, she found a folded letter and a jar of homemade strawberry mint jam from Mrs. Pike.",
+          "ko": "Anna가 그것을 열었을 때, 그녀는 Pike 부인에게서 온 접혀진 편지와 집에서 만든 딸기민트 잼 한 병을 발견했다.",
+          "note": "⑤ '발견하지 못했다'와 반대예요. 정답."
+        }
+      ],
+      "choices": [
+        {
+          "en": "Anna는 편지에 꽃 그림을 넣었다.",
+          "ko": "(A)",
+          "why": "일치. included drawings of flowers."
+        },
+        {
+          "en": "Pike 부인은 Anna를 따뜻하게 맞이하였다.",
+          "ko": "(B)",
+          "why": "일치. Mrs. Pike warmly greeted Anna with open arms."
+        },
+        {
+          "en": "Pike 부인은 Anna에게 집에 가져갈 허브를 주었다.",
+          "ko": "(B)",
+          "why": "일치. Mrs. Pike even gave Anna some herbs to take home."
+        },
+        {
+          "en": "Anna가 심은 로즈마리는 창가에서 자랐다.",
+          "ko": "(C)",
+          "why": "일치. The rosemary grew by the window."
+        },
+        {
+          "en": "Anna는 상자에서 딸기민트 잼을 발견하지 못했다.",
+          "ko": "(D)",
+          "why": "정답(불일치). she found a folded letter and a jar of homemade strawberry mint jam — 잼을 발견했어요."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "t": "despite + 동명사 / enjoy + 동명사",
+      "ex": "Anna mentioned that despite having limited space, she enjoyed taking care of her plants.",
+      "d": "despite 는 전치사라 뒤에 동명사(having). although 는 접속사라 절이 와요. enjoy 는 동명사만 목적어로 써요."
+    },
+    {
+      "t": "by + 동명사 / 동격 that",
+      "ex": "Her letter concluded by expressing hope that Mrs. Pike also had a nice garden.",
+      "d": "by -ing = ~함으로써. that 절은 hope 의 내용을 말하는 동격절이에요."
+    },
+    {
+      "t": "until / 관계부사 when",
+      "ex": "Anna forgot about it until a month later when a package arrived at her home.",
+      "d": "until = ~할 때까지. when 은 a month later 를 꾸미는 관계부사예요."
+    },
+    {
+      "t": "how + 형용사 + 주어 + 동사 / 추측의 must",
+      "ex": "Anna smiled and commented on how wonderful they must smell.",
+      "d": "전치사 on 의 목적어로 온 간접의문문(감탄문 어순). must = ~임에 틀림없다. smell 뒤에는 형용사(wonderful)가 와요."
+    },
+    {
+      "t": "thank A for -ing / spend + 시간 + -ing",
+      "ex": "they spent the day planting seeds. ... Mrs. Pike thanked Anna for brightening her spirit.",
+      "d": "spend + 시간 + -ing = ~하며 시간을 보내다. thank A for + 동명사 = A 에게 ~에 대해 감사하다."
+    },
+    {
+      "t": "계속적 용법 which / remind A of B",
+      "ex": "Anna used the empty jam jar to plant some rosemary, which reminded her of Mrs. Pike's herb garden.",
+      "d": "which 는 앞 내용(로즈마리)을 받아요. remind A of B = A 에게 B 를 떠올리게 하다."
+    },
+    {
+      "t": "used to / stop + 동명사",
+      "ex": "I used to have a garden, but when my husband died, I stopped planting.",
+      "d": "used to V = (예전에) ~했다, 지금은 아니다. stop -ing = ~하는 것을 멈추다(stop to V 는 ~하려고 멈추다)."
+    }
+  ],
+  "vocab": [
+    [
+      "as part of",
+      "~의 일환으로"
+    ],
+    [
+      "cheerful",
+      "응원의, 쾌활한"
+    ],
+    [
+      "elder",
+      "노인, 어르신"
+    ],
+    [
+      "countryside",
+      "시골"
+    ],
+    [
+      "include",
+      "넣다, 포함하다"
+    ],
+    [
+      "mention",
+      "언급하다"
+    ],
+    [
+      "despite",
+      "~에도 불구하고"
+    ],
+    [
+      "take care of",
+      "~을 돌보다"
+    ],
+    [
+      "conclude",
+      "마무리하다"
+    ],
+    [
+      "package",
+      "소포"
+    ],
+    [
+      "be moved by",
+      "~에 감동하다"
+    ],
+    [
+      "response",
+      "답변"
+    ],
+    [
+      "announce",
+      "발표하다"
+    ],
+    [
+      "thrilled",
+      "신이 난"
+    ],
+    [
+      "greet",
+      "맞이하다"
+    ],
+    [
+      "herb",
+      "허브"
+    ],
+    [
+      "comment on",
+      "~에 대해 말하다"
+    ],
+    [
+      "brighten",
+      "밝게 하다"
+    ],
+    [
+      "recycled",
+      "재활용된"
+    ],
+    [
+      "reminder",
+      "상기시켜 주는 것"
+    ],
+    [
+      "be addressed to",
+      "~ 앞으로 보내지다"
+    ],
+    [
+      "homemade",
+      "집에서 만든"
+    ]
+  ],
+  "summary": {
+    "en": "Anna's kind letter led Mrs. Pike to start gardening again, and the two built a warm friendship through letters, a visit, and plants.",
+    "ko": "Anna의 다정한 편지는 Pike 부인이 다시 정원 일을 시작하게 했고, 두 사람은 편지와 방문, 식물을 통해 따뜻한 우정을 쌓았다."
+  },
+  "writing": {
+    "en": "It was a daily reminder that people, like plants, sometimes just need a little sunlight.",
+    "ko": "그것은 식물처럼 사람들도 가끔씩 그저 약간의 햇빛이 필요함을 매일 상기시켜 주는 것이었다."
+  },
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 43~45번 정답은?",
+      "43번 ④ (D)-(B)-(C), 44번 ⑤ (e), 45번 ⑤예요."
+    ],
+    [
+      "44번에서 (e)만 다른 이유는?",
+      "상자 안의 편지를 쓴 사람은 Pike 부인이에요. 나머지 (a)(b)(c)(d)는 모두 Anna예요."
+    ],
+    [
+      "Pike 부인은 왜 다시 허브를 심었나요?",
+      "남편이 세상을 떠난 뒤 심기를 멈췄는데, Anna의 편지가 정원을 얼마나 그리워했는지 일깨워 주었기 때문이에요."
+    ]
+  ]
+}

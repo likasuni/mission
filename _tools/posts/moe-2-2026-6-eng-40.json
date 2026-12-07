@@ -1,0 +1,226 @@
+{
+  "exam": "moe-2-2026-6",
+  "n": 40,
+  "type": "요약문 완성",
+  "points": 3,
+  "answer": 4,
+  "topic": "음악과 감정: 예상한 패턴을 깨뜨릴 때 감동이 생긴다",
+  "date": "2026-12-24",
+  "keywords": [
+    "2026년 6월 고2 모의고사 영어 40번",
+    "2026 6월 고2 영어 40번 해설",
+    "고2 6월 모의고사 40번 정답",
+    "2026 고2 6모 영어 40번",
+    "고2 모의고사 요약문 3점",
+    "violations of expectations 지문",
+    "anticipated break"
+  ],
+  "lead": "2026년 6월 고2 모의고사 영어 40번은 3점 요약문 완성 문항이에요. 뇌는 일정한 박자의 모형을 만들어 두고, 음악은 그 기대를 체계적으로 어길 때 감정을 전한다는 글이에요. 그래서 뇌가 (A) anticipated(예상된) 패턴을 모델링하고 음악가가 그 패턴을 (B) break(깨뜨릴) 때 감정적 영향이 생긴다는 ④가 정답이에요.",
+  "flow": [
+    [
+      "도식",
+      "뇌는 음악가가 언제 박자를 따르지 않는지 알기 위해 일정한 박자의 모형(도식)을 만들어야 한다."
+    ],
+    [
+      "비유",
+      "멜로디 변주도 같다. 멜로디가 무엇인지 머릿속에 있어야 음악가가 그것을 멋대로 바꿀 때 알아차리고 감상할 수 있다."
+    ],
+    [
+      "핵심",
+      "박자가 무엇이고 언제 올지 아는 것은 음악적 감정의 중요한 부분이다. 음악은 기대에 대한 체계적인 위반으로 감정을 전한다."
+    ],
+    [
+      "조건",
+      "위반은 음높이·리듬·속도 어느 영역에서든 일어날 수 있지만 반드시 일어나야 한다."
+    ],
+    [
+      "마무리",
+      "조직화에는 예상치 못한 요소가 있어야 한다. 그렇지 않으면 음악은 감정적으로 밋밋하고 기계적이다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "The brain needs to create a model of a constant pulse — a schema — so that we know when the musicians are not conforming to it.",
+      "ko": "뇌는 우리가 언제 음악가들이 그것에 따르고 있지 않는지를 알게 하기 위해 일정한 박자의 모형 — 도식 — 을 창조할 필요가 있다.",
+      "note": "(A) 근거 1. 뇌가 모형으로 만드는 것은 일정한(constant) 박자, 곧 예상되는 패턴이에요."
+    },
+    {
+      "en": "Metrical extraction, knowing what the pulse is and when we expect it to occur, is a crucial part of musical emotion.",
+      "ko": "박자적 추출, 즉 박자가 무엇인지와 언제 우리가 그것이 발생할 것이라고 기대하는지를 아는 것은 음악적 감정의 중요한 한 부분이다.",
+      "note": "(A) 근거 2. expect 가 그대로 나와요. expect = anticipate."
+    },
+    {
+      "en": "Music communicates to us emotionally through systematic violations of expectations.",
+      "ko": "음악은 기대에 대한 체계적인 위반들을 통해 우리에게 감정적으로 소통한다.",
+      "note": "(B) 근거. violations(위반) = break. 기대를 어길 때 감정이 전해져요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① unpredictable …… repeat",
+      "ko": "예측할 수 없는 …… 반복하다",
+      "why": "둘 다 반대예요. 뇌가 만드는 모형은 일정한 박자이고, 감정은 반복이 아니라 위반에서 생겨요."
+    },
+    {
+      "en": "② unpredictable …… disobey",
+      "ko": "예측할 수 없는 …… 따르지 않다",
+      "why": "(B)는 되지만 (A)가 반대예요. 예측할 수 없는 패턴은 모형으로 만들 수 없고, 어길 기대도 없어요."
+    },
+    {
+      "en": "③ anticipated …… maintain",
+      "ko": "예상된 …… 유지하다",
+      "why": "(A)는 되지만 (B)가 반대예요. 패턴을 그대로 유지하면 감정적으로 밋밋하고 기계적이라고 했어요."
+    },
+    {
+      "en": "④ anticipated …… break",
+      "ko": "예상된 …… 깨뜨리다",
+      "why": "정답. 뇌가 예상되는 박자의 모형을 만들고(expect), 음악가가 그것을 어길 때(violations) 감정이 전해져요."
+    },
+    {
+      "en": "⑤ established …… embody",
+      "ko": "확립된 …… 구현하다",
+      "why": "(A)는 그럴듯하지만 (B) embody 는 패턴을 그대로 담는다는 뜻이라 위반과 반대예요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "so that + 간접의문문",
+      "ex": "The brain needs to create a model of a constant pulse — a schema — so that we know when the musicians are not conforming to it.",
+      "d": "so that = ~하도록(목적). know 의 목적어는 when + 주어 + 동사 어순의 간접의문문. conform to = ~을 따르다."
+    },
+    {
+      "t": "in order to / take liberties with",
+      "ex": "We need to have a mental representation of what the melody is in order to know — and appreciate — when the musician is taking liberties with it.",
+      "d": "of 의 목적어가 간접의문문 what the melody is. take liberties with = ~을 멋대로 바꾸다."
+    },
+    {
+      "t": "동격 동명사구 + 단수 동사",
+      "ex": "Metrical extraction, knowing what the pulse is and when we expect it to occur, is a crucial part of musical emotion.",
+      "d": "콤마 사이 knowing ~ 은 Metrical extraction 을 풀어 주는 동격. 주어가 단수라 is. expect + 목적어 + to부정사."
+    },
+    {
+      "t": "동사 + 주어 + 조동사 (강조 도치)",
+      "ex": "These violations can occur in any domain ... but occur they must.",
+      "d": "they must occur 에서 occur 를 앞으로 꺼내 강조했어요. '하지만 반드시 일어나기는 해야 한다'."
+    },
+    {
+      "t": "명령·조건 + or (그렇지 않으면)",
+      "ex": "the organization has to involve some element of the unexpected or it is emotionally flat and robotic.",
+      "d": "or = 그렇지 않으면. the + 형용사(the unexpected) = 예상치 못한 것."
+    },
+    {
+      "t": "목적격 관계대명사 that + 전치사로 끝나는 절",
+      "ex": "it would be music that no one wants to listen to.",
+      "d": "that 의 선행사는 music 이고 listen to 의 목적어 자리가 비어 있어요. 끝의 to 를 빼면 틀려요."
+    }
+  ],
+  "vocab": [
+    [
+      "constant",
+      "일정한"
+    ],
+    [
+      "pulse",
+      "박자"
+    ],
+    [
+      "schema",
+      "도식"
+    ],
+    [
+      "conform to",
+      "~을 따르다"
+    ],
+    [
+      "variation",
+      "변주"
+    ],
+    [
+      "mental representation",
+      "정신적 표상"
+    ],
+    [
+      "appreciate",
+      "감상하다, 제대로 알다"
+    ],
+    [
+      "take liberties with",
+      "~을 멋대로 바꾸다"
+    ],
+    [
+      "metrical",
+      "박자의"
+    ],
+    [
+      "extraction",
+      "추출"
+    ],
+    [
+      "crucial",
+      "중요한"
+    ],
+    [
+      "systematic",
+      "체계적인"
+    ],
+    [
+      "violation",
+      "위반"
+    ],
+    [
+      "expectation",
+      "기대"
+    ],
+    [
+      "domain",
+      "영역"
+    ],
+    [
+      "pitch",
+      "음높이"
+    ],
+    [
+      "organized",
+      "조직화된"
+    ],
+    [
+      "flat",
+      "밋밋한"
+    ],
+    [
+      "robotic",
+      "기계적인"
+    ],
+    [
+      "anticipated",
+      "예상된"
+    ],
+    [
+      "engaging",
+      "매력적인"
+    ]
+  ],
+  "summary": {
+    "en": "The brain builds a model of the expected pulse, and music moves us emotionally when musicians systematically violate that expectation.",
+    "ko": "뇌는 예상되는 박자의 모형을 만들고, 음악가들이 그 기대를 체계적으로 어길 때 음악은 우리를 감정적으로 움직인다."
+  },
+  "writing": {
+    "en": "Music communicates to us emotionally through systematic violations of expectations.",
+    "ko": "음악은 기대에 대한 체계적인 위반들을 통해 우리에게 감정적으로 소통한다."
+  },
+  "tip": "요약문의 두 빈칸은 글의 두 축과 하나씩 짝이 돼요. (A) 뇌가 모형으로 만드는 패턴 = constant pulse, expect → 예상된(anticipated). (B) 음악가가 그 패턴에 하는 일 = not conforming, taking liberties, violations → 깨뜨리다(break). 선택지를 보면 (A)는 예상 쪽 ③④⑤, (B)는 어기는 쪽 ②④라서 겹치는 것은 ④뿐이에요.",
+  "faq": [
+    [
+      "2026년 6월 고2 모의고사 영어 40번 정답은?",
+      "④ anticipated …… break 예요. 뇌가 예상된 패턴을 모델링하고, 음악가가 그 패턴을 깨뜨릴 때 감정적 영향이 생겨요."
+    ],
+    [
+      "2026 6월 고2 40번은 어떤 유형인가요?",
+      "글의 내용을 한 문장으로 요약할 때 빈칸 (A)(B)에 들어갈 말을 고르는 요약문 완성 유형이고 3점 문항이에요."
+    ],
+    [
+      "but occur they must 는 어떤 구조인가요?",
+      "they must occur 에서 동사 occur 를 앞으로 꺼내 강조한 꼴이에요. 위반이 어느 영역에서 일어나든 '반드시 일어나기는 해야 한다'는 뜻이에요."
+    ]
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "exam": "moe-1-2026-6",
+  "n": 36,
+  "type": "순서",
+  "points": 2,
+  "answer": 2,
+  "topic": "빙하기의 춥고 건조한 기후와 농경의 시작",
+  "date": "2026-12-18",
+  "keywords": [
+    "2026년 6월 고1 모의고사 영어 36번",
+    "2026 6월 고1 영어 36번 해설",
+    "고1 6월 모의고사 36번 정답",
+    "2026 고1 6모 영어 36번",
+    "고1 모의고사 글의 순서",
+    "During the Ice Age 지문",
+    "not only 도치"
+  ],
+  "lead": "2026년 6월 고1 모의고사 영어 36번은 글의 순서 문항이에요. 빙하기에는 지구가 추울 뿐 아니라 훨씬 건조했다(주어진 글) → 추우면 비가 적어 식물이 자라기 어렵다(B) → 그런 기후에서는 농사를 지을 수 없었고, 기온이 오르자 생명이 폭발적으로 늘었다(A) → 세계가 따뜻하고 습해지며 사람들이 식량을 기를 수 있는 곳에 살기 시작했다(C). 정답은 ② (B)-(A)-(C)예요.",
+  "flow": [
+    [
+      "주어진 글",
+      "빙하기 동안 지구는 훨씬 추웠을 뿐 아니라, 결정적으로, 훨씬 건조했다."
+    ],
+    [
+      "(B) 설명",
+      "정말 추우면 증발이 훨씬 적어 구름도 비도 적다. 빙하기의 세계는 춥고 건조해서 식물이 자라기 어려웠다."
+    ],
+    [
+      "(A) 결과와 전환",
+      "이런 기후에서 농사는 선택지가 아니다. 기온이 오르고 만년설이 녹으면서 생명이 갑자기 폭발적으로 늘었다."
+    ],
+    [
+      "(C) 그 뒤",
+      "세계는 더 따뜻하고 습해졌고, 사람들은 식량을 가장 집약적으로 기를 수 있는 곳 주변에 살기 시작했다. 수천 년이 걸렸을 것이다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "In Ireland, we often associate the cold with the wet but if it is really cold, there is far less evaporation, fewer clouds, and less rain.",
+      "ko": "아일랜드에서, 우리는 종종 추위를 습함과 연관 짓지만, 정말 춥다면, 증발 작용이 훨씬 더 적고, 구름도 더 적으며, 비도 더 적다.",
+      "note": "(B). 주어진 글 끝의 '훨씬 건조했다'를 왜 그런지 설명해요. 추운데 건조하다는 말이 낯설 독자를 위한 풀이라 바로 뒤에 와야 해요."
+    },
+    {
+      "en": "In this type of climate, farming isn't an option",
+      "ko": "이런 유형의 기후에서, 농사는 선택지가 아니다.",
+      "note": "(A). this type of climate 은 (B) 끝의 cold and dry / difficult for plants to grow 를 가리켜요."
+    },
+    {
+      "en": "The world got warmer and wetter, and people started to live around places where they could make food grow most intensively.",
+      "ko": "지구는 더 따뜻하고 습해졌고, 사람들은 식량이 가장 집약적으로 자라게 할 수 있는 장소 주변에 살기 시작했다.",
+      "note": "(C). (A) 끝의 '기온이 오르고 만년설이 녹았다, 생명의 폭발'을 warmer and wetter 로 이어받아요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "(A) － (C) － (B)",
+      "ko": "결과와 전환 → 그 뒤 → 설명",
+      "why": "(A)의 this type of climate 이 가리킬 '식물이 자라기 어려운 기후' 설명이 아직 없어요. 따뜻해진 뒤에 다시 빙하기 설명(B)이 오는 것도 어색해요."
+    },
+    {
+      "en": "(B) － (A) － (C)",
+      "ko": "설명 → 결과와 전환 → 그 뒤",
+      "why": "정답. 춥고 건조해 식물이 자라기 어렵다(B) → 그래서 농사 불가, 기온 상승(A) → 따뜻하고 습해져 농경 시작(C)."
+    },
+    {
+      "en": "(B) － (C) － (A)",
+      "ko": "설명 → 그 뒤 → 결과와 전환",
+      "why": "(B)까지는 맞지만, 춥고 건조했다는 말 바로 뒤에 '더 따뜻하고 습해졌다'가 오면 기온이 오른 계기((A)의 뒷부분)가 빠져요."
+    },
+    {
+      "en": "(C) － (A) － (B)",
+      "ko": "그 뒤 → 결과와 전환 → 설명",
+      "why": "주어진 글은 춥고 건조한 빙하기인데 바로 '더 따뜻하고 습해졌다'로 넘어갈 수 없어요."
+    },
+    {
+      "en": "(C) － (B) － (A)",
+      "ko": "그 뒤 → 설명 → 결과와 전환",
+      "why": "역시 (C)가 맨 앞에 올 수 없어요. 시간 순서가 뒤집혀요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "not only 도치",
+      "ex": "not only was the planet much colder, ..., but, crucially, it was much drier.",
+      "d": "부정어 not only 가 앞에 나와 was + 주어로 도치됐어요. 서술형으로 자주 나와요. much 는 비교급 강조."
+    },
+    {
+      "t": "with + 목적어 + 현재분사",
+      "ex": "with ice sheets covering much of what we call the northern hemisphere today",
+      "d": "얼음층이 '덮는' 쪽이라 현재분사 covering. what we call ~ 은 '우리가 ~라고 부르는 것'."
+    },
+    {
+      "t": "too ~ to V / 관계대명사 생략",
+      "ex": "it's too risky to depend on any one piece of land to produce the energy you need.",
+      "d": "too ~ to V = ~하기에 너무 …하다. the energy (that) you need 는 목적격 관계대명사 생략."
+    },
+    {
+      "t": "less / fewer 구별",
+      "ex": "there is far less evaporation, fewer clouds, and less rain.",
+      "d": "셀 수 없는 명사(evaporation, rain)에는 less, 셀 수 있는 복수 명사(clouds)에는 fewer. far 는 비교급 강조."
+    },
+    {
+      "t": "관계부사 where / 사역동사 make",
+      "ex": "places where they could make food grow most intensively.",
+      "d": "where 뒤는 완전한 절. make + 목적어 + 동사원형(grow)."
+    },
+    {
+      "t": "with + 목적어 + 현재분사 / while + -ing",
+      "ex": "with hunter-gatherers foraging and hunting, while doing a little side hustle in farming.",
+      "d": "수렵채집인이 채집하고 사냥하는 쪽이라 현재분사. while (they were) doing 에서 주어와 be동사가 생략됐어요."
+    }
+  ],
+  "vocab": [
+    [
+      "Ice Age",
+      "빙하기"
+    ],
+    [
+      "planet",
+      "행성, 지구"
+    ],
+    [
+      "ice sheet",
+      "얼음층, 빙상"
+    ],
+    [
+      "hemisphere",
+      "반구"
+    ],
+    [
+      "crucially",
+      "결정적으로"
+    ],
+    [
+      "climate",
+      "기후"
+    ],
+    [
+      "option",
+      "선택지"
+    ],
+    [
+      "risky",
+      "위험한"
+    ],
+    [
+      "depend on",
+      "~에 의존하다"
+    ],
+    [
+      "ice cap",
+      "만년설"
+    ],
+    [
+      "melt",
+      "녹다"
+    ],
+    [
+      "explosion",
+      "폭발"
+    ],
+    [
+      "associate A with B",
+      "A를 B와 연관 짓다"
+    ],
+    [
+      "evaporation",
+      "증발"
+    ],
+    [
+      "intensively",
+      "집약적으로"
+    ],
+    [
+      "overnight",
+      "하룻밤 사이에"
+    ],
+    [
+      "hunter-gatherer",
+      "수렵채집인"
+    ],
+    [
+      "forage",
+      "채집하다"
+    ],
+    [
+      "side hustle",
+      "부업"
+    ]
+  ],
+  "summary": {
+    "en": "Because the Ice Age was cold and dry, farming was impossible, and it began only after the world got warmer and wetter.",
+    "ko": "빙하기는 춥고 건조했기 때문에 농사가 불가능했고, 지구가 더 따뜻하고 습해진 뒤에야 농사가 시작되었다."
+  },
+  "writing": {
+    "en": "Not only was the planet much colder, but it was also much drier.",
+    "ko": "지구는 훨씬 더 추웠을 뿐만 아니라, 훨씬 더 건조하기도 했다."
+  },
+  "tip": "순서 문제는 각 단락의 첫 구절이 무엇을 받는지부터 보세요. (A) In this type of climate → 앞에 기후 설명이 필요. (C) The world got warmer and wetter → 앞에 기온이 오른 이야기가 필요. 주어진 글 끝 much drier 를 설명하는 것은 (B)(less rain, cold and dry)뿐이라 (B)가 처음이에요. (A) 끝 '기온 상승·만년설이 녹음' → (C) '더 따뜻하고 습해짐'으로 시간 순서가 이어져요.",
+  "faq": [
+    [
+      "2026년 6월 고1 모의고사 영어 36번 정답은?",
+      "② (B)-(A)-(C)예요."
+    ],
+    [
+      "2026 6월 고1 36번은 어떤 유형인가요?",
+      "주어진 글 다음에 이어질 글의 순서를 고르는 유형(2점)이에요."
+    ],
+    [
+      "왜 빙하기에는 농사를 짓지 못했나요?",
+      "글에 따르면 너무 추우면 증발이 줄어 구름과 비가 적어져요. 춥고 건조해서 식물이 자라기 어려웠고, 한 조각의 땅에 의존하기에는 너무 위험했어요."
+    ]
+  ]
+}
