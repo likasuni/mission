@@ -1,0 +1,214 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 29,
+  "type": "어법",
+  "points": 2,
+  "answer": 4,
+  "topic": "운동선수의 루틴은 경기 조건을 평가하고 준비를 조정하게 한다",
+  "date": "2026-12-26",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 29번",
+    "2025 3월 고1 영어 29번 해설",
+    "고1 3월 모의고사 29번 정답",
+    "2025 고1 3모 영어 29번",
+    "고1 모의고사 어법",
+    "what that 구별",
+    "관계대명사 what",
+    "Routines enable athletes 지문"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 29번은 어법상 틀린 것을 고르는 문항이에요. ④ what 앞에 선행사(internal influences 등)가 있고 뒤가 주어가 빠진 절(can affect performance)이므로 관계대명사 that(또는 which)으로 고쳐야 해요. 정답은 ④예요.",
+  "flow": [
+    [
+      "주제",
+      "루틴은 운동선수가 경기 조건을 평가하게 해 준다."
+    ],
+    [
+      "예시",
+      "배구 서브 전 공 튕기기는 공·바닥·근육 상태 정보를 주고, 그 정보로 서브를 준비한다."
+    ],
+    [
+      "확장",
+      "루틴은 평가나 목표에 따라 준비 상태를 조절·미세 조정하게 한다."
+    ],
+    [
+      "비유",
+      "경주용 자동차 엔진을 조건에 맞추듯, 루틴은 경기의 모든 요소를 조정해 적절한 수행을 이끈다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "This adaptation can involve adjustment to the conditions, rivals, competitive situation, or internal influences ④ what can affect performance.",
+      "ko": "이러한 적응은 수행에 영향을 미칠 수 있는 조건, 경쟁 상대, 경기 상황, 또는 내적 영향에 대한 조정을 포함할 수 있다.",
+      "note": "정답 근거. 선행사(the conditions ~ internal influences)가 있고 뒤에 주어가 빠졌어요. 관계대명사 that/which 자리예요. what 은 선행사를 품고 있어서 앞에 명사가 있으면 못 써요."
+    },
+    {
+      "en": "bouncing a ball in a volleyball service routine ① supplies the server with information about the ball",
+      "ko": "배구 서브 루틴에서 공을 튕기는 것은 서브를 하는 선수에게 공에 대한 정보를 제공한다.",
+      "note": "① 동명사 주어 bouncing a ball 은 단수라 supplies 가 맞아요. supply A with B = A에게 B를 제공하다."
+    },
+    {
+      "en": "routines adjust all competitive components ⑤ to achieve proper performance.",
+      "ko": "루틴은 적절한 수행을 해내기 위해 경기의 모든 구성 요소를 조정한다.",
+      "note": "⑤ 목적(~하기 위해)의 to부정사로 맞아요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① supplies",
+      "ko": "동명사 주어 → 단수 동사",
+      "why": "적절. 주어 bouncing a ball 이 단수라 supplies. 가까운 routine 은 전치사구 속 명사예요."
+    },
+    {
+      "en": "② properly",
+      "ko": "부사 (동사 prepare 수식)",
+      "why": "적절. to 와 prepare 사이에서 동사를 꾸미는 부사예요."
+    },
+    {
+      "en": "③ based on",
+      "ko": "과거분사 based",
+      "why": "적절. (being) based on those evaluations. 준비가 평가에 '근거를 두는' 쪽이라 과거분사, or 뒤 in pursuit of 와 나란해요."
+    },
+    {
+      "en": "④ what",
+      "ko": "what → that(which)",
+      "why": "정답(틀림). 앞에 선행사가 있고 뒤는 주어가 빠진 절이라 관계대명사 that/which 가 와야 해요."
+    },
+    {
+      "en": "⑤ to achieve",
+      "ko": "목적의 to부정사",
+      "why": "적절. 조정하는 목적(적절한 수행을 해내기 위해)이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "enable + 목적어 + to부정사",
+      "ex": "Routines enable athletes to evaluate competition conditions.",
+      "d": "enable A to V = A가 ~할 수 있게 하다. 원형 evaluate 앞에 to 가 꼭 있어야 해요."
+    },
+    {
+      "t": "동명사 주어 수 일치",
+      "ex": "bouncing a ball in a volleyball service routine supplies the server with information",
+      "d": "주어는 bouncing a ball(단수). 앞 명사 routine 에 맞추는 게 아니에요."
+    },
+    {
+      "t": "조동사 수동태 + 목적의 to부정사",
+      "ex": "This information can then be used to properly prepare for her serve.",
+      "d": "be used to V = ~하는 데 사용되다. be used to -ing(~에 익숙하다)와 구별해요."
+    },
+    {
+      "t": "관계대명사 that vs what",
+      "ex": "internal influences that can affect performance",
+      "d": "선행사 있음 + 불완전한 절 → that/which. 선행사 없음 → what. ④번 포인트예요."
+    },
+    {
+      "t": "Just like + 동명사",
+      "ex": "Just like adjusting a race-car engine to the conditions of the track, air temperature, and weather",
+      "d": "like 는 전치사라 뒤에 동명사 adjusting. adjust A to B = A를 B에 맞추다."
+    }
+  ],
+  "vocab": [
+    [
+      "routine",
+      "루틴, 일상의 과정"
+    ],
+    [
+      "enable",
+      "가능하게 하다"
+    ],
+    [
+      "athlete",
+      "운동선수"
+    ],
+    [
+      "evaluate",
+      "평가하다"
+    ],
+    [
+      "competition",
+      "경기, 경쟁"
+    ],
+    [
+      "bounce",
+      "(공을) 튕기다"
+    ],
+    [
+      "supply A with B",
+      "A에게 B를 제공하다"
+    ],
+    [
+      "server",
+      "서브하는 선수"
+    ],
+    [
+      "muscle",
+      "근육"
+    ],
+    [
+      "properly",
+      "적절히"
+    ],
+    [
+      "adjust",
+      "조절하다, 맞추다"
+    ],
+    [
+      "fine-tune",
+      "미세하게 조정하다"
+    ],
+    [
+      "preparation",
+      "준비"
+    ],
+    [
+      "evaluation",
+      "평가"
+    ],
+    [
+      "in pursuit of",
+      "~을 추구하여"
+    ],
+    [
+      "adaptation",
+      "적응"
+    ],
+    [
+      "involve",
+      "포함하다"
+    ],
+    [
+      "rival",
+      "경쟁 상대"
+    ],
+    [
+      "internal",
+      "내적인"
+    ],
+    [
+      "component",
+      "구성 요소"
+    ]
+  ],
+  "summary": {
+    "en": "Routines let athletes evaluate conditions and adjust their preparations, much like tuning a race-car engine.",
+    "ko": "루틴은 운동선수가 경기 조건을 평가하고 준비를 조정하게 해 주는데, 경주용 자동차 엔진을 조정하는 것과 같다."
+  },
+  "writing": {
+    "en": "Routines enable athletes to evaluate competition conditions.",
+    "ko": "루틴은 운동선수가 경기 조건을 평가할 수 있도록 해 준다."
+  },
+  "tip": "what 이 밑줄로 나오면 앞에 명사(선행사)가 있는지부터 보세요. 선행사가 있으면 what 은 틀리고 that/which 가 맞아요. 이 문항은 선행사가 네 개(conditions, rivals, situation, influences)나 나열돼 있어서 선행사가 길다는 점만 알아보면 바로 풀려요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 29번 정답은?",
+      "④예요. what 을 that(또는 which)으로 고쳐야 해요."
+    ],
+    [
+      "2025 3월 고1 29번은 어떤 유형인가요?",
+      "밑줄 친 부분 중 어법상 틀린 것을 고르는 어법 유형(2점)이에요."
+    ],
+    [
+      "①번 supplies 는 왜 맞나요?",
+      "주어가 동명사구 bouncing a ball(단수)이라서 단수 동사 supplies 가 맞아요. 사이의 in a volleyball service routine 은 수식어예요."
+    ]
+  ]
+}

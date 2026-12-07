@@ -1,0 +1,209 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 36,
+  "type": "순서",
+  "points": 3,
+  "answer": 2,
+  "topic": "식량 안보와 식량 자급자족: 국내 생산과 수입 모두에 기대기",
+  "date": "2027-01-02",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 36번",
+    "2025 3월 고2 영어 36번 해설",
+    "고2 3월 모의고사 36번 정답",
+    "2025 고2 3모 영어 36번",
+    "고2 모의고사 글의 순서 3점",
+    "food security 지문",
+    "food self-sufficiency"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 36번은 글의 순서 3점 문항이에요. 식량 안보를 위해 일부 정부는 자급자족을 목표로 하지만(B), 식량 안보에 자급자족이 꼭 필요한 것은 아니고(A), 생산성이 높은 나라도 수입에 기대므로 국내 생산과 수입을 함께 쓴다(C)는 흐름이라 정답은 ② (B)-(A)-(C)예요.",
+  "flow": [
+    [
+      "주어진 글",
+      "거의 모든 나라 정부가 식량 안보를 매우 중시하고, 이를 이루기 위한 다양한 방법을 개발해 왔다."
+    ],
+    [
+      "(B)",
+      "첫 번째 문제는 주민에게 충분한 식량을 보장하는 것이다. 일부 정부는 식량 자급자족을 목표로 정했다."
+    ],
+    [
+      "(A)",
+      "그러나 식량 안보에 자급자족이 꼭 필요한 것은 아니다. 국내에서 잘 생산되지 않는 식품은 수입하면 된다. 농산물은 기후·토양에 민감하다."
+    ],
+    [
+      "(C)",
+      "생산성이 매우 높은 나라도 모든 식품을 자급하지 못한다. 미국도 커피, 차, 바나나를 수입한다. 결국 국내 생산과 수입 모두에 기댄다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "(B) The first issue governments face in achieving national food security is the problem of insuring that adequate amounts of food are available",
+      "ko": "(B) 정부가 국가 식량 안보를 이루는 데 직면하는 첫 번째 문제는 충분한 양의 식량을 확보하는 것이다.",
+      "note": "주어진 글의 food security 와 this goal 을 받아 '첫 번째 문제'로 시작해요. 주어진 글 → (B)."
+    },
+    {
+      "en": "(B) Some governments have set goals of food self-sufficiency ... / (A) However, food security does not require food self-sufficiency",
+      "ko": "(B) 일부 정부는 식량 자급자족이라는 목표를 세웠다 … / (A) 그러나 식량 안보는 식량 자급자족을 필요로 하지 않는다",
+      "note": "(B) 끝의 self-sufficiency 를 (A)가 However 로 뒤집어요. (B) → (A)."
+    },
+    {
+      "en": "(A) Agricultural products are, after all, highly sensitive to climatic, soil and other conditions ... / (C) Even countries with extremely productive agricultural sectors are not fully self-sufficient",
+      "ko": "(A) 결국 농산물은 기후, 토양 등 조건에 매우 민감하다 … / (C) 매우 생산성이 높은 농업 부문을 가진 나라도 완전히 자급자족하지는 못한다",
+      "note": "조건이 나라마다 다르다 → 그래서 생산성 높은 나라조차(Even) 수입한다. (A) → (C)."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① (A) - (C) - (B)",
+      "ko": "",
+      "why": "(A)의 However 가 뒤집을 '자급자족' 이야기가 주어진 글에는 없어요. (B)가 먼저 나와야 해요."
+    },
+    {
+      "en": "② (B) - (A) - (C)",
+      "ko": "",
+      "why": "정답. 첫 문제와 자급자족 목표(B) → 그러나 자급자족은 필수가 아님(A) → 생산성 높은 나라도 수입, 결국 생산과 수입 병행(C)."
+    },
+    {
+      "en": "③ (B) - (C) - (A)",
+      "ko": "",
+      "why": "(C)의 결론(국내 생산과 수입 모두에 기댐) 뒤에 (A)의 However 가 오면 흐름이 거꾸로예요."
+    },
+    {
+      "en": "④ (C) - (A) - (B)",
+      "ko": "",
+      "why": "(C)의 self-sufficient 와 imports 가 소개되기 전에 나올 수 없어요."
+    },
+    {
+      "en": "⑤ (C) - (B) - (A)",
+      "ko": "",
+      "why": "(B)의 The first issue 는 주어진 글 바로 뒤에서 이야기를 여는 말이라 중간에 올 수 없어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "attach importance to",
+      "ex": "The governments of virtually every country on the planet attach great importance to achieving food security",
+      "d": "attach importance to + 명사/동명사 = ~을 중시하다. to 는 전치사라 achieving."
+    },
+    {
+      "t": "목적격 관계대명사 생략",
+      "ex": "The first issue governments face in achieving national food security is the problem of insuring that ~",
+      "d": "The first issue (that) governments face. 주어가 길고 동사는 is 예요."
+    },
+    {
+      "t": "if not",
+      "ex": "most if not all of the food available in a country comes from the domestic farming system.",
+      "d": "most if not all = 전부는 아니더라도 대부분. available 은 food 를 뒤에서 꾸며요."
+    },
+    {
+      "t": "과거분사 후치 수식",
+      "ex": "countries can import food items not easily produced within the country.",
+      "d": "food items (which are) not easily produced. 생산되는 것이니 과거분사예요."
+    },
+    {
+      "t": "by -ing (수단)",
+      "ex": "the problem of assuring adequate food supplies is solved by relying on both domestic production and imports.",
+      "d": "by relying on = ~에 의존함으로써. both A and B 병렬."
+    }
+  ],
+  "vocab": [
+    [
+      "virtually",
+      "사실상"
+    ],
+    [
+      "attach importance to",
+      "~을 중시하다"
+    ],
+    [
+      "food security",
+      "식량 안보"
+    ],
+    [
+      "mechanism",
+      "방법, 장치"
+    ],
+    [
+      "realize",
+      "실현하다"
+    ],
+    [
+      "insure",
+      "보장하다"
+    ],
+    [
+      "adequate",
+      "충분한"
+    ],
+    [
+      "resident",
+      "거주하는; 주민"
+    ],
+    [
+      "self-sufficiency",
+      "자급자족"
+    ],
+    [
+      "domestic",
+      "국내의"
+    ],
+    [
+      "import",
+      "수입하다; 수입품"
+    ],
+    [
+      "agricultural",
+      "농업의"
+    ],
+    [
+      "sensitive",
+      "민감한"
+    ],
+    [
+      "climatic",
+      "기후의"
+    ],
+    [
+      "productive",
+      "생산성이 높은"
+    ],
+    [
+      "sector",
+      "부문"
+    ],
+    [
+      "tropical",
+      "열대 지역의"
+    ],
+    [
+      "assure",
+      "보장하다"
+    ],
+    [
+      "rely on",
+      "~에 의존하다"
+    ]
+  ],
+  "summary": {
+    "en": "Food security does not require self-sufficiency; most countries secure enough food by relying on both domestic production and imports.",
+    "ko": "식량 안보에 자급자족이 꼭 필요한 것은 아니며, 대부분의 나라는 국내 생산과 수입 모두에 기대어 충분한 식량을 확보한다."
+  },
+  "writing": {
+    "en": "Food security does not require food self-sufficiency because countries can import food items not easily produced within the country.",
+    "ko": "식량 안보는 식량 자급자족을 필요로 하지 않는데, 국가가 자국 내에서 쉽게 생산되지 않는 식품을 수입할 수 있기 때문이다."
+  },
+  "tip": "연결어와 반복어를 따라가세요. (B)의 The first issue 는 주어진 글 바로 뒤에 오는 말이에요. (A)의 However 는 바로 앞에 '자급자족' 이야기가 있어야 해서 (B) 뒤. (C)의 Even countries with extremely productive agricultural sectors 는 (A)의 '농산물은 조건에 민감하다'를 받아 '그래서 생산성이 높은 나라조차'로 이어지고, In general 로 글을 마무리해요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 36번 정답은?",
+      "② (B)-(A)-(C)예요."
+    ],
+    [
+      "2025 3월 고2 36번은 어떤 유형인가요?",
+      "주어진 글 다음에 이어질 글의 순서를 고르는 유형(3점)이에요."
+    ],
+    [
+      "food security 와 food self-sufficiency 는 어떻게 다른가요?",
+      "food security(식량 안보)는 주민에게 충분한 식량을 확보하는 것이고, self-sufficiency(자급자족)는 그 식량을 대부분 자기 나라에서 생산하는 것이에요. 글은 안보에 자급자족이 꼭 필요하지는 않다고 말해요."
+    ]
+  ]
+}

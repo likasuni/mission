@@ -1,0 +1,205 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 20,
+  "type": "주장",
+  "points": 2,
+  "answer": 3,
+  "topic": "팬은 선수에게 바라는 것만큼 팬으로서의 의무도 생각해야 한다",
+  "date": "2026-12-30",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 20번",
+    "2025 3월 고2 영어 20번 해설",
+    "고2 3월 모의고사 20번 정답",
+    "2025 고2 3모 영어 20번",
+    "고2 모의고사 주장 찾기",
+    "corresponding obligations that fans might have",
+    "팬과 선수의 관계 지문"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 20번은 팬과 선수의 관계를 다룬 주장 문항이에요. 선수가 팬에게 무엇을 해 주어야 하는지만 생각하지 말고 팬으로서의 의무도 생각해야 한다는 글이라 정답은 ③ '팬은 선수에게 요구하는 만큼 자신의 의무도 고민해야 한다'예요.",
+  "flow": [
+    [
+      "주장",
+      "선수가 팬에게 무엇을 해 주어야 하는지 많이 생각하는 팬은, 팬으로서 가진 상응하는 의무도 생각해야 한다(should)."
+    ],
+    [
+      "비유: 친구",
+      "친구에게서 받을 것만 생각하고 해 줄 것은 생각하지 않는 사람은 좋은 친구가 아니다."
+    ],
+    [
+      "적용",
+      "마찬가지로 선수에게 받을 것만 생각하는 팬은 팬-선수 관계를 진지하게 받아들이지 않은 것이다."
+    ],
+    [
+      "결론",
+      "팬의 특별한 권리는 의무로 제한된다. 더 나은 팬이 되는 법을 생각하지 않는 팬은 자기 몫을 다하지 않는 것이다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Fans who are inclined to spend a lot of time thinking about what athletes owe them as fans should also think about the corresponding obligations that fans might have as fans.",
+      "ko": "팬인 자신에게 선수가 무엇을 해 주어야 하는지 생각하는 데 많은 시간을 보내는 성향이 있는 팬은 팬으로서 가지고 있는 상응하는 의무에 대해서도 생각해야 한다.",
+      "note": "정답 근거. 첫 문장의 should 가 주장이에요. ③ '자신의 의무도 고민해야 한다'와 같아요."
+    },
+    {
+      "en": "whatever special rights fans may possess are limited by a corresponding set of obligations",
+      "ko": "팬이 가질 수 있는 어떠한 특별한 권리도 상응하는 일련의 의무에 의해 제한된다",
+      "note": "권리와 의무가 짝이라는 말로 주장을 다시 확인해요."
+    },
+    {
+      "en": "fans who never think about how they can be better fans even as they confidently opine about what athletes owe them are hardly fulfilling their end of the bargain.",
+      "ko": "선수가 자신에게 무엇을 해 주어야 하는지는 확신에 차 말하면서도 자신이 어떻게 더 나은 팬이 될 수 있는지는 전혀 생각하지 않는 팬은 자신의 의무를 다하고 있다고 하기 어렵다.",
+      "note": "마지막 문장에서 같은 주장을 부정문(hardly)으로 되풀이해요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "팬과 선수는 승리를 위해 동반자 관계를 유지해야 한다.",
+      "ko": "승리를 위한 동반자 관계",
+      "why": "승리 이야기는 없어요. 관계(relationship)라는 단어만 빌렸어요."
+    },
+    {
+      "en": "팬은 팀의 경기 결과보다 자기의 삶에 더 집중해야 한다.",
+      "ko": "자기 삶에 집중",
+      "why": "경기 결과나 개인의 삶 이야기는 글에 없어요."
+    },
+    {
+      "en": "팬은 선수에게 요구하는 만큼 자신의 의무도 고민해야 한다.",
+      "ko": "팬의 의무도 고민",
+      "why": "정답. should also think about the corresponding obligations that fans might have 를 그대로 옮긴 선택지예요."
+    },
+    {
+      "en": "선수는 팬의 기대를 충족시키기 위해 경기력을 향상해야 한다.",
+      "ko": "선수의 경기력 향상",
+      "why": "주어가 틀렸어요. 의무를 생각해야 하는 쪽은 선수가 아니라 팬이에요."
+    },
+    {
+      "en": "선수는 팬을 친구처럼 여기고 팬과 적극적으로 소통해야 한다.",
+      "ko": "선수가 팬을 친구처럼",
+      "why": "friend 는 비유로만 나와요. 선수에게 바라는 내용도 아니에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "주격 관계대명사 + 동사 (수 일치)",
+      "ex": "Fans who are inclined to spend a lot of time thinking about what athletes owe them as fans should also think about ~",
+      "d": "주어 Fans 의 동사는 should think. 사이의 who 관계절이 길어서 동사를 찾는 연습에 좋아요."
+    },
+    {
+      "t": "spend + 시간 + V-ing",
+      "ex": "spend a lot of time thinking about what athletes owe them",
+      "d": "~하는 데 시간을 보내다. to think 로 바꾸면 틀려요."
+    },
+    {
+      "t": "관계대명사 what (owe A B)",
+      "ex": "what athletes owe them",
+      "d": "what = ~하는 것. owe 는 '(보답으로) ~을 해 줘야 하다'로 4형식, what 이 직접목적어 자리에서 빠졌어요."
+    },
+    {
+      "t": "복합관계형용사 whatever",
+      "ex": "whatever special rights fans may possess are limited by a corresponding set of obligations",
+      "d": "whatever + 명사 = 어떤 ~이든. 이 명사절 전체가 주어이고 rights 가 복수라 동사는 are."
+    },
+    {
+      "t": "부정 의미 부사 hardly",
+      "ex": "are hardly fulfilling their end of the bargain",
+      "d": "hardly = 거의 ~ 않는. 그 자체가 부정어라 not 과 같이 쓰지 않아요."
+    }
+  ],
+  "vocab": [
+    [
+      "be inclined to",
+      "~하는 성향이 있다"
+    ],
+    [
+      "athlete",
+      "(운동) 선수"
+    ],
+    [
+      "owe",
+      "(보답으로) ~을 해 주어야 하다"
+    ],
+    [
+      "corresponding",
+      "상응하는"
+    ],
+    [
+      "obligation",
+      "의무"
+    ],
+    [
+      "be entitled to",
+      "~할 자격이 있다"
+    ],
+    [
+      "give a thought to",
+      "~을 생각하다"
+    ],
+    [
+      "to put it mildly",
+      "부드럽게 말하자면"
+    ],
+    [
+      "similarly",
+      "마찬가지로"
+    ],
+    [
+      "take ~ seriously",
+      "~을 진지하게 받아들이다"
+    ],
+    [
+      "all that",
+      "그다지"
+    ],
+    [
+      "possess",
+      "가지다, 소유하다"
+    ],
+    [
+      "limit",
+      "제한하다"
+    ],
+    [
+      "a set of",
+      "일련의"
+    ],
+    [
+      "confidently",
+      "확신에 차서"
+    ],
+    [
+      "opine",
+      "(의견을) 말하다"
+    ],
+    [
+      "hardly",
+      "거의 ~ 않다"
+    ],
+    [
+      "fulfill one's end of the bargain",
+      "자기 몫의 의무를 다하다"
+    ]
+  ],
+  "summary": {
+    "en": "Fans who expect a lot from athletes should also think about their own obligations as fans.",
+    "ko": "선수에게 많은 것을 기대하는 팬은 팬으로서 자신의 의무에 대해서도 생각해야 한다."
+  },
+  "writing": {
+    "en": "Whatever special rights fans may possess are limited by a corresponding set of obligations.",
+    "ko": "팬이 가질 수 있는 어떠한 특별한 권리도 그에 상응하는 일련의 의무에 의해 제한된다."
+  },
+  "tip": "주장 문제는 should 가 들어간 문장을 먼저 찾으세요. 이 글은 첫 문장에 should 가 있고, 친구 비유(Similarly)와 마지막 문장이 같은 말을 되풀이해요. 의무를 지는 주체가 '팬'인지 '선수'인지만 확인하면 ④·⑤를 바로 지울 수 있어요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 20번 정답은?",
+      "③ '팬은 선수에게 요구하는 만큼 자신의 의무도 고민해야 한다'예요. 첫 문장 should also think about the corresponding obligations 가 근거예요."
+    ],
+    [
+      "2025 3월 고2 20번은 어떤 유형인가요?",
+      "필자의 주장을 고르는 유형(2점)이에요. 팬과 선수의 관계를 친구 관계에 빗댄 글이에요."
+    ],
+    [
+      "fulfill their end of the bargain 은 무슨 뜻인가요?",
+      "거래에서 자기가 맡은 몫을 다한다는 뜻이에요. 여기서는 팬으로서 자기 의무를 다한다는 말이에요."
+    ]
+  ]
+}

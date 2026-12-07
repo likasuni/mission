@@ -1,0 +1,331 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 43,
+  "n2": 45,
+  "type": "장문 (순서·지칭·내용 일치)",
+  "points": 2,
+  "topic": "농장을 판 Jack과 그 땅에서 다이아몬드를 찾은 Victor",
+  "date": "2026-12-29",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 43~45번",
+    "2025 3월 고1 영어 43~45번 해설",
+    "고1 3월 모의고사 43번 정답",
+    "고1 3월 모의고사 44번 정답",
+    "고1 3월 모의고사 45번 정답",
+    "2025 고1 3모 영어 43~45번",
+    "Jack Victor acres of diamonds 지문",
+    "고1 모의고사 장문"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 43~45번은 돈을 벌지 못해 농장을 이웃 Victor에게 팔고 도시로 떠났던 Jack이, 돌아와 보니 Victor가 그 땅에서 다이아몬드를 찾아 부자가 되어 있었다는 이야기의 장문 세트예요. 43번 순서는 (D) → (B) → (C), 44번은 (c)만 Victor, 45번은 'Jack이 Victor에게서 농장을 샀다'가 불일치예요. 정답은 43번 ④, 44번 ③, 45번 ②예요.",
+  "flow": [
+    [
+      "(A)",
+      "Arkansas의 농부 Jack은 농장에서 충분한 돈을 벌지 못해 농장을 이웃 Victor에게 팔고 대도시로 떠났다. 몇 년이 지나도 부를 얻지 못하고 지치고 무일푼이 되어 옛 농장 근처로 돌아왔다."
+    ],
+    [
+      "(D)",
+      "옛 땅을 지나다 깜짝 놀란다. 적은 돈으로 농장을 샀던 Victor가 농가를 허물고 거대한 집을 지어 크게 성공해 있었다. 궁금해서 Victor에게 말을 걸려고 멈춘다."
+    ],
+    [
+      "(B)",
+      "'어떻게 이렇게 부자가 됐어요?'라는 물음에 Victor는 '다 당신 덕분이에요. 이 땅에 다이아몬드가 잔뜩 있었어요'라고 답한다. Jack은 다이아몬드는 없었다며 믿지 못한다."
+    ],
+    [
+      "(C)",
+      "Victor가 주머니에서 작고 반짝이는 것을 꺼내 보인다. Jack은 그런 돌을 많이 봤지만 쓸모없고 농사만 방해한다고 생각했다. Victor는 '보물은 때때로 바로 우리 앞에 숨겨져 있다'고 말한다."
+    ]
+  ],
+  "qs": [
+    {
+      "n": 43,
+      "type": "장문 순서",
+      "points": 2,
+      "answer": 4,
+      "evidence": [
+        {
+          "en": "(A) … Tired and broke, he returned to the area where his old farm was. / (D) One day, he drove past his old land and was shocked by what he saw.",
+          "ko": "(A) … 지치고 무일푼이 되어서, 그는 자신의 옛 농장이 있던 지역으로 돌아왔다. / (D) 어느 날, 그는 자신의 옛 땅을 운전해 지나가다가 그가 본 것에 깜짝 놀랐다.",
+          "note": "옛 농장 근처로 돌아옴 → 어느 날 옛 땅을 지나감. (A) → (D)."
+        },
+        {
+          "en": "(D) … Curious, he stopped to talk to Victor. / (B) \"How did you do all this?\" he asked.",
+          "ko": "(D) … 궁금해서, 그는 Victor에게 말을 걸기 위해 멈췄다. / (B) \"어떻게 이 모든 걸 해냈어요?\"라고 그가 물었다.",
+          "note": "말을 걸려고 멈춤 → 첫 질문. (D) → (B)."
+        },
+        {
+          "en": "(B) … \"I knew every part of that land, and there were no diamonds!\" / (C) Victor reached into his pocket and carefully pulled out something small and shiny.",
+          "ko": "(B) … \"제가 그 땅에 대해 전부 아는데, 다이아몬드는 없었어요!\" / (C) Victor는 자신의 주머니로 손을 뻗어 조심스럽게 작고 반짝이는 것을 꺼냈다.",
+          "note": "다이아몬드는 없었다는 말에 실물을 꺼내 보여 줌. (B) → (C)."
+        }
+      ],
+      "choices": [
+        {
+          "en": "① (B) - (D) - (C)",
+          "ko": "",
+          "why": "(B)의 질문 How did you do all this? 의 all this(성공한 모습)는 (D)에서 먼저 나와야 해요."
+        },
+        {
+          "en": "② (C) - (B) - (D)",
+          "ko": "",
+          "why": "(C)는 다이아몬드를 꺼내는 장면이라 다이아몬드 이야기(B)보다 먼저 올 수 없어요."
+        },
+        {
+          "en": "③ (C) - (D) - (B)",
+          "ko": "",
+          "why": "(A) 끝은 Jack이 돌아온 장면이라 바로 다이아몬드를 꺼내는 (C)로 이어질 수 없어요."
+        },
+        {
+          "en": "④ (D) - (B) - (C)",
+          "ko": "",
+          "why": "정답. 옛 땅에서 Victor의 성공을 봄(D) → 비결을 묻고 다이아몬드 이야기를 들음(B) → 실물을 보고 깨달음(C)."
+        },
+        {
+          "en": "⑤ (D) - (C) - (B)",
+          "ko": "",
+          "why": "(D) 끝 '말을 걸려고 멈춤' 다음에는 질문하는 (B)가 와야 해요. (C)의 다이아몬드도 (B)에서 소개된 뒤라야 해요."
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "type": "지칭 대상",
+      "points": 2,
+      "answer": 3,
+      "evidence": [
+        {
+          "en": "Tired and broke, (a) he returned to the area where his old farm was.",
+          "ko": "지치고 무일푼이 되어서, (a) 그는 자신의 옛 농장이 있던 지역으로 돌아왔다.",
+          "note": "도시에서 부를 얻지 못하고 돌아온 사람은 Jack. (a) = Jack."
+        },
+        {
+          "en": "Victor smiled and said, \"I owe it all to (b) you.\"",
+          "ko": "Victor는 미소를 지으며 \"그 모든 것이 다 (b) 당신 덕분이에요.\"라고 말했다.",
+          "note": "Victor가 말하는 상대는 Jack. (b) = Jack."
+        },
+        {
+          "en": "Victor reached into his pocket and carefully pulled out something small and shiny. Holding it between (c) his fingers, he let it catch the light.",
+          "ko": "Victor는 자신의 주머니로 손을 뻗어 조심스럽게 작고 반짝이는 것을 꺼냈다. 그것을 (c) 자신의 손가락 사이에 잡고, 그는 그것이 빛을 받도록 했다.",
+          "note": "다이아몬드를 꺼내 손가락 사이에 든 사람은 Victor. (c) = Victor."
+        }
+      ],
+      "choices": [
+        {
+          "en": "(a) he",
+          "ko": "Jack",
+          "why": "지치고 무일푼이 되어 옛 농장 근처로 돌아온 사람은 Jack이에요."
+        },
+        {
+          "en": "(b) you",
+          "ko": "Jack",
+          "why": "Victor가 '다 당신 덕분'이라고 말하는 상대, 농장을 판 Jack이에요."
+        },
+        {
+          "en": "(c) his",
+          "ko": "Victor",
+          "why": "정답. 주머니에서 다이아몬드를 꺼내 손가락 사이에 든 사람은 Victor예요."
+        },
+        {
+          "en": "(d) You",
+          "ko": "Jack",
+          "why": "Victor가 '당신은 다이아몬드가 어떻게 생겼는지 몰랐군요'라고 말하는 상대는 Jack이에요."
+        },
+        {
+          "en": "(e) he",
+          "ko": "Jack",
+          "why": "예전에 이 땅에서 일했다는 사실을 믿기 어려워한 사람은 Jack이에요."
+        }
+      ]
+    },
+    {
+      "n": 45,
+      "type": "내용 불일치",
+      "points": 2,
+      "answer": 2,
+      "evidence": [
+        {
+          "en": "He sold his farm to his neighbor, Victor, who was by no means wealthy.",
+          "ko": "그는 자신의 농장을 자신의 이웃인 Victor에게 팔았는데, 그는 결코 부유하지 않았다.",
+          "note": "② 농장을 산 사람은 Victor이고 판 사람이 Jack이에요. 정답."
+        },
+        {
+          "en": "I got rich because I discovered those diamonds.",
+          "ko": "제가 부자가 된 것은 그 다이아몬드를 발견했기 때문이에요.",
+          "note": "③ 일치."
+        },
+        {
+          "en": "He had torn down the farmhouse and built a massive house in its place.",
+          "ko": "그는 농가를 허물었고 그것이 있던 자리에 거대한 집을 지었다.",
+          "note": "⑤ 일치."
+        }
+      ],
+      "choices": [
+        {
+          "en": "Jack은 자신의 농장에서 충분한 돈을 벌지 못했다.",
+          "ko": "(A)",
+          "why": "일치. he couldn't make enough money from his farm."
+        },
+        {
+          "en": "Jack은 자신의 이웃인 Victor에게서 농장을 샀다.",
+          "ko": "(A)",
+          "why": "정답(불일치). He sold his farm to his neighbor, Victor — 샀던 게 아니라 팔았어요."
+        },
+        {
+          "en": "Victor는 다이아몬드를 발견해서 부자가 되었다.",
+          "ko": "(B)",
+          "why": "일치. I got rich because I discovered those diamonds."
+        },
+        {
+          "en": "Victor는 자신의 주머니에서 작고 반짝이는 것을 꺼냈다.",
+          "ko": "(C)",
+          "why": "일치. Victor reached into his pocket and carefully pulled out something small and shiny."
+        },
+        {
+          "en": "Victor는 농가가 있던 자리에 거대한 집을 지었다.",
+          "ko": "(D)",
+          "why": "일치. He had torn down the farmhouse and built a massive house in its place."
+        }
+      ]
+    }
+  ],
+  "grammar": [
+    {
+      "t": "계속적 용법 관계대명사 who / by no means",
+      "ex": "He sold his farm to his neighbor, Victor, who was by no means wealthy.",
+      "d": ", who = and he. by no means = 결코 ~ 않다. 45번 ②의 근거 문장이에요."
+    },
+    {
+      "t": "분사구문 (Hoping / Tired and broke)",
+      "ex": "Hoping for a fresh start, he left for the big city to find better opportunities.",
+      "d": "Hoping ~ = 기대하며(주어 he 와 같아 생략). Tired and broke 도 (Being) tired and broke 의 분사구문이에요."
+    },
+    {
+      "t": "관계대명사 what / 과거완료",
+      "ex": "he drove past his old land and was shocked by what he saw. Victor, the man who had bought the farm with very little money",
+      "d": "what he saw = 그가 본 것. had bought 는 이야기 시점보다 앞선 일(대과거)이라 과거완료."
+    },
+    {
+      "t": "owe A to B",
+      "ex": "I owe it all to you.",
+      "d": "owe A to B = A는 B 덕분이다. it all 이 A 자리에 와요."
+    },
+    {
+      "t": "let + 목적어 + 동사원형",
+      "ex": "Holding it between his fingers, he let it catch the light.",
+      "d": "사역동사 let + 원형(catch). Holding ~ 은 동시 동작의 분사구문."
+    },
+    {
+      "t": "간접의문문 what ~ look like",
+      "ex": "You didn't know what diamonds look like.",
+      "d": "what + 주어 + 동사 어순. look like 의 목적어 자리가 비어 what 이 돼요(how diamonds look like ✗)."
+    }
+  ],
+  "vocab": [
+    [
+      "make money",
+      "돈을 벌다"
+    ],
+    [
+      "improve",
+      "나아지다"
+    ],
+    [
+      "by no means",
+      "결코 ~ 않다"
+    ],
+    [
+      "wealthy",
+      "부유한"
+    ],
+    [
+      "fresh start",
+      "새 출발"
+    ],
+    [
+      "opportunity",
+      "기회"
+    ],
+    [
+      "fortune",
+      "부, 재산"
+    ],
+    [
+      "broke",
+      "무일푼의"
+    ],
+    [
+      "barely",
+      "거의 ~ 않다"
+    ],
+    [
+      "owe A to B",
+      "A는 B 덕분이다"
+    ],
+    [
+      "acres of",
+      "대량의"
+    ],
+    [
+      "in disbelief",
+      "믿지 못하여"
+    ],
+    [
+      "reach into",
+      "~에 손을 넣다"
+    ],
+    [
+      "shiny",
+      "반짝이는"
+    ],
+    [
+      "useless",
+      "쓸모없는"
+    ],
+    [
+      "treasure",
+      "보물"
+    ],
+    [
+      "tear down",
+      "허물다"
+    ],
+    [
+      "massive",
+      "거대한"
+    ],
+    [
+      "adorn",
+      "꾸미다"
+    ],
+    [
+      "well-kept",
+      "잘 관리된"
+    ],
+    [
+      "property",
+      "소유지"
+    ]
+  ],
+  "summary": {
+    "en": "Jack sold his farm without knowing it was full of diamonds, and Victor became rich by discovering them.",
+    "ko": "Jack은 농장에 다이아몬드가 가득하다는 것을 모른 채 팔았고, Victor는 그것을 발견해 부자가 되었다."
+  },
+  "writing": {
+    "en": "Sometimes, treasures are hidden right in front of us.",
+    "ko": "때때로 보물은 바로 우리 앞에 숨겨져 있다."
+  },
+  "tip": "43번: (A) 끝 '옛 농장 근처로 돌아옴' → (D) '옛 땅을 지나다 놀람', (D) 끝 '말을 걸려고 멈춤' → (B) '어떻게 해냈어요?', (B) 끝 '다이아몬드는 없었다' → (C) '주머니에서 꺼내 보임'처럼 단락 끝과 다음 첫 문장을 이어 보세요. 44번: 대화 장면에서는 you 가 누구에게 하는 말인지, 행동(꺼내다·들다)의 주인이 누구인지 확인하세요. 45번: sold(팔다)와 bought(사다)처럼 방향이 반대인 동사를 선택지와 꼭 대조하세요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 43번 정답은?",
+      "④ (D) - (B) - (C)예요."
+    ],
+    [
+      "2025년 3월 고1 모의고사 영어 44번 정답은?",
+      "③ (c)예요. (c)만 Victor이고 나머지는 모두 Jack이에요."
+    ],
+    [
+      "2025년 3월 고1 모의고사 영어 45번 정답은?",
+      "② 'Jack은 자신의 이웃인 Victor에게서 농장을 샀다'예요. 실제로는 Jack이 Victor에게 농장을 팔았어요."
+    ]
+  ]
+}

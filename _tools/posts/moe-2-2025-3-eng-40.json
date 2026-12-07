@@ -1,0 +1,217 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 40,
+  "type": "요약문",
+  "points": 2,
+  "answer": 1,
+  "topic": "언어 차용은 사회적 불평등을 반영한다: 사라진 Dharug 언어",
+  "date": "2027-01-03",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 40번",
+    "2025 3월 고2 영어 40번 해설",
+    "고2 3월 모의고사 40번 정답",
+    "2025 고2 3모 영어 40번",
+    "고2 모의고사 요약문",
+    "Dharug language 지문",
+    "inequality vanish"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 40번은 요약문 완성 문항이에요. 집단 사이의 언어 차용은 대개 힘센 집단에서 약한 집단 쪽으로 흐르고, 약한 집단의 언어는 Dharug 처럼 몇몇 용어를 남기고 사라지기도 한다는 글이라, 정답은 ① inequality(불평등) …… vanish(사라지다)예요.",
+  "flow": [
+    [
+      "주장",
+      "집단 간 상호 작용은 사회적으로 불평등한 경우가 많고, 단어·구조의 차용은 대부분 힘센 집단에서 약한 집단 쪽 한 방향으로 간다."
+    ],
+    [
+      "반대 방향",
+      "종속된 집단의 언어도 일찍부터 낯선 물건·관습의 용어를 제공할 수 있지만, 그 방향의 영향은 그 이상 나아가지 않을 수 있다."
+    ],
+    [
+      "예시",
+      "시드니의 Dharug 언어는 영어에 초기 차용어를 준 출처였지만, 화자 다수가 사라진 뒤 언어는 소멸했다."
+    ],
+    [
+      "결과",
+      "남은 사람들은 자신들을 억압한 사람들의 언어인 영어로 바꾸었다."
+    ],
+    [
+      "요약문",
+      "지배 집단에서 종속 집단으로의 언어 차용은 사회적 (A 불평등)을 반영하고, 종속 집단의 언어는 몇몇 용어를 제공했어도 종종 (B 사라진다)."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Quite often the interaction between groups is socially unequal, and this is reflected in the fact that in many cases borrowing of words or constructions goes mostly or entirely in one direction",
+      "ko": "꽤 자주 집단 간의 상호 작용은 사회적으로 불평등하며, 이는 많은 경우 단어나 구조의 차용이 대부분 혹은 완전히 한 방향으로 간다는 사실에 반영된다.",
+      "note": "(A) 근거. socially unequal → inequality."
+    },
+    {
+      "en": "the fate of the language system is extinction after the obliteration of many of its speakers.",
+      "ko": "그 언어 체계의 운명은 화자 다수가 소멸한 뒤 멸종이다.",
+      "note": "(B) 근거 1. extinction(멸종) → vanish(사라지다)."
+    },
+    {
+      "en": "The remainder shifted to varieties of English, the language of the people who had suppressed them.",
+      "ko": "남은 사람들은 그들을 억압했던 사람들의 언어인 영어의 여러 변종으로 바꾸었다.",
+      "note": "(B) 근거 2. 자기 언어를 버리고 영어로 바꿨으니 원래 언어는 사라졌어요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① inequality …… vanish",
+      "ko": "불평등 …… 사라지다",
+      "why": "정답. socially unequal = inequality, extinction = vanish."
+    },
+    {
+      "en": "② imbalance …… prevail",
+      "ko": "불균형 …… 우세하다",
+      "why": "(A)는 되지만 (B)가 반대예요. 종속 집단의 언어는 우세해지지 않고 사라졌어요."
+    },
+    {
+      "en": "③ integration …… prosper",
+      "ko": "통합 …… 번성하다",
+      "why": "둘 다 반대예요. 불평등한 관계이고, 언어는 번성하지 않고 멸종했어요."
+    },
+    {
+      "en": "④ variety …… decline",
+      "ko": "다양성 …… 쇠퇴하다",
+      "why": "(B)는 비슷하지만 (A)가 맞지 않아요. 차용이 반영하는 것은 다양성이 아니라 불평등이에요."
+    },
+    {
+      "en": "⑤ coordination …… disappear",
+      "ko": "조정 …… 사라지다",
+      "why": "(B)는 되지만 (A) coordination(조정, 협력)은 불평등한 관계와 반대예요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "동격의 that",
+      "ex": "this is reflected in the fact that in many cases borrowing of words or constructions goes mostly or entirely in one direction",
+      "d": "the fact that + 완전한 절 = ~라는 사실. 동명사 주어 borrowing 은 단수라 goes 예요."
+    },
+    {
+      "t": "전치사 + 관계대명사",
+      "ex": "terminology for objects or practices with which speakers of the more powerful group were previously unfamiliar",
+      "d": "be unfamiliar with 의 with 가 관계대명사 앞으로 나온 꼴이에요. with which 뒤엔 완전한 절."
+    },
+    {
+      "t": "비교급 + than",
+      "ex": "the effects of contact in that direction may not progress any further than this.",
+      "d": "not ~ any further = 더 이상 ~않다. far 의 비교급 further."
+    },
+    {
+      "t": "as with ~ (~의 경우처럼)",
+      "ex": "In some cases, as with the Dharug language of Sydney, Australia, the source of some of the earliest loans ~",
+      "d": "as with = ~의 경우처럼. the source of ~ 는 the Dharug language 의 동격이에요."
+    },
+    {
+      "t": "동격 + 과거완료 관계절",
+      "ex": "varieties of English, the language of the people who had suppressed them.",
+      "d": "the language of ~ 는 English 와 동격. 억압이 언어를 바꾼 것보다 먼저라 had suppressed."
+    }
+  ],
+  "vocab": [
+    [
+      "interaction",
+      "상호 작용"
+    ],
+    [
+      "socially",
+      "사회적으로"
+    ],
+    [
+      "unequal",
+      "불평등한"
+    ],
+    [
+      "borrowing",
+      "차용"
+    ],
+    [
+      "construction",
+      "구조, 구문"
+    ],
+    [
+      "prestigious",
+      "권력을 가진, 명망 있는"
+    ],
+    [
+      "favored",
+      "혜택받은"
+    ],
+    [
+      "subordinate",
+      "종속된"
+    ],
+    [
+      "terminology",
+      "용어"
+    ],
+    [
+      "practice",
+      "관습"
+    ],
+    [
+      "previously",
+      "이전에"
+    ],
+    [
+      "loan",
+      "차용(어)"
+    ],
+    [
+      "indigenous",
+      "토착의"
+    ],
+    [
+      "fate",
+      "운명"
+    ],
+    [
+      "extinction",
+      "멸종"
+    ],
+    [
+      "obliteration",
+      "소멸"
+    ],
+    [
+      "remainder",
+      "남은 사람들"
+    ],
+    [
+      "suppress",
+      "억압하다"
+    ],
+    [
+      "dominant",
+      "지배적인"
+    ],
+    [
+      "vanish",
+      "사라지다"
+    ]
+  ],
+  "summary": {
+    "en": "Language borrowing reflects social inequality, and the languages of subordinate groups often vanish even after lending a few words.",
+    "ko": "언어 차용은 사회적 불평등을 반영하며, 종속 집단의 언어는 몇몇 단어를 빌려준 뒤에도 종종 사라진다."
+  },
+  "writing": {
+    "en": "The remainder shifted to varieties of English, the language of the people who had suppressed them.",
+    "ko": "남은 사람들은 그들을 억압했던 사람들의 언어인 영어의 여러 변종으로 바꾸었다."
+  },
+  "tip": "요약문은 본문의 핵심 단어를 다른 말로 바꾼 자리를 찾는 문제예요. (A)는 첫 문장 socially unequal 을 명사로 바꾼 inequality, (B)는 extinction 과 shifted to English 를 동사로 바꾼 vanish 예요. ⑤ disappear 도 (B)는 맞지만 (A) coordination 이 틀려서 (A)(B)를 꼭 함께 확인해야 해요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 40번 정답은?",
+      "① inequality …… vanish 예요. 언어 차용은 사회적 불평등을 반영하고, 종속 집단의 언어는 종종 사라져요."
+    ],
+    [
+      "2025 3월 고2 40번은 어떤 유형인가요?",
+      "글의 내용을 한 문장으로 요약할 때 빈칸 (A)(B)에 들어갈 말을 고르는 요약문 완성 유형(2점)이에요."
+    ],
+    [
+      "Dharug 언어는 어떻게 되었나요?",
+      "호주 시드니의 토착 언어로 영어에 초기 차용어를 주었지만, 화자 다수가 사라진 뒤 남은 사람들이 영어로 바꾸면서 소멸했어요."
+    ]
+  ]
+}

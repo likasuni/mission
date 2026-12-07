@@ -1,0 +1,221 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 32,
+  "type": "빈칸",
+  "points": 3,
+  "answer": 5,
+  "topic": "매튜 효과인가, 숨겨진 재능인가: 위대한 과학자가 계속 성공하는 이유",
+  "date": "2027-01-01",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 32번",
+    "2025 3월 고2 영어 32번 해설",
+    "고2 3월 모의고사 32번 정답",
+    "2025 고2 3모 영어 32번",
+    "고2 모의고사 빈칸 추론 3점",
+    "Matthew effect 지문",
+    "indicative of a hidden talent"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 32번은 빈칸 추론 3점 문항이에요. 위대한 과학자가 여러 번 성공하는 이유를 이전 성공이 주는 이점(매튜 효과)이 아니라 뛰어난 재능으로 보는 다른 설명을 소개하는 글이라, 이전의 성공은 '숨겨진 재능을 나타내는 것'이라는 ⑤ indicative of a hidden talent 가 정답이에요.",
+  "flow": [
+    [
+      "도입",
+      "위대한 과학자는 반짝 스타인 경우가 드물다. 뉴턴은 역학, 중력, 미적분, 운동 법칙 등 여러 업적을 남겼다."
+    ],
+    [
+      "설명 1 (매튜 효과)",
+      "첫 성공이 정당성, 동료의 인식, 지위, 자원, 협력자를 가져다주어 다음 성공 가능성을 높인다."
+    ],
+    [
+      "설명 2 (재능)",
+      "하지만 다른 설명도 있다. 위대한 과학자는 그저 유난히 재능이 있어서 계속 성공한다."
+    ],
+    [
+      "빈칸 문장",
+      "미래의 성공이 이전 성공자에게 가는 것은 이전 성공이 준 이점 때문이 아니라, 이전 성공이 [숨겨진 재능을 나타내기] 때문이다."
+    ],
+    [
+      "질문",
+      "지위가 결과를 좌우하는가, 아니면 근본적인 재능을 반영할 뿐인가? 매튜 효과는 정말 있는가?"
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Great scientists have multiple hits and consistently succeed in their scientific endeavors simply because they're exceptionally talented.",
+      "ko": "위대한 과학자들이 여러 번의 성공을 거두고 지속적으로 과학적 노력에서 성공하는 것은 단지 그들이 유난히 재능이 있기 때문이다.",
+      "note": "근거 1. 빈칸 앞 Therefore 가 받는 문장이에요. 성공의 원인 = 재능."
+    },
+    {
+      "en": "not because of advantages offered by the previous success, but because the earlier success was ____",
+      "ko": "이전의 성공으로 인해 제공된 이점 때문이 아니라, 이전의 성공이 ____ 때문이다.",
+      "note": "근거 2. not A but B 구조예요. A(성공이 준 이점 = 매튜 효과)의 반대인 B는 재능 쪽 설명이어야 해요."
+    },
+    {
+      "en": "Does status dictate outcomes, or does it simply reflect an underlying talent or quality?",
+      "ko": "지위가 결과를 좌우하는가, 아니면 그것은 단지 근본적인 재능이나 자질을 반영하는가?",
+      "note": "근거 3. reflect an underlying talent 가 빈칸의 indicative of a hidden talent 와 같은 뜻이에요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "inseparable from consistent efforts",
+      "ko": "꾸준한 노력과 분리될 수 없는",
+      "why": "노력 이야기는 없어요. 대안 설명의 핵심은 노력이 아니라 타고난 재능이에요."
+    },
+    {
+      "en": "attributed to talented collaborators",
+      "ko": "재능 있는 협력자 덕분인",
+      "why": "우수한 협력자(quality collaborators)는 매튜 효과 쪽, 곧 이전 성공이 주는 이점의 하나예요. not because of 로 부정된 쪽이에요."
+    },
+    {
+      "en": "dependent on financial resources",
+      "ko": "재정적 자원에 달린",
+      "why": "자원(resources)도 성공이 가져다주는 이점이라 매튜 효과 쪽 설명이에요."
+    },
+    {
+      "en": "driven by societal recognition",
+      "ko": "사회적 인정에 의해 이끌린",
+      "why": "동료의 인식·사회적 지위도 매튜 효과 쪽이에요. 빈칸은 그 반대 설명이 와야 해요."
+    },
+    {
+      "en": "indicative of a hidden talent",
+      "ko": "숨겨진 재능을 나타내는",
+      "why": "정답. 이전 성공은 이점을 준 원인이 아니라, 원래 있던 재능을 보여 주는 표시였다는 뜻이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "콜론(:) 뒤 구체적 설명",
+      "ex": "Newton is a prime example: beyond the Newtonian mechanics, he developed the theory of gravitation, calculus, laws of motion, and optimization.",
+      "d": "콜론 뒤가 앞 문장(a prime example)을 구체적으로 풀어 줘요."
+    },
+    {
+      "t": "동격 명사구",
+      "ex": "well-known scientists are often involved in multiple discoveries, a phenomenon potentially explained by the Matthew effect.",
+      "d": "a phenomenon 은 앞 절 전체를 받는 동격이에요. explained 는 phenomenon 을 꾸미는 과거분사(설명되는)."
+    },
+    {
+      "t": "조동사 + 동사원형 병렬",
+      "ex": "an initial success may offer a scientist legitimacy, improve peer perception, provide knowledge of how to score and win, enhance social status, and attract resources",
+      "d": "may 뒤에 offer, improve, provide, enhance, attract 다섯 동사가 모두 원형으로 병렬이에요."
+    },
+    {
+      "t": "독립분사구문 (being 생략)",
+      "ex": "each of these payoffs further increasing her odds of scoring another win.",
+      "d": "주절 주어(an initial success)와 다른 주어 each of these payoffs 를 남긴 분사구문이에요. increasing 은 현재분사."
+    },
+    {
+      "t": "not because A, but because B",
+      "ex": "not because of advantages offered by the previous success, but because the earlier success was indicative of a hidden talent.",
+      "d": "because of 뒤엔 명사구, because 뒤엔 절. 내신에서 because of ↔ because 바꿔 묻기 좋아요."
+    }
+  ],
+  "vocab": [
+    [
+      "one-hit wonder",
+      "반짝 스타"
+    ],
+    [
+      "prime example",
+      "대표적인 예"
+    ],
+    [
+      "mechanics",
+      "역학"
+    ],
+    [
+      "gravitation",
+      "중력"
+    ],
+    [
+      "calculus",
+      "미적분학"
+    ],
+    [
+      "optimization",
+      "최적화"
+    ],
+    [
+      "phenomenon",
+      "현상"
+    ],
+    [
+      "legitimacy",
+      "정당성"
+    ],
+    [
+      "peer perception",
+      "동료의 인식"
+    ],
+    [
+      "status",
+      "지위"
+    ],
+    [
+      "collaborator",
+      "협력자"
+    ],
+    [
+      "payoff",
+      "보상"
+    ],
+    [
+      "odds",
+      "가능성"
+    ],
+    [
+      "alternative",
+      "대안이 되는"
+    ],
+    [
+      "endeavor",
+      "노력"
+    ],
+    [
+      "exceptionally",
+      "유난히"
+    ],
+    [
+      "posit",
+      "상정하다"
+    ],
+    [
+      "probability",
+      "확률"
+    ],
+    [
+      "dictate",
+      "좌우하다"
+    ],
+    [
+      "underlying",
+      "근본적인"
+    ],
+    [
+      "indicative of",
+      "~을 나타내는"
+    ]
+  ],
+  "summary": {
+    "en": "Great scientists may keep succeeding not because earlier success gives them advantages but because that success reveals their hidden talent.",
+    "ko": "위대한 과학자가 계속 성공하는 것은 이전 성공이 이점을 주어서가 아니라, 그 성공이 숨겨진 재능을 드러내기 때문일 수 있다."
+  },
+  "writing": {
+    "en": "Future success again goes to those who have had success earlier, because the earlier success was indicative of a hidden talent.",
+    "ko": "미래의 성공은 이전에 성공한 적이 있는 사람에게 다시 돌아가는데, 이전의 성공이 숨겨진 재능을 나타내기 때문이다."
+  },
+  "tip": "빈칸 문장이 not because A, but because B 꼴이면 A와 B는 서로 다른 설명이에요. A(성공이 준 이점)는 매튜 효과, B는 앞 문장의 alternative explanation(재능)이에요. ②③④의 협력자·자원·사회적 인정은 모두 첫 단락에 나온 '성공의 보상'이라 A쪽이니 지워요. 마지막 문장의 reflect an underlying talent 가 정답을 다시 확인해 줘요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 32번 정답은?",
+      "⑤ indicative of a hidden talent(숨겨진 재능을 나타내는)예요."
+    ],
+    [
+      "2025 3월 고2 32번은 어떤 유형인가요?",
+      "빈칸에 들어갈 말을 고르는 빈칸 추론 유형(3점)이에요. 선택지가 구(句)예요."
+    ],
+    [
+      "매튜 효과(Matthew effect)는 무슨 뜻인가요?",
+      "처음 성공한 사람이 그 성공 덕분에 지위와 자원을 얻어 더 성공하기 쉬워지는 현상이에요. 글은 이와 다른 설명(재능)도 있다고 말해요."
+    ]
+  ]
+}

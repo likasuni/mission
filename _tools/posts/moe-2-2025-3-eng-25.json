@@ -1,0 +1,205 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 25,
+  "type": "도표",
+  "points": 2,
+  "answer": 2,
+  "topic": "2022년 유럽 다섯 나라의 전기 자전거 구매 주요 이유 비율",
+  "date": "2026-12-31",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 25번",
+    "2025 3월 고2 영어 25번 해설",
+    "고2 3월 모의고사 25번 정답",
+    "2025 고2 3모 영어 25번",
+    "고2 모의고사 도표",
+    "primary reasons for E-bike purchase",
+    "도표 불일치 풀이"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 25번은 유럽 다섯 나라의 전기 자전거(E-bike) 구매 이유 도표와 일치하지 않는 문장을 고르는 문항이에요. 오스트리아에서 스포츠 활동이 41%로 가장 높고 통근 비율의 세 배라고 한 ②가 도표와 맞지 않아 정답은 ②예요.",
+  "flow": [
+    [
+      "도표 소개",
+      "2022년 유럽 다섯 나라에서 전기 자전거를 산 주요 이유(레크리에이션·스포츠 활동·통근)의 비율을 보여 준다."
+    ],
+    [
+      "①",
+      "독일·네덜란드·벨기에에서 레크리에이션 목적이 가장 높다."
+    ],
+    [
+      "② (불일치)",
+      "오스트리아에서 스포츠 활동이 41%로 가장 높고 통근 비율의 세 배라고 했지만 도표와 맞지 않는다."
+    ],
+    [
+      "③",
+      "스위스만 레크리에이션 목적 비율이 30%보다 낮다."
+    ],
+    [
+      "④·⑤",
+      "레크리에이션과 스포츠 활동의 차이는 독일이 네덜란드보다 작고, 네덜란드와 벨기에는 순위가 같다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "In Austria, the percentage of sporting activity was the highest at 41%, which was three times higher than that of commute to work.",
+      "ko": "오스트리아에서는 스포츠 활동의 비율이 41%로 가장 높았고, 이것은 통근의 비율보다 세 배 높았다.",
+      "note": "② 문장. 도표에서 오스트리아의 통근 비율과 비교하면 '세 배'가 맞지 않아요. 배수 표현은 직접 곱해서 확인해요."
+    },
+    {
+      "en": "Switzerland was the only country where the percentage of recreational purpose was below 30%.",
+      "ko": "스위스는 레크리에이션 목적의 비율이 30%보다 낮은 유일한 나라였다.",
+      "note": "the only 문장은 다섯 나라를 모두 훑어야 해요. 도표와 일치해요."
+    },
+    {
+      "en": "The gap between the percentage of recreational purpose and that of sporting activity was smaller in Germany than in the Netherlands.",
+      "ko": "레크리에이션 목적의 비율과 스포츠 활동의 비율 간의 차이는 네덜란드에서보다 독일에서 더 작았다.",
+      "note": "차이(gap) 문장은 두 나라에서 각각 빼기를 해서 비교해요. 도표와 일치해요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "In Germany, recreational purpose accounted for the highest percentage of reasons for E-bike purchase, which was also the case in the Netherlands and Belgium.",
+      "ko": "독일·네덜란드·벨기에는 레크리에이션 목적이 1위",
+      "why": "일치. 세 나라 모두 레크리에이션 막대가 가장 높아요."
+    },
+    {
+      "en": "In Austria, the percentage of sporting activity was the highest at 41%, which was three times higher than that of commute to work.",
+      "ko": "오스트리아는 스포츠 활동 41%로 1위, 통근의 세 배",
+      "why": "정답(불일치). 도표의 통근 비율과 비교하면 41%가 세 배가 되지 않아요."
+    },
+    {
+      "en": "Switzerland was the only country where the percentage of recreational purpose was below 30%.",
+      "ko": "레크리에이션 30% 미만은 스위스뿐",
+      "why": "일치. 도표와 일치해요."
+    },
+    {
+      "en": "The gap between the percentage of recreational purpose and that of sporting activity was smaller in Germany than in the Netherlands.",
+      "ko": "레크리에이션-스포츠 차이: 독일 < 네덜란드",
+      "why": "일치. 도표와 일치해요."
+    },
+    {
+      "en": "The Netherlands and Belgium showed the same ranking order for reasons for E-bike purchase, where recreational purpose ranked first, followed by commute to work, while sporting activity ranked lowest.",
+      "ko": "네덜란드·벨기에는 순위 같음(레크리에이션 > 통근 > 스포츠)",
+      "why": "일치. 도표와 일치해요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "계속적 용법 관계대명사 which (앞 절 전체)",
+      "ex": "which was also the case in the Netherlands and Belgium",
+      "d": "which 가 앞 절 전체(독일에서 레크리에이션이 1위라는 사실)를 받아요. be the case = 사실이다, 마찬가지다."
+    },
+    {
+      "t": "배수 비교",
+      "ex": "which was three times higher than that of commute to work",
+      "d": "배수 + 비교급 + than = ~보다 몇 배 더 …한. three times as high as 와 같은 뜻이에요."
+    },
+    {
+      "t": "대명사 that (반복 피하기)",
+      "ex": "than that of commute to work / that of sporting activity",
+      "d": "that = the percentage. 앞의 단수 명사를 받아요. 복수면 those."
+    },
+    {
+      "t": "관계부사 where (the only country)",
+      "ex": "the only country where the percentage of recreational purpose was below 30%",
+      "d": "선행사가 장소(country)이고 뒤가 완전한 절이라 where."
+    },
+    {
+      "t": "분사구문 followed by",
+      "ex": "recreational purpose ranked first, followed by commute to work",
+      "d": "followed by = 그 뒤를 ~가 잇고. 순위 문장 단골 표현이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "primary",
+      "주요한"
+    ],
+    [
+      "reason",
+      "이유"
+    ],
+    [
+      "purchase",
+      "구매"
+    ],
+    [
+      "recreational",
+      "레크리에이션의, 여가의"
+    ],
+    [
+      "purpose",
+      "목적"
+    ],
+    [
+      "account for",
+      "(비율을) 차지하다"
+    ],
+    [
+      "be the case",
+      "사실이다, 마찬가지다"
+    ],
+    [
+      "sporting activity",
+      "스포츠 활동"
+    ],
+    [
+      "commute",
+      "통근"
+    ],
+    [
+      "three times higher than",
+      "~보다 세 배 높은"
+    ],
+    [
+      "the only",
+      "유일한"
+    ],
+    [
+      "below",
+      "~보다 낮은"
+    ],
+    [
+      "gap",
+      "차이"
+    ],
+    [
+      "ranking order",
+      "순위"
+    ],
+    [
+      "rank first",
+      "1위를 차지하다"
+    ],
+    [
+      "followed by",
+      "그 뒤를 ~가 잇는"
+    ],
+    [
+      "lowest",
+      "가장 낮은"
+    ]
+  ],
+  "summary": {
+    "en": "The graph shows the percentages of the main reasons people in five European countries bought E-bikes in 2022.",
+    "ko": "도표는 2022년 유럽 다섯 나라 사람들이 전기 자전거를 산 주요 이유의 비율을 보여 준다."
+  },
+  "writing": {
+    "en": "The Netherlands and Belgium showed the same ranking order, where recreational purpose ranked first, followed by commute to work.",
+    "ko": "네덜란드와 벨기에는 같은 순위를 보였는데, 레크리에이션 목적이 1위이고 통근이 그 뒤를 이었다."
+  },
+  "tip": "도표 문제는 배수(three times), 유일(the only), 차이(gap) 문장을 먼저 계산하세요. 이 문항은 ②의 '세 배'가 함정이에요. 41%를 3으로 나눈 값과 오스트리아 통근 숫자를 비교하면 바로 보여요. 최상급·순위 문장은 다섯 나라를 모두 훑어야 해요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 25번 정답은?",
+      "②예요. 오스트리아의 스포츠 활동 41%가 통근 비율의 세 배라고 했지만 도표와 맞지 않아요."
+    ],
+    [
+      "2025 3월 고2 25번은 어떤 유형인가요?",
+      "도표의 내용과 일치하지 않는 것을 고르는 유형(2점)이에요. 유럽 다섯 나라의 전기 자전거 구매 이유를 다뤄요."
+    ],
+    [
+      "three times higher than 은 어떻게 확인하나요?",
+      "큰 값을 3으로 나눠 작은 값과 같은지 보면 돼요. 영어로는 three times as high as 와 같은 뜻이에요."
+    ]
+  ]
+}

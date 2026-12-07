@@ -1,0 +1,205 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 19,
+  "type": "심경",
+  "points": 2,
+  "answer": 1,
+  "topic": "기차 좌석 실수: 날짜가 틀린 표 때문에 당황했다가 표를 바꾸고 안도한다",
+  "date": "2026-12-29",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 19번",
+    "2025 3월 고2 영어 19번 해설",
+    "고2 3월 모의고사 19번 정답",
+    "2025 고2 3모 영어 19번",
+    "고2 모의고사 심경 변화",
+    "embarrassed relieved",
+    "Nathan 기차표 지문"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 19번은 Nathan의 심경 변화를 묻는 문항이에요. 자기 자리에 남이 앉아 있어 표를 보니 다른 날 표라서 당황했다가, 승무원 도움으로 표를 바꾸고 긴장이 풀리는 글이라 정답은 ① embarrassed → relieved(당황한 → 안도한)예요.",
+  "flow": [
+    [
+      "상황",
+      "토요일 저녁 기차에 탔는데 자기 자리에 이미 누군가 앉아 있다."
+    ],
+    [
+      "앞 심경: 당황",
+      "표를 확인하니 토요일이 아니라 일요일 표였다. 얼굴이 당황으로 화끈거린다."
+    ],
+    [
+      "전환",
+      "승무원에게 상황을 설명하자, 아직 남은 자리가 있다며 안심시키는 미소를 짓는다."
+    ],
+    [
+      "뒤 심경: 안도",
+      "새 표로 바꾸자 걱정이 사라지고, 자리에 앉아 깊은 숨을 내쉬며 어깨의 긴장이 풀린다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Confused, he checked his ticket and realized his mistake ― it was for Sunday, not Saturday! A flush of panic spread across his face.",
+      "ko": "당황하며 그는 표를 확인했고 실수를 깨달았다. 토요일이 아닌 일요일 표였던 것이다! 그의 얼굴이 당황하여 화끈거렸다.",
+      "note": "앞 심경 근거. 자기 실수를 알고 얼굴이 달아오르는 장면이라 embarrassed(당황한, 난처한)예요."
+    },
+    {
+      "en": "Nathan exchanged his old ticket for a new one, his worries melting away.",
+      "ko": "Nathan은 이전의 표를 새 표로 교환하였고, 그의 걱정은 사라졌다.",
+      "note": "전환 근거. worries melting away 에서 마음이 풀리기 시작해요."
+    },
+    {
+      "en": "he let out a deep breath, feeling the tension in his shoulders ease as the train began to move.",
+      "ko": "그는 깊은 숨을 내쉬었고, 기차가 움직이기 시작하자 어깨의 긴장이 풀리는 것을 느꼈다.",
+      "note": "뒤 심경 근거. 깊은 숨, 긴장이 풀림 = relieved(안도한)예요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① embarrassed → relieved",
+      "ko": "당황한 → 안도한",
+      "why": "정답. 실수를 알고 얼굴이 화끈거리다가(panic) 표를 바꾸고 긴장이 풀려요(tension ease)."
+    },
+    {
+      "en": "② indifferent → surprised",
+      "ko": "무관심한 → 놀란",
+      "why": "처음부터 표를 확인하며 허둥대요. 무관심한 상태가 아니에요."
+    },
+    {
+      "en": "③ hopeful → disappointed",
+      "ko": "희망에 찬 → 실망한",
+      "why": "흐름이 반대예요. 마지막에 일이 잘 풀려요."
+    },
+    {
+      "en": "④ ashamed → sympathetic",
+      "ko": "부끄러운 → 동정하는",
+      "why": "앞은 비슷해 보여도 뒤가 틀려요. 누군가를 동정하는 장면은 없어요."
+    },
+    {
+      "en": "⑤ bored → excited",
+      "ko": "지루한 → 신이 난",
+      "why": "지루하다는 단서가 없고, 마지막은 신남이 아니라 안도예요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "분사구문 (형용사로 시작)",
+      "ex": "Confused, he checked his ticket and realized his mistake",
+      "d": "Being confused 에서 Being 이 빠진 분사구문이에요. 그가 '당황하게 된' 쪽이라 confused(과거분사)."
+    },
+    {
+      "t": "find + 목적어 + 현재분사",
+      "ex": "he found someone already sitting there",
+      "d": "find A V-ing = A가 ~하고 있는 것을 발견하다. 목적어가 '앉아 있는' 능동이라 sitting."
+    },
+    {
+      "t": "exchange A for B",
+      "ex": "Nathan exchanged his old ticket for a new one",
+      "d": "A를 B로 바꾸다. one 은 앞의 ticket 을 받는 대명사예요."
+    },
+    {
+      "t": "독립분사구문",
+      "ex": "his worries melting away",
+      "d": "주절 주어(Nathan)와 분사의 주어(his worries)가 달라서 의미상 주어를 앞에 남겼어요."
+    },
+    {
+      "t": "feel + 목적어 + 동사원형",
+      "ex": "feeling the tension in his shoulders ease",
+      "d": "지각동사 feel 뒤 목적격보어는 동사원형(ease) 또는 V-ing. eases 나 to ease 는 안 돼요."
+    }
+  ],
+  "vocab": [
+    [
+      "board",
+      "타다, 탑승하다"
+    ],
+    [
+      "make one's way to",
+      "~로 가다"
+    ],
+    [
+      "confused",
+      "당황한, 혼란스러운"
+    ],
+    [
+      "realize",
+      "깨닫다"
+    ],
+    [
+      "mistake",
+      "실수"
+    ],
+    [
+      "flush",
+      "(얼굴이) 화끈거림, 붉어짐"
+    ],
+    [
+      "panic",
+      "당황, 공황"
+    ],
+    [
+      "approach",
+      "다가가다"
+    ],
+    [
+      "train attendant",
+      "기차 승무원"
+    ],
+    [
+      "resolve",
+      "해결하다"
+    ],
+    [
+      "available",
+      "이용 가능한"
+    ],
+    [
+      "reassuring",
+      "안심시키는"
+    ],
+    [
+      "exchange A for B",
+      "A를 B로 교환하다"
+    ],
+    [
+      "melt away",
+      "사라지다"
+    ],
+    [
+      "settle into",
+      "~에 자리 잡고 앉다"
+    ],
+    [
+      "let out a breath",
+      "숨을 내쉬다"
+    ],
+    [
+      "tension",
+      "긴장"
+    ],
+    [
+      "ease",
+      "(긴장이) 풀리다"
+    ]
+  ],
+  "summary": {
+    "en": "Nathan panics when he finds his train ticket is for the wrong day, but he feels relieved after the attendant helps him exchange it.",
+    "ko": "Nathan은 기차표가 다른 날짜의 것임을 알고 당황하지만, 승무원이 표 교환을 도와준 뒤 안도한다."
+  },
+  "writing": {
+    "en": "He let out a deep breath, feeling the tension in his shoulders ease as the train began to move.",
+    "ko": "기차가 움직이기 시작하자 그는 어깨의 긴장이 풀리는 것을 느끼며 깊은 숨을 내쉬었다."
+  },
+  "tip": "심경 변화 문제는 앞 감정 단서와 뒤 감정 단서를 하나씩 찾으세요. 앞은 Confused, A flush of panic, 뒤는 worries melting away, let out a deep breath, tension ease 예요. ④ ashamed 는 앞만 맞고 뒤가 틀려서 끝까지 확인해야 해요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 19번 정답은?",
+      "① embarrassed → relieved(당황한 → 안도한)예요. 표 실수로 당황했다가 표를 바꾸고 긴장이 풀려요."
+    ],
+    [
+      "2025 3월 고2 19번은 어떤 유형인가요?",
+      "등장인물 Nathan의 심경 변화를 고르는 유형(2점)이에요."
+    ],
+    [
+      "A flush of panic spread across his face 는 무슨 뜻인가요?",
+      "당황해서 얼굴이 화끈 달아올랐다는 뜻이에요. 앞 심경 embarrassed 의 핵심 근거예요."
+    ]
+  ]
+}

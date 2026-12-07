@@ -1,0 +1,209 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 34,
+  "type": "빈칸",
+  "points": 3,
+  "answer": 1,
+  "topic": "과거에 대한 이해는 미래를 보는 방향에 의해 만들어진다",
+  "date": "2027-01-01",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 34번",
+    "2025 3월 고2 영어 34번 해설",
+    "고2 3월 모의고사 34번 정답",
+    "2025 고2 3모 영어 34번",
+    "고2 모의고사 빈칸 추론 3점",
+    "past and future 지문",
+    "shaped by our orientation to the future"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 34번은 빈칸 추론 3점 문항이에요. 과거가 미래를 만든다고 보기보다, 거꾸로 우리가 과거를 이해하는 방식이 미래를 향한 관점에 의해 만들어진다는 글이라 ① shaped by our orientation to the future 가 정답이에요.",
+  "flow": [
+    [
+      "주장",
+      "과거와 미래는 다르지만, 과거에 대한 우리의 인식은 늘 미래에 대한 관점의 영향을 받아 왔다."
+    ],
+    [
+      "예시 1",
+      "혁명가들은 미래의 대의를 구성하려고 늘 과거를 참고했다(민족주의, 공산주의)."
+    ],
+    [
+      "예시 2",
+      "미래는 잃어버린 시간의 회복, 확립된 것의 복제, 영웅시대가 남긴 모델로 여겨져 왔다."
+    ],
+    [
+      "역사 서술",
+      "역사가는 동시대 사람들이 몰랐던 미래의 결과를 알고 과거를 설명한다. 과거는 지금 과거가 된 미래의 축적이다."
+    ],
+    [
+      "결론 (빈칸)",
+      "과거가 미래를 만든다고 보기보다, 반대로 과거(에 대한 이해)가 [미래를 향한 방향성에 의해 만들어진다]고 볼 수 있다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "our sense of the past has always been influenced by our view of the future.",
+      "ko": "과거에 대한 우리의 인식은 항상 미래에 대한 우리의 관점에 의해 영향을 받아 왔다.",
+      "note": "근거 1. 첫 문장의 주제문이에요. 빈칸은 이 문장을 다시 말한 것이에요."
+    },
+    {
+      "en": "The writing of history is based on understanding or explaining future outcomes that were not known to contemporaries",
+      "ko": "역사의 서술은 동시대 사람들에게는 알려지지 않은 미래의 결과를 이해하거나 설명하는 데 기초한다.",
+      "note": "근거 2. 역사(과거)를 쓸 때 미래의 결과를 기준으로 삼아요."
+    },
+    {
+      "en": "rather than see the hand of the past always shaping the future, perhaps it can be seen in reverse",
+      "ko": "과거의 손길이 늘 미래를 형성한다고 보기보다는, 아마도 그 반대로 볼 수 있을 것이다.",
+      "note": "근거 3. in reverse(반대로) → 과거가 미래를 만든다의 반대 = 과거가 미래에 의해 만들어진다."
+    }
+  ],
+  "choices": [
+    {
+      "en": "shaped by our orientation to the future",
+      "ko": "미래를 향한 우리의 방향성에 의해 형성되는",
+      "why": "정답. 첫 문장(과거 인식은 미래 관점의 영향을 받는다)과 in reverse 가 함께 가리키는 말이에요."
+    },
+    {
+      "en": "entitled to remain untouched as past itself",
+      "ko": "과거 그 자체로 손대지 않은 채 남을 자격이 있는",
+      "why": "과거 이해가 미래의 영향을 받는다는 글과 반대예요."
+    },
+    {
+      "en": "disconnected from the expectations of the future",
+      "ko": "미래에 대한 기대와 단절된",
+      "why": "반대예요. 과거와 미래가 서로 이어져 있다는 글이에요."
+    },
+    {
+      "en": "forgotten regardless of our perception of past events",
+      "ko": "과거 사건에 대한 인식과 상관없이 잊히는",
+      "why": "잊힌다는 내용은 없어요."
+    },
+    {
+      "en": "documented as historical facts based purely on evidence",
+      "ko": "순전히 증거에 기반한 역사적 사실로 기록되는",
+      "why": "역사 서술이 미래의 결과(hindsight)에 기댄다는 글과 맞지 않아요. 미래 관점이 빠졌어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "가주어 it + 수동태",
+      "ex": "it can be suggested, that our sense of the past has always been influenced by our view of the future.",
+      "d": "it 은 가주어, that 절이 진주어예요. has always been influenced 는 현재완료 수동태."
+    },
+    {
+      "t": "as 관계대명사 (앞 절을 받음)",
+      "ex": "as is amply illustrated by examples from nationalism to communism.",
+      "d": "as 가 앞 절 전체를 받는 관계대명사예요. '~에서 충분히 보여 주듯이'."
+    },
+    {
+      "t": "see A as B (수동태)",
+      "ex": "The future has often been seen as variously a recovery of a lost time, as a replication of what is established, or as a model bequeathed by a heroic age long gone.",
+      "d": "see A as B 의 수동태 A be seen as B. what is established 에서 what 은 선행사를 포함한 관계대명사."
+    },
+    {
+      "t": "nothing more than",
+      "ex": "the past is nothing more than the accumulation of futures that are now our past.",
+      "d": "nothing more than = ~에 불과한(= only)."
+    },
+    {
+      "t": "rather than / 지각동사 see + O + -ing",
+      "ex": "rather than see the hand of the past always shaping the future, perhaps it can be seen in reverse",
+      "d": "see + 목적어 + 현재분사(shaping). rather than 뒤에 동사원형 see 가 왔어요."
+    }
+  ],
+  "vocab": [
+    [
+      "revolutionary",
+      "혁명가"
+    ],
+    [
+      "look to",
+      "참고하다"
+    ],
+    [
+      "frame",
+      "구성하다"
+    ],
+    [
+      "cause",
+      "대의(명분)"
+    ],
+    [
+      "amply",
+      "충분히"
+    ],
+    [
+      "illustrate",
+      "보여 주다"
+    ],
+    [
+      "nationalism",
+      "민족주의"
+    ],
+    [
+      "communism",
+      "공산주의"
+    ],
+    [
+      "variously",
+      "다양하게"
+    ],
+    [
+      "replication",
+      "복제"
+    ],
+    [
+      "bequeath",
+      "후세에 전하다"
+    ],
+    [
+      "long gone",
+      "오래전에 없어진"
+    ],
+    [
+      "outcome",
+      "결과"
+    ],
+    [
+      "contemporary",
+      "동시대 사람"
+    ],
+    [
+      "hindsight",
+      "(지난 일에 대한) 통찰력"
+    ],
+    [
+      "accumulation",
+      "축적"
+    ],
+    [
+      "in reverse",
+      "반대로"
+    ],
+    [
+      "orientation",
+      "방향성"
+    ]
+  ],
+  "summary": {
+    "en": "Rather than the past shaping the future, our understanding of the past is shaped by how we look toward the future.",
+    "ko": "과거가 미래를 만든다기보다, 과거에 대한 우리의 이해가 미래를 바라보는 방식에 의해 만들어진다."
+  },
+  "writing": {
+    "en": "Our sense of the past has always been influenced by our view of the future.",
+    "ko": "과거에 대한 우리의 인식은 항상 미래에 대한 우리의 관점에 의해 영향을 받아 왔다."
+  },
+  "tip": "마지막 문장 빈칸은 첫 문장과 짝이에요. our sense of the past ← influenced by our view of the future 를 그대로 바꾸면 the past ← shaped by our orientation to the future. 그리고 in reverse(반대로)는 바로 앞 '과거가 미래를 만든다'를 뒤집은 것이니 '미래가 과거(이해)를 만든다'예요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 34번 정답은?",
+      "① shaped by our orientation to the future(미래를 향한 우리의 방향성에 의해 형성되는)예요."
+    ],
+    [
+      "2025 3월 고2 34번은 어떤 유형인가요?",
+      "빈칸에 들어갈 말을 고르는 빈칸 추론 유형(3점)이에요."
+    ],
+    [
+      "hindsight 는 무슨 뜻인가요?",
+      "일이 다 끝난 뒤에 알게 되는 통찰이에요. 역사가는 결과를 이미 알고 과거를 쓴다는 뜻으로 나와요."
+    ]
+  ]
+}

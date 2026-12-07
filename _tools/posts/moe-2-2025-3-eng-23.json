@@ -1,0 +1,209 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 23,
+  "type": "주제",
+  "points": 2,
+  "answer": 5,
+  "topic": "얼굴은 알아보는데 이름이 생각나지 않는 이유: 친숙함(familiarity)과 회상(recall)의 구별",
+  "date": "2026-12-30",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 23번",
+    "2025 3월 고2 영어 23번 해설",
+    "고2 3월 모의고사 23번 정답",
+    "2025 고2 3모 영어 23번",
+    "고2 모의고사 주제 찾기",
+    "distinction between recall and familiarity",
+    "two-tier memory system 지문"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 23번은 누군가를 알아보지만 이름은 떠오르지 않는 이유를 다룬 주제 문항이에요. 뇌가 '친숙함(familiarity)'과 '회상(recall)'을 구별하는 2단계 기억 체계를 가지기 때문이라는 글이라 정답은 ⑤ distinction between recall and familiarity in the memory system(기억 체계에서 회상과 친숙함의 구별)이에요.",
+  "flow": [
+    [
+      "질문",
+      "뇌가 얼굴과 이름을 모두 저장했는데 왜 하나만 기억나고 다른 하나는 기억나지 않을까?"
+    ],
+    [
+      "답",
+      "기억을 꺼낼 때 뇌에 2단계 기억 체계가 작동해서, 누군가를 알아보지만 어떻게·왜 아는지, 이름이 무엇인지 기억하지 못하는 짜증 나는 느낌이 생긴다."
+    ],
+    [
+      "핵심",
+      "이는 뇌가 친숙함과 회상을 구별하기 때문이다."
+    ],
+    [
+      "정의",
+      "친숙함(인식)은 전에 본 적이 있다는 것만 아는 것, 회상은 어떻게·왜 아는지 원래 기억에 접근하는 것이다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "This happens because the brain differentiates between familiarity and recall.",
+      "ko": "이는 뇌가 친숙함과 회상을 구별하기 때문에 발생한다.",
+      "note": "근거 1. 글의 핵심 문장이에요. differentiates between = distinction between."
+    },
+    {
+      "en": "To clarify, familiarity (or recognition) is when you encounter someone or something and you know you've done so before.",
+      "ko": "명확하게 하자면, 친숙함(또는 인식)은 누군가 또는 무언가를 마주쳤고 이전에 그런 적이 있다는 것을 아는 경우이다.",
+      "note": "근거 2. 두 개념 중 친숙함의 정의예요."
+    },
+    {
+      "en": "Recall is when you can access the original memory of how and why you know this person; recognition is just flagging up the fact that the memory exists.",
+      "ko": "회상은 이 사람을 어떻게, 왜 알고 있는지에 대한 원래의 기억에 접근할 수 있는 경우이며, 인식은 단지 기억이 존재한다는 사실만을 표시해 줄 뿐이다.",
+      "note": "근거 3. 회상의 정의와 두 개념의 차이를 마지막에 정리해요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① process of recalling details from partial memories",
+      "ko": "부분적 기억에서 세부 사항을 회상하는 과정",
+      "why": "회상하는 '과정'이 아니라 회상과 친숙함이 어떻게 다른지를 설명하는 글이에요."
+    },
+    {
+      "en": "② impact of emotional responses on memory retrieval patterns",
+      "ko": "감정 반응이 기억 인출 방식에 미치는 영향",
+      "why": "infuriating(짜증 나는)은 느낌을 묘사할 뿐, 감정이 기억에 주는 영향 이야기는 없어요."
+    },
+    {
+      "en": "③ dangers of memory loss regarding face and name recognition",
+      "ko": "얼굴·이름 인식에 관한 기억 상실의 위험",
+      "why": "기억을 잃는 게 아니라 이미 저장된 기억을 꺼내는 방식의 이야기예요."
+    },
+    {
+      "en": "④ ways to manage the difficulty of recognising faces and names",
+      "ko": "얼굴과 이름 인식의 어려움을 다루는 방법",
+      "why": "이유를 설명할 뿐 해결 방법은 나오지 않아요."
+    },
+    {
+      "en": "⑤ distinction between recall and familiarity in the memory system",
+      "ko": "기억 체계에서 회상과 친숙함의 구별",
+      "why": "정답. the brain differentiates between familiarity and recall 이 핵심 문장이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "end up + V-ing",
+      "ex": "why do we still end up remembering one and not the other?",
+      "d": "결국 ~하게 되다. end up to remember 는 틀려요. one ~ the other = (둘 중) 하나 ~ 나머지 하나."
+    },
+    {
+      "t": "when it comes to + 명사/V-ing",
+      "ex": "when it comes to retrieving memories",
+      "d": "~에 관해서라면. to 가 전치사라 동명사 retrieving 이 와요."
+    },
+    {
+      "t": "give rise to",
+      "ex": "this gives rise to a common yet infuriating sensation",
+      "d": "~을 일으키다. 수동태 없이 능동으로만 쓰고, to 는 전치사예요. yet 이 두 형용사를 이어요(흔하지만 짜증 나는)."
+    },
+    {
+      "t": "관계부사 when 이 이끄는 보어절",
+      "ex": "familiarity (or recognition) is when you encounter someone or something",
+      "d": "is when ~ = ~하는 경우이다. 정의를 내릴 때 자주 쓰는 꼴이에요."
+    },
+    {
+      "t": "대동사 do so / 동격 that",
+      "ex": "you know you've done so before / the fact that the memory exists",
+      "d": "done so = encountered someone or something. the fact that 뒤에는 완전한 절이 와요(동격)."
+    }
+  ],
+  "vocab": [
+    [
+      "store",
+      "저장하다"
+    ],
+    [
+      "end up V-ing",
+      "결국 ~하게 되다"
+    ],
+    [
+      "two-tier",
+      "2단계의"
+    ],
+    [
+      "at work",
+      "작동하는"
+    ],
+    [
+      "when it comes to",
+      "~에 관해서라면"
+    ],
+    [
+      "retrieve",
+      "꺼내다, 회수하다"
+    ],
+    [
+      "give rise to",
+      "~을 일으키다"
+    ],
+    [
+      "infuriating",
+      "짜증 나는"
+    ],
+    [
+      "sensation",
+      "느낌, 감정"
+    ],
+    [
+      "recognise",
+      "알아보다"
+    ],
+    [
+      "differentiate",
+      "구별하다"
+    ],
+    [
+      "familiarity",
+      "친숙함"
+    ],
+    [
+      "recall",
+      "회상"
+    ],
+    [
+      "clarify",
+      "명확하게 하다"
+    ],
+    [
+      "recognition",
+      "인식"
+    ],
+    [
+      "encounter",
+      "마주치다"
+    ],
+    [
+      "access",
+      "접근하다"
+    ],
+    [
+      "flag up",
+      "표시하다, 알리다"
+    ],
+    [
+      "exist",
+      "존재하다"
+    ]
+  ],
+  "summary": {
+    "en": "We can recognise someone without remembering their name because the brain distinguishes familiarity from recall.",
+    "ko": "뇌가 친숙함과 회상을 구별하기 때문에 우리는 누군가의 이름을 기억하지 못하면서도 그 사람을 알아볼 수 있다."
+  },
+  "writing": {
+    "en": "This happens because the brain differentiates between familiarity and recall.",
+    "ko": "이는 뇌가 친숙함과 회상을 구별하기 때문에 일어난다."
+  },
+  "tip": "주제 문제에서 질문으로 시작하는 글은 바로 뒤의 답(This is because ~, This happens because ~)이 주제예요. 이 글은 familiarity 와 recall 두 개념을 정의하며 비교해서, 두 단어가 함께 든 ⑤가 답이에요. ①처럼 한 단어(recalling)만 맞는 선택지는 걸러요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 23번 정답은?",
+      "⑤ distinction between recall and familiarity in the memory system 이에요. 뇌가 친숙함과 회상을 구별한다는 게 글의 핵심이에요."
+    ],
+    [
+      "2025 3월 고2 23번은 어떤 유형인가요?",
+      "글의 주제를 고르는 유형(2점)이에요. 얼굴은 알아보는데 이름이 생각나지 않는 현상을 다룬 지문이에요."
+    ],
+    [
+      "familiarity 와 recall 은 어떻게 다른가요?",
+      "familiarity 는 전에 본 적이 있다는 것만 아는 것이고, recall 은 어떻게·왜 아는지 원래 기억까지 떠올리는 거예요."
+    ]
+  ]
+}

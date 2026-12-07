@@ -1,0 +1,213 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 28,
+  "type": "안내문 일치",
+  "points": 2,
+  "answer": 2,
+  "topic": "Sock DIY Workshop 안내 (양말로 장난감·화분 커버 만들기)",
+  "date": "2026-12-26",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 28번",
+    "2025 3월 고1 영어 28번 해설",
+    "고1 3월 모의고사 28번 정답",
+    "2025 고1 3모 영어 28번",
+    "고1 모의고사 안내문 일치",
+    "Sock DIY Workshop",
+    "Clanton Center"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 28번은 Sock DIY Workshop 안내문과 일치하는 것을 고르는 문항이에요. 장소가 Clanton Center의 커뮤니티 홀(The community hall, Clanton Center)이라서 정답은 ② 'Clanton Center의 커뮤니티 홀에서 진행된다'예요.",
+  "flow": [
+    [
+      "소개",
+      "모든 연령을 위한 양말 DIY(손수 만들기) 워크숍"
+    ],
+    [
+      "일시·장소",
+      "4월 19일 토요일 오후 1시~3시, Clanton Center 커뮤니티 홀"
+    ],
+    [
+      "프로그램",
+      "1~2시 양말로 봉제 인형 만들기, 2~3시 양말로 소형 화분 커버 만들기"
+    ],
+    [
+      "준비물·참가비",
+      "사용했지만 깨끗한 양말, 1인당 5달러(재료비 포함)"
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "The community hall, Clanton Center",
+      "ko": "커뮤니티 홀, Clanton Center",
+      "note": "정답 근거. When & Where 칸의 장소예요. ②와 일치해요."
+    },
+    {
+      "en": "Used but clean socks",
+      "ko": "사용했지만 깨끗한 양말",
+      "note": "④의 함정. 새 양말이 아니라 '사용한' 깨끗한 양말이에요."
+    },
+    {
+      "en": "$5 per person (including the cost for materials)",
+      "ko": "1인당 5달러(재료비를 포함함)",
+      "note": "⑤의 함정. including = 포함해서. 재료비를 제외하는 게 아니에요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "4월 19일 토요일 오후 1시부터 4시까지 열린다.",
+      "ko": "오후 1~4시",
+      "why": "불일치. from 1 p.m. to 3 p.m. 오후 3시까지예요."
+    },
+    {
+      "en": "Clanton Center의 커뮤니티 홀에서 진행된다.",
+      "ko": "커뮤니티 홀",
+      "why": "정답(일치). The community hall, Clanton Center."
+    },
+    {
+      "en": "참가자는 오후 2시부터 양말로 장난감을 만든다.",
+      "ko": "2시부터 장난감",
+      "why": "불일치. 장난감은 1~2시, 2~3시는 화분 커버예요."
+    },
+    {
+      "en": "참가자는 사용하지 않은 깨끗한 양말을 준비해야 한다.",
+      "ko": "사용하지 않은 양말",
+      "why": "불일치. Used but clean socks. 사용한 양말이에요."
+    },
+    {
+      "en": "참가비는 재료비를 제외하고 1인당 5달러이다.",
+      "ko": "재료비 제외",
+      "why": "불일치. including the cost for materials. 재료비 포함이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "join A for B",
+      "ex": "Join us for a fun and creative Sock DIY (Do It Yourself) Workshop for all ages!",
+      "d": "join us for ~ = ~에 함께하다. fun 과 creative 가 and 로 Workshop 을 꾸며요."
+    },
+    {
+      "t": "과거분사 형용사",
+      "ex": "Create stuffed toys with socks",
+      "d": "stuffed(속을 채운)가 toys 를 꾸며요. 장난감은 '채워지는' 쪽이라 과거분사예요."
+    },
+    {
+      "t": "transform A into B",
+      "ex": "Transform socks into decorative covers for small flowerpots",
+      "d": "A를 B로 바꾸다. 명령문이라 동사원형으로 시작해요."
+    },
+    {
+      "t": "과거분사 + but + 형용사",
+      "ex": "Used but clean socks",
+      "d": "used(사용된)와 clean(깨끗한)이 but 으로 이어져 socks 를 꾸며요."
+    },
+    {
+      "t": "전치사 including",
+      "ex": "$5 per person (including the cost for materials)",
+      "d": "including = ~을 포함하여. 반대말은 excluding(~을 제외하고)이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "join",
+      "함께하다, 참여하다"
+    ],
+    [
+      "creative",
+      "창의적인"
+    ],
+    [
+      "DIY (Do It Yourself)",
+      "손수 만들기"
+    ],
+    [
+      "for all ages",
+      "모든 연령을 위한"
+    ],
+    [
+      "community hall",
+      "커뮤니티 홀, 주민 회관"
+    ],
+    [
+      "program",
+      "프로그램"
+    ],
+    [
+      "item",
+      "품목"
+    ],
+    [
+      "stuffed toy",
+      "봉제 인형"
+    ],
+    [
+      "flowerpot",
+      "화분"
+    ],
+    [
+      "cover",
+      "덮개, 커버"
+    ],
+    [
+      "transform A into B",
+      "A를 B로 바꾸다"
+    ],
+    [
+      "decorative",
+      "장식의"
+    ],
+    [
+      "participant",
+      "참가자"
+    ],
+    [
+      "prepare",
+      "준비하다"
+    ],
+    [
+      "used",
+      "사용된, 중고의"
+    ],
+    [
+      "participation fee",
+      "참가비"
+    ],
+    [
+      "per person",
+      "1인당"
+    ],
+    [
+      "including",
+      "~을 포함하여"
+    ],
+    [
+      "material",
+      "재료"
+    ],
+    [
+      "detail",
+      "세부 사항"
+    ]
+  ],
+  "summary": {
+    "en": "The Sock DIY Workshop on April 19th at the Clanton Center lets people of all ages make toys and flowerpot covers from used socks for $5.",
+    "ko": "4월 19일 Clanton Center에서 열리는 양말 DIY 워크숍은 모든 연령이 5달러로 사용한 양말을 이용해 장난감과 화분 커버를 만드는 행사다."
+  },
+  "writing": {
+    "en": "Transform socks into decorative covers for small flowerpots.",
+    "ko": "양말을 소형 화분용 장식 커버로 바꿔 보세요."
+  },
+  "tip": "안내문 일치 문제는 시간 범위(from ~ to ~), 순서(몇 시에 무엇), 포함/제외(including), 새것/쓴 것(used) 같은 작은 단어를 하나씩 확인하세요. 이 문항은 ④ '사용하지 않은'과 ⑤ '제외하고'처럼 반대로 바꾼 오답이 많아요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 28번 정답은?",
+      "② 'Clanton Center의 커뮤니티 홀에서 진행된다'예요."
+    ],
+    [
+      "2025 3월 고1 28번은 어떤 유형인가요?",
+      "안내문의 내용과 일치하는 것을 고르는 유형(2점)이에요."
+    ],
+    [
+      "⑤번은 왜 틀렸나요?",
+      "including the cost for materials 는 '재료비를 포함하여'라는 뜻이라, '재료비를 제외하고'와 반대예요."
+    ]
+  ]
+}

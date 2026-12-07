@@ -1,0 +1,322 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 43,
+  "n2": 45,
+  "type": "장문 (순서·지칭·내용 일치)",
+  "points": 2,
+  "topic": "실수를 두려워하던 Eva와 코치 Ms. Blake: 완벽함보다 열정",
+  "date": "2027-01-03",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 43~45번",
+    "2025 3월 고2 영어 43~45번 해설",
+    "고2 3월 모의고사 43번 정답",
+    "고2 3월 모의고사 44번 정답",
+    "고2 3월 모의고사 45번 정답",
+    "2025 고2 3모 영어 43번",
+    "고2 모의고사 장문 독해",
+    "Eva Ms. Blake soccer 지문"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 43~45번은 실수할까 봐 두려워하던 축구 선수 Eva가 코치 Ms. Blake와 따로 연습하며 '축구는 완벽함이 아니라 열정'이라는 말을 듣고 다음 경기에서 자신감을 되찾는 이야기의 장문 세트예요. 43번 순서는 (A) → (D) → (C) → (B), 44번은 (d)만 Ms. Blake, 45번은 'Eva의 움직임이 빠르다'가 불일치예요. 정답은 43번 ⑤, 44번 ④, 45번 ④예요.",
+  "flow": [
+    [
+      "(A)",
+      "연습 후 Ms. Blake가 짐을 싸던 Eva에게 둘이서만 조금 더 연습하자고 한다. 피곤하다며 망설이던 Eva는 결국 받아들이고, 둘은 공 패스를 연습한다."
+    ],
+    [
+      "(D)",
+      "Ms. Blake는 Eva의 움직임이 느리고 집중하지 못한다는 것을 알아챈다. 작년 결승전(Eva가 세 골을 넣은 경기)을 묻자, Eva는 지금은 골도 패스도 제대로 못 할까 봐, 실수할까 봐 두렵다고 말한다."
+    ],
+    [
+      "(C)",
+      "Ms. Blake는 Eva의 어깨에 손을 얹고 '완벽할 필요는 없어. 축구는 완벽함이 아니라 열정이야'라고 말한다. 골이나 트로피가 아니라 경기를 사랑하는 마음이 너를 특별하게 만든다고 한다."
+    ],
+    [
+      "(B)",
+      "다음 경기에서 Eva는 골은 못 넣었지만 새 자신감으로 팀을 이끈다. 믿어 줘서 고맙다는 Eva에게 코치는 '넌 늘 그 능력이 있었어'라고 답하고, Eva는 '중요한 건 완벽함이 아니라 최선을 다하는 것'이라고 깨닫는다."
+    ]
+  ],
+  "grammar": [
+    {
+      "t": "지각동사 + O + 동사원형/-ing",
+      "ex": "Ms. Blake walked along the edge of the soccer field, watching Eva pack up her things after practice.",
+      "d": "watch + 목적어 + 동사원형(pack). watching 은 동시 동작 분사구문이에요."
+    },
+    {
+      "t": "How about -ing",
+      "ex": "How about staying a little longer?",
+      "d": "How about 뒤엔 동명사. 제안하는 말이에요."
+    },
+    {
+      "t": "명사절 접속사 that 병렬",
+      "ex": "Ms. Blake noticed that Eva's movements were slow and that her focus seemed elsewhere.",
+      "d": "noticed 의 목적어 that 절 두 개가 and 로 병렬이에요. 두 번째 that 도 생략하지 않았어요."
+    },
+    {
+      "t": "관계부사 where",
+      "ex": "Eva recalled the game where she scored three goals.",
+      "d": "the game 은 장소처럼 쓰여 where 를 썼어요. 뒤에 완전한 절."
+    },
+    {
+      "t": "과거완료 / 동명사 주어",
+      "ex": "she realized she had been too hard on herself. She said to herself, \"What matters is doing my best, not being perfect.\"",
+      "d": "깨달은 것보다 엄격했던 것이 먼저라 had been. What matters 는 주어인 명사절, 보어는 동명사 doing ~ not being ~."
+    }
+  ],
+  "vocab": [
+    [
+      "edge",
+      "가장자리"
+    ],
+    [
+      "pack up",
+      "짐을 싸다"
+    ],
+    [
+      "call out",
+      "큰 소리로 부르다"
+    ],
+    [
+      "drill",
+      "(반복) 연습"
+    ],
+    [
+      "hesitate",
+      "망설이다"
+    ],
+    [
+      "reluctant",
+      "마음이 내키지 않는"
+    ],
+    [
+      "sideline",
+      "사이드라인"
+    ],
+    [
+      "confidence",
+      "자신감"
+    ],
+    [
+      "remind A of B",
+      "A에게 B를 상기시키다"
+    ],
+    [
+      "soften",
+      "부드러워지다"
+    ],
+    [
+      "hard on oneself",
+      "자신에게 엄격한"
+    ],
+    [
+      "reassuring",
+      "안심시키는"
+    ],
+    [
+      "suggest",
+      "넌지시 말하다"
+    ],
+    [
+      "perfection",
+      "완벽함"
+    ],
+    [
+      "passion",
+      "열정"
+    ],
+    [
+      "gaze",
+      "시선"
+    ],
+    [
+      "firmly",
+      "단호하게"
+    ],
+    [
+      "thoughtfully",
+      "생각에 잠겨"
+    ],
+    [
+      "elsewhere",
+      "다른 곳에"
+    ],
+    [
+      "properly",
+      "제대로"
+    ]
+  ],
+  "summary": {
+    "en": "With her coach's encouragement that soccer is about passion, not perfection, Eva overcame her fear of mistakes and played with new confidence.",
+    "ko": "축구는 완벽함이 아니라 열정이라는 코치의 격려로 Eva는 실수에 대한 두려움을 이겨 내고 새로운 자신감으로 경기했다."
+  },
+  "writing": {
+    "en": "What matters is doing my best, not being perfect.",
+    "ko": "중요한 것은 완벽한 것이 아니라 최선을 다하는 것이다."
+  },
+  "tip": "43번: (A) 끝 '공 패스를 함께 연습했다' → (D) 'Eva의 움직임이 느리다는 것을 알아챘다'(연습 중 장면), (D) 끝 '실수하는 게 두려워요' → (C) '완벽할 필요는 없어'(그 고민에 대한 대답), (C) 다음 → (B) The next game(다음 경기)처럼 대화와 시간 흐름을 이어 보세요. 44번: 따옴표 안의 you 와 I 는 말하는 사람이 누군지부터 확인하세요. (d)는 Eva가 코치에게 묻는 말이라 you = Ms. Blake 예요. 45번: slow ↔ fast 처럼 반대말로 바꾼 선택지를 조심하세요.",
+  "qs": [
+    {
+      "n": 43,
+      "type": "장문 순서",
+      "points": 2,
+      "answer": 5,
+      "evidence": [
+        {
+          "en": "(A) … They practiced passing the ball together. / (D) Ms. Blake noticed that Eva's movements were slow and that her focus seemed elsewhere.",
+          "ko": "(A) … 그들은 함께 공을 패스하는 연습을 했다. / (D) Ms. Blake는 Eva의 움직임이 느리고 정신이 다른 곳에 있는 것 같다는 것을 알아차렸다.",
+          "note": "함께 연습하는 장면 → 연습 중 Eva의 모습을 알아챔. (A) → (D)."
+        },
+        {
+          "en": "(D) … \"I'm afraid of making mistakes,\" said Eva. / (C) Ms. Blake stepped closer and placed a reassuring hand on Eva's shoulder. She suggested, \"You don't have to be perfect.\"",
+          "ko": "(D) … \"실수하는 게 두려워요,\" Eva가 말했다. / (C) Ms. Blake는 더 가까이 다가가 Eva의 어깨에 안심시키는 손을 얹었다. \"완벽할 필요는 없어.\"",
+          "note": "실수가 두렵다는 고민 → 완벽할 필요 없다는 위로. (D) → (C)."
+        },
+        {
+          "en": "(C) … Eva nodded thoughtfully. / (B) The next game, Ms. Blake watched from the sidelines as Eva played.",
+          "ko": "(C) … Eva는 생각에 잠겨 고개를 끄덕였다. / (B) 다음 경기에서, Ms. Blake는 사이드라인에서 Eva가 경기하는 것을 지켜보았다.",
+          "note": "대화를 마치고 → 다음 경기. (C) → (B)."
+        }
+      ],
+      "choices": [
+        {
+          "en": "① (B) - (D) - (C)",
+          "ko": "",
+          "why": "(B)의 The next game 과 새 자신감은 코치의 조언(C) 뒤에 와야 해요."
+        },
+        {
+          "en": "② (C) - (B) - (D)",
+          "ko": "",
+          "why": "(C)의 '완벽할 필요 없어'는 Eva가 실수가 두렵다고 말한(D) 뒤라야 해요."
+        },
+        {
+          "en": "③ (C) - (D) - (B)",
+          "ko": "",
+          "why": "고민(D)보다 위로(C)가 먼저 나올 수 없어요."
+        },
+        {
+          "en": "④ (D) - (B) - (C)",
+          "ko": "",
+          "why": "(B) 다음 경기 뒤에 (C)의 위로 장면이 오면 시간 순서가 뒤집혀요."
+        },
+        {
+          "en": "⑤ (D) - (C) - (B)",
+          "ko": "",
+          "why": "정답. 연습 중 고민 털어놓기(D) → 코치의 위로(C) → 다음 경기에서 자신감(B)."
+        }
+      ]
+    },
+    {
+      "n": 44,
+      "type": "지칭 대상",
+      "points": 2,
+      "answer": 4,
+      "evidence": [
+        {
+          "en": "Finally, Eva agreed, though (a) she still seemed reluctant.",
+          "ko": "마침내 Eva는 동의했지만, (a) 그녀는 여전히 내키지 않아 보였다.",
+          "note": "동의한 사람이 Eva 예요. (a) = Eva."
+        },
+        {
+          "en": "Eva's gaze met Ms. Blake's. \"Do (d) you really think so?\"",
+          "ko": "Eva의 시선이 Ms. Blake의 시선과 마주쳤다. \"(d) 코치님은 정말 그렇게 생각하세요?\"",
+          "note": "Eva가 코치에게 묻는 말이라 (d) you = Ms. Blake. 정답."
+        },
+        {
+          "en": "\"I'm just here to remind (c) you of that.\"",
+          "ko": "\"난 단지 (c) 너에게 그걸 상기시켜 주려고 여기 있는 거야.\"",
+          "note": "Ms. Blake가 Eva에게 하는 말이라 (c) you = Eva."
+        }
+      ],
+      "choices": [
+        {
+          "en": "(a) she",
+          "ko": "Eva",
+          "why": "마지못해 더 남아 연습하기로 한 사람은 Eva예요."
+        },
+        {
+          "en": "(b) she",
+          "ko": "Eva",
+          "why": "경기 후 달려와 '믿어 주셔서 감사해요, 코치님'이라고 말한 사람은 Eva예요."
+        },
+        {
+          "en": "(c) you",
+          "ko": "Eva",
+          "why": "Ms. Blake가 Eva에게 '너에게 그걸 상기시켜 주려고'라고 말해요."
+        },
+        {
+          "en": "(d) you",
+          "ko": "Ms. Blake",
+          "why": "정답. Eva가 코치에게 '정말 그렇게 생각하세요?'라고 묻는 말이에요."
+        },
+        {
+          "en": "(e) I",
+          "ko": "Eva",
+          "why": "작년 결승전에서 세 골을 넣고 '그땐 제가 꽤 잘했어요'라고 말한 사람은 Eva예요."
+        }
+      ]
+    },
+    {
+      "n": 45,
+      "type": "내용 불일치",
+      "points": 2,
+      "answer": 4,
+      "evidence": [
+        {
+          "en": "They practiced passing the ball together.",
+          "ko": "그들은 함께 공을 패스하는 연습을 했다.",
+          "note": "① 일치."
+        },
+        {
+          "en": "Ms. Blake noticed that Eva's movements were slow and that her focus seemed elsewhere.",
+          "ko": "Ms. Blake는 Eva의 움직임이 느리고 정신이 다른 곳에 있는 것 같다는 것을 알아차렸다.",
+          "note": "④ '움직임이 빠르다'와 반대예요. 정답."
+        },
+        {
+          "en": "Eva recalled the game where she scored three goals.",
+          "ko": "Eva는 자신이 세 골을 넣었던 경기를 떠올렸다.",
+          "note": "⑤ 일치."
+        }
+      ],
+      "choices": [
+        {
+          "en": "Eva는 Ms. Blake와 함께 공을 패스하는 연습을 했다.",
+          "ko": "(A)",
+          "why": "일치. They practiced passing the ball together."
+        },
+        {
+          "en": "Eva는 자기 자신에게 너무 엄격했다는 것을 깨달았다.",
+          "ko": "(B)",
+          "why": "일치. she realized she had been too hard on herself."
+        },
+        {
+          "en": "Ms. Blake는 축구는 완벽함이 아니라 열정에 관한 것이라고 말했다.",
+          "ko": "(C)",
+          "why": "일치. Soccer isn't about perfection — it's about passion."
+        },
+        {
+          "en": "Ms. Blake는 Eva의 움직임이 빠르다는 것을 알아차렸다.",
+          "ko": "(D)",
+          "why": "정답(불일치). Eva's movements were slow — 움직임이 느렸어요."
+        },
+        {
+          "en": "Eva는 한 경기에서 세 골을 넣은 적이 있었다.",
+          "ko": "(D)",
+          "why": "일치. the game where she scored three goals."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 43~45번 정답은?",
+      "43번 ⑤ (D)-(C)-(B), 44번 ④ (d), 45번 ④예요."
+    ],
+    [
+      "44번에서 (d)만 다른 이유는?",
+      "(d)는 Eva가 코치에게 '정말 그렇게 생각하세요?'라고 묻는 말이라 you 가 Ms. Blake예요. 나머지 (a)(b)(c)(e)는 모두 Eva예요."
+    ],
+    [
+      "45번 ④는 왜 틀렸나요?",
+      "본문은 Eva's movements were slow(움직임이 느렸다)예요. 선택지는 '빠르다'로 바꿔서 불일치예요."
+    ]
+  ]
+}

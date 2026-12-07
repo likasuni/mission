@@ -1,0 +1,222 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 39,
+  "type": "문장 삽입",
+  "points": 2,
+  "answer": 5,
+  "topic": "냉방 설비는 더위를 다루던 옛 지혜를 잊게 만드는 기술이다",
+  "date": "2026-12-28",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 39번",
+    "2025 3월 고1 영어 39번 해설",
+    "고1 3월 모의고사 39번 정답",
+    "2025 고1 3모 영어 39번",
+    "고1 모의고사 문장 삽입",
+    "air-conditioning technology of forgetting 지문",
+    "주어진 문장 위치"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 39번은 문장 삽입 문항이에요. 주어진 문장은 'But 더위를 다루던 이 모든 지혜가 너무 자주 무시된다'는 내용이에요. 더운 지역 옛 건축의 지혜를 칭찬하는 내용이 끝나고, 'In this sense, 냉방 설비는 망각의 기술이다' 앞인 ⑤에 들어가요.",
+  "flow": [
+    [
+      "문제 제기",
+      "냉방 설비가 생기면서 냉방 배관으로만 공기가 흐르는 밀폐된 건물이 늘었다. 꼭 이래야 하는 건 아니다."
+    ],
+    [
+      "옛 건축 ①~③",
+      "더운 지역의 옛 건물을 보라. 건축가들은 그늘·공기 흐름·밝은 색의 중요성을 알고, 시원한 바람을 받고 오후 열기를 막도록 건물 방향을 정했다."
+    ],
+    [
+      "옛 건축 ④",
+      "두꺼운 벽, 흰 지붕, 문 위 채광창으로 공기 흐름을 촉진했다. Tucson 의 진흙 벽돌집이나 Seville 의 좁은 길을 걸어 본 사람은 이 방법이 잘 통한다는 걸 안다."
+    ],
+    [
+      "주어진 문장 (⑤)",
+      "하지만 수 세기의 경험으로 쌓인 더위를 다루는 이 모든 지혜가 너무 자주 무시된다."
+    ],
+    [
+      "결론",
+      "이런 의미에서 냉방 설비는 개인적 안락의 기술일 뿐 아니라 망각의 기술이다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "But all this wisdom about how to deal with heat, accumulated over centuries of practical experience, is all too often ignored.",
+      "ko": "그러나 열을 다루는 방법에 대한 이 모든 지혜는, 수 세기의 실제적인 경험을 하면서 축적됐는데, 너무 자주 간과된다.",
+      "note": "주어진 문장. all this wisdom 은 앞에서 늘어놓은 옛 건축 방법을 모두 묶은 말이고, But 으로 '그런데 무시된다'로 방향을 바꿔요."
+    },
+    {
+      "en": "Anyone who has ever spent a few minutes in a mud-brick house in Tucson, or walked on the narrow streets of old Seville, knows how well these construction methods work.",
+      "ko": "Tucson의 진흙 벽돌 집에서 몇 분을 보내 봤거나, 옛 Seville의 좁은 길을 걸어 본 어느 누구든 이 건설 방법이 얼마나 잘 작동하는지 안다.",
+      "note": "⑤ 앞 문장. 옛 방법이 잘 통한다는 칭찬이 여기서 끝나요. 이 긍정 내용을 But 이 뒤집어요."
+    },
+    {
+      "en": "In this sense, air-conditioning is not just a technology of personal comfort; it is also a technology of forgetting.",
+      "ko": "이러한 의미에서, 냉방 설비는 개인적인 안락의 기술일 뿐만 아니라, 이것은 망각의 기술이다.",
+      "note": "⑤ 뒤 문장. '망각(forgetting)'의 근거가 바로 앞에 있어야 해요. 지혜가 무시된다(ignored)는 주어진 문장이 그 근거예요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① Look at any old building in a hot climate, whether it's in Sicily or Marrakesh or Tehran. ( ① )",
+      "ko": "옛 건물을 보라 뒤",
+      "why": "이제 막 옛 건물 이야기를 시작했어요. all this wisdom 으로 묶을 내용이 아직 없어요."
+    },
+    {
+      "en": "② Architects understood the importance of shade, airflow, light colors. ( ② )",
+      "ko": "그늘·공기 흐름·밝은 색 뒤",
+      "why": "뒤에 They oriented ~, They built ~ 로 옛 건축가의 지혜가 계속 이어져요."
+    },
+    {
+      "en": "③ They oriented buildings to capture cool breezes and block the worst heat of the afternoon. ( ③ )",
+      "ko": "건물 방향 뒤",
+      "why": "뒤 문장도 They built ~ 로 같은 칭찬이 이어져요. 끼어들면 흐름이 끊겨요."
+    },
+    {
+      "en": "④ They built with thick walls and white roofs and transoms over doors to encourage airflow. ( ④ )",
+      "ko": "두꺼운 벽·흰 지붕 뒤",
+      "why": "뒤 문장 these construction methods 가 ④ 앞의 건축 방법들을 받아요. 사이를 끊으면 안 돼요."
+    },
+    {
+      "en": "⑤ Anyone who has ever spent a few minutes in a mud-brick house in Tucson, or walked on the narrow streets of old Seville, knows how well these construction methods work. ( ⑤ )",
+      "ko": "이 방법이 잘 통한다 뒤",
+      "why": "정답. 옛 지혜 칭찬이 끝난 뒤 But 으로 '무시된다'를 말해야 In this sense(망각의 기술)가 이어져요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "계속적 용법 관계부사 where",
+      "ex": "The rise of air-conditioning accelerated the construction of sealed boxes, where the building's only airflow is through the filtered ducts of the air-conditioning unit.",
+      "d": ", where = and there. 앞의 sealed boxes 를 받아 덧붙여 설명해요."
+    },
+    {
+      "t": "whether A or B",
+      "ex": "Look at any old building in a hot climate, whether it's in Sicily or Marrakesh or Tehran.",
+      "d": "whether A or B = A이든 B이든. 셋을 or 로 이어 썼어요."
+    },
+    {
+      "t": "to부정사 목적 + 병렬",
+      "ex": "They oriented buildings to capture cool breezes and block the worst heat of the afternoon.",
+      "d": "to capture 와 (to) block 이 and 로 병렬. 두 번째 to 는 생략됐어요."
+    },
+    {
+      "t": "주어 + 관계절 + 단수 동사",
+      "ex": "Anyone who has ever spent a few minutes in a mud-brick house in Tucson, or walked on the narrow streets of old Seville, knows how well these construction methods work.",
+      "d": "주어 Anyone 에 관계절이 길게 붙고 동사는 knows. how well ~ work 는 간접의문문(know 의 목적어)."
+    },
+    {
+      "t": "과거분사 삽입 / 수동태",
+      "ex": "all this wisdom about how to deal with heat, accumulated over centuries of practical experience, is all too often ignored.",
+      "d": "콤마 사이 accumulated ~ 는 wisdom 을 꾸미는 과거분사구. 동사는 is ignored(수동태), wisdom 은 셀 수 없어 단수."
+    },
+    {
+      "t": "not just A; also B",
+      "ex": "air-conditioning is not just a technology of personal comfort; it is also a technology of forgetting.",
+      "d": "not just A but also B 를 세미콜론으로 나눠 쓴 꼴이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "air-conditioning",
+      "냉방 설비"
+    ],
+    [
+      "accelerate",
+      "가속화하다"
+    ],
+    [
+      "sealed",
+      "밀폐된"
+    ],
+    [
+      "airflow",
+      "공기 흐름"
+    ],
+    [
+      "filtered",
+      "여과된"
+    ],
+    [
+      "duct",
+      "배관"
+    ],
+    [
+      "unit",
+      "장치"
+    ],
+    [
+      "climate",
+      "기후"
+    ],
+    [
+      "architect",
+      "건축가"
+    ],
+    [
+      "shade",
+      "그늘"
+    ],
+    [
+      "orient",
+      "(방향을) 향하게 하다"
+    ],
+    [
+      "capture",
+      "잡아 두다"
+    ],
+    [
+      "breeze",
+      "산들바람"
+    ],
+    [
+      "transom",
+      "채광창"
+    ],
+    [
+      "encourage",
+      "촉진하다"
+    ],
+    [
+      "mud-brick",
+      "진흙 벽돌"
+    ],
+    [
+      "accumulate",
+      "축적하다"
+    ],
+    [
+      "practical",
+      "실제적인"
+    ],
+    [
+      "ignore",
+      "무시하다, 간과하다"
+    ],
+    [
+      "comfort",
+      "안락"
+    ]
+  ],
+  "summary": {
+    "en": "Old buildings in hot climates used centuries of wisdom to stay cool, but air-conditioning has made us forget and ignore it.",
+    "ko": "더운 지역의 옛 건물들은 수 세기의 지혜로 시원함을 유지했지만, 냉방 설비는 우리가 그 지혜를 잊고 무시하게 만들었다."
+  },
+  "writing": {
+    "en": "All this wisdom about how to deal with heat, accumulated over centuries of practical experience, is all too often ignored.",
+    "ko": "수 세기의 실제적인 경험을 통해 축적된, 열을 다루는 방법에 대한 이 모든 지혜는 너무 자주 간과된다."
+  },
+  "tip": "주어진 문장이 But + all this ~ 로 시작하면 '앞 내용 정리 + 방향 전환'이에요. 그러니 옛 건축 칭찬이 다 끝난 자리를 찾으면 돼요. ⑤ 뒤 In this sense 의 '망각(forgetting)'은 '무시된다(ignored)'가 있어야 설명돼요. ①~④ 사이는 They ~, They ~, these methods 로 이어지는 한 덩어리라 끊을 수 없어요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 39번 정답은?",
+      "⑤예요. In this sense, air-conditioning ~ 바로 앞에 주어진 문장이 들어가요."
+    ],
+    [
+      "2025 3월 고1 39번은 어떤 유형인가요?",
+      "주어진 문장이 들어갈 가장 알맞은 곳을 고르는 문장 삽입 유형이에요."
+    ],
+    [
+      "a technology of forgetting 은 무슨 뜻인가요?",
+      "냉방 설비 덕분에 편해지면서, 그늘·바람·두꺼운 벽 같은 더위를 다루던 옛 지혜를 잊게 만드는 기술이라는 뜻이에요."
+    ]
+  ]
+}

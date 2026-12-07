@@ -1,0 +1,196 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 26,
+  "type": "내용 불일치",
+  "points": 2,
+  "answer": 4,
+  "topic": "노벨 경제학상 수상자 Robert E. Lucas, Jr.의 일생",
+  "date": "2026-12-26",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 26번",
+    "2025 3월 고1 영어 26번 해설",
+    "고1 3월 모의고사 26번 정답",
+    "2025 고1 3모 영어 26번",
+    "고1 모의고사 내용 일치",
+    "Robert E. Lucas, Jr.",
+    "내용 불일치 풀이"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 26번은 경제학자 Robert E. Lucas, Jr.의 일생을 다룬 내용 불일치 문항이에요. 1963년부터 1974년까지 가르친 곳은 University of Chicago가 아니라 Carnegie Mellon University라서 정답은 ④예요.",
+  "flow": [
+    [
+      "출생",
+      "1937년 9월 15일 Washington주 Yakima에서 태어났다."
+    ],
+    [
+      "성장",
+      "제2차 세계대전 중 가족이 Seattle로 이주, Roosevelt High School 졸업."
+    ],
+    [
+      "학업",
+      "University of Chicago에서 역사 전공, Berkeley에서 경제사를 듣고 경제학에 흥미, 1964년 시카고대 경제학 박사."
+    ],
+    [
+      "경력",
+      "1963~1974년 Carnegie Mellon에서 가르친 뒤 시카고대로 돌아와 교수, 1995년 노벨 경제학상."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "He taught at Carnegie Mellon University from 1963 to 1974 before returning to the University of Chicago to become a professor of economics.",
+      "ko": "그는 University of Chicago로 돌아와 경제학 교수가 되기 전에 1963년부터 1974년까지 Carnegie Mellon University에서 가르쳤다.",
+      "note": "정답 근거. 1963~1974년은 Carnegie Mellon 이에요. 시카고대는 그 '뒤에' 돌아간 곳이에요."
+    },
+    {
+      "en": "He earned a doctoral degree in economics from the University of Chicago in 1964.",
+      "ko": "그는 1964년에 University of Chicago에서 경제학 박사 학위를 받았다.",
+      "note": "③ 일치. 박사 학위는 시카고대에서 받았어요. 시카고대가 여러 번 나와서 ④와 헷갈리기 쉬워요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "제2차 세계대전 중에 그의 가족이 Seattle로 이주했다.",
+      "ko": "Seattle 이주",
+      "why": "일치. During World War II, his family moved to Seattle."
+    },
+    {
+      "en": "경제사를 수강한 후에 경제학에 대한 흥미를 키웠다.",
+      "ko": "경제학 흥미",
+      "why": "일치. After taking economic history courses ..., he developed an interest in economics."
+    },
+    {
+      "en": "University of Chicago에서 경제학 박사 학위를 받았다.",
+      "ko": "시카고대 박사",
+      "why": "일치. He earned a doctoral degree in economics from the University of Chicago."
+    },
+    {
+      "en": "1963년부터 1974년까지 University of Chicago에서 가르쳤다.",
+      "ko": "1963~1974 시카고대",
+      "why": "정답(불일치). 그 기간에 가르친 곳은 Carnegie Mellon University예요."
+    },
+    {
+      "en": "1995년에 노벨상을 수상했다.",
+      "ko": "1995년 노벨상",
+      "why": "일치. in 1995, he was awarded the Nobel Prize in Economic Sciences."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "be born + 날짜·장소 전치사",
+      "ex": "Robert E. Lucas, Jr. was born on September 15, 1937, in Yakima, Washington.",
+      "d": "날짜 앞 on, 도시 앞 in. 태어나다는 늘 수동형 was born 이에요."
+    },
+    {
+      "t": "계속적 용법 관계부사 where",
+      "ex": "his family moved to Seattle, where he graduated from Roosevelt High School.",
+      "d": "where = and there. 장소(Seattle)에 정보를 덧붙여요. graduate from = ~을 졸업하다."
+    },
+    {
+      "t": "전치사 + 동명사",
+      "ex": "After taking economic history courses at University of California, Berkeley, he developed an interest in economics.",
+      "d": "After 가 전치사라 동명사 taking. interest in = ~에 대한 흥미."
+    },
+    {
+      "t": "before + -ing / 목적의 to부정사",
+      "ex": "before returning to the University of Chicago to become a professor of economics",
+      "d": "before -ing = ~하기 전에. to become 은 목적(~이 되기 위해)이에요."
+    },
+    {
+      "t": "4형식 수동태",
+      "ex": "he was awarded the Nobel Prize in Economic Sciences.",
+      "d": "award A B(A에게 B를 수여하다)의 수동태. 수동태 뒤에 B(the Nobel Prize)가 남아요."
+    }
+  ],
+  "vocab": [
+    [
+      "be born",
+      "태어나다"
+    ],
+    [
+      "World War II",
+      "제2차 세계대전"
+    ],
+    [
+      "graduate from",
+      "~을 졸업하다"
+    ],
+    [
+      "major in",
+      "~을 전공하다"
+    ],
+    [
+      "history",
+      "역사"
+    ],
+    [
+      "economic history",
+      "경제사"
+    ],
+    [
+      "course",
+      "강좌"
+    ],
+    [
+      "develop an interest in",
+      "~에 흥미를 키우다"
+    ],
+    [
+      "economics",
+      "경제학"
+    ],
+    [
+      "earn",
+      "받다, 얻다"
+    ],
+    [
+      "doctoral degree",
+      "박사 학위"
+    ],
+    [
+      "professor",
+      "교수"
+    ],
+    [
+      "influential",
+      "영향력 있는"
+    ],
+    [
+      "economist",
+      "경제학자"
+    ],
+    [
+      "award",
+      "수여하다"
+    ],
+    [
+      "Nobel Prize",
+      "노벨상"
+    ],
+    [
+      "Economic Sciences",
+      "경제학"
+    ]
+  ],
+  "summary": {
+    "en": "Robert E. Lucas, Jr. studied history and then economics, taught at Carnegie Mellon and the University of Chicago, and won the Nobel Prize in 1995.",
+    "ko": "Robert E. Lucas, Jr.는 역사를 전공한 뒤 경제학으로 옮겨 Carnegie Mellon과 시카고대에서 가르쳤고 1995년 노벨상을 받았다."
+  },
+  "writing": {
+    "en": "After taking economic history courses, he developed an interest in economics.",
+    "ko": "경제사를 수강한 후, 그는 경제학에 대한 흥미를 키웠다."
+  },
+  "tip": "인물 내용 일치 문제는 선택지 순서가 글 순서와 같아요. 연도·장소가 나오면 그 문장의 학교 이름까지 정확히 맞춰 보세요. 이 글은 University of Chicago 가 세 번 나와서, 기간(1963~1974)과 학교를 짝지어 보지 않으면 ④를 맞다고 넘기기 쉬워요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 26번 정답은?",
+      "④ '1963년부터 1974년까지 University of Chicago에서 가르쳤다'예요. 그 기간에는 Carnegie Mellon University에서 가르쳤어요."
+    ],
+    [
+      "2025 3월 고1 26번은 어떤 유형인가요?",
+      "인물에 관한 글의 내용과 일치하지 않는 것을 고르는 유형(2점)이에요."
+    ],
+    [
+      "before returning to ~ 는 어떻게 해석하나요?",
+      "'~로 돌아가기 전에'예요. Carnegie Mellon 에서 가르친 다음에 시카고대로 돌아갔다는 순서를 알려 줘요."
+    ]
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 24,
+  "type": "제목",
+  "points": 2,
+  "answer": 1,
+  "topic": "소리 내어 읽기는 두뇌 능력과 말하기 능력을 높인다",
+  "date": "2026-12-25",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 24번",
+    "2025 3월 고1 영어 24번 해설",
+    "고1 3월 모의고사 24번 정답",
+    "2025 고1 3모 영어 24번",
+    "고1 모의고사 제목 찾기",
+    "Reading Aloud: Improving Brainpower and Speaking Skills",
+    "reading aloud fMRI 지문"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 24번은 글의 제목을 묻는 문항이에요. 소리 내어 읽으면 뇌의 여러 영역이 활성화되어 집중력이 좋아지고, 단어를 빠짐없이 읽게 되어 대중 말하기 능력도 길러진다는 글이라 정답은 ① Reading Aloud: Improving Brainpower and Speaking Skills예요.",
+  "flow": [
+    [
+      "연구 결과",
+      "fMRI 같은 뇌 스캐닝으로 보면 소리 내어 읽기는 뇌의 여러 영역을 밝힌다."
+    ],
+    [
+      "효과 1: 두뇌",
+      "발음·듣기 영역이 활발해져 뇌세포 결합 구조가 강해지고 집중력이 향상된다."
+    ],
+    [
+      "효과 2: 말하기",
+      "모든 단어를 빠짐없이 읽게 해 대중 말하기 능력을 기른다."
+    ],
+    [
+      "권고",
+      "특히 어린이는 긍정적 자극으로 배우므로 소리 내어 읽도록 장려해야 한다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "There is intense activity in areas associated with pronunciation and hearing the sound of the spoken response, which strengthens the connective structures of your brain cells for more brainpower.",
+      "ko": "발음과 발화된 반응의 소리를 듣는 것과 연관된 영역에서 강렬한 활동이 있으며, 이는 더 많은 두뇌 능력을 위한 여러분의 뇌세포의 결합 구조를 강화시킨다.",
+      "note": "근거 1. brainpower 가 제목의 Improving Brainpower 와 이어져요."
+    },
+    {
+      "en": "Reading aloud is also a good way to develop your public speaking skills because it forces you to read each and every word",
+      "ko": "소리 내어 읽는 것은 여러분의 대중 말하기 능력을 발전시키는 좋은 방법인데, 왜냐하면 그것은 여러분이 하나도 빠짐없이 단어를 읽게 하기 때문이다.",
+      "note": "근거 2. also 로 두 번째 효과를 더해요. public speaking skills = Speaking Skills."
+    }
+  ],
+  "choices": [
+    {
+      "en": "Reading Aloud: Improving Brainpower and Speaking Skills",
+      "ko": "소리 내어 읽기: 두뇌 능력과 말하기 능력 향상하기",
+      "why": "정답. 두 가지 효과(두뇌·말하기)를 모두 담았어요."
+    },
+    {
+      "en": "Reading Practices: Shortcuts to Academic Achievements",
+      "ko": "읽기 연습: 학업 성취로 가는 지름길",
+      "why": "학업 성적이나 지름길 이야기는 없어요. Reading Aloud 로 좁혀지지도 않았어요."
+    },
+    {
+      "en": "Improve Your Writing Skills Through Reading Aloud",
+      "ko": "소리 내어 읽기를 통해 쓰기 능력을 향상하라",
+      "why": "쓰기(Writing)가 아니라 말하기(speaking) 능력이에요. 한 단어 함정이에요."
+    },
+    {
+      "en": "How Your Brain Changes When You Read in Silence",
+      "ko": "조용히 읽을 때 뇌가 어떻게 변하는가",
+      "why": "묵독(in silence)은 소리 내어 읽기와 비교하려고 잠깐 나온 말이에요. 반대예요."
+    },
+    {
+      "en": "Techniques for Faster and More Effective Reading",
+      "ko": "더 빠르고 효과적인 읽기 기법",
+      "why": "빨리 읽으면 단어를 빼먹는다고 했어요. 빠른 읽기 기법을 다루지 않아요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "동명사 주어 → 단수 동사",
+      "ex": "reading aloud lights up many areas of the brain.",
+      "d": "that절의 주어 reading aloud 는 단수라 lights. light up = 밝히다, 활성화하다."
+    },
+    {
+      "t": "과거분사 뒤 수식",
+      "ex": "areas associated with pronunciation and hearing the sound of the spoken response",
+      "d": "associated with(~과 연관된)가 areas 를 꾸며요. with 뒤 pronunciation 과 hearing 이 병렬이에요."
+    },
+    {
+      "t": "계속적 용법 which",
+      "ex": "There is intense activity in areas ..., which strengthens the connective structures of your brain cells",
+      "d": "앞 내용(강렬한 활동)을 받는 which. 단수 취급이라 strengthens 예요."
+    },
+    {
+      "t": "force + 목적어 + to부정사",
+      "ex": "it forces you to read each and every word",
+      "d": "force A to V = A가 ~하도록 강제하다. 5형식 목적격보어 자리에 to부정사가 와요."
+    },
+    {
+      "t": "목적격 관계대명사 생략",
+      "ex": "something people don’t often do when reading quickly, or reading in silence",
+      "d": "something (that) people don't often do. when reading 은 접속사를 남긴 분사구문이에요."
+    },
+    {
+      "t": "수동태 + to부정사",
+      "ex": "Children, in particular, should be encouraged to read aloud",
+      "d": "encourage A to V 의 수동태. 아이들은 '장려받는' 쪽이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "modern",
+      "현대의"
+    ],
+    [
+      "technique",
+      "기법, 기술"
+    ],
+    [
+      "reveal",
+      "드러내다"
+    ],
+    [
+      "read aloud",
+      "소리 내어 읽다"
+    ],
+    [
+      "light up",
+      "밝히다"
+    ],
+    [
+      "intense",
+      "강렬한"
+    ],
+    [
+      "associated with",
+      "~과 연관된"
+    ],
+    [
+      "pronunciation",
+      "발음"
+    ],
+    [
+      "response",
+      "반응"
+    ],
+    [
+      "strengthen",
+      "강화하다"
+    ],
+    [
+      "connective",
+      "결합하는, 연결하는"
+    ],
+    [
+      "brainpower",
+      "두뇌 능력"
+    ],
+    [
+      "overall",
+      "전반적인"
+    ],
+    [
+      "improvement",
+      "향상"
+    ],
+    [
+      "concentration",
+      "집중력"
+    ],
+    [
+      "public speaking",
+      "대중 말하기"
+    ],
+    [
+      "each and every",
+      "하나도 빠짐없이 모든"
+    ],
+    [
+      "in silence",
+      "조용히"
+    ],
+    [
+      "be wired for",
+      "~에 맞게 연결되어 있다"
+    ],
+    [
+      "stimulation",
+      "자극"
+    ]
+  ],
+  "summary": {
+    "en": "Reading aloud activates many brain areas, improving concentration, and also develops public speaking skills.",
+    "ko": "소리 내어 읽기는 뇌의 여러 영역을 활성화해 집중력을 높이고, 대중 말하기 능력도 길러 준다."
+  },
+  "writing": {
+    "en": "Reading aloud is also a good way to develop your public speaking skills because it forces you to read each and every word.",
+    "ko": "소리 내어 읽는 것은 여러분이 하나도 빠짐없이 단어를 읽게 하기 때문에 대중 말하기 능력을 발전시키는 좋은 방법이다."
+  },
+  "tip": "제목 문제는 글이 말하는 효과가 몇 개인지 세어 보세요. 이 글은 ① 두뇌(집중력) ② 말하기, also 로 두 개예요. 둘을 다 담은 ①이 답이고, ③은 Writing 한 단어가 틀린 함정이에요. 선택지의 핵심 명사를 지문 단어와 하나씩 맞춰 보세요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 24번 정답은?",
+      "① Reading Aloud: Improving Brainpower and Speaking Skills예요."
+    ],
+    [
+      "2025 3월 고1 24번은 어떤 유형인가요?",
+      "글의 제목을 고르는 유형(2점)이에요."
+    ],
+    [
+      "③번은 왜 틀렸나요?",
+      "소리 내어 읽기가 기르는 것은 쓰기(writing)가 아니라 대중 말하기(public speaking) 능력이라서 틀려요."
+    ]
+  ]
+}

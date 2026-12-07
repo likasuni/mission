@@ -1,0 +1,209 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 27,
+  "type": "안내문 불일치",
+  "points": 2,
+  "answer": 3,
+  "topic": "영화 엑스트라 모집 공고 (Casting Call for Movie Extras)",
+  "date": "2026-12-31",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 27번",
+    "2025 3월 고2 영어 27번 해설",
+    "고2 3월 모의고사 27번 정답",
+    "2025 고2 3모 영어 27번",
+    "고2 모의고사 안내문",
+    "Casting Call for Movie Extras",
+    "Lunch provided"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 27번은 영화 엑스트라 모집 안내문과 일치하지 않는 것을 고르는 문항이에요. 보수 항목에 'Lunch provided(점심 식사 제공)'라고 했으므로 '점심 식사는 제공되지 않는다'는 ③이 정답이에요.",
+  "flow": [
+    [
+      "소개",
+      "곧 개봉할 영화의 엑스트라가 되어 보라는 모집 공고"
+    ],
+    [
+      "일시·장소",
+      "2025년 4월 20일 일요일 오전 8시~오후 4시, Golden Film Production Studio"
+    ],
+    [
+      "장면",
+      "복도에서 대화하기, 레스토랑에서 식사하기"
+    ],
+    [
+      "보수",
+      "100달러(점심 제공)"
+    ],
+    [
+      "자격·지원",
+      "18세 이상, 연기 경험자 우대. 4월 10일 목요일까지 이메일로 지원"
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Payment: $100 (Lunch provided)",
+      "ko": "보수: 100달러 (점심 식사 제공)",
+      "note": "정답 근거. 점심은 제공돼요. ③ '제공되지 않는다'와 반대예요."
+    },
+    {
+      "en": "Filming Time: Sunday, April 20th, 2025, 8 a.m. - 4 p.m.",
+      "ko": "촬영 일시: 2025년 4월 20일 일요일, 오전 8시 ~ 오후 4시",
+      "note": "① 일치. 촬영은 일요일이에요. 지원 마감(Thursday)과 헷갈리지 마세요."
+    },
+    {
+      "en": "Applicants with previous acting experience will be given priority.",
+      "ko": "이전의 연기 경험이 있는 지원자를 우대합니다.",
+      "note": "⑤ 일치. be given priority = 우선권을 받다(우대)."
+    }
+  ],
+  "choices": [
+    {
+      "en": "촬영은 일요일에 진행된다.",
+      "ko": "일요일 촬영",
+      "why": "일치. Filming Time: Sunday, April 20th, 2025."
+    },
+    {
+      "en": "식사하는 장면이 촬영된다.",
+      "ko": "식사 장면",
+      "why": "일치. Scenes: Dining at a restaurant."
+    },
+    {
+      "en": "점심 식사는 제공되지 않는다.",
+      "ko": "점심 미제공",
+      "why": "정답(불일치). Payment: $100 (Lunch provided). 점심은 제공돼요."
+    },
+    {
+      "en": "지원자는 18세 이상이어야 한다.",
+      "ko": "18세 이상",
+      "why": "일치. Applicants must be 18 years or older."
+    },
+    {
+      "en": "연기 경험이 있는 지원자를 우대한다.",
+      "ko": "연기 경험자 우대",
+      "why": "일치. Applicants with previous acting experience will be given priority."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "명령문 + and",
+      "ex": "Step into the world of cinema and become an extra in an exciting upcoming movie!",
+      "d": "명령문 두 개(Step, become)가 and 로 이어졌어요. 안내문 첫 줄에 자주 나와요."
+    },
+    {
+      "t": "과거분사 생략 꼴 (being 생략)",
+      "ex": "Lunch provided",
+      "d": "Lunch (is) provided 의 줄임이에요. 점심이 '제공되는' 쪽이라 과거분사."
+    },
+    {
+      "t": "must + be + 나이 표현",
+      "ex": "Applicants must be 18 years or older.",
+      "d": "18 years or older = 18세 이상(18세 포함). under 18 은 18세 미만이에요."
+    },
+    {
+      "t": "4형식 수동태",
+      "ex": "Applicants with previous acting experience will be given priority.",
+      "d": "give A priority(A에게 우선권을 주다)의 수동태 A be given priority."
+    },
+    {
+      "t": "by + 마감 시점",
+      "ex": "Email the application to goldenstudio@movie.com by Thursday, April 10th, 2025.",
+      "d": "by = ~까지(완료). until 은 '~까지 계속'이라 달라요."
+    }
+  ],
+  "vocab": [
+    [
+      "casting call",
+      "배역 모집 공고"
+    ],
+    [
+      "extra",
+      "(영화의) 엑스트라"
+    ],
+    [
+      "step into",
+      "~에 발을 들여놓다"
+    ],
+    [
+      "cinema",
+      "영화(계)"
+    ],
+    [
+      "upcoming",
+      "곧 개봉할, 다가오는"
+    ],
+    [
+      "filming",
+      "촬영"
+    ],
+    [
+      "production",
+      "제작"
+    ],
+    [
+      "scene",
+      "장면"
+    ],
+    [
+      "chat",
+      "대화하다"
+    ],
+    [
+      "hallway",
+      "복도"
+    ],
+    [
+      "dine",
+      "식사하다"
+    ],
+    [
+      "payment",
+      "보수, 지불"
+    ],
+    [
+      "provide",
+      "제공하다"
+    ],
+    [
+      "apply",
+      "지원하다"
+    ],
+    [
+      "applicant",
+      "지원자"
+    ],
+    [
+      "previous",
+      "이전의"
+    ],
+    [
+      "priority",
+      "우대, 우선권"
+    ],
+    [
+      "application",
+      "지원서"
+    ]
+  ],
+  "summary": {
+    "en": "A film studio is looking for movie extras aged 18 or older to film on April 20th, paying $100 with lunch provided.",
+    "ko": "한 영화 스튜디오가 4월 20일에 촬영할 18세 이상의 영화 엑스트라를 모집하며, 보수 100달러와 점심을 제공한다."
+  },
+  "writing": {
+    "en": "Applicants with previous acting experience will be given priority.",
+    "ko": "이전에 연기 경험이 있는 지원자가 우대됩니다."
+  },
+  "tip": "안내문 문제는 선택지 핵심어(일요일, 식사, 점심, 18세, 경험)를 안내문 항목 이름(Filming Time, Scenes, Payment, Who Can Apply)에서 바로 찾으세요. 괄호 속 작은 글씨(Lunch provided)가 정답 근거가 되는 경우가 많아요. 촬영 요일(일요일)과 마감 요일(목요일)을 섞은 선택지도 조심해요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 27번 정답은?",
+      "③ '점심 식사는 제공되지 않는다'예요. 안내문에 Lunch provided(점심 식사 제공)라고 나와요."
+    ],
+    [
+      "2025 3월 고2 27번은 어떤 유형인가요?",
+      "영화 엑스트라 모집 안내문과 일치하지 않는 것을 고르는 유형(2점)이에요."
+    ],
+    [
+      "18 years or older 는 18세도 포함되나요?",
+      "네. 'A or older'는 A 이상이라 18세도 지원할 수 있어요."
+    ]
+  ]
+}

@@ -1,0 +1,217 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 31,
+  "type": "빈칸",
+  "points": 2,
+  "answer": 1,
+  "topic": "누구나 음악을 할 수 있게 된 20세기 대중음악: 음악의 접근성",
+  "date": "2027-01-01",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 31번",
+    "2025 3월 고2 영어 31번 해설",
+    "고2 3월 모의고사 31번 정답",
+    "2025 고2 3모 영어 31번",
+    "고2 모의고사 빈칸 추론",
+    "skiffle punk 지문",
+    "accessibility in relation to music"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 31번은 빈칸 추론 문항이에요. 20세기 후반 대중음악이 퍼지면서 숟가락과 냄비, 중고 기타만 있어도 누구나 밴드를 시작할 수 있게 되었다는 글이라, 빈칸에는 음악과 관련된 새로운 이해의 대상인 ① accessibility(접근성)가 들어가요.",
+  "flow": [
+    [
+      "주제문",
+      "20세기 후반 대중음악의 폭발적 증가와 전 세계적 유통이 음악과 관련된 [접근성]에 대한 새로운 이해를 촉진했다."
+    ],
+    [
+      "예시 1",
+      "1950년대에는 누구나 숟가락, 냄비 몇 개, 중고 기타를 들고 밴드를 시작할 수 있었다. 스키플 같은 장르와 더 포용적인 태도로 이어졌다."
+    ],
+    [
+      "배경",
+      "대중음악 운동은 저항과 자유의 정신에 의해 촉진되었다."
+    ],
+    [
+      "예시 2",
+      "1970년대 펑크 음악가들은 음악이 전문성이 높지 않고 누구나 접근할 수 있는 것을 필수 요건으로 삼았다."
+    ],
+    [
+      "결과",
+      "음악에서 배제되었던 집단도 창작 기회를 누렸고, 참신성과 자율성이라는 인식이 생겼다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Suddenly, in the 1950s, anyone could pick up spoons, a couple of pans, a second-hand guitar and start a band.",
+      "ko": "갑자기, 1950년대에, 누구나 숟가락, 냄비 몇 개, 중고 기타를 집어 들고 밴드를 시작할 수 있었다.",
+      "note": "근거 1. 빈칸 바로 뒤 예시예요. anyone could ~ = 누구나 음악에 다가갈 수 있다."
+    },
+    {
+      "en": "whose musicians even made it a condition for their music to be non-virtuosic and accessible to all in the 1970s.",
+      "ko": "1970년대에 그 음악가들은 자신들의 음악이 전문성이 높지 않고 모두가 접근할 수 있는 것을 필수 요건으로 삼았다.",
+      "note": "근거 2. accessible to all 이 빈칸의 accessibility 를 그대로 보여 줘요."
+    },
+    {
+      "en": "Groups who had been entirely excluded from music revelled in opportunities to create.",
+      "ko": "음악에서 완전히 배제되었던 집단들이 창작의 기회를 만끽했다.",
+      "note": "근거 3. 배제되던 사람들까지 음악을 할 수 있게 됨 = 접근성이 넓어짐."
+    }
+  ],
+  "choices": [
+    {
+      "en": "accessibility",
+      "ko": "접근성",
+      "why": "정답. 누구나 밴드를 시작하고, 누구나 접근할 수 있는(accessible to all) 음악이라는 예시가 모두 접근성을 말해요."
+    },
+    {
+      "en": "responsibility",
+      "ko": "책임",
+      "why": "음악가의 책임에 관한 이야기는 없어요."
+    },
+    {
+      "en": "exchange",
+      "ko": "교환",
+      "why": "전 세계적 유통(circulation)이라는 말에 끌리기 쉽지만, 글은 음악을 주고받는 것이 아니라 누구나 음악을 할 수 있게 된 점을 말해요."
+    },
+    {
+      "en": "preservation",
+      "ko": "보존",
+      "why": "옛 음악을 지키는 이야기가 아니라 새로운 태도와 참여를 말해요."
+    },
+    {
+      "en": "profitability",
+      "ko": "수익성",
+      "why": "창작 산업(creative industries)이 나오지만 돈을 버는 이야기는 없어요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "B as well as A (주어 자리)",
+      "ex": "The explosion of popular music in the second half of the twentieth century as well as the global circulation and dissemination of music by the creative industries propelled ~",
+      "d": "주어가 길어요. The explosion ~ as well as ~ the creative industries 까지가 주어, 동사는 propelled 예요."
+    },
+    {
+      "t": "lead to + 명사",
+      "ex": "This led to specific genres such as skiffle, but also, more generally, reflected ~",
+      "d": "lead to 의 to 는 전치사라 뒤에 명사가 와요. 동사 led 와 reflected 가 but also 로 병렬이에요."
+    },
+    {
+      "t": "과거완료 had p.p.",
+      "ex": "While ordinary people had always sung and made music, the popular music movement was driven by ~",
+      "d": "대중음악 운동 이전부터 쭉 노래해 왔다는 뜻이라 had sung, had made(made 앞 had 생략)예요."
+    },
+    {
+      "t": "소유격 관계대명사 whose / make it + 명사 + to부정사",
+      "ex": "the punk movement, whose musicians even made it a condition for their music to be non-virtuosic and accessible to all",
+      "d": "whose musicians = the punk movement 의 음악가들. it 은 가목적어, for their music 은 의미상 주어, to be ~ 가 진목적어예요."
+    },
+    {
+      "t": "과거완료 수동태 관계절",
+      "ex": "Groups who had been entirely excluded from music revelled in opportunities to create.",
+      "d": "배제된 것이 만끽한 것보다 먼저라 had been excluded. 동사는 revelled 예요."
+    }
+  ],
+  "vocab": [
+    [
+      "explosion",
+      "폭발적 증가"
+    ],
+    [
+      "circulation",
+      "유통"
+    ],
+    [
+      "dissemination",
+      "보급"
+    ],
+    [
+      "creative industry",
+      "창작 산업"
+    ],
+    [
+      "propel",
+      "촉진하다"
+    ],
+    [
+      "in relation to",
+      "~에 관련된"
+    ],
+    [
+      "second-hand",
+      "중고의"
+    ],
+    [
+      "genre",
+      "장르"
+    ],
+    [
+      "inclusive",
+      "포용적인"
+    ],
+    [
+      "ordinary",
+      "평범한"
+    ],
+    [
+      "rebellion",
+      "저항"
+    ],
+    [
+      "condition",
+      "필수 요건"
+    ],
+    [
+      "non-virtuosic",
+      "전문성이 높지 않은"
+    ],
+    [
+      "accessible",
+      "접근할 수 있는"
+    ],
+    [
+      "exclude",
+      "배제하다"
+    ],
+    [
+      "revel in",
+      "~을 만끽하다"
+    ],
+    [
+      "novelty",
+      "참신성"
+    ],
+    [
+      "empowerment",
+      "자율, 권한 부여"
+    ],
+    [
+      "sphere",
+      "영역"
+    ],
+    [
+      "accessibility",
+      "접근성"
+    ]
+  ],
+  "summary": {
+    "en": "The rise of popular music made music accessible to anyone, even to groups once excluded from it.",
+    "ko": "대중음악의 부상은 음악에서 배제되었던 집단까지 포함해 누구나 음악에 다가갈 수 있게 만들었다."
+  },
+  "writing": {
+    "en": "Groups who had been entirely excluded from music revelled in opportunities to create.",
+    "ko": "음악에서 완전히 배제되었던 집단들이 창작의 기회를 만끽했다."
+  },
+  "tip": "빈칸이 첫 문장에 있으면 뒤의 예시를 모두 한 단어로 묶어 보세요. anyone could start a band, more relaxed and inclusive attitude, accessible to all, groups who had been excluded → 모두 '누구나 다가갈 수 있음'이에요. 본문의 accessible 이 명사 accessibility 로 바뀌어 선택지에 나왔어요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 31번 정답은?",
+      "① accessibility(접근성)예요. 누구나 음악을 시작할 수 있게 되었다는 예시가 이어져요."
+    ],
+    [
+      "2025 3월 고2 31번은 어떤 유형인가요?",
+      "빈칸에 들어갈 말을 고르는 빈칸 추론 유형(2점)이에요. 선택지가 한 단어예요."
+    ],
+    [
+      "skiffle(스키플)은 무엇인가요?",
+      "1950년대 영국에서 유행한 음악으로, 기타와 손으로 만든 악기로 연주했어요. 누구나 할 수 있는 음악의 예로 나와요."
+    ]
+  ]
+}

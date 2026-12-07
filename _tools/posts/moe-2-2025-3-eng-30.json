@@ -1,0 +1,217 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 30,
+  "type": "어휘",
+  "points": 2,
+  "answer": 4,
+  "topic": "과학도 편향될 수 있다: 자금 출처 공개가 중요한 이유 (설탕 업계 지원 연구 사례)",
+  "date": "2027-01-01",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 30번",
+    "2025 3월 고2 영어 30번 해설",
+    "고2 3월 모의고사 30번 정답",
+    "2025 고2 3모 영어 30번",
+    "고2 모의고사 어휘",
+    "discouraged fostered",
+    "source of funding 지문"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 30번은 문맥상 낱말 쓰임이 적절하지 않은 것을 고르는 문항이에요. 설탕 업계의 지원을 받은 연구가 설탕을 건강 문제의 원인으로 보지 않게 만들었으니 그 논문은 설탕 사용을 늘리는 쪽으로 식습관을 바꾼 것이에요. ④ discouraged(막았다)를 fostered(조장했다)로 고쳐야 해서 정답은 ④예요.",
+  "flow": [
+    [
+      "주장",
+      "과학이 완전히 신뢰받지 못하는 이유가 있고, 건강한 회의주의와 비판적 사고가 필요하다."
+    ],
+    [
+      "이유",
+      "전문 기준·객관성·동료 검토가 있어도 과학은 편향될 수 있다. 그래서 자금 출처를 아는 것이 중요하다."
+    ],
+    [
+      "사례",
+      "1960년대 후반 하버드 연구자들은 식용 지방의 문제를 주장해 설탕을 건강 문제의 원인으로 보지 않게 했는데, 설탕 업계의 지원을 받았고 이를 밝히지 않았다."
+    ],
+    [
+      "결과",
+      "그 논문은 설탕을 더 많이 먹는 식습관 변화를 만들었고, 설탕은 지금 비만·당뇨병 증가의 원인으로 지목된다."
+    ],
+    [
+      "마무리",
+      "이런 일은 의심을 키웠지만 안전장치도 낳아, 지금은 자금 출처 공개가 의무다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "leading the nation away from perceiving sugar as one of the main causes in health problems, were funded in part by the sugar industry.",
+      "ko": "설탕이 건강 문제의 주요 원인 중 하나라는 인식을 전 국민이 못하게 만든 하버드 연구자들은 설탕 업계로부터 일부 자금을 지원받았다.",
+      "note": "근거 1. 설탕을 문제로 보지 않게 했으니 설탕 소비는 '늘어나는' 쪽이에요."
+    },
+    {
+      "en": "Their article shaped a generation of changes in eating patterns that appears to have ④ discouraged higher use of sugar, now widely implicated as a source of the rise in obesity and diabetes.",
+      "ko": "그들의 논문은 더 많은 설탕 사용을 저지한(→ 조장한) 것으로 보이는 식습관 변화의 시대를 만들어 냈는데, 지금은 (설탕이) 비만과 당뇨병 증가의 원인과 관련이 있음이 널리 알려졌다.",
+      "note": "정답 근거. 설탕이 지금 비만의 원인으로 지목된다는 뒤 내용과 이어지려면 '더 많은 설탕 사용을 조장했다(fostered)'여야 해요."
+    },
+    {
+      "en": "Funding ⑤ disclosures, although not required five decades ago, have since been made compulsory.",
+      "ko": "자금 조달의 출처 공개는, 비록 50년 전에는 요구되지 않았지만, 이후 의무화되었다.",
+      "note": "⑤ 적절. 출처를 밝히지 않은 사례 뒤에 생긴 안전장치라 '공개'가 맞아요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① biased",
+      "ko": "편향된",
+      "why": "적절. 전문 기준이 있어도(In spite of) 과학이 '편향될 수 있다'는 양보 흐름이에요."
+    },
+    {
+      "en": "② important",
+      "ko": "중요한",
+      "why": "적절. 뒤의 사례가 자금 출처를 알아야 하는 이유를 보여 줘요."
+    },
+    {
+      "en": "③ influential",
+      "ko": "영향력 있는",
+      "why": "적절. 그 논문이 한 세대의 식습관을 바꿨으니 '영향력 있는' 논문이에요."
+    },
+    {
+      "en": "④ discouraged",
+      "ko": "막았다 → 조장했다(fostered)",
+      "why": "정답(부적절). 설탕을 문제로 보지 않게 했으니 설탕 사용을 늘렸어요. 그래서 지금 설탕이 비만의 원인으로 지목돼요."
+    },
+    {
+      "en": "⑤ disclosures",
+      "ko": "공개",
+      "why": "적절. 출처를 숨긴(did not reveal) 일 뒤에 '공개'를 의무로 만든 안전장치예요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "nor + 도치",
+      "ex": "All experts are not the same, nor do they submit their work to the same scrutiny.",
+      "d": "nor 뒤에는 의문문 어순(do they submit)이 와요. All ~ not 은 '모두 ~인 것은 아니다'(부분 부정)."
+    },
+    {
+      "t": "동명사 주어 + 단수 동사",
+      "ex": "Knowing the source of funding can be important in evaluating scientific claims.",
+      "d": "동명사구 주어는 단수. in V-ing = ~할 때."
+    },
+    {
+      "t": "분사구문 + lead A away from B",
+      "ex": "leading the nation away from perceiving sugar as one of the main causes",
+      "d": "주어(researchers)와 동사(were funded) 사이에 낀 분사구문이에요. lead A away from B = A를 B에서 멀어지게 하다."
+    },
+    {
+      "t": "완료부정사 to have p.p.",
+      "ex": "changes in eating patterns that appears to have discouraged higher use of sugar",
+      "d": "appears(현재)보다 앞선 일이라 to have p.p. 선행사는 a generation 이라 단수 appears."
+    },
+    {
+      "t": "계속적 용법 관계부사 where",
+      "ex": "the New England Journal of Medicine, where their influential article appeared",
+      "d": "where = and there. 뒤에 완전한 절(their article appeared)이 와요."
+    }
+  ],
+  "vocab": [
+    [
+      "skepticism",
+      "회의주의"
+    ],
+    [
+      "objectivity",
+      "객관성"
+    ],
+    [
+      "peer review",
+      "동료 검토"
+    ],
+    [
+      "conduct",
+      "수행, 실행"
+    ],
+    [
+      "biased",
+      "편향된"
+    ],
+    [
+      "scrutiny",
+      "심층 조사"
+    ],
+    [
+      "funding",
+      "자금 지원"
+    ],
+    [
+      "evaluate",
+      "평가하다"
+    ],
+    [
+      "dietary",
+      "음식의, 식이의"
+    ],
+    [
+      "perceive A as B",
+      "A를 B로 인식하다"
+    ],
+    [
+      "in part",
+      "부분적으로"
+    ],
+    [
+      "reveal",
+      "밝히다, 드러내다"
+    ],
+    [
+      "influential",
+      "영향력 있는"
+    ],
+    [
+      "implicate",
+      "관련이 있음을 알려 주다"
+    ],
+    [
+      "obesity",
+      "비만"
+    ],
+    [
+      "diabetes",
+      "당뇨병"
+    ],
+    [
+      "safeguard",
+      "안전장치"
+    ],
+    [
+      "disclosure",
+      "공개"
+    ],
+    [
+      "compulsory",
+      "의무적인"
+    ],
+    [
+      "foster",
+      "조장하다, 촉진하다"
+    ]
+  ],
+  "summary": {
+    "en": "Science can be biased, as shown by sugar-funded research that changed eating habits, so knowing funding sources matters.",
+    "ko": "식습관을 바꾼 설탕 업계 지원 연구에서 보듯 과학은 편향될 수 있으므로 자금 출처를 아는 것이 중요하다."
+  },
+  "writing": {
+    "en": "Knowing the source of funding can be important in evaluating scientific claims.",
+    "ko": "자금 출처를 아는 것은 과학적 주장을 평가할 때 중요할 수 있다."
+  },
+  "tip": "낱말 쓰임 문제는 밑줄 앞뒤의 원인과 결과가 같은 방향인지 확인하세요. '설탕을 문제로 보지 않게 했다'(원인)와 '설탕이 지금 비만의 원인으로 지목된다'(결과) 사이에 들어갈 말은 '설탕 사용을 늘렸다'예요. discourage(막다) ↔ foster·encourage(조장하다)는 반의어로 묶어 외워 두세요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 30번 정답은?",
+      "④ discouraged 예요. 설탕을 문제로 보지 않게 만든 논문이므로 설탕 사용을 조장했다(fostered)가 맞아요."
+    ],
+    [
+      "2025 3월 고2 30번은 어떤 유형인가요?",
+      "밑줄 친 낱말 중 문맥상 쓰임이 적절하지 않은 것을 고르는 어휘 문항(2점)이에요. 과학 연구의 자금 출처 공개를 다룬 지문이에요."
+    ],
+    [
+      "nor do they submit 은 왜 어순이 바뀌었나요?",
+      "부정어 nor 가 절 맨 앞에 오면 뒤는 의문문 어순(조동사 + 주어 + 동사)으로 도치돼요."
+    ]
+  ]
+}

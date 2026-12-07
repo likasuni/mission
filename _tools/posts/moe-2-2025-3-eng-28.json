@@ -1,0 +1,209 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 28,
+  "type": "안내문 일치",
+  "points": 2,
+  "answer": 4,
+  "topic": "Bearford 에코 패션 워크숍: 헌 옷으로 친환경 가방 만들기",
+  "date": "2026-12-31",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 28번",
+    "2025 3월 고2 영어 28번 해설",
+    "고2 3월 모의고사 28번 정답",
+    "2025 고2 3모 영어 28번",
+    "고2 모의고사 안내문",
+    "Bearford Eco Fashion Workshop",
+    "eco-friendly bag using old clothing"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 28번은 Bearford 에코 패션 워크숍 안내문과 일치하는 것을 고르는 문항이에요. 프로그램에 'Learn to make an eco-friendly bag using old clothing'이 있으므로 정답은 ④ '헌 옷을 이용해 가방을 만드는 법을 배운다'예요.",
+  "flow": [
+    [
+      "소개",
+      "헌 옷으로 특별한 패션 소품을 직접 만드는 실습 행사"
+    ],
+    [
+      "일시·장소",
+      "4월 12일 토요일 오전 9시~11시, Bearford 시청"
+    ],
+    [
+      "등록·참가비",
+      "4월 1일~5일 웹사이트에서만 등록, 참가비 5달러(12세 이하 무료)"
+    ],
+    [
+      "프로그램",
+      "지속 가능한 패션 경향 특별 강연, 헌 옷으로 친환경 가방 만들기"
+    ],
+    [
+      "참고",
+      "가방을 만들 만큼 큰 헌 옷을 직접 가져와야 하고, 다른 재료는 제공된다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Learn to make an eco-friendly bag using old clothing.",
+      "ko": "헌 옷을 이용해 친환경 가방을 만드는 법을 배운다.",
+      "note": "정답 근거. ④와 그대로 일치해요."
+    },
+    {
+      "en": "Registration: April 1st to 5th, only on our website",
+      "ko": "등록: 4월 1일부터 5일까지, 웹사이트에서만 가능",
+      "note": "②의 함정. 4월 5일은 등록 '마감'이에요. 시작은 4월 1일이에요."
+    },
+    {
+      "en": "You need to bring your own old clothing large enough to make a bag. (Other materials will be provided.)",
+      "ko": "가방을 만들기에 충분히 큰 헌 옷을 가져와야 합니다. (다른 재료들은 제공됩니다.)",
+      "note": "⑤의 함정. 직접 가져올 건 헌 옷뿐이고 나머지 재료는 제공돼요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "토요일 오후에 진행된다.",
+      "ko": "토요일 오후",
+      "why": "불일치. 9 a.m. - 11 a.m. 오전에 진행돼요."
+    },
+    {
+      "en": "4월 5일부터 등록할 수 있다.",
+      "ko": "4월 5일부터 등록",
+      "why": "불일치. April 1st to 5th. 등록은 4월 1일부터 5일까지예요."
+    },
+    {
+      "en": "15세 이하는 참가비가 무료이다.",
+      "ko": "15세 이하 무료",
+      "why": "불일치. 12 years and under are free. 무료는 12세 이하예요."
+    },
+    {
+      "en": "헌 옷을 이용해 가방을 만드는 법을 배운다.",
+      "ko": "헌 옷으로 가방 만들기",
+      "why": "정답(일치). Learn to make an eco-friendly bag using old clothing."
+    },
+    {
+      "en": "모든 재료를 직접 준비해야 한다.",
+      "ko": "모든 재료 직접 준비",
+      "why": "불일치. Other materials will be provided. 헌 옷 외 재료는 제공돼요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "형용사 + enough + to V",
+      "ex": "your own old clothing large enough to make a bag",
+      "d": "enough 는 형용사 뒤에 와요(large enough). enough large 는 틀려요."
+    },
+    {
+      "t": "learn to + 동사원형 / 분사구문 using",
+      "ex": "Learn to make an eco-friendly bag using old clothing.",
+      "d": "learn to V = ~하는 법을 배우다. using ~ 은 '~을 이용해서'라는 뜻의 분사구문이에요."
+    },
+    {
+      "t": "A and under / A or older",
+      "ex": "12 years and under are free",
+      "d": "12세 이하(12세 포함). 27번의 18 years or older 와 짝으로 외우세요."
+    },
+    {
+      "t": "수동태 미래",
+      "ex": "Other materials will be provided.",
+      "d": "재료가 '제공되는' 쪽이라 will be p.p."
+    },
+    {
+      "t": "이중 소유격 of yours",
+      "ex": "make a special fashion item using old clothing of yours",
+      "d": "old clothing of yours = 여러분의 헌 옷. 명사 뒤에 of + 소유대명사(yours)를 붙인 꼴이에요. of you 로 쓰면 틀려요."
+    }
+  ],
+  "vocab": [
+    [
+      "eco",
+      "친환경의"
+    ],
+    [
+      "workshop",
+      "워크숍, 연수회"
+    ],
+    [
+      "hands-on",
+      "직접 해 보는, 실습의"
+    ],
+    [
+      "fashion item",
+      "패션 소품"
+    ],
+    [
+      "old clothing",
+      "헌 옷"
+    ],
+    [
+      "city hall",
+      "시청"
+    ],
+    [
+      "registration",
+      "등록"
+    ],
+    [
+      "entry fee",
+      "참가비"
+    ],
+    [
+      "under",
+      "이하, 미만"
+    ],
+    [
+      "free",
+      "무료의"
+    ],
+    [
+      "lecture",
+      "강연"
+    ],
+    [
+      "sustainable",
+      "지속 가능한"
+    ],
+    [
+      "trend",
+      "경향, 유행"
+    ],
+    [
+      "eco-friendly",
+      "친환경적인"
+    ],
+    [
+      "note",
+      "참고"
+    ],
+    [
+      "bring",
+      "가져오다"
+    ],
+    [
+      "material",
+      "재료"
+    ],
+    [
+      "provide",
+      "제공하다"
+    ]
+  ],
+  "summary": {
+    "en": "The Bearford Eco Fashion Workshop teaches people to make eco-friendly bags from their old clothing.",
+    "ko": "Bearford 에코 패션 워크숍은 사람들에게 헌 옷으로 친환경 가방을 만드는 법을 가르쳐 준다."
+  },
+  "writing": {
+    "en": "You need to bring your own old clothing large enough to make a bag.",
+    "ko": "가방을 만들기에 충분히 큰 헌 옷을 직접 가져와야 합니다."
+  },
+  "tip": "일치 문제는 숫자를 살짝 바꾼 선택지가 많아요. 시간(오전/오후), 등록 기간의 시작·끝, 무료 나이(12세 이하)를 하나씩 대조하세요. Note 칸의 괄호(Other materials will be provided)도 꼭 읽어야 ⑤를 지울 수 있어요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 28번 정답은?",
+      "④ '헌 옷을 이용해 가방을 만드는 법을 배운다'예요. Learn to make an eco-friendly bag using old clothing 이 근거예요."
+    ],
+    [
+      "2025 3월 고2 28번은 어떤 유형인가요?",
+      "에코 패션 워크숍 안내문과 일치하는 것을 고르는 유형(2점)이에요."
+    ],
+    [
+      "② '4월 5일부터 등록할 수 있다'는 왜 틀렸나요?",
+      "등록 기간이 April 1st to 5th 라서 4월 5일은 마감일이에요. 시작일은 4월 1일이에요."
+    ]
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 39,
+  "type": "문장 삽입",
+  "points": 3,
+  "answer": 3,
+  "topic": "자극하는 정의와 '유사 기억(quasi-memory)'",
+  "date": "2027-01-02",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 39번",
+    "2025 3월 고2 영어 39번 해설",
+    "고2 3월 모의고사 39번 정답",
+    "2025 고2 3모 영어 39번",
+    "고2 모의고사 문장 삽입 3점",
+    "quasi-memory 지문",
+    "stimulative definition"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 39번은 문장 삽입 3점 문항이에요. 지금의 어휘로는 철학적으로 중요한 구분을 할 수 없을 때가 있다는 문장 뒤에 '예를 들어, 자신이 겪지 않은 일의 기억을 가리키는 말이 일상 언어에 없다'는 주어진 문장이 와야 해요. 뒤의 Such a thing 이 그 기억을 받아요. 정답은 ③이에요.",
+  "flow": [
+    [
+      "원칙",
+      "용어 정의는 관련 논의에서 쓰이는 방식과 최대한 가깝게 맞추는 것이 좋다."
+    ],
+    [
+      "예외",
+      "하지만 철학자들이 말하는 '자극하는 정의'로 특별한 용법을 만드는 것이 적절하고 필요할 때도 있다."
+    ],
+    [
+      "조건",
+      "지금의 어휘로는 철학적으로 중요한 구분을 할 수 없는 경우다."
+    ],
+    [
+      "주어진 문장 (③)",
+      "예를 들어, 그 기억을 가진 사람이 겪은 일이 아닐 수도 있는 기억을 가리키는 말이 일상 언어에 없다."
+    ],
+    [
+      "상황 예시",
+      "내가 당신의 기억을 공유할 수 있다면, 나는 기억 같은 경험을 하지만 그것은 내가 겪은 일이 아니다. 이것을 기억이라 부르면 오해를 부른다."
+    ],
+    [
+      "결론",
+      "그래서 철학자들은 '유사 기억'이라는 특별한 용어를 만들었다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "For example, we do not have a term in ordinary language that describes a memory that is not necessarily a memory of something the person having it has experienced.",
+      "ko": "예를 들어, 일상 언어에는 그 기억을 가진 사람이 경험한 일에 대한 기억이 반드시 아닐 수도 있는 기억을 설명하는 용어가 없다.",
+      "note": "주어진 문장. For example 로 앞의 일반 진술(어휘가 구분을 못 함)의 예를 들어요."
+    },
+    {
+      "en": "This would be the case where the current lexicon is not able to make distinctions that you think are philosophically important.",
+      "ko": "이는 현재의 어휘가 당신이 철학적으로 중요하다고 생각하는 구분을 할 수 없는 경우일 것이다.",
+      "note": "③ 앞. '어휘가 구분을 못 하는 경우' → 그 예로 '그런 기억을 가리키는 말이 없다'가 이어져요."
+    },
+    {
+      "en": "Such a thing would occur, for example, if I could somehow share your memories",
+      "ko": "예를 들어, 내가 어떻게든 당신의 기억을 공유할 수 있다면 그런 일이 생길 것이다.",
+      "note": "③ 뒤. Such a thing(그런 일)은 주어진 문장의 '겪지 않은 일의 기억'을 가리켜요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① As a general rule, it's better if your definition corresponds as closely as possible to the way in which the term is ordinarily used ... ( ① )",
+      "ko": "일반 원칙 뒤",
+      "why": "아직 특별한 용법(예외)이 나오지 않았어요. 뒤의 however 가 원칙을 뒤집어야 해요."
+    },
+    {
+      "en": "② There will be, however, occasions where it is appropriate, even necessary, to coin special uses through what philosophers call stimulative definition. ( ② )",
+      "ko": "자극하는 정의가 필요한 경우 뒤",
+      "why": "뒤의 This would be the case ~ 가 이 문장을 받아 어떤 경우인지 설명해요. 여기에 넣으면 그 연결이 끊겨요."
+    },
+    {
+      "en": "③ This would be the case where the current lexicon is not able to make distinctions that you think are philosophically important. ( ③ )",
+      "ko": "어휘가 중요한 구분을 못 하는 경우 뒤",
+      "why": "정답. 일반 진술 → 예(그런 기억을 부를 말이 없음) → Such a thing(그런 일)으로 이어져요."
+    },
+    {
+      "en": "④ Such a thing would occur, for example, if I could somehow share your memories: I would have a memory-type experience, but this would not be of something that I had actually experienced. ( ④ )",
+      "ko": "기억 공유 예시 뒤",
+      "why": "Such a thing 이 가리킬 내용(겪지 않은 일의 기억)이 이 문장보다 먼저 나와야 해요."
+    },
+    {
+      "en": "⑤ To call this a memory would be misleading. ( ⑤ )",
+      "ko": "기억이라 부르면 오해라는 문장 뒤",
+      "why": "뒤의 For this reason 은 '기억이라 부르면 오해'를 이유로 받아요. 사이에 예시가 끼면 흐름이 끊겨요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "관계대명사 + 분사 수식",
+      "ex": "a memory that is not necessarily a memory of something the person having it has experienced.",
+      "d": "something (that) the person ~ has experienced 에서 목적격 관계대명사 생략. having it 은 the person 을 꾸미는 현재분사구예요."
+    },
+    {
+      "t": "as ~ as possible / 전치사 + 관계대명사",
+      "ex": "it's better if your definition corresponds as closely as possible to the way in which the term is ordinarily used",
+      "d": "as 부사 as possible = 가능한 한 ~하게. in which 뒤엔 완전한 절이 와요. the way in which = the way that."
+    },
+    {
+      "t": "관계대명사 what / 가주어 it",
+      "ex": "occasions where it is appropriate, even necessary, to coin special uses through what philosophers call stimulative definition.",
+      "d": "where 는 occasions 를 받는 관계부사. it 가주어, to coin 진주어. what philosophers call ~ = 철학자들이 ~라고 부르는 것."
+    },
+    {
+      "t": "관계절 안 삽입절 (you think)",
+      "ex": "distinctions that you think are philosophically important.",
+      "d": "that 이 주격 관계대명사이고 you think 가 삽입됐어요. that you think is ✗ → are(선행사 distinctions 복수)."
+    },
+    {
+      "t": "가정법 과거",
+      "ex": "Such a thing would occur, for example, if I could somehow share your memories",
+      "d": "if + 주어 + 과거동사(could), 주어 + would + 동사원형. 지금 사실과 반대인 가정이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "as a general rule",
+      "일반적으로"
+    ],
+    [
+      "correspond to",
+      "~에 일치하다"
+    ],
+    [
+      "ordinarily",
+      "일반적으로"
+    ],
+    [
+      "pertinent",
+      "관련 있는"
+    ],
+    [
+      "occasion",
+      "경우"
+    ],
+    [
+      "appropriate",
+      "적절한"
+    ],
+    [
+      "coin",
+      "(새 말을) 만들다"
+    ],
+    [
+      "stimulative",
+      "자극하는"
+    ],
+    [
+      "lexicon",
+      "어휘"
+    ],
+    [
+      "distinction",
+      "구분"
+    ],
+    [
+      "philosophically",
+      "철학적으로"
+    ],
+    [
+      "ordinary language",
+      "일상 언어"
+    ],
+    [
+      "not necessarily",
+      "반드시 ~은 아닌"
+    ],
+    [
+      "somehow",
+      "어떻게든"
+    ],
+    [
+      "misleading",
+      "오해의 소지가 있는"
+    ],
+    [
+      "quasi-memory",
+      "유사 기억"
+    ],
+    [
+      "refer to",
+      "~을 지칭하다"
+    ],
+    [
+      "hypothetical",
+      "가상의"
+    ]
+  ],
+  "summary": {
+    "en": "When ordinary words cannot make an important distinction, philosophers coin special terms, such as \"quasi-memory\" for memory-like experiences of things one never lived through.",
+    "ko": "일상 언어로 중요한 구분을 할 수 없을 때 철학자들은 특별한 용어를 만드는데, 자신이 겪지 않은 일에 대한 기억 같은 경험을 가리키는 '유사 기억'이 그 예이다."
+  },
+  "writing": {
+    "en": "To call this a memory would be misleading.",
+    "ko": "이것을 기억이라고 부르는 것은 오해의 소지가 있을 것이다."
+  },
+  "tip": "주어진 문장이 For example 로 시작하면 바로 앞에 일반 진술이 있어야 해요. ③ 앞의 '지금 어휘로는 중요한 구분을 못 한다'가 그 일반 진술이에요. 그리고 ③ 뒤의 Such a thing would occur 는 '그런 일(겪지 않은 기억)'이 먼저 소개되어야 쓸 수 있어요. 앞뒤 두 단서가 모두 맞는 곳이 ③이에요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 39번 정답은?",
+      "③이에요. '어휘가 철학적으로 중요한 구분을 못 하는 경우' 뒤, Such a thing would occur ~ 앞에 들어가요."
+    ],
+    [
+      "2025 3월 고2 39번은 어떤 유형인가요?",
+      "주어진 문장이 들어가기에 가장 적절한 곳을 고르는 문장 삽입 유형(3점)이에요."
+    ],
+    [
+      "quasi-memory(유사 기억)는 무엇인가요?",
+      "기억처럼 느껴지지만 자신이 실제로 겪은 일은 아닌 가상의 경험을 가리키려고 철학자들이 만든 용어예요."
+    ]
+  ]
+}

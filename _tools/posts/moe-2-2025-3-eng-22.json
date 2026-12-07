@@ -1,0 +1,217 @@
+{
+  "exam": "moe-2-2025-3",
+  "n": 22,
+  "type": "요지",
+  "points": 2,
+  "answer": 1,
+  "topic": "약속(commitment)에 대한 신뢰가 사회 제도를 만들고 지탱한다",
+  "date": "2026-12-30",
+  "keywords": [
+    "2025년 3월 고2 모의고사 영어 22번",
+    "2025 3월 고2 영어 22번 해설",
+    "고2 3월 모의고사 22번 정답",
+    "2025 고2 3모 영어 22번",
+    "고2 모의고사 요지 찾기",
+    "credibility of commitments",
+    "Commitment is the glue 지문"
+  ],
+  "lead": "2025년 3월 고2 모의고사 영어 22번은 약속(commitment)이 사회생활을 묶는 접착제라는 글의 요지 문항이에요. 택시 기사·건설 노동자·화폐의 예를 들고, 일자리·돈·정부·결혼 같은 제도가 약속의 신뢰성에 기대어 생겨나고 유지된다고 정리해서 정답은 ① '약속에 대한 신뢰가 사회 체계를 형성하고 지탱한다'예요.",
+  "flow": [
+    [
+      "주제문",
+      "약속은 인간 특유의 사회생활 형태를 묶어 주는 접착제다."
+    ],
+    [
+      "기능 1",
+      "약속은 욕구와 관심이 흔들려도 행동을 예측 가능하게 만들어 여러 사람이 함께하는 행동의 계획과 조정을 쉽게 한다."
+    ],
+    [
+      "기능 2 + 예시",
+      "약속은 사람들이 원래 하지 않을 행동도 하게 한다. 택시 기사는 손님이 나중에 낼 거라는 약속 때문에, 건설 노동자는 월말 급여 약속 때문에 일한다."
+    ],
+    [
+      "확장",
+      "돈을 받는 것도 중앙은행 같은 주체들이 통화를 유지하겠다고 약속했기 때문이다."
+    ],
+    [
+      "결론(Thus)",
+      "일자리·돈·정부·과학 협력·결혼 같은 사회 제도는 그 시작과 안정을 약속의 신뢰성에 의존한다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "Commitment is the glue holding together characteristically human forms of social life.",
+      "ko": "약속은 사회생활에서의 인간 특유의 형태를 결속하는 접착제이다.",
+      "note": "근거 1. 첫 문장 주제문이에요. glue(접착제) = 사회를 묶고 지탱하는 것."
+    },
+    {
+      "en": "Thus, social objects and institutions such as jobs, money, government, scientific collaborations and marriage depend for their origin and stability upon the credibility of commitments.",
+      "ko": "따라서 일자리, 돈, 정부, 과학적 협력, 결혼과 같은 사회적 대상과 제도는 그 시작과 안정성을 위해 약속의 신뢰성에 의존한다.",
+      "note": "근거 2. Thus 결론 문장이에요. origin(형성) + stability(지탱) + credibility(신뢰)가 ①에 그대로 들어 있어요."
+    },
+    {
+      "en": "Moreover, commitments make people willing to perform actions that they would not otherwise perform.",
+      "ko": "게다가 약속은 사람들이 그렇지 않으면 수행하지 않을 행동을 기꺼이 수행하도록 만든다.",
+      "note": "예시를 여는 문장이에요. 압력이 아니라 약속 때문에 '기꺼이(willing)' 한다는 점에서 ②와 달라요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "약속에 대한 신뢰가 사회 체계를 형성하고 지탱한다.",
+      "ko": "약속의 신뢰가 사회를 형성·지탱",
+      "why": "정답. depend for their origin and stability upon the credibility of commitments 를 우리말로 옮긴 거예요."
+    },
+    {
+      "en": "사회적 압력이 개인의 비자발적인 행동을 유도한다.",
+      "ko": "사회적 압력과 비자발적 행동",
+      "why": "글은 약속 때문에 사람들이 '기꺼이(willing)' 행동한다고 해요. 압력·비자발 이야기가 아니에요."
+    },
+    {
+      "en": "사회가 발전함에 따라 사회 제도가 더 복잡해진다.",
+      "ko": "사회 발전과 제도의 복잡화",
+      "why": "제도가 복잡해진다는 내용은 없어요."
+    },
+    {
+      "en": "사회 구성원들 간의 결속은 인위적으로 유지될 수 없다.",
+      "ko": "결속은 인위적으로 유지 불가",
+      "why": "글은 약속으로 결속이 유지된다고 해요. 반대 방향이에요."
+    },
+    {
+      "en": "위험도에 따른 차등적 보상의 약속이 직업 선택의 기준이 된다.",
+      "ko": "보상 약속과 직업 선택",
+      "why": "택시 기사·건설 노동자 예시에서 단어만 빌렸어요. 직업 선택 이야기가 아니에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "현재분사 후치 수식 + hold together",
+      "ex": "Commitment is the glue holding together characteristically human forms of social life.",
+      "d": "holding ~ 이 the glue 를 꾸며요(= which holds). hold together = 하나로 묶다."
+    },
+    {
+      "t": "분사구문 thereby + V-ing",
+      "ex": "thereby facilitating the planning and coordination of joint actions involving multiple agents",
+      "d": "thereby = 그렇게 함으로써. 앞 문장 전체의 결과를 분사구문으로 이어요."
+    },
+    {
+      "t": "make + 목적어 + 형용사",
+      "ex": "commitments make people willing to perform actions that they would not otherwise perform",
+      "d": "willing 은 목적격보어(형용사). otherwise = 그렇지 않으면(약속이 없으면)."
+    },
+    {
+      "t": "be committed to + V-ing",
+      "ex": "because they are committed to paying him afterwards for the service",
+      "d": "to 는 전치사라 뒤에 동명사 paying. to pay 로 쓰면 틀려요. 아래 to taking 도 같아요."
+    },
+    {
+      "t": "depend upon A for B (어순 바뀜)",
+      "ex": "depend for their origin and stability upon the credibility of commitments",
+      "d": "depend on A for B = B를 A에 의존하다. 여기선 for 구가 앞으로 나왔어요."
+    }
+  ],
+  "vocab": [
+    [
+      "commitment",
+      "약속, 헌신"
+    ],
+    [
+      "glue",
+      "접착제"
+    ],
+    [
+      "hold together",
+      "결속하다, 묶다"
+    ],
+    [
+      "predictable",
+      "예측 가능한"
+    ],
+    [
+      "in the face of",
+      "~에 직면하여"
+    ],
+    [
+      "fluctuation",
+      "동요, 변동"
+    ],
+    [
+      "thereby",
+      "그렇게 함으로써"
+    ],
+    [
+      "facilitate",
+      "용이하게 하다"
+    ],
+    [
+      "coordination",
+      "조정"
+    ],
+    [
+      "joint",
+      "공동의"
+    ],
+    [
+      "agent",
+      "주체, 행위자"
+    ],
+    [
+      "otherwise",
+      "그렇지 않으면"
+    ],
+    [
+      "destination",
+      "목적지"
+    ],
+    [
+      "credible",
+      "신뢰할 만한"
+    ],
+    [
+      "notably",
+      "특히"
+    ],
+    [
+      "sustain",
+      "유지하다"
+    ],
+    [
+      "currency",
+      "통화"
+    ],
+    [
+      "institution",
+      "제도"
+    ],
+    [
+      "stability",
+      "안정성"
+    ],
+    [
+      "credibility",
+      "신뢰성"
+    ]
+  ],
+  "summary": {
+    "en": "Commitments make human behavior predictable and reliable, so social institutions like jobs and money depend on their credibility.",
+    "ko": "약속은 인간의 행동을 예측 가능하고 믿을 수 있게 만들기 때문에, 일자리나 돈 같은 사회 제도는 약속의 신뢰성에 의존한다."
+  },
+  "writing": {
+    "en": "Commitments make people willing to perform actions that they would not otherwise perform.",
+    "ko": "약속은 사람들이 그렇지 않으면 하지 않을 행동을 기꺼이 하게 만든다."
+  },
+  "tip": "요지 문제는 첫 문장 주제문과 Thus 결론 문장을 겹쳐 보세요. glue holding together(묶어 주는 접착제) + depend for their origin and stability upon the credibility(신뢰성에 기대어 생겨나고 유지됨) = ①이에요. 중간의 택시 기사·건설 노동자는 예시라서 ⑤처럼 예시 단어로 만든 선택지는 걸러요.",
+  "faq": [
+    [
+      "2025년 3월 고2 모의고사 영어 22번 정답은?",
+      "① '약속에 대한 신뢰가 사회 체계를 형성하고 지탱한다'예요. 마지막 Thus 문장이 근거예요."
+    ],
+    [
+      "2025 3월 고2 22번은 어떤 유형인가요?",
+      "글의 요지를 고르는 유형(2점)이에요. commitment(약속)와 사회 제도의 관계를 다룬 지문이에요."
+    ],
+    [
+      "be committed to paying 에서 왜 pay 가 아니라 paying 인가요?",
+      "be committed to 의 to 는 전치사라서 뒤에 동명사가 와요. look forward to V-ing 와 같은 꼴이에요."
+    ]
+  ]
+}

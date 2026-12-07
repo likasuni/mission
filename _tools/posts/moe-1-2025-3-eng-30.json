@@ -1,0 +1,223 @@
+{
+  "exam": "moe-1-2025-3",
+  "n": 30,
+  "type": "어휘",
+  "points": 3,
+  "answer": 5,
+  "topic": "소비자를 속이지 말고 가치를 알아볼 잠재 소비자에게 정직하게 홍보하라",
+  "date": "2026-12-27",
+  "keywords": [
+    "2025년 3월 고1 모의고사 영어 30번",
+    "2025 3월 고1 영어 30번 해설",
+    "고1 3월 모의고사 30번 정답",
+    "2025 고1 3모 영어 30번",
+    "고1 모의고사 어휘",
+    "낱말 쓰임",
+    "uninterested potential",
+    "Promotion deals with consumer psychology 지문"
+  ],
+  "lead": "2025년 3월 고1 모의고사 영어 30번은 문맥상 낱말의 쓰임이 적절하지 않은 것을 고르는 3점 문항이에요. 마케팅 담당자는 상품의 가치를 알아볼 소비자를 찾아 홍보해야 하므로, 찾아야 할 대상은 '무관심한(uninterested)' 소비자가 아니라 '잠재적인(potential)' 소비자예요. 정답은 ⑤예요.",
+  "flow": [
+    [
+      "주제",
+      "프로모션은 소비자 심리를 다룬다. 사람들의 생각을 강요할 수 없다."
+    ],
+    [
+      "현명한 방식",
+      "명확하고 정직하고 단순하게 정보를 주면 매출이 오른다."
+    ],
+    [
+      "옛 방식 비판",
+      "소비자를 속여 원하지 않는 것을 사게 하면 장기적으로 좋지 않고 판매에 손해를 준다."
+    ],
+    [
+      "결론",
+      "가치를 알아볼 소비자를 찾아 가치를 분명히 하는 방식으로 홍보해야 하니, 잠재 소비자가 어디 있는지 알아야 한다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "their goal is to ④ identify the consumers who are most likely to appreciate a good or service",
+      "ko": "그들의 목표는 상품이나 서비스의 진가를 가장 인정할 것 같은 소비자를 확인하는 것이다.",
+      "note": "정답 근거. 찾아야 할 소비자는 상품을 좋아할 '가능성이 큰' 사람이에요."
+    },
+    {
+      "en": "Therefore, marketers must know where the ⑤ uninterested consumers are, and how to reach them.",
+      "ko": "그러므로, 마케팅 담당자는 그 무관심한 소비자가 어디에 있는지, 그리고 어떻게 그들에게 도달해야 하는지 알아야 한다.",
+      "note": "⑤ Therefore 로 앞 내용을 정리하는 문장이에요. 앞과 맞추면 uninterested 가 아니라 potential(잠재적인)이어야 해요."
+    },
+    {
+      "en": "In fact, consumers fooled once can do ③ damage to sales as they relate their experience to others.",
+      "ko": "사실, 한 번 속은 소비자는 자신의 경험을 다른 사람에게 전하기 때문에 판매에 손해를 끼칠 수 있다.",
+      "note": "③ 속이는 홍보의 나쁜 결과라 damage 가 맞아요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① force",
+      "ko": "강요하다",
+      "why": "적절. 사람들이 어떤 식으로 생각하도록 '강요할' 수 없다. 뒤의 정직한 정보 제공과 이어져요."
+    },
+    {
+      "en": "② fool",
+      "ko": "속이다",
+      "why": "적절. 소비자를 '속여' 사게 하던 시대는 갔다. 뒤 consumers fooled once 와 이어져요."
+    },
+    {
+      "en": "③ damage",
+      "ko": "손해",
+      "why": "적절. 속은 소비자가 경험을 퍼뜨려 판매에 '손해'를 줘요."
+    },
+    {
+      "en": "④ identify",
+      "ko": "확인하다, 찾아내다",
+      "why": "적절. 가치를 알아볼 소비자를 '찾아내는' 것이 목표예요."
+    },
+    {
+      "en": "⑤ uninterested",
+      "ko": "무관심한 → potential(잠재적인)",
+      "why": "정답(부적절). 상품 가치를 알아볼 소비자를 찾아야 하니 무관심한 소비자가 아니라 잠재 소비자예요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "force + 목적어 + to부정사",
+      "ex": "We can’t force people to think one way or another",
+      "d": "force A to V = A가 ~하도록 강요하다. one way or another = 어떤 한 방식으로."
+    },
+    {
+      "t": "be used to + 동사원형",
+      "ex": "promotion is used to provide information in the most clear, honest, and simple fashion possible.",
+      "d": "be used to V = ~하는 데 사용되다. 최상급 + possible = 가능한 한 가장 ~한."
+    },
+    {
+      "t": "Gone are ~ 도치",
+      "ex": "Gone are the days when promotions were done in order to fool the consumer",
+      "d": "The days are gone 의 도치예요. when 은 the days 를 꾸미는 관계부사예요."
+    },
+    {
+      "t": "get + 목적어 + to부정사",
+      "ex": "The long-term effect of getting a consumer to buy something they did not really want or need wasn’t good.",
+      "d": "get A to V = A가 ~하게 하다. 주어는 The long-term effect(단수)라 wasn't 예요."
+    },
+    {
+      "t": "과거분사 뒤 수식",
+      "ex": "consumers fooled once can do damage to sales",
+      "d": "fooled once(한 번 속은)가 consumers 를 꾸며요. 소비자는 '속는' 쪽이라 과거분사예요."
+    },
+    {
+      "t": "간접의문문 / 의문사 + to부정사",
+      "ex": "marketers must know where the potential consumers are, and how to reach them.",
+      "d": "where + 주어 + 동사, how to V 가 and 로 know 의 목적어를 이뤄요."
+    }
+  ],
+  "vocab": [
+    [
+      "promotion",
+      "프로모션, 홍보"
+    ],
+    [
+      "deal with",
+      "~을 다루다"
+    ],
+    [
+      "consumer",
+      "소비자"
+    ],
+    [
+      "psychology",
+      "심리"
+    ],
+    [
+      "force",
+      "강요하다"
+    ],
+    [
+      "one way or another",
+      "어떤 한 방식으로"
+    ],
+    [
+      "marketer",
+      "마케팅 담당자"
+    ],
+    [
+      "fashion",
+      "방식"
+    ],
+    [
+      "possibility",
+      "가능성"
+    ],
+    [
+      "sales",
+      "매출, 판매"
+    ],
+    [
+      "fool",
+      "속이다"
+    ],
+    [
+      "purchase",
+      "구매하다"
+    ],
+    [
+      "long-term",
+      "장기적인"
+    ],
+    [
+      "damage",
+      "손해, 피해"
+    ],
+    [
+      "relate",
+      "(이야기를) 전하다"
+    ],
+    [
+      "identify",
+      "확인하다, 찾아내다"
+    ],
+    [
+      "appreciate",
+      "진가를 알아보다"
+    ],
+    [
+      "promote",
+      "홍보하다"
+    ],
+    [
+      "potential",
+      "잠재적인"
+    ],
+    [
+      "uninterested",
+      "무관심한"
+    ],
+    [
+      "reach",
+      "도달하다, 접근하다"
+    ]
+  ],
+  "summary": {
+    "en": "Instead of fooling consumers, marketers should honestly promote products to the potential consumers most likely to value them.",
+    "ko": "마케팅 담당자는 소비자를 속이는 대신, 상품의 가치를 알아볼 잠재 소비자를 찾아 정직하게 홍보해야 한다."
+  },
+  "writing": {
+    "en": "Marketers must know where the potential consumers are, and how to reach them.",
+    "ko": "마케팅 담당자는 잠재적인 소비자가 어디에 있는지, 그리고 어떻게 그들에게 도달해야 하는지 알아야 한다."
+  },
+  "tip": "낱말 쓰임 문제는 Therefore, In fact 같은 연결어 뒤 밑줄을 앞 문장과 꼭 맞춰 보세요. 이 문항은 바로 앞 문장(가치를 알아볼 소비자를 찾는 것이 목표)과 Therefore 문장의 uninterested 가 부딪혀요. 무관심한 소비자를 찾아다니는 마케팅은 앞 내용과 반대예요.",
+  "faq": [
+    [
+      "2025년 3월 고1 모의고사 영어 30번 정답은?",
+      "⑤예요. uninterested(무관심한)를 potential(잠재적인)로 고쳐야 문맥에 맞아요."
+    ],
+    [
+      "2025 3월 고1 30번은 어떤 유형인가요?",
+      "문맥상 낱말의 쓰임이 적절하지 않은 것을 고르는 어휘 유형(3점)이에요."
+    ],
+    [
+      "②번 fool 은 왜 맞나요?",
+      "'소비자를 속여 사게 하던 시대는 갔다'는 뜻이라 맞아요. 바로 뒤의 consumers fooled once(한 번 속은 소비자)와도 이어져요."
+    ]
+  ]
+}
