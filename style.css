@@ -804,6 +804,8 @@ body { font-family: 'Pretendard Variable', Pretendard, -apple-system, BlinkMacSy
 /* 칩·태그·다운로드 버튼 */
 .chip { border-radius: 6px; border-width: 1px; color: var(--navy-d); }
 .chip:hover { border-color: var(--navy); color: var(--navy); }
+.chip.go { background: var(--navy); border-color: var(--navy); color: #fff; }
+.chip.go:hover { background: var(--navy-d); color: #fff; }
 .tag { border-radius: 4px; background: #eef4ff; color: var(--navy); }
 .dl a { border-radius: 6px; background: #eef4ff; color: var(--navy); }
 .tab { border-radius: 6px; }

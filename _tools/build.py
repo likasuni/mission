@@ -667,7 +667,10 @@ for idx, k in enumerate(keys_sorted):
                     (f'<p><b>오답이 많았던 문항</b> · {e(inf["wrong"][s])}</p>' if (inf.get('wrong') or {}).get(s) else '') + \
                     f'<p><a href="{s_url(k)}">{e(name)} 전체 요약·등급컷 보기 →</a></p></div>'
         if en_top:
-            body = f'''<h1 class="page-h1">{e(full)} {"문제·정답·해설·분석노트" if k[0] == "sn" else ("분석노트·변형문제·단어" if _seqh else "분석노트·변형문제")}</h1>
+            # 2026-12-07 원장님: 해설이 다 있는 회차는 h1·설명문에 '해설·정답' (검색에 보이는 <title> 은 그대로 — 10월 순위)
+            _hd = sum(p.get('n2', p['n']) - p['n'] + 1 for p in POSTS_BY.get(k, []) if p['subj'] == s) >= 20  # 설명문 (수능 포함)
+            _hx = k[0] != 'sn' and _hd  # h1 (수능 h1 은 이미 '해설')
+            body = f'''<h1 class="page-h1">{e(full)} {"문제·정답·해설·분석노트" if k[0] == "sn" else ("해설·정답·" if _hx else "") + ("분석노트·변형문제·단어" if _seqh else "분석노트·변형문제")}</h1>
 <p class="lead">{e(s_when(k))} · 리카수니 원장이 직접 만든 영어 자료와 기출 원본(문제지·정답표·듣기대본)을 한곳에 모았어요.</p>
 {sale_line(SALE_BY_ENG.get(subj_url(k, s)))}{en_top}
 {extra}
@@ -692,7 +695,7 @@ for idx, k in enumerate(keys_sorted):
         body = body.replace('<!--READ-->\n', '').replace('<!--READ-->', '')
         if en_top:
             page(subj_url(k, s), f'{full} ({s_alias(k)}) ' + ('기출문제·정답·해설·분석노트 PDF' if k[0] == 'sn' else ('기출문제·분석노트·변형문제·단어 PDF' if _seqh else '기출문제·분석노트·변형문제 PDF')) + ' | 리카수니 자료실',
-                 f'{full} 문항별 분석노트, 변형문제' + (', 순차 단어학습과' if _seqh else '와') + f' 기출 원본(문제지·정답) PDF 무료. {s_when(k)}. 리카수니 자료실',
+                 (f'{full} 18~45번 문항별 해설·정답(유형·정답 근거·오답 이유)과 ' if _hd else f'{full} ') + '문항별 분석노트, 변형문제' + (', 순차 단어학습과' if _seqh else '와') + f' 기출 원본(문제지·정답) PDF 무료. {s_when(k)}. 리카수니 자료실',
                  body, crumbs + [(subj_url(k, s), sn)], '/english/', comments=(subj_url(k, s).strip('/'), full))
         else:
             page(subj_url(k, s), (f'{full} 시험지·정답·해설 PDF | {s_alias(k)} {sn} 기출문제 | 리카수니 자료실' if k[0] == 'sn'
@@ -798,6 +801,7 @@ for p in POSTS:
 {f'<div class="card faq"><h2>자주 묻는 질문</h2>{faq}</div>' if faq else ''}
 {pn2}
 <div class="card"><h2>함께 보면 좋은 자료</h2><div class="chips">
+<a class="chip go" href="{subj_url(k, p['subj'])}#read">{e(s_name(k))} {e(sn)} 해설 전체 보기</a>
 <a class="chip" href="{subj_url(k, p['subj'])}">{e(s_name(k))} {e(sn)} 기출 원본 PDF</a>
 <a class="chip" href="/notes/">분석노트 카톡 요청</a><a class="chip" href="/posts/">전자책·해설 전체</a></div></div>
 {post_card(others, f"{s_name(k)} {sn} 다른 문항 해설") if others else ''}'''
