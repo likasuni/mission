@@ -224,7 +224,7 @@
   // 선생님 담당 학년은 첫 화면 선생님 칸과 같게 둔다. 바뀌면 여기도 고친다.
   window.COCOS_SUBJECTS = [
     ['영어', '리카수니 원장', '어법 · 구문 · 모의고사', 'https://www.cocosedu.co.kr/2026/08/6-3.html'],
-    ['수학', '김수정 선생님', '초6 ~ 중3', 'https://www.cocosedu.co.kr/2026/09/1123.html'],
+    ['수학', '김수정 선생님', '초6 ~ 고등', 'https://www.cocosedu.co.kr/2026/09/1123.html'],
     ['과학', '최유림 선생님', '초6 ~ 고3 · 통합과학·수능', 'https://www.cocosedu.co.kr/2026/09/9.html'],
     ['국어', '이태기 선생님', '중3 ~ 고3 · 내신·수능', 'https://www.cocosedu.co.kr/2026/03/blog-post_20.html']
   ];
