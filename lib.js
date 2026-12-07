@@ -356,6 +356,16 @@ function talkWarn(after) {
 // 전자책 목록 (번호 키 → 해설 페이지 #ebook, notes/view/list.json) 한 번만 불러옴
 let _eb;
 const ebList = () => _eb || (_eb = fetch('/notes/view/list.json').then(r => r.ok ? r.json() : {}).catch(() => ({})));
+let _pl;
+const postList = () => _pl || (_pl = fetch('/notes/view/posts.json').then(r => r.ok ? r.json() : {}).catch(() => ({})));
+// 받은 직후 화면의 큰 버튼 (2026-12-07 원장님: 받은 뒤 한 장 더): 전자책 → 없으면 해설 → 없으면 회차 자료
+function nextBig(q, eb, pl) {
+  if (!q || !q.g) return '';
+  const k = `moe-g${q.g}-${q.y}-${q.m}-${q.n}`, e = eb[k], p = pl[k];
+  const round = +q.m === 0 ? `/suneung/${q.y}/eng/` : `/moe/go${q.g}/${q.y}-${String(q.m).padStart(2, '0')}/eng/`;
+  const go = (href, text, t) => `<a class="btn btn-navy next-big" href="${href}" onclick="window.gtag && gtag('event','req_next',{link_type:'${t}'})">${text}</a>`;
+  return e ? go(e, `${q.n}번 전자책 화면으로 바로 보기`, 'ebook') : p ? go(p, `${q.n}번 문항 해설 보기`, 'post') : go(round, '이 회차 해설·자료 보기', 'round');
+}
 // 받은 모의고사 분석노트 → [전자책 보기] [해설 보기] (전자책이 없으면 그 회차 자료 페이지)
 function noteLinks(kind, q, eb) {
   if (kind !== 'moe' || !q || !q.g) return '';
@@ -746,7 +756,7 @@ async function noteRequest(user) {
       ${r.kakao ? '를 카카오톡 <b>\'나와의 채팅\'</b>으로 보냈어요!' : '가 준비됐어요. (카톡 발송이 안 돼서 아래 버튼으로 바로 열어 주세요)'}
       <br><span class="meta">링크는 ${fmtDate(r.expires_at)}까지(24시간) 열려요.</span>
       <p class="mt"><a class="btn btn-gold btn-sm" href="${esc(r.link)}" target="_blank" rel="noopener">지금 열기</a></p>
-      ${b.kind === 'moe' ? `<div class="next-box"><b>이어서 공부하기</b><p>${noteLinks('moe', b, await ebList())}</p><p class="meta">받은 자료는 <a href="/my/"><b>내 자료함</b></a>에 남아요. 다음에 올 땐 다운로드 없이 전자책으로 바로 볼 수 있어요.</p></div>` : ''}
+      ${b.kind === 'moe' ? `<div class="next-box"><b>이어서 공부하기</b><p>${nextBig(b, await ebList(), await postList())}</p><p class="meta">받은 자료는 <a href="/my/"><b>내 자료함</b></a>에 남아요. 다음에 올 땐 다운로드 없이 전자책으로 바로 볼 수 있어요.</p></div>` : ''}
       ${r.left && (r.left.moe > 0 || r.left.book > 0) ? `<p class="meta mt">오늘 더 받을 수 있어요: 모의고사 ${r.left.moe}개 · 부교재 ${r.left.book}개 <a href="#" onclick="location.reload();return false"><b>다른 번호 받기 →</b></a></p>` : `<p class="meta mt">오늘 받을 수 있는 분석노트를 모두 받았어요. ${nextResetText()}.</p>`}</div>` + pushAsk('다음 분석노트가 올라오면 바로 알려 드릴까요?');
     showReady({ ...used, [b.kind]: (used[b.kind] || 0) + 1 });
   }

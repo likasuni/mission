@@ -722,6 +722,7 @@ a.nb:hover { filter: brightness(1.12); }
 .got-go { display: flex; gap: 6px; flex-wrap: wrap; }
 .next-box { margin-top: 12px; padding: 10px 12px; border-radius: 10px; background: #fff; border: 1px dashed #93c5fd; }
 .next-box p { margin: 6px 0 0; }
+.next-big { display: block; text-align: center; padding: 13px 14px; font-size: 1rem; box-sizing: border-box; }
 
 /* =========================================
    디자인: 코코스학원 홈페이지(cocosedu.co.kr) 느낌 (2026-11-13)
