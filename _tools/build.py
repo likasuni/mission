@@ -1330,7 +1330,7 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' (2026-12-01 원장님: 2단
     tr_li = ''.join(f'<li><a href="/translate/{e(t["slug"])}/" style="padding:7px 0"><small>{t["date"][5:].replace("-", ".")}</small> '
                     f'<b style="font-size:.95rem">{e(t["name"])}</b></a></li>' for t in tr[:3])
     tr_col = (f'<div class="wbh-c"><h3>번역 <small>{len(tr)}개</small></h3>'
-              '<p class="wbh-i">직역하면 어색한 영어 문장을 <b>자연스러운 우리말로 옮기는 기법과 표현</b>이에요. 표현마다 <b>[복사] 버튼</b>이 있어 분석노트·수업 자료에 바로 붙여 쓸 수 있고, 로그인 없이 볼 수 있어요.</p>'
+              '<p class="wbh-i">직역하면 어색한 영어 문장을 <b>자연스러운 우리말로 옮기는 기법과 표현</b>이에요. 표현마다 <b>[복사] 버튼</b>이 있어 분석노트·수업 자료에 바로 붙여 쓸 수 있고, 연습문제·모범 번역이 든 <b>워크북 PDF</b>도 카톡으로 받아요.</p>'
               '<form action="/translate/" method="get" class="wbh-f"><input name="q" type="search" placeholder="번역 표현 검색 (예: allow, 물주구문)" aria-label="번역 검색"><button class="btn btn-navy btn-sm" type="submit">검색</button></form>'
               + (f'<ul class="mm-list">{tr_li}</ul>' if tr_li else '<p class="muted">곧 첫 글이 올라와요.</p>')
               + '<p style="margin:6px 0 0"><a href="/translate/">번역 전체 보기 →</a></p></div>')
@@ -1349,7 +1349,7 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' (2026-12-01 원장님: 2단
                        'adapt·adopt, rise·raise처럼 <b>헷갈리는 어휘를 짝으로</b> 뜻 비교·연습문제로 정리했어요. 표마다 <b>[복사] 버튼</b>이 있어 분석노트·수업 자료에 바로 붙여 쓸 수 있어요. 원하는 단어는 요청하면 만들어 드려요.'),
               'a': ac_col, 't': tr_col}
     return (f'<section class="card mm-home bx" id="workbooks"><style>{MEMO_CSS}</style>{css}{tab_css}<h2 class="bx-h">워크북 PDF '
-            '<small>하루 문법 1개 · 어휘 1개 · 학원문법자료 1개, 카톡으로 받기 · 표 내용은 [복사] 버튼으로 바로 복사</small></h2>'
+            '<small>하루 문법 1개 · 어휘 1개 · 학원문법자료 1개 · 번역 1개, 카톡으로 받기 · 표 내용은 [복사] 버튼으로 바로 복사</small></h2>'
             '<div class="bx-b"><div class="wbh-tabs" role="tablist">'
             + ''.join(f'<button type="button" role="tab" data-t="{k}" aria-selected="{"true" if k == "g" else "false"}"{" class=on" if k == "g" else ""}>{n}</button>' for k, n in tabs)
             + '</div>' + ''.join(f'<div class="wbh-p{" on" if k == "g" else ""}" data-t="{k}" role="tabpanel">{panels[k]}</div>' for k, _ in tabs)
@@ -2077,7 +2077,18 @@ def tr_row(i, t):
     srch = ' '.join([t['name'], t['sub'], t.get('title', ''), TR_KIND.get(t.get('kind'), '')] + t.get('tags', []) + t.get('keywords', [])
                     + [x['en'] for x in t['exprs']] + [x['ko'] for x in t['exprs']]).lower()
     return (f'<li data-s="{e(srch)}"><a href="/translate/{t["slug"]}/"><span class="no">{i}</span><span class="tx"><b>{e(t["name"])}</b>'
-            f'<small>{e(t["sub"])}</small></span><span class="tg"><i>{e(TR_KIND.get(t.get("kind"), "번역"))}</i>' + ''.join(f'<i>{e(x)}</i>' for x in t.get('tags', [])[:1]) + '</span><span class="go">보기</span></a></li>')
+            f'<small>{e(t["sub"])}</small></span><span class="tg"><i>{e(TR_KIND.get(t.get("kind"), "번역"))}</i>' + ''.join(f'<i>{e(x)}</i>' for x in t.get('tags', [])[:1]) + f'</span><span class="go">{"PDF" if t.get("stem") else "보기"}</span></a></li>')
+def _tpv(t):  # 번역 워크북 미리보기 (_tools/translate/img/<slug>-p1·p2.webp → /translate/<slug>/images/, 2026-12-08)
+    srcs = [os.path.join(ROOT, '_tools', 'translate', 'img', f'{t["slug"]}-p{i}.webp') for i in (1, 2)]
+    if not all(os.path.exists(x) for x in srcs): return False
+    d = os.path.join(ROOT, 'translate', t['slug'], 'images'); os.makedirs(d, exist_ok=True)
+    for i, x in enumerate(srcs, 1): shutil.copyfile(x, os.path.join(d, f'p{i}.webp'))
+    return True
+def tr_pack(t):  # 번역 워크북 PDF 구성 (tr_gen.py 와 같게)
+    nb = sum(1 for s in t.get('sections', []) for r in s['rows'] for c in r if isinstance(c, dict) and 'bad' in c)
+    nq = len(t['exprs']) + len(t.get('practice', [])) + min(nb, 4)
+    return [f'1쪽 비교·정리 표 (직역 vs 자연스러운 번역)', f'2쪽 핵심 표현 {len(t["exprs"])}개 (예문·해석)',
+            f'3쪽 연습문제 {nq}문항 (뜻 쓰기 · 직접 번역 · 어색한 번역 고쳐 쓰기)', '4쪽 정답과 모범 번역'], nq
 for t in TRS:
     url = f'/translate/{t["slug"]}/'
     LASTMOD[url] = t.get('updated', t['date']); PUB[url] = t['date']
@@ -2085,6 +2096,11 @@ for t in TRS:
          f'<div class="mm-tags"><span class="mm-tag bk">번역</span><span class="mm-tag">{e(TR_KIND.get(t.get("kind"), "번역"))}</span>' + ''.join(f'<span class="mm-tag">{e(x)}</span>' for x in [t['level']] + t.get('tags', [])) + '</div>',
          f'<h1>{e(t["h1"])}</h1><p class="sub">{e(t["sub"])}</p>',
          f'<div class="mm-one"><small>한 줄 결론</small>{t["one"]}</div>']
+    if t.get('stem'):  # 번역 워크북 PDF (2026-12-08 원장님: 문법·어휘처럼 카톡으로 받기)
+        _pk, _ = tr_pack(t)
+        h.append('<div class="wb-pack"><ul>' + ''.join(f'<li>{e(x)}</li>' for x in _pk) + '</ul>'
+                 + ('<div class="wb-pv">' + ''.join(f'<a href="images/p{i}.webp" target="_blank" rel="noopener" title="크게 보기"><img src="images/p{i}.webp" width="640" height="905" loading="lazy" alt="{e(t["name"])} 번역 워크북 미리보기 {i}쪽"><small>{"비교·정리" if i == 1 else "핵심 표현"}</small></a>' for i in (1, 2)) + '</div>' if _tpv(t) else '')
+                 + '<div class="wb-go"><a class="btn btn-gold btn-sm" href="#wb-req">번역 워크북 PDF 받기</a></div></div>')
     for sec in t.get('sections', []):
         h.append(f'<h2>{e(sec["h"])}</h2>' + (f'<p>{sec["body"]}</p>' if sec.get('body') else '')
                  + '<table class="wb-tbl tr-tbl"><thead><tr>' + ''.join(f'<th>{e(x)}</th>' for x in sec['head']) + '</tr></thead><tbody>'
@@ -2104,6 +2120,8 @@ for t in TRS:
              '<p style="margin:0">이 글의 기법 메모(S 줄)와 표현(V 줄)을 분석노트 형식 그대로 한 번에 복사해요. 구문 줄과 어휘 칸에 붙여 쓰세요.</p>'
              f'<pre id="tr-all-{e(t["slug"])}">{e(tr_note(t))}</pre>'
              f'<button type="button" class="tr-cp" data-k="all" data-from="tr-all-{e(t["slug"])}">분석노트용 전체 복사</button></div></section>')
+    if t.get('stem'):
+        h.append(f'<section class="mm card" id="wb-req" data-wb="{e(t["stem"])}" data-title="{e(t["name"])} 번역" style="margin-top:16px"><h2>{e(t["name"])} 번역 워크북 PDF 받기</h2><p class="muted">불러오는 중...</p></section>')
     if t.get('faq'):
         h.append('<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">자주 묻는 질문</h2><div class="faq">'
                  + ''.join(f'<details><summary>{e(q["q"])}</summary><p>{e(q["a"])}</p></details>' for q in t['faq']) + '</div></section>')
@@ -2123,7 +2141,7 @@ for t in TRS:
 page('/translate/', '영어 번역 표현·번역 기법 – 어색한 직역 대신 자연스러운 해석 | 리카수니 자료실',
      '리카수니 원장이 정리한 영어 번역 기법과 주제별 번역 표현. 물주구문처럼 직역하면 어색한 문장을 자연스러운 우리말로 옮기는 법과 표현을 [복사] 버튼으로 바로 가져가요.',
      f'<style>{MEMO_CSS}{WB_CSS}{TR_CSS}</style><section class="hero"><h1>번역</h1><p>직역하면 어색한 영어 문장을 <b>자연스러운 우리말</b>로 옮기는 기법과 표현을 한 주제씩 정리했어요. '
-     '표현마다 [복사] 버튼이 있고, 글 아래 <b>분석노트용 전체 복사</b>로 해석·어휘 정리에 바로 붙여 쓸 수 있어요. 로그인 없이 누구나 볼 수 있어요.</p></section>'
+     '표현마다 [복사] 버튼이 있고, 글 아래 <b>분석노트용 전체 복사</b>로 해석·어휘 정리에 바로 붙여 쓸 수 있어요. 글은 로그인 없이 볼 수 있고, <b>A4 번역 워크북 PDF</b>(연습문제·모범 번역)는 카카오 회원이 하루 1개 카톡으로 받아요.</p></section>'
      + (f'<div class="card mm"><div class="wb-search"><input id="wb-q" type="search" placeholder="번역 표현 검색 (예: allow, 물주구문, 주범)" aria-label="번역 검색"></div>'
         + f'<p class="meta" style="margin:0 0 6px">전체 {len(TRS)}개 · 영어 표현이나 우리말 해석으로 찾을 수 있어요.</p>'
         + '<ul class="wb-list">' + ''.join(tr_row(i + 1, t) for i, t in enumerate(TRS)) + '</ul>'
@@ -2133,7 +2151,8 @@ page('/translate/', '영어 번역 표현·번역 기법 – 어색한 직역 �
      [('/', '홈'), ('/translate/', '번역')], '/translate/')
 
 # ---------- 📦 내 자료함 /my/ (2026-11-30 원장님): 로그인한 학생이 요청·받은 자료를 한곳에서 (내용은 lib.js myPage 가 그림, 검색엔진 제외) ----------
-_WBMAP = json.dumps({w['stem']: {'s': w['slug'], 'n': w['name']} for w in WBS}, ensure_ascii=False)  # 워크북 파일 이름 → 주소·자료실 제목
+_WBMAP = json.dumps({**{w['stem']: {'s': w['slug'], 'n': w['name']} for w in WBS},
+                     **{t['stem']: {'s': t['slug'], 'n': t['name'], 'u': f'/translate/{t["slug"]}/'} for t in TRS if t.get('stem')}}, ensure_ascii=False)  # 번역 워크북은 u (2026-12-08)  # 워크북 파일 이름 → 주소·자료실 제목
 page('/my/', '내 자료함 | 리카수니 자료실', '내가 요청한 분석노트·워크북과 받은 자료를 한곳에서 확인해요.',
      '<style>.my-sec{margin:0 0 18px}.my-sec h2{font-size:1.05rem;margin:0 0 8px;color:var(--navy-d)}.my-sec h2 small{color:var(--muted);font-weight:600;font-size:.8rem}'
      '.my-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}.my-list li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:10px 2px;border-bottom:1px solid var(--line)}'

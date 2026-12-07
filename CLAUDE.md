@@ -88,8 +88,10 @@
 
 ## 번역 (자료실 `/translate/`, 2026-12-08 원장님, 질문·답으로 확정)
 
-- 메뉴 '워크북▾' 아래줄 네 번째 탭 [문법 워크북][어휘 워크북][학원문법자료][**번역**] (`build.py` `WB_NAV`). 첫 화면·블로그 첫 화면 워크북 칸에는 아직 넣지 않음 (글이 몇 편 쌓이면 다시 정함).
-- **로그인·PDF 없이 누구나 보고 복사.** 광고는 설명 상자 맨 아래 1개. 블로그(likasuni.com)에는 아직 올리지 않음 (올릴 땐 구성을 바꾼 요약 글).
+- 메뉴 '워크북▾' 아래줄 네 번째 탭 [문법 워크북][어휘 워크북][학원문법자료][**번역**] (`build.py` `WB_NAV`). 첫 화면·블로그 첫 화면 워크북 칸에도 [번역] 버튼 (2026-12-08).
+- 글은 **로그인 없이 누구나 보고 복사.** 광고는 설명 상자 맨 아래 1개. 블로그(likasuni.com)에는 아직 올리지 않음 (올릴 땐 구성을 바꾼 요약 글).
+- **번역 워크북 PDF (2026-12-08 원장님: 문법·어휘처럼)**: 글 json 에 `stem`(`번역_…`)이 있으면 글 위에 PDF 구성·미리보기 2장·[번역 워크북 PDF 받기], 아래에 `#wb-req`. 받기는 문법·어휘와 같은 통로(lib.js `wbRequest` → note-request `kind:'wb'`, label '번역 워크북 …', **카카오 회원 하루 1개, 문법·어휘·학원문법자료와 따로**, DB 트리거 `note_orders_wb_daily` 가 '번역 워크북%' 을 따로 셈 — SQL `_tools/sql/2026-12-08_note_orders_wb_translate.sql`). PDF 는 드라이브 비공개 **'기타자료/번역 워크북/<stem>_워크북.pdf'**, 만들기 `/usr/bin/python3 _tools/tr_gen.py _tools/translate/<slug>.json` (글 json 하나로 A4 4쪽: 비교·정리 표 · 핵심 표현 · 연습문제 A 뜻 쓰기/B 직접 번역/C 어색한 번역 고쳐 쓰기 · 정답과 모범 번역, 디자인 `_tools/tr_wb.css` = 어휘 워크북 wb.css 복사본, 미리보기 `_tools/translate/img/<slug>-p1·p2.webp` → `/translate/<slug>/images/`). 내 자료함 `WB_MAP` 에 번역은 `u`(주소)가 있어 '다시 받기'가 /translate/ 로.
+- **매일 자동 (2026-12-09~)**: 이 Mac 예약 작업 `daily-translate`(매일 07:40, 지시문 `_tools/daily-translate.md`)가 오늘 날짜로 번역 기법 1개 + 주제별 표현 1개 글과 워크북 PDF 를 만들어 바로 공개·배포 (앱이 켜져 있어야 돌아요).
 - 글 파일 `_tools/translate/<slug>.json` → `/translate/<slug>/` (date 가 미래면 그날 공개), 목록 `/translate/` 는 검색창(제목·태그·표현 영어·우리말 해석에서 찾음). 칸: slug·date·kind(`tech` 번역 기법 / `topic` 주제별 표현)·no·name·level·tags·title·h1·sub·desc·keywords·one·memo·sections(h·body·head·rows, 직역 칸은 `{"bad": …}` → 빨강 + (X), 예문 칸은 {en, ko})·exprs_h·exprs[{en, ko, ex, ex_ko, v}]·practice[{q, a}]·tip·faq. 첫 글 `allow-inanimate-subject`.
 - 글 구성: 한 줄 결론 → 직역(X)·자연스러운 번역 비교 표 → 번역 순서·주어별 구분 → 표현 표(줄마다 **[복사]** = 'en → ko' 한 줄) → 직접 번역해 보기 4문제 → 자주 틀리는 부분 → **분석노트용 전체 복사**(`S memo` + `V v또는en: ko` 줄, 분석노트 content.txt 의 S·V 줄 형식) → FAQ → 댓글(page_key `tr-<slug>`). 복사 GA 이벤트 `tr_copy`(kind row/all).
 - 글감: 원장님 번역 폴더를 정리한 사전 `~/Documents/번역/분석노트용_재구성/번역표현사전_분석노트용.xlsx`(1부 번역기법·2부 주제별 표현). 기법 글과 주제별 표현 글을 번갈아 써요. **원자료는 다른 선생님 수업 노트라 예문·해설 문장은 모두 새로 쓰고 출처 이름·학원명은 넣지 않아요.** 이모티콘 없이.

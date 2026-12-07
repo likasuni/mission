@@ -48,7 +48,7 @@
     }).join('') + '</div><p style="margin:12px 0 0;font-size:15px"><a href="' + S + '/exams/" style="color:#0074b5;font-weight:600;text-decoration:none">전과목 기출문제 찾기 (국어·수학·영어·탐구) \u203a</a></p></div>';  // 기출 고르기 화면 입구 (2026-12-01)
   // 워크북 칸: 자료실 첫 화면처럼 [문법 워크북][어휘 워크북][학원문법자료][번역] 버튼 4개 (번역 2026-12-08), 누른 칸만 보임 (2026-12-01 원장님)
   var WT = [['g', '문법 워크북', '/workbook/'], ['v', '어휘 워크북', '/vocab/'], ['a', '학원문법자료', '/academy/'], ['t', '번역', '/translate/']].filter(function (t) { return (D[t[0]] || []).length; });
-  if (WT.length) h += '<div class="sec"><div class="sec-hd"><b>워크북 PDF 받기</b><span>하루 문법 1개 · 어휘 1개 · 학원문법자료 1개, 카톡으로 받기 · 표 내용은 [복사] 버튼으로 바로 복사</span></div>'
+  if (WT.length) h += '<div class="sec"><div class="sec-hd"><b>워크북 PDF 받기</b><span>하루 문법 1개 · 어휘 1개 · 학원문법자료 1개 · 번역 1개, 카톡으로 받기 · 표 내용은 [복사] 버튼으로 바로 복사</span></div>'
     + '<style>#lk .wb{display:block!important}#lk .wbt{display:flex;gap:6px;margin:0 0 10px;flex-wrap:wrap}'
     + '#lk .wbt button{font-family:inherit!important;padding:8px 14px;border-radius:6px;background:#fff;border:1px solid #dfe5ee;font-size:15px;font-weight:700;color:#182c44;cursor:pointer;line-height:1.3}'
     + '#lk .wbt button.on{background:#182c44;border-color:#182c44;color:#fff}#lk .wb>div{display:none}#lk .wb>div.on{display:block}'

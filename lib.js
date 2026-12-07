@@ -447,12 +447,15 @@ async function myPage(user) {
   const askedAt = {}; (waits || []).forEach(w => { if (!askedAt[w.label]) askedAt[w.label] = w.created_at; });
   const seen = new Set(), got = (sent || []).filter(o => !seen.has(o.label) && seen.add(o.label));
   const WB = window.WB_MAP || {};
+  // 워크북 종류 앞말·주소: '어휘_' 어휘 · '번역_' 번역(주소 /translate/, 2026-12-08) · 나머지 문법
+  const wbPre = (stem) => /^어휘_/.test(stem) ? '어휘 워크북 · ' : /^번역_/.test(stem) ? '번역 워크북 · ' : '문법 워크북 · ';
+  const wbHref = (w) => (w.u || `/workbook/${w.s || w}/`) + '#wb-req';
   // 요청한 워크북이 완성됨(resolved + query.wb) → 받을 수 있어요 칸에 그 워크북 받기로 (만드는 중에서는 뺌)
   const wbDone = (waits || []).filter(w => w.kind === 'wb' && w.status === 'resolved' && w.query && w.query.wb && WB[w.query.wb]);
   m.making = m.making.filter(l => !wbDone.some(w => w.label === l));
-  m.ready = m.ready.concat(wbDone.map(w => ({ kind: 'wb', label: (/^어휘_/.test(w.query.wb) ? '어휘 워크북 · ' : '문법 워크북 · ') + WB[w.query.wb].n, href: `/workbook/${WB[w.query.wb].s}/#wb-req` })));
+  m.ready = m.ready.concat(wbDone.map(w => ({ kind: 'wb', label: wbPre(w.query.wb) + WB[w.query.wb].n, href: wbHref(WB[w.query.wb]) })));
   const again = o => {
-    if (o.kind === 'wb') { const w = WB[o.query && o.query.wb]; return w ? `<a class="btn btn-line btn-sm" href="/workbook/${w.s || w}/#wb-req">워크북 다시 받기</a>` : ''; }
+    if (o.kind === 'wb') { const w = WB[o.query && o.query.wb]; return w ? `<a class="btn btn-line btn-sm" href="${wbHref(w)}">워크북 다시 받기</a>` : ''; }
     if (o.kind === 'seq' && o.query) { const q = o.query, iy = q.g === 3 && (q.m === 6 || q.m === 9) ? q.y + 1 : q.y; return `<a class="btn btn-line btn-sm" href="/moe/go${q.g}/${iy}-${String(q.m).padStart(2, '0')}/eng/#words">다시 받기</a>`; }
     if (o.kind === 'acad') return `<a class="btn btn-line btn-sm" href="/academy/#${esc((o.query && o.query.mat) || '')}">다시 받기</a>`;
     if (o.kind === 'moe' || o.kind === 'book') return `<button type="button" class="btn btn-line btn-sm" data-get='${esc(JSON.stringify({ kind: o.kind, ...(o.query || {}), auto: undefined }))}'>다시 받기</button>`;
@@ -467,7 +470,7 @@ async function myPage(user) {
     (m.making.length ? `<ul class="my-list">${m.making.map(l => `<li><span>${short(l)}</span><span class="meta">${askedAt[l] ? day(askedAt[l]) + ' 요청' : ''}${/워크북 요청:/.test(l) ? ' · 원장님 확인 후 제작' : ''}</span></li>`).join('')}</ul><p class="meta">보통 1~2일 걸려요. 워크북 요청은 원장님이 확인한 것만 만들어요. 처음 요청한 1개는 완성되면 카톡으로 자동으로 보내 드려요.</p>`
       : '<p class="muted">만드는 중인 자료가 없어요. <a href="/notes/#note-req">새 자료 요청하기 →</a></p>') + '</section>' +
     `<section class="my-sec"><h2>받은 자료 <small>최근 30일 · ${got.length}개</small></h2>` +
-    (got.length ? `<ul class="my-list">${got.map(o => `<li><span>${o.kind === 'wb' && WB[o.query && o.query.wb] && WB[o.query.wb].n ? esc((/^어휘_/.test(o.query.wb) ? '어휘 워크북 · ' : '문법 워크북 · ') + WB[o.query.wb].n) : short(o.label)} <span class="meta">${day(o.created_at)}</span></span><span class="my-go">${noteLinks(o.kind, o.query, eb)} ${again(o)}</span></li>`).join('')}</ul>
+    (got.length ? `<ul class="my-list">${got.map(o => `<li><span>${o.kind === 'wb' && WB[o.query && o.query.wb] && WB[o.query.wb].n ? esc(wbPre(o.query.wb) + WB[o.query.wb].n) : short(o.label)} <span class="meta">${day(o.created_at)}</span></span><span class="my-go">${noteLinks(o.kind, o.query, eb)} ${again(o)}</span></li>`).join('')}</ul>
       <p class="meta">카톡 링크는 24시간이 지나면 닫혀요. 다시 필요하면 [다시 받기]를 눌러요 (오늘 받을 수 있는 개수에 들어가요: 분석노트 모의고사 1개·부교재 1개, 워크북 문법 1개·어휘 1개·학원문법자료 1개).</p>`
       : '<p class="muted">최근 30일 동안 받은 자료가 없어요.</p>') + '</section>' +
     `<p class="mt"><a class="btn btn-navy btn-sm" href="/notes/#note-req">분석노트 요청하기</a> <a class="btn btn-line btn-sm" href="/workbook/">문법 워크북</a> <a class="btn btn-line btn-sm" href="/vocab/">어휘 워크북</a></p>`;
@@ -771,7 +774,7 @@ async function wbRequest(user) {
   const stem = card.dataset.wb, title = card.dataset.title || '문법';
   const isKakao = user && ((user.app_metadata?.providers || [user.app_metadata?.provider]).includes('kakao'));
   const head = `<h2>${esc(title)} 워크북 PDF 받기</h2>
-    <p class="muted">카카오로 로그인하면 워크북 PDF(A4)를 <b>카카오톡 '나와의 채팅'</b>으로 보내 드려요. 워크북은 <b>문법 하루 ${WB_LIMIT}개 · 어휘 하루 ${WB_LIMIT}개 · 학원문법자료 하루 1개</b>(따로 세요, 모두 3개)까지 받을 수 있어요 (분석노트 한도와 따로).</p>`;
+    <p class="muted">카카오로 로그인하면 워크북 PDF(A4)를 <b>카카오톡 '나와의 채팅'</b>으로 보내 드려요. 워크북은 <b>문법 · 어휘 · 번역 · 학원문법자료 하루 ${WB_LIMIT}개씩</b>(따로 세요)까지 받을 수 있어요 (분석노트 한도와 따로).</p>`;
   if (!isKakao) { card.innerHTML = head + `<p class="muted">카카오로 로그인한 회원만 받을 수 있어요.</p>${loginButtons()}`; return; }
   card.innerHTML = head + `<p class="mt"><button type="button" class="btn btn-gold" id="wb-go">카톡으로 워크북 받기</button></p><div id="wb-out"></div>`;
   const go = document.getElementById('wb-go'), out = document.getElementById('wb-out');
@@ -810,8 +813,8 @@ async function wbRequest(user) {
     if (r.error) { out.innerHTML = `<p style="color:var(--danger)">${esc(r.error)}</p>`; return; }
     try { gtag('event', 'wb_get', { wb: stem }); } catch (e) { /* 무시 */ }
     out.innerHTML = `<div class="info-box"><b>${esc(r.label)}</b> — ${r.kakao ? '카카오톡 <b>\'나와의 채팅\'</b>으로 보냈어요!' : '준비됐어요. (카톡 발송이 안 돼서 아래 버튼으로 바로 열어 주세요)'}
-      <br><span class="meta">링크는 ${fmtDate(r.expires_at)}까지(24시간) 열려요. 오늘 더 받을 수 있는 ${/어휘 워크북/.test(r.label || '') ? '어휘' : '문법'} 워크북: ${r.left ? r.left.wb : 0}개</span>
-      <p class="mt"><a class="btn btn-gold btn-sm" href="${esc(r.link)}" target="_blank" rel="noopener">지금 열기</a> <a class="btn btn-line btn-sm" href="/workbook/">다른 워크북 보기</a></p></div>` + pushAsk('새 워크북이 올라오면 알려 드릴까요?');
+      <br><span class="meta">링크는 ${fmtDate(r.expires_at)}까지(24시간) 열려요. 오늘 더 받을 수 있는 ${/어휘 워크북/.test(r.label || '') ? '어휘' : /번역 워크북/.test(r.label || '') ? '번역' : '문법'} 워크북: ${r.left ? r.left.wb : 0}개</span>
+      <p class="mt"><a class="btn btn-gold btn-sm" href="${esc(r.link)}" target="_blank" rel="noopener">지금 열기</a> <a class="btn btn-line btn-sm" href="${/^번역_/.test(stem) ? '/translate/' : '/workbook/'}">다른 ${/^번역_/.test(stem) ? '번역 글' : '워크북'} 보기</a></p></div>` + pushAsk('새 워크북이 올라오면 알려 드릴까요?');
   }
   go.onclick = () => send(false);
   try { if (sessionStorage.getItem('wb-pending') === stem) { sessionStorage.removeItem('wb-pending'); send(true); } } catch (e) { /* 무시 */ }

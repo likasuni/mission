@@ -10,6 +10,10 @@ const LIMIT_MSG: Record<string, string> = { moe: '모의고사 분석노트는 �
 // 자료실 페이지 /workbook/<slug>/ 의 data-wb 값 = 파일 이름에서 '_워크북.pdf' 를 뺀 부분 (build.py _tools/workbooks/*.json 의 stem)
 const WB_FOLDER = '문법 워크북';
 const VOCAB_FOLDER = '어휘 워크북'; // 어휘 워크북은 '기타자료/어휘 워크북' (2026-11-30 원장님: 폴더 나눔)
+const TR_FOLDER = '번역 워크북'; // 번역 워크북 (2026-12-08 원장님): '기타자료/번역 워크북/번역_…_워크북.pdf', 하루 1개 따로
+// 파일 이름 앞부분으로 종류: '어휘_' 어휘 · '번역_' 번역 · 나머지 문법
+const wbKind = (stem: string) => stem.startsWith('어휘_') ? '어휘 워크북' : stem.startsWith('번역_') ? '번역 워크북' : '문법 워크북';
+const wbLabel = (stem: string) => { const k = wbKind(stem); return `${k} ${(k === '문법 워크북' ? stem : stem.slice(3)).replace(/_/g, ' ')}`; };
 const ORIGINS = ['https://data.likasuni.com', 'http://localhost:8765'];
 // 부교재 목록 → 단위(강/회). 이름의 각 단어가 드라이브 폴더 이름에 들어가야 함 (lib.js NOTE_BOOK_CFG 와 같게)
 const BOOKS: Record<string, string> = { '수능특강 라이트': '강', '리딩파워 기본': '강', '리딩파워 완성': '강', '올림포스 영어독해 기본1': '강', '하루 6개 1등급 모의고사 고1': '회', '하루 6개 1등급 모의고사 고2': '회', '올림포스 전국연합학력평가 기출문제집 고1': '강', '올림포스 전국연합학력평가 기출문제집 고2': '강' };
@@ -163,17 +167,17 @@ async function workbook(req: Request, db: any, user: any, name: string, b: any) 
   const stem = String(b.wb || '').normalize('NFC').trim();
   if (!/^[\w가-힣.-]{2,80}$/.test(stem)) return reply(req, 400, { error: '워크북을 확인해 주세요.' });
   // 어휘 워크북(2026-11-30~): 파일 이름이 '어휘_' 로 시작 → 카톡·기록 이름도 '어휘 워크북 …' (같은 폴더·같은 하루 한도)
-  const label = stem.startsWith('어휘_') ? `어휘 워크북 ${stem.slice(3).replace(/_/g, ' ')}` : `문법 워크북 ${stem.replace(/_/g, ' ')}`;
+  const label = wbLabel(stem);
   const { data: got } = await db.from('note_orders').select('label,query').eq('user_id', user.id).eq('kind', 'wb').eq('status', 'sent').gte('created_at', dayStartIso());
-  const kindName = stem.startsWith('어휘_') ? '어휘 워크북' : '문법 워크북'; // 문법·어휘 따로 하루 1개씩 (2026-12-01 원장님)
+  const kindName = wbKind(stem); // 문법·어휘·번역 따로 하루 1개씩 (2026-12-01 원장님, 번역 2026-12-08)
   const labels = new Set((got || []).filter((r: any) => !r.query?.auto).map((r: any) => r.label).filter((l: string) => String(l).startsWith(kindName)));
-  if (!labels.has(label) && labels.size >= LIMIT.wb) return reply(req, 429, { error: `${kindName}은 하루 ${LIMIT.wb}개까지 받을 수 있어요 (문법·어휘·학원문법자료 각각 ${LIMIT.wb}개씩). 오늘 받은 워크북은 다시 받을 수 있어요.` });
+  if (!labels.has(label) && labels.size >= LIMIT.wb) return reply(req, 429, { error: `${kindName}은 하루 ${LIMIT.wb}개까지 받을 수 있어요 (문법·어휘·번역·학원문법자료 각각 ${LIMIT.wb}개씩). 오늘 받은 워크북은 다시 받을 수 있어요.` });
   const { data: g } = await db.from('private_config').select('k,v').in('k', ['gas_url', 'gas_key']);
   const url = g?.find((x: any) => x.k === 'gas_url')?.v, key = g?.find((x: any) => x.k === 'gas_key')?.v;
   if (!url || !key) return reply(req, 503, { error: '자료 연결 준비 중이에요. 잠시 후 다시 시도해 주세요.' });
   const j = await (await fetch(`${url}?action=list&scope=etc&key=${encodeURIComponent(key)}`)).json().catch(() => null);
   const want = `${stem}_워크북.pdf`;
-  const f = (j?.files || []).find((x: any) => String(x.name).normalize('NFC') === want && (x.path || []).some((p: string) => [WB_FOLDER, VOCAB_FOLDER].includes(String(p).normalize('NFC'))));
+  const f = (j?.files || []).find((x: any) => String(x.name).normalize('NFC') === want && (x.path || []).some((p: string) => [WB_FOLDER, VOCAB_FOLDER, TR_FOLDER].includes(String(p).normalize('NFC'))));
   if (!f) return reply(req, 404, { error: '이 워크북 파일은 아직 준비 중이에요. 조금 뒤에 다시 눌러 주세요.' });
 
   const token = Array.from(crypto.getRandomValues(new Uint8Array(16))).map((x) => x.toString(16).padStart(2, '0')).join('');
