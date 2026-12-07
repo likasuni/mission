@@ -1324,7 +1324,17 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' (2026-12-01 원장님: 2단
               '<p class="wbh-i">리카수니 원장이 <b>학원 수업에서 실제로 쓰는 문법 시험지와 정답</b>이에요. 자료 1개에 시험지·정답 PDF가 함께 와요.</p>'
               + (f'<ul class="mm-list">{ac_li}</ul>' if ac_li else '<p class="muted">곧 첫 자료가 올라와요.</p>')
               + '<p style="margin:6px 0 0"><a href="/academy/">학원문법자료 전체 보기 →</a></p></div>')
-    tabs = [('g', '문법 워크북'), ('v', '어휘 워크북'), ('a', '학원문법자료')]
+    # 번역 (2026-12-08 원장님: 첫 화면 칸에도 네 번째 버튼) — 글은 _tools/translate/*.json
+    _tf = _glob.glob(os.path.join(ROOT, '_tools', 'translate', '*.json'))
+    tr = sorted([t for t in (json.load(open(f, encoding='utf-8')) for f in _tf) if t['date'] <= TODAY], key=lambda t: (t['date'], t['slug']), reverse=True)
+    tr_li = ''.join(f'<li><a href="/translate/{e(t["slug"])}/" style="padding:7px 0"><small>{t["date"][5:].replace("-", ".")}</small> '
+                    f'<b style="font-size:.95rem">{e(t["name"])}</b></a></li>' for t in tr[:3])
+    tr_col = (f'<div class="wbh-c"><h3>번역 <small>{len(tr)}개</small></h3>'
+              '<p class="wbh-i">직역하면 어색한 영어 문장을 <b>자연스러운 우리말로 옮기는 기법과 표현</b>이에요. 표현마다 복사 버튼이 있고, 로그인 없이 볼 수 있어요.</p>'
+              '<form action="/translate/" method="get" class="wbh-f"><input name="q" type="search" placeholder="번역 표현 검색 (예: allow, 물주구문)" aria-label="번역 검색"><button class="btn btn-navy btn-sm" type="submit">검색</button></form>'
+              + (f'<ul class="mm-list">{tr_li}</ul>' if tr_li else '<p class="muted">곧 첫 글이 올라와요.</p>')
+              + '<p style="margin:6px 0 0"><a href="/translate/">번역 전체 보기 →</a></p></div>')
+    tabs = [('g', '문법 워크북'), ('v', '어휘 워크북'), ('a', '학원문법자료'), ('t', '번역')]
     tab_css = ('<style>.wbh-tabs{display:flex;gap:6px;margin:2px 0 12px;flex-wrap:wrap}'
                '.wbh-tabs button{font:inherit;padding:7px 14px;border-radius:6px;background:#fff;border:1px solid var(--line);font-size:.9rem;font-weight:700;color:var(--navy-d);cursor:pointer}'
                '.wbh-tabs button.on{background:var(--navy-d);border-color:var(--navy-d);color:#fff}'
@@ -1337,7 +1347,7 @@ def _wb_home():  # 첫 화면 '워크북 PDF 받기' (2026-12-01 원장님: 2단
                        'used to·would, make·let·have처럼 <b>헷갈리는 문법을 한 주제씩</b> 개념·연습문제로 정리했어요. 원하는 주제는 요청하면 만들어 드려요.'),
               'v': col('어휘 워크북', v, '/vocab/', '단어 검색 (예: adapt, lie)', '어휘 워크북',
                        'adapt·adopt, rise·raise처럼 <b>헷갈리는 어휘를 짝으로</b> 뜻 비교·연습문제로 정리했어요. 원하는 단어는 요청하면 만들어 드려요.'),
-              'a': ac_col}
+              'a': ac_col, 't': tr_col}
     return (f'<section class="card mm-home bx" id="workbooks"><style>{MEMO_CSS}</style>{css}{tab_css}<h2 class="bx-h">워크북 PDF '
             '<small>하루 문법 1개 · 어휘 1개 · 학원문법자료 1개, 카톡으로 받기</small></h2>'
             '<div class="bx-b"><div class="wbh-tabs" role="tablist">'
@@ -1421,6 +1431,7 @@ def _blog_home():
     d = {'moe': [[subj_url(k, '영어'), s_name(k)] for k in sorted(en_sess, key=lambda k: (-s_year(k), -k[3], k[1]))[:6]], 'g': wl(False), 'v': wl(True)}
     _af = os.path.join(ROOT, '_tools', 'academy', 'materials.json')  # 학원문법자료 (2026-12-01 원장님: 블로그 첫 화면 워크북 칸에도 세 번째 버튼)
     d['a'] = [[f'/academy/#{m["id"]}', m['name']] for m in sorted([m for m in (json.load(open(_af, encoding='utf-8')) if os.path.exists(_af) else []) if m['date'] <= TODAY], key=lambda m: (m['date'], m['id']), reverse=True)[:3]]
+    d['t'] = [[f'/translate/{t["slug"]}/', t['name']] for t in sorted([t for t in (json.load(open(f, encoding='utf-8')) for f in _glob.glob(os.path.join(ROOT, '_tools', 'translate', '*.json'))) if t['date'] <= TODAY], key=lambda t: (t['date'], t['slug']), reverse=True)[:3]]  # 번역 (2026-12-08 원장님: 네 번째 버튼)
     # 블로그 첫 화면 '신간 소개' 칸 자리 → 판매교재 홍보 칸 (2026-12-02 원장님)
     d['sale'] = [{k: x[k] for k in ('id', 'kind', 'title', 'tag', 'spec', 'price', 'price_label', 'thumb', 'buy', 'buys', 'points') if k in x} for kk, _, _ in SALE_KINDS for x in sale_of(kk)]
     d['saleKinds'] = [[k, n, sub] for k, n, sub in SALE_KINDS]  # 블로그 홈 칸도 같은 탭 (2026-12-02 원장님)
