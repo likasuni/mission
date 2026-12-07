@@ -639,8 +639,7 @@ for idx, k in enumerate(keys_sorted):
                    + ''.join(f'<a class="nb var" href="{view(i)}" target="_blank" rel="noopener">{e(n)}번</a>' for n, i in vs0) + '</div></section>'
                    if vs0 else '<section class="card en-sec" id="var"><h2>변형문제</h2><p class="muted">이 회차 변형문제는 준비 중이에요.</p></section>') + ad()
                 + (('<section class="card en-sec" id="words"><h2>영어 단어</h2>' + vwbh + _seqh + '</section>') if _seqh  # 순차 단어학습이 있는 회차는 기존 단어 총정리(미리보기·다운로드)를 뺌 (2026-12-07 원장님: 둘이 붙어 있어 헷갈림)
-                   else f'<section class="card en-sec" id="words"><h2>영어 단어 총정리</h2>' + vwbh + f'<p class="muted">이 회차 18~45번 지문의 핵심 어휘를 한 장에 정리했어요.</p><div class="dl"><a href="{view(wd)}" target="_blank" rel="noopener">미리보기</a><a href="{down(wd)}" rel="noopener">다운로드</a></div>' + _seqh + '</section>'
-                   if wd else '<section class="card en-sec" id="words"><h2>영어 단어 총정리</h2>' + vwbh + ('' if (vwbh or _seqh) else '<p class="muted">이 회차 단어 자료는 준비 중이에요.</p>') + _seqh + '</section>'))
+                   else ''))  # 단어 제공은 순차 단어학습이 있는 2022~2026년 회차만 (2026-12-07 원장님: 기존 단어 총정리는 모두 안 보이게)
         if s == '영어':
             pre = f' data-y="{s_year(k)}" data-m="{k[3]}" data-g="{k[1]}"' if k[0] == 'moe' else f' data-y="{k[2]}" data-m="0" data-g="3"'  # 수능: m=0, y=학년도 (2026-11-20~)
             vs = sorted(dict(VAR.get(k, [])).items(), key=lambda x: vkey(x[0]))
@@ -665,7 +664,7 @@ for idx, k in enumerate(keys_sorted):
                     (f'<p><b>오답이 많았던 문항</b> · {e(inf["wrong"][s])}</p>' if (inf.get('wrong') or {}).get(s) else '') + \
                     f'<p><a href="{s_url(k)}">{e(name)} 전체 요약·등급컷 보기 →</a></p></div>'
         if en_top:
-            body = f'''<h1 class="page-h1">{e(full)} {"문제·정답·해설·분석노트" if k[0] == "sn" else "분석노트·변형문제·단어"}</h1>
+            body = f'''<h1 class="page-h1">{e(full)} {"문제·정답·해설·분석노트" if k[0] == "sn" else ("분석노트·변형문제·단어" if _seqh else "분석노트·변형문제")}</h1>
 <p class="lead">{e(s_when(k))} · 리카수니 원장이 직접 만든 영어 자료와 기출 원본(문제지·정답표·듣기대본)을 한곳에 모았어요.</p>
 {sale_line(SALE_BY_ENG.get(subj_url(k, s)))}{en_top}
 {extra}
@@ -689,8 +688,8 @@ for idx, k in enumerate(keys_sorted):
             body += post_card([p for p in POSTS_BY[k] if p['subj'] == s], f'{full} 문항별 해설')
         body = body.replace('<!--READ-->\n', '').replace('<!--READ-->', '')
         if en_top:
-            page(subj_url(k, s), f'{full} ({s_alias(k)}) ' + ('기출문제·정답·해설·분석노트 PDF' if k[0] == 'sn' else '기출문제·분석노트·변형문제·단어 PDF') + ' | 리카수니 자료실',
-                 f'{full} 문항별 분석노트, 변형문제, 영어 단어 총정리와 기출 원본(문제지·정답) PDF 무료. {s_when(k)}. 리카수니 자료실',
+            page(subj_url(k, s), f'{full} ({s_alias(k)}) ' + ('기출문제·정답·해설·분석노트 PDF' if k[0] == 'sn' else ('기출문제·분석노트·변형문제·단어 PDF' if _seqh else '기출문제·분석노트·변형문제 PDF')) + ' | 리카수니 자료실',
+                 f'{full} 문항별 분석노트, 변형문제' + (', 순차 단어학습과' if _seqh else '와') + f' 기출 원본(문제지·정답) PDF 무료. {s_when(k)}. 리카수니 자료실',
                  body, crumbs + [(subj_url(k, s), sn)], '/english/', comments=(subj_url(k, s).strip('/'), full))
         else:
             page(subj_url(k, s), (f'{full} 시험지·정답·해설 PDF | {s_alias(k)} {sn} 기출문제 | 리카수니 자료실' if k[0] == 'sn'
@@ -1386,7 +1385,7 @@ body = f'''{HB_CSS}<section class="hband"><div class="hb-t"><p class="hb-chips">
 </ol></details>
 <section class="card bx"><h2 class="bx-h">최근 영어 모의고사</h2><div class="bx-b"><div class="chips chip-grid">''' + ''.join(
     f'<a class="chip" href="{subj_url(k, "영어")}">{e(s_name(k))}</a>' for k in sorted(en_sess, key=lambda k: (-s_year(k), -k[3], k[1]))[:6]) + '''</div>
-<p class="hm-links"><a href="/english/"><b>분석노트</b> ''' + f'{note_files}개' + '''</a><a href="/variants/"><b>변형문제</b> ''' + f'{len(var_sess)}회차' + '''</a><a href="/words/"><b>단어</b> ''' + f'{len(word_sess)}회차' + '''</a><a href="/books/"><b>부교재</b> {NBOOKS}권</a><a href="/exams/"><b>전과목 기출</b> 국어·수학·탐구</a></p></div></section>''' + f'''
+<p class="hm-links"><a href="/english/"><b>분석노트</b> ''' + f'{note_files}개' + '''</a><a href="/variants/"><b>변형문제</b> ''' + f'{len(var_sess)}회차' + '''</a><a href="/words/"><b>단어</b> ''' + f'{len(SEQ)}회차' + '''</a><a href="/books/"><b>부교재</b> {NBOOKS}권</a><a href="/exams/"><b>전과목 기출</b> 국어·수학·탐구</a></p></div></section>''' + f'''
 <!--WBHOME-->
 <section id="recent-cmt">{RQ_CSS}<div class="rc-head"><span class="rc-live"><i></i>실시간</span><b class="rc-title">자료 요청 · 신간교재 요청</b></div>
 <div class="rc-body"><div class="rq-box-btns rq-in"><a class="rqb r1" href="/notes/"><b>모의고사 분석노트</b><small>18~45번 요청</small></a>
@@ -1452,7 +1451,7 @@ def sn_table():
     return (f'<div class="card g-panel" id="gosn" data-g="sn">' + en_head('수능 영어', f'/notes/?y={sn_en[0][2]}&m=0&g=3#note-req')
             + _en_rows(sn_en, lambda k: f'{k[2]}학년도 수능') + '</div>')
 enbody = ('''<h1 class="page-h1">영어 모의고사 분석노트·변형문제·단어</h1>
-<p class="lead">회차를 누르면 문항별 해설·분석노트, 변형문제, 단어 총정리, 영어 기출 원본을 한 페이지에서 볼 수 있어요.
+<p class="lead">회차를 누르면 문항별 해설·분석노트, 변형문제, 단어학습, 영어 기출 원본을 한 페이지에서 볼 수 있어요.
 <b>해설</b> 표시가 있는 회차는 번호별 해설을 화면으로 바로 볼 수 있어요. 바로 보기 없는 번호의 분석노트는 카카오톡 요청으로 받아요.</p>''' + LIM_NOTE + EN_CSS
           # 고1·고2·고3 탭: 누른 학년 표만 보임 (JS 없으면 세 표 모두 보임), 고른 학년은 주소(#go2)와 브라우저에 기억
           + '<div class="g-tabs" role="tablist">' + ''.join(
@@ -1467,7 +1466,7 @@ t.forEach(function(b){b.onclick=function(){show(b.dataset.g);history.replaceStat
 var h=(location.hash.match(/go([123]|sn)/)||[])[1],s=null;try{s=localStorage.getItem('enGrade')}catch(e){}
 show(h||s||'1')})();</script>''')
 page('/english/', '영어 모의고사 분석노트·변형문제·단어 PDF | 리카수니 자료실',
-     '고1·고2·고3 영어 모의고사 회차별 문항 분석노트, 변형문제, 영어 단어 총정리 PDF 무료. 리카수니 원장 직접 제작.', enbody,
+     '고1·고2·고3 영어 모의고사 회차별 문항 분석노트, 변형문제, 단어학습 PDF 무료. 리카수니 원장 직접 제작.', enbody,
      [('/', '홈'), ('/english/', '영어 모의고사')], '/english/')
 
 # ---------- 기출문제 허브 ----------
@@ -1567,15 +1566,15 @@ def word_block(g):
             f'<a class="chip" href="{subj_url(k, "영어")}#words">{k[3]}월</a>'
             for k in sorted([x for x in ks if s_year(x) == y], key=lambda x: x[3])) + '</div>'
     return out + '</div>'
-wbody = (f'''<h1 class="page-h1">모의고사 영어 단어 총정리 PDF (무료)</h1>
-<p class="lead">리카수니 원장이 전국연합학력평가 영어 18번부터 45번까지 지문의 핵심 어휘를 회차별로 정리한 단어 PDF예요. 단어 자료가 있는 {len(word_sess)}개 회차만 모았어요.</p>'''
-         + seq_pick() + word_block(1) + word_block(2) + word_block(3) + '''<div class="card"><h2>이용 방법</h2><ul class="sum">
-<li>회차를 누르면 해당 회차 영어 페이지의 '영어 단어 총정리' 칸으로 이동해요.</li>
-<li>그 칸에서 단어 PDF를 바로 열고 내려받을 수 있어요.</li>
-<li>같은 페이지에서 문항별 분석노트·변형문제·원본 기출문제도 함께 이용할 수 있어요.</li>
+wbody = (f'''<h1 class="page-h1">모의고사 영어 순차 단어학습 PDF (무료)</h1>
+<p class="lead">리카수니 원장이 전국연합학력평가 영어 18번부터 45번까지 지문의 단어를 시험지 순서대로 정리하고 파트별 테스트를 붙인 단어학습 PDF예요. 2022~2026년 고1·고2·고3 {len(SEQ)}개 회차가 있어요.</p>'''
+         + seq_pick() + '''<div class="card"><h2>이용 방법</h2><ul class="sum">
+<li>학년·연도·월을 고르고 [카톡으로 받기]를 누르면 카카오톡 '나와의 채팅'으로 보내 드려요.</li>
+<li>카카오 회원 하루 1개예요. 받은 자료는 내 자료함에 남아요.</li>
+<li>회차 영어 페이지의 '영어 단어' 칸에서도 그 회차를 바로 받을 수 있어요.</li>
 </ul></div>''' + ad())
-page('/words/', '고1·고2·고3 모의고사 영어 단어 총정리 PDF 무료 | 리카수니 자료실',
-     '전국연합학력평가 고1·고2·고3 영어 모의고사 회차별 단어 총정리 PDF 무료 다운로드. 18~45번 핵심 어휘, 리카수니 원장 직접 제작.', wbody,
+page('/words/', '고1·고2·고3 모의고사 영어 단어 PDF 무료 (순차 단어학습) | 리카수니 자료실',
+     '전국연합학력평가 고1·고2·고3 영어 모의고사 회차별 단어학습 PDF 무료. 18~45번 순서 단어 + 파트별 테스트, 2022~2026년. 리카수니 원장 직접 제작.', wbody,
      [('/', '홈'), ('/words/', '영어 단어')], '/words/')
 with open(os.path.join(ROOT, 'words', 'seq.json'), 'w', encoding='utf-8') as _f:  # 함수 note-request(seqWords)가 읽는 목록 (파일 이름만)
     json.dump([{'g': x['g'], 'y': x['y'], 'm': x['m'], 'file': x['file']} for x in SEQ], _f, ensure_ascii=False, separators=(',', ':'))
