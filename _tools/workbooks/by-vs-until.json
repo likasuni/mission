@@ -1,0 +1,181 @@
+{
+  "no": 31,
+  "slug": "by-vs-until",
+  "stem": "by_vs_until",
+  "date": "2026-12-09",
+  "name": "by vs until",
+  "level": "중·고등 어법",
+  "tags": [
+    "전치사",
+    "접속사",
+    "시간 표현"
+  ],
+  "title": "by vs until 차이 워크북 PDF – 완료 기한과 계속 구별, not ~ until, 연습문제 20문항",
+  "h1": "by vs until 차이 워크북 PDF – 완료 기한과 계속 구별과 연습문제 20문항",
+  "sub": "'그때까지 끝내면' by, '그때까지 계속하면' until — not ~ until과 by the time까지",
+  "desc": "by(기한까지 완료)와 until(그때까지 계속)의 차이, 동사로 구별하는 법, until + 주어 + 현재시제, not ~ until(~해서야), by the time + 절을 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "by until 차이",
+    "until 용법",
+    "not until 해석",
+    "by the time 용법",
+    "by until 문제 pdf",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "둘 다 '~까지'지만 <b>by</b>는 그때까지 <b>한 번 끝내는 일(기한)</b>, <b>until</b>은 그때까지 <b>계속되는 일</b>이에요. until 뒤 절은 미래 일이라도 <b>현재시제</b>로 써요.",
+  "sections": [
+    {
+      "h": "① by와 until은 어떻게 다른가요?",
+      "body": "그 시점까지 '끝내야' 하면 by, 그 시점까지 '계속' 하면 until이에요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "by + 시점",
+          "~까지 (완료·기한)",
+          {
+            "en": "Please hand in the form <b class=\"k\">by Friday</b>.",
+            "ko": "금요일까지 신청서를 제출해 주세요."
+          }
+        ],
+        [
+          "until + 시점",
+          "~까지 (계속)",
+          {
+            "en": "The cafe stays open <b class=\"k\">until midnight</b>.",
+            "ko": "그 카페는 자정까지 문을 연다."
+          }
+        ],
+        [
+          "until + 주어 + 동사",
+          "~할 때까지 (계속)",
+          {
+            "en": "Let's wait <b class=\"k\">until the rain stops</b>.",
+            "ko": "비가 그칠 때까지 기다리자."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 동사로 구별하기",
+      "body": "finish·submit·return처럼 한 번에 끝나는 동사는 by, wait·stay·work처럼 이어지는 동사는 until과 어울려요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "finish / return + by",
+          "한 번에 끝나는 일",
+          {
+            "en": "I have to return the book <b class=\"k\">by Monday</b>.",
+            "ko": "나는 월요일까지 책을 반납해야 한다."
+          }
+        ],
+        [
+          "wait / stay + until",
+          "쭉 이어지는 일",
+          {
+            "en": "We stayed at the park <b class=\"k\">until sunset</b>.",
+            "ko": "우리는 해 질 때까지 공원에 있었다."
+          }
+        ],
+        [
+          "not ~ until",
+          "~해서야 …하다",
+          {
+            "en": "He <b class=\"k\">didn't wake up until</b> noon.",
+            "ko": "그는 정오가 되어서야 일어났다."
+          }
+        ],
+        [
+          "by the time + 주어 + 동사",
+          "~할 무렵에는 (이미)",
+          {
+            "en": "<b class=\"k\">By the time</b> we arrived, the show had begun.",
+            "ko": "우리가 도착했을 무렵 공연은 이미 시작했다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 시제와 바꿔 쓰기",
+      "body": "until·by the time 뒤 절은 미래 일이라도 현재시제예요. till은 until과 같은 뜻이에요.",
+      "head": [
+        "형태",
+        "포인트",
+        "예문"
+      ],
+      "rows": [
+        [
+          "until + 현재시제 (미래 의미)",
+          "will 쓰지 않음",
+          {
+            "en": "Stay here <b class=\"k\">until I come</b> back.",
+            "ko": "내가 돌아올 때까지 여기 있어."
+          }
+        ],
+        [
+          "by = no later than",
+          "늦어도 ~까지",
+          {
+            "en": "Send it <b class=\"k\">by 5 p.m.</b>",
+            "ko": "늦어도 오후 5시까지 보내라."
+          }
+        ],
+        [
+          "till = until",
+          "구어에서 자주 씀",
+          {
+            "en": "I'll be busy <b class=\"k\">till Thursday</b>.",
+            "ko": "나는 목요일까지 바쁠 것이다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "You must submit your homework (by / until) Monday.",
+      "a": "<b>by</b> — 제출은 한 번에 끝나는 일(기한)"
+    },
+    {
+      "q": "I'll wait here (by / until) you come back.",
+      "a": "<b>until</b> — 기다림은 계속되는 일"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: Let's wait by the rain stops.",
+      "a": "<b>by → until</b> — 계속되는 동작 + 절"
+    },
+    {
+      "q": "She didn't call me (by / until) late at night.",
+      "a": "<b>until</b> — not ~ until: ~해서야"
+    }
+  ],
+  "tip": "<b>우리말 '~까지'만 보고 고르면 틀려요.</b> 앞 동사가 '끝내는 일'인지 '계속하는 일'인지 먼저 보세요. finish, submit, return이면 by, wait, stay, work면 until이에요.",
+  "faq": [
+    {
+      "q": "by와 until의 차이는 무엇인가요?",
+      "a": "둘 다 '~까지'지만 by는 그 시점까지 한 번 끝내는 일(기한), until은 그 시점까지 계속되는 일에 써요. 예: finish by Friday / wait until Friday."
+    },
+    {
+      "q": "not ~ until은 어떻게 해석하나요?",
+      "a": "'~해서야 비로소 …하다'로 해석해요. He didn't come home until 11 p.m.은 '그는 밤 11시가 되어서야 집에 왔다'예요."
+    },
+    {
+      "q": "by vs until 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

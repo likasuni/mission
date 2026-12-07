@@ -1,0 +1,181 @@
+{
+  "no": 32,
+  "slug": "if-vs-whether",
+  "stem": "if_vs_whether",
+  "date": "2026-12-09",
+  "name": "if vs whether",
+  "level": "중·고등 어법",
+  "tags": [
+    "접속사",
+    "명사절",
+    "조건문"
+  ],
+  "title": "if vs whether 차이 워크북 PDF – '~인지' 명사절, whether만 쓰는 자리, 연습문제 20문항",
+  "h1": "if vs whether 차이 워크북 PDF – 명사절 자리 구별과 연습문제 20문항",
+  "sub": "목적어 자리는 둘 다, 주어·전치사 뒤·to부정사 앞은 whether만 — 조건의 if와 시제까지",
+  "desc": "'~인지'를 뜻하는 if와 whether의 차이, whether만 쓰는 자리(주어, 전치사 뒤, whether to V, whether or not, be동사 뒤), 조건의 if(현재시제)와 명사절 if(will 가능)의 구별을 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "if whether 차이",
+    "whether 용법",
+    "whether to 부정사",
+    "명사절 if",
+    "if whether 문제 pdf",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "'~인지'라는 뜻일 때 <b>목적어 자리</b>에는 if와 whether 둘 다 쓰지만, <b>주어 자리·전치사 뒤·to부정사 앞·or not 바로 앞</b>에는 <b>whether만</b> 써요.",
+  "sections": [
+    {
+      "h": "① if와 whether는 언제 같은가요?",
+      "body": "know, ask, wonder 같은 동사의 목적어로 '~인지'를 말할 때는 둘 다 써요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "동사 + if + 주어 + 동사",
+          "~인지 (목적어)",
+          {
+            "en": "I don't know <b class=\"k\">if he is at home</b>.",
+            "ko": "나는 그가 집에 있는지 모른다."
+          }
+        ],
+        [
+          "동사 + whether + 주어 + 동사",
+          "~인지 (목적어)",
+          {
+            "en": "I don't know <b class=\"k\">whether he is at home</b>.",
+            "ko": "나는 그가 집에 있는지 모른다."
+          }
+        ],
+        [
+          "ask / wonder + if",
+          "~인지 묻다 / 궁금하다",
+          {
+            "en": "She asked <b class=\"k\">if I was hungry</b>.",
+            "ko": "그녀는 내가 배고픈지 물었다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② whether만 쓰는 자리는 어디인가요?",
+      "body": "문장 맨 앞 주어 자리, 전치사 뒤, to부정사 앞, or not 바로 앞에는 if를 쓰지 않아요.",
+      "head": [
+        "자리",
+        "포인트",
+        "예문"
+      ],
+      "rows": [
+        [
+          "주어 자리",
+          "Whether ~ is ...",
+          {
+            "en": "<b class=\"k\">Whether he will join</b> is unclear.",
+            "ko": "그가 함께할지는 분명하지 않다."
+          }
+        ],
+        [
+          "전치사 뒤",
+          "about / on + whether",
+          {
+            "en": "We argued <b class=\"k\">about whether</b> we should go.",
+            "ko": "우리는 가야 할지에 대해 다퉜다."
+          }
+        ],
+        [
+          "whether + to V",
+          "~할지 (말지)",
+          {
+            "en": "I can't decide <b class=\"k\">whether to buy</b> it.",
+            "ko": "나는 그것을 살지 말지 결정할 수 없다."
+          }
+        ],
+        [
+          "whether or not",
+          "바로 붙여 쓸 수 있음",
+          {
+            "en": "Tell me <b class=\"k\">whether or not</b> you agree.",
+            "ko": "네가 동의하는지 아닌지 말해 줘."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 조건의 if와 명사절 if",
+      "body": "'만약 ~라면'의 if 절은 미래라도 현재시제, '~인지'의 if 절은 미래면 will을 써요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "If + 현재시제 (조건)",
+          "만약 ~라면",
+          {
+            "en": "<b class=\"k\">If it snows</b> tomorrow, we'll stay home.",
+            "ko": "내일 눈이 오면 우리는 집에 있을 것이다."
+          }
+        ],
+        [
+          "if + will (명사절)",
+          "~할지 (미래)",
+          {
+            "en": "I wonder <b class=\"k\">if it will snow</b> tomorrow.",
+            "ko": "나는 내일 눈이 올지 궁금하다."
+          }
+        ],
+        [
+          "be동사 + whether",
+          "보어 자리",
+          {
+            "en": "The question is <b class=\"k\">whether</b> we have time.",
+            "ko": "문제는 우리에게 시간이 있는지이다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "(If / Whether) he will come is not certain.",
+      "a": "<b>Whether</b> — 주어 자리에는 whether만"
+    },
+    {
+      "q": "I'm not sure (if / whether) to accept the offer.",
+      "a": "<b>whether</b> — whether + to V"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: We talked about if we should move.",
+      "a": "<b>if → whether</b> — 전치사 뒤에는 whether"
+    },
+    {
+      "q": "I wonder if she (comes / will come) tomorrow.",
+      "a": "<b>will come</b> — 명사절 if는 미래면 will"
+    }
+  ],
+  "tip": "<b>if를 보면 먼저 '만약'인지 '~인지'인지 해석하세요.</b> '~인지'인데 문장 맨 앞이나 전치사 뒤에 있으면 whether로 바꿔야 해요. 시제도 '만약'이면 현재, '~인지'면 will이에요.",
+  "faq": [
+    {
+      "q": "if와 whether의 차이는 무엇인가요?",
+      "a": "'~인지'라는 뜻으로 목적어 자리에서는 둘 다 쓸 수 있지만, 주어 자리, 전치사 뒤, to부정사 앞, or not 바로 앞에서는 whether만 써요."
+    },
+    {
+      "q": "if 절에 will을 써도 되나요?",
+      "a": "'만약 ~라면'(조건)의 if 절은 미래라도 현재시제를 쓰고, '~인지'(명사절)의 if 절은 미래 일이면 will을 써요. 예: If it rains, ... / I wonder if it will rain."
+    },
+    {
+      "q": "if vs whether 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "key": "g1",
+    "name": "3월 학력평가 신학기 대비 모의고사 고1 영어",
+    "query": "3월 학력평가 신학기 대비 모의고사 고1 영어 7년간 2027",
+    "must": [
+      "3월",
+      "신학기",
+      "고1",
+      "영어"
+    ],
+    "not": [
+      "2026년",
+      "국어",
+      "수학",
+      "고2"
+    ],
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0931331&pageKey=9808164656&itemId=29372533356&vendorItemId=96289961578&traceid=V0-153-e38136febf1f32ee&requestid=20261208080211858312203486&token=31850C%7CMIXED&pt=0&slot=5",
+    "product": "2027년 3월 학력평가 신학기 대비 모의고사 고1 영어 7년간",
+    "image": "https://ads-partners.coupang.com/image1/VKNc5QZLNmMazTBMVHFm82Tn-B6-DcJWGxdNT4Zrmn4-Dg5tXzjiEF3J0JbH0jOXAG29wiAWw4yT27h1-bXkKs6ZqmCHYa3gac93GyW_LLyRa9ZsbwAQiU3X3FHWdoquIhhZ8HlQrcRp3V-WuxLDkk6kOno6pNTDdJG6EKTtlCVD6stCwHYZriIARM1GdAM4SbizeVxmWxjNBAIV00Tj9Zscr8C2NCPpXwyJiAhGQlIq7bUkvtJfkMTYR2s9WIpmn5mYgwSows0Gs4JBgwxu3Gq7pfKk9726yAYOxXCPg5kmWq2C0CgM3EYTNHMqCRQW6zraIW012JC3wuoT1PC5dQEWCjK2rQLeu2L9jmXy5Rjn2gm6VpTd-A-WQ9B8Lr2XorTu1qPeFKvv0DJKWHrQNF00fr2qjKLMvb54Da8eba7rOQnNCfX02qE5RWdq42prl_vXg6aFUC7wiO5lRl3JAPBZbEpyXxQFZtOsmefpUz7qtx2uW6BDnk0K3az16qxRPNlhA0Pfa2kE3bPDY92s-S91O4vIGEuZVWWbEMPvD-jzLjI=",
+    "checked": "2026-12-08"
+  },
+  {
+    "key": "g2",
+    "name": "3월 학력평가 신학기 대비 모의고사 고2 영어",
+    "query": "3월 학력평가 신학기 대비 모의고사 고2 영어 7년간 2027",
+    "must": [
+      "3월",
+      "신학기",
+      "고2",
+      "영어"
+    ],
+    "not": [
+      "2026년",
+      "국어",
+      "수학",
+      "고1"
+    ],
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0931331&pageKey=9799653988&itemId=29343698246&vendorItemId=96257064427&traceid=V0-153-2097d0a7d2c88eb1&requestid=20261208080215128234836289&token=31850C%7CMIXED&pt=0&slot=4",
+    "product": "NSB9791175857803-새책-스테이책터 [3월 학력평가 신학기 대비 모의고사 7년간 고2 영어 (2027년)]---중앙교육진흥연구소-중앙교육진흥연구소 편집부",
+    "image": "https://ads-partners.coupang.com/image1/2sE0QuAQozoL0w4v2qmvseqpW1ZGX_jbo813xydqInNy_9SpTZysaGcXmIEX9IZk5G9Ts0iy8LEvMbi9zvQHjsr1qAdExbH8nkjHu9b1oQ_skkaXKbeRmQhjfaxyEy2MXiw2AxEPG9_HGEMKDvvdunOXWMiZjiszb-jPBpWlOFacL3AGBIttOuMgJ2hGpHjXjjo0PadN1uPnB9v7ijhob7bGEqNepE2QqzdV3DQ-wTR0y02G2bXLHS86gRVIqLu3znZk-OUz9Mcx0z287_NR_YNWL3NtmExJC2ygX4QT_wYoF98oWAKSVzn5-BzgSVoWyDMSbqLwQOOyknOI5SsfAVTcdtTz0GickP8Xn6kYsUf_VxNA7OIZWSPcwkVTFUVovVmUYis9Y1KzIOurcwO8SM9l0pbYi2dUGMLvllPs8OWXwR9yXfF2aN5rQlOXDLnBuF__ZcE30y8EVbr9Bych7VY0YlMq-n2fnrp82kQt8Ve9_HoQ9tyS6jexTEjV0C5LauWBtEC28AKwFLiASdWx38g4ehoPd-jh3u4M5-DvipI9quI=",
+    "checked": "2026-12-08"
+  }
+]
