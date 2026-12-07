@@ -152,13 +152,13 @@
   if (err) { stop(ERR[err] || ERR.fail, err === 'fail'); if (err === 'fail' && /^[a-f0-9]{32}$/.test(t)) go.href = FN + '?t=' + t; return; }
   if (!/^[a-f0-9]{32}$/.test(t)) { stop(ERR.bad); return; }
   go.href = FN + '?t=' + t;   // 바로 누를 수 있게 먼저 걸어 둠 (자동으로 넘기지 않음)
-  go.addEventListener('click', function () { ev('get_open'); });
+  go.addEventListener('click', function () { ev('get_open'); go.textContent = 'PDF 불러오는 중... (5~20초)'; msg.textContent = '드라이브에서 파일을 가져오고 있어요. 화면이 하얗게 보여도 잠시만 기다려 주세요.'; setTimeout(function () { go.textContent = 'PDF 열기'; }, 20000); }); // 열기까지 몇 초 걸려서 멈춘 것처럼 보임 (2026-12-08)
   fetch(FN + '?t=' + t + '&info=1', { cache: 'no-store' }).then(function (r) { return r.json(); }).then(function (info) {
     if (!info.ok) { stop(ERR.notfound); return; }
     if (info.expired) { stop(ERR.expired); return; }
     document.getElementById('lbl').textContent = info.label;
     if (info.kind === 'etc') document.getElementById('ttl').textContent = '요청하신 자료가 도착했어요';
-    if (info.kind === 'wb') document.getElementById('ttl').textContent = '문법 워크북이 도착했어요';
+    if (info.kind === 'wb') document.getElementById('ttl').textContent = (/^번역 워크북/.test(info.label) ? '번역' : /^어휘 워크북/.test(info.label) ? '어휘' : '문법') + ' 워크북이 도착했어요';
     if (info.kind === 'seq') document.getElementById('ttl').textContent = '순차 단어학습이 도착했어요';
     if (info.kind === 'acad') document.getElementById('ttl').textContent = '학원문법자료가 도착했어요';
     msg.textContent = until(info.expires_at) + '까지 열 수 있어요.';

@@ -107,7 +107,7 @@ def build(t):
     # 넘치는 쪽은 글자를 조금씩 줄임 (최대 78%), 그래도 넘치면 body 에 data-over 표시
     fit = ("<script>document.querySelectorAll('.page').forEach(function(p,i){var b=p.querySelector('.body'),lim=p.clientHeight-p.querySelector('.foot').offsetHeight-40,z=1;"
            "while(b.offsetTop+b.scrollHeight*z>lim&&z>0.78){z-=0.02;b.style.zoom=z}if(b.offsetTop+b.scrollHeight*z>lim)document.body.setAttribute('data-over',(document.body.getAttribute('data-over')||'')+(i+1))})</script>")
-    return f'<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><style>{CSS}</style></head><body>{"".join(pages)}{fit}</body></html>'
+    return f'<!DOCTYPE html><html lang="ko"><head><meta charset="UTF-8"><title>{H.escape(name)} 번역 워크북</title><style>{CSS}</style></head><body>{"".join(pages)}{fit}</body></html>'
 
 
 def preview(pdf, slug):
