@@ -1,0 +1,76 @@
+{
+  "slug": "record-high-economic-indicators",
+  "stem": "번역_경제지표_최고치_record_high",
+  "date": "2026-12-09",
+  "kind": "topic",
+  "no": 4,
+  "name": "경제 지표 표현 (record high·soar·plunge)",
+  "level": "중·고등 해석",
+  "tags": ["경제 지표", "숫자·비율 표현", "record high"],
+  "title": "hit a record high 해석 – 사상 최고치·급등·급락·전년 대비 · soar·plunge·edge up 경제 지표 표현 번역",
+  "h1": "경제 지표 번역 표현 – hit a record high는 '기록적인 높이를 치다'가 아니라 '사상 최고치를 기록하다'",
+  "sub": "record high·all-time high·soar·plunge·edge up·be flat·account for·year on year — 뉴스·도표 지문에 나오는 오르내림 표현",
+  "desc": "hit a record high를 '기록적인 높이를 치다'로 직역하면 뜻이 흐려져요. '사상 최고치를 기록하다'로 옮기는 법과 soar·plunge·edge up처럼 오르내림의 정도를 나누는 동사, rise 10 percent와 rise to 10 percent의 차이, account for·be back in the black·year on year 같은 경제 지표 표현, 직접 번역해 보기 4문제를 정리했어요. 표현마다 복사 버튼이 있어요.",
+  "keywords": ["hit a record high 해석", "record high 뜻", "all-time high 뜻", "soar 뜻", "plunge 뜻", "edge up 뜻", "year on year 뜻", "account for 퍼센트 해석", "경제 표현 번역"],
+  "one": "hit a record high는 <b>'사상 최고치를 기록하다'</b>, plunge는 <b>'급락하다'</b>, edge up은 <b>'소폭 오르다'</b>예요. 오르내림 동사는 <b>얼마나 크게 움직였는지</b>까지 살려 옮기고, rise 10 percent(10% 늘다)와 rise to 10 percent(10%가 되다)는 꼭 구분해요.",
+  "memo": "경제 지표 표현: hit a record high → '사상 최고치를 기록하다', soar/plunge → '급등/급락', edge up → '소폭 오르다', rise 10% (폭) ≠ rise to 10% (결과)",
+  "sections": [
+    {
+      "h": "① 직역과 자연스러운 번역 비교",
+      "body": "경제 기사의 숫자 표현은 우리말 뉴스에서 쓰는 말로 바꿔야 자연스러워요. '최고치, 급감, 제자리걸음, 흑자' 같은 말을 떠올려 보세요.",
+      "head": ["영어 문장", "어색한 직역", "자연스러운 번역"],
+      "rows": [
+        ["Gas prices hit a record high last month.", {"bad": "휘발유 가격이 지난달 기록적인 높이를 쳤다"}, "지난달 휘발유 가격이 사상 최고치를 기록했다."],
+        ["Sales of paper books plunged 20 percent.", {"bad": "종이책 판매가 20퍼센트 뛰어내렸다"}, "종이책 판매가 20% 급감했다."],
+        ["Ice cream sales were flat from last year.", {"bad": "아이스크림 판매가 작년부터 평평했다"}, "아이스크림 판매는 작년과 비슷한 수준이었다."],
+        ["The company is back in the black.", {"bad": "그 회사는 검은색으로 돌아왔다"}, "그 회사가 흑자로 돌아섰다."]
+      ]
+    },
+    {
+      "h": "② 오르내림의 정도 구분",
+      "body": "같은 '오르다'라도 얼마나 크게 움직였는지에 따라 우리말이 달라져요.",
+      "head": ["동사", "이렇게 옮겨요", "예문"],
+      "rows": [
+        ["soar · surge · skyrocket", "급등하다, 치솟다", {"en": "Ticket prices soared after the band became famous.", "ko": "밴드가 유명해지자 표 값이 치솟았다."}],
+        ["rise · increase · climb", "오르다, 늘다", {"en": "The number of foreign tourists rose 10 percent.", "ko": "외국인 관광객 수가 10% 늘었다."}],
+        ["edge up · dip", "소폭 오르다 · 소폭 내리다", {"en": "Prices dipped slightly in May.", "ko": "5월에는 물가가 조금 내렸다."}],
+        ["plunge · plummet", "급락하다, 곤두박질치다", {"en": "Profits plummeted during the crisis.", "ko": "위기 동안 이익이 곤두박질쳤다."}]
+      ]
+    },
+    {
+      "h": "③ 숫자 앞 전치사 하나로 뜻이 달라져요",
+      "body": "by(또는 전치사 없음)는 '움직인 폭', to는 '도착한 결과'예요.",
+      "head": ["형태", "뜻", "예문"],
+      "rows": [
+        ["rise (by) 2 percent", "2% 늘다 (늘어난 폭)", {"en": "Bus fares rose by 2 percent.", "ko": "버스 요금이 2% 올랐다."}],
+        ["rise to 2 percent", "2%로 늘다 (결과 수치)", {"en": "The jobless rate rose to 4 percent.", "ko": "실업률이 4%로 올랐다."}],
+        ["double · triple", "두 배·세 배로 늘다", {"en": "Online orders doubled in two years.", "ko": "온라인 주문이 2년 만에 두 배가 되었다."}]
+      ]
+    }
+  ],
+  "exprs_h": "④ 경제 지표 표현 모음",
+  "exprs": [
+    {"en": "hit a record high", "ko": "사상 최고치를 기록하다", "ex": "The stock market hit a record high on Monday.", "ex_ko": "월요일 주식 시장이 사상 최고치를 기록했다."},
+    {"en": "an all-time high", "ko": "역대 최고치, 역대 최고 수준", "ex": "Interest in Korean food is at an all-time high.", "ex_ko": "한국 음식에 대한 관심이 역대 최고 수준이다."},
+    {"en": "hit a record low", "ko": "사상 최저치를 기록하다", "ex": "The birth rate hit a record low last year.", "ex_ko": "지난해 출생률이 사상 최저치를 기록했다."},
+    {"en": "soar / surge", "ko": "급등하다, 치솟다", "ex": "Egg prices surged after the bird flu outbreak.", "ex_ko": "조류 독감이 퍼진 뒤 달걀값이 치솟았다."},
+    {"en": "plunge / plummet", "ko": "급락하다, 곤두박질치다", "ex": "The company's shares plunged after the news.", "ex_ko": "그 소식에 회사 주가가 급락했다."},
+    {"en": "edge up", "ko": "소폭 오르다", "ex": "Consumer prices edged up 0.2 percent in October.", "ex_ko": "10월 소비자 물가가 0.2% 소폭 올랐다."},
+    {"en": "be flat from the previous year", "ko": "전년과 비슷하다, 제자리걸음이다", "ex": "Exports were flat from the previous year.", "ex_ko": "수출은 전년과 비슷한 수준에 머물렀다."},
+    {"en": "account for ~ percent of …", "v": "account for", "ko": "…의 ~%를 차지하다", "ex": "Teenagers account for 30 percent of the app's users.", "ex_ko": "이 앱 이용자의 30%가 10대다."},
+    {"en": "be back in the black", "ko": "흑자로 돌아서다", "ex": "The airline is back in the black after three years.", "ex_ko": "그 항공사가 3년 만에 흑자로 돌아섰다."},
+    {"en": "year on year", "ko": "전년 대비", "ex": "Car sales rose 5 percent year on year.", "ex_ko": "자동차 판매가 전년 대비 5% 늘었다."}
+  ],
+  "practice": [
+    {"q": "Housing prices in the city hit a record high this year.", "a": "올해 그 도시의 집값이 사상 최고치를 기록했다."},
+    {"q": "Smartphone sales were flat from the previous year.", "a": "스마트폰 판매는 전년과 비슷한 수준이었다."},
+    {"q": "Women account for 40 percent of the company's workers.", "a": "그 회사 직원의 40%가 여성이다."},
+    {"q": "The number of tourists plunged during the pandemic.", "a": "감염병이 유행하는 동안 관광객 수가 급감했다."}
+  ],
+  "tip": "도표·기사 지문에서는 <b>숫자 앞 전치사</b>를 먼저 보세요. rise 10 percent는 '10% 늘다', rise to 10 percent는 '10%가 되다'예요. 그다음 soar·edge up·plunge처럼 <b>움직임의 크기</b>를 '급등·소폭·급락'으로 살려 옮기면 돼요.",
+  "faq": [
+    {"q": "record high와 all-time high는 다른가요?", "a": "둘 다 '지금까지 가운데 가장 높은 값'이라 '사상 최고치, 역대 최고치'로 옮겨요. hit a record high는 '최고치를 기록하다', be at an all-time high는 '역대 최고 수준이다'처럼 동사에 맞춰 옮기면 돼요."},
+    {"q": "rise 10 percent와 rise to 10 percent는 어떻게 다른가요?", "a": "rise (by) 10 percent는 '10% 늘었다'(늘어난 폭), rise to 10 percent는 '10%가 되었다'(결과 수치)예요. 도표 문제에서 자주 함정이 돼요."},
+    {"q": "in the black은 왜 '흑자'인가요?", "a": "예전 장부에서 이익은 검은 잉크, 손실은 빨간 잉크로 적었기 때문이에요. 그래서 in the red는 '적자'예요."}
+  ]
+}
