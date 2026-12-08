@@ -72,13 +72,15 @@ def make(g, y, m, n, src, idx):
 def main():
     g, y, m = sys.argv[1], sys.argv[2], int(sys.argv[3])
     # 수능은 월 0 · 학년도 (python3 _tools/note_view.py 3 2027 0 31 → moe-g3-2027-0-31, 드라이브 '수능 모의고사/2027학년도 수능')
-    folder = glob.glob(os.path.join(DRIVE, '수능 모의고사', f'{y}학년도 수능') if m == 0 else os.path.join(DRIVE, f'고{g} 모의고사', f'{y}년 {m}월 고{g}'))
+    # 드라이브 폴더 이름은 자모가 풀려(NFD) 있을 때가 있어서 이름을 맞춰 비교해요
+    parent, want = (os.path.join(DRIVE, '수능 모의고사'), f'{y}학년도 수능') if m == 0 else (os.path.join(DRIVE, f'고{g} 모의고사'), f'{y}년 {m}월 고{g}')
+    folder = [os.path.join(pd, d) for pd in glob.glob(parent) for d in os.listdir(pd) if unicodedata.normalize('NFC', d).strip() == want]
     if not folder:
         sys.exit(f'드라이브 폴더를 찾지 못했어요: 고{g} {y}년 {m}월')
     # 파일 이름은 '30.pdf' 또는 '2026-03_고2_30번_분석노트.pdf' 꼴 (note-deliver 와 같게)
     files = {}
     for raw in os.listdir(folder[0]):
-        f = unicodedata.normalize('NFC', raw)  # 맥 드라이브 이름은 자모가 풀려 있을 때가 있어요
+        f = unicodedata.normalize('NFC', raw).strip()  # 맥 드라이브 이름은 자모가 풀려 있을 때가 있어요
         mm = re.fullmatch(r'(\d+(?:-\d+)?)\.pdf', f) or (re.search(r'(?:^|_)(\d+(?:-\d+)?)번', f) if f.endswith('.pdf') and not re.search('문제|정답|해설|듣기', f) else None)
         if mm and (mm.group(1) not in files or f == mm.group(1) + '.pdf'):
             files[mm.group(1)] = raw

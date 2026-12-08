@@ -1,0 +1,205 @@
+{
+  "exam": "moe-1-2025-9",
+  "n": 32,
+  "type": "빈칸",
+  "points": 3,
+  "answer": 3,
+  "topic": "잠이 부족하면 아데노신이 쌓여 결국 잠을 보충해야 한다",
+  "date": "2026-12-08",
+  "keywords": [
+    "2025년 9월 고1 모의고사 영어 32번",
+    "2025 9월 고1 영어 32번 해설",
+    "고1 9월 모의고사 32번 정답",
+    "2025 고1 9모 영어 32번",
+    "고1 모의고사 빈칸 추론",
+    "catches up with you 뜻",
+    "adenosine 수면 빚 지문"
+  ],
+  "lead": "2025년 9월 고1 모의고사 영어 32번은 수면과 아데노신을 다룬 3점 빈칸 문항이에요. 깨어 있는 시간이 길수록 아데노신이 쌓이고, 잠을 덜 자면 '수면 빚'이 생겨 결국 더 오래 자서 갚아야 해요. 몸은 잠 부족에 익숙해질 수 없으니 결국 잠 부족이 '당신을 따라잡는다'는 뜻으로 정답은 ③ catches up with you예요.",
+  "flow": [
+    [
+      "도입",
+      "잠을 미루어도 결국 잠이 너무 필요해져 자게 된다."
+    ],
+    [
+      "원인",
+      "그 원인 중 하나가 아데노신이다. 깨어 있는 시간이 늘수록 혈액에 쌓이고 자는 동안 분해된다."
+    ],
+    [
+      "설명",
+      "아데노신은 몸이 부족한 잠을 기록하고 잠을 부르는 물질일 수 있다. 며칠 덜 자면 수면 빚이 생겨 더 오래 자야 한다."
+    ],
+    [
+      "결론(빈칸)",
+      "이런 몸속 장치 때문에 적게 자는 데 익숙해질 수 없고, 결국 잠 부족은 당신을 따라잡는다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "eventually your need for sleep becomes overwhelming and you are forced to get some sleep.",
+      "ko": "결국 잠에 대한 당신의 필요는 압도적이 되고 당신은 어쩔 수 없이 잠을 자게 된다.",
+      "note": "근거 1. 첫 문장부터 '결국 피할 수 없다'는 방향이에요."
+    },
+    {
+      "en": "you build up a sleep debt that you must make up by sleeping longer than normal.",
+      "ko": "당신은 평소보다 더 오래 잠으로써 메워야 하는 수면 빚을 쌓는다.",
+      "note": "근거 2. 부족한 잠은 나중에 꼭 갚아야 해요."
+    },
+    {
+      "en": "you can't become accustomed to getting less sleep than your body needs.",
+      "ko": "당신은 몸이 필요로 하는 것보다 더 적게 자는 것에 익숙해질 수 없다.",
+      "note": "근거 3. 빈칸 바로 앞 문장. 그러니 결국(Eventually) 잠 부족이 대가를 치르게 해요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① takes away your energy",
+      "ko": "당신의 에너지를 빼앗는다",
+      "why": "그럴듯하지만 글은 에너지가 아니라 결국 잠을 보충하게 되는 과정을 말해요."
+    },
+    {
+      "en": "② causes mood swings",
+      "ko": "기분 변화를 일으킨다",
+      "why": "기분 이야기는 나오지 않아요."
+    },
+    {
+      "en": "③ catches up with you",
+      "ko": "(결국) 당신을 따라잡는다",
+      "why": "정답. 미룬 잠은 수면 빚이 되어 결국 갚아야 한다는 뜻이에요."
+    },
+    {
+      "en": "④ breaks down natural chemicals",
+      "ko": "천연 화학 물질을 분해한다",
+      "why": "아데노신을 분해하는 것은 잠을 자는 동안의 몸이에요. 잠 부족이 아니에요."
+    },
+    {
+      "en": "⑤ triggers adenosine to disappear",
+      "ko": "아데노신이 사라지게 한다",
+      "why": "잠이 부족하면 아데노신은 오히려 쌓여요. 반대예요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "put off + 동명사",
+      "ex": "you may put off going to sleep in order to squeeze more activities into your day",
+      "d": "put off(미루다)는 동명사를 목적어로 써요. in order to = ~하기 위해."
+    },
+    {
+      "t": "과거분사 후치 수식",
+      "ex": "a compound known as adenosine",
+      "d": "known as = ~로 알려진. a compound 를 뒤에서 꾸며요."
+    },
+    {
+      "t": "as 비례(~함에 따라)",
+      "ex": "This natural chemical builds up in your blood as time awake increases.",
+      "d": "as 가 '~함에 따라'. awake 는 time 을 뒤에서 꾸미는 형용사예요."
+    },
+    {
+      "t": "관계대명사 what + to부정사 병렬",
+      "ex": "this molecule may be what your body uses to keep track of lost sleep and to trigger sleep when needed",
+      "d": "what 절이 보어. to keep 과 to trigger 가 and 로 병렬, when needed 는 when (it is) needed."
+    },
+    {
+      "t": "become accustomed to + 동명사",
+      "ex": "you can't become accustomed to getting less sleep",
+      "d": "to 가 전치사라 동명사 getting. be/become used to -ing 와 같은 꼴이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "put off",
+      "미루다"
+    ],
+    [
+      "squeeze",
+      "밀어 넣다"
+    ],
+    [
+      "overwhelming",
+      "압도적인"
+    ],
+    [
+      "be forced to",
+      "어쩔 수 없이 ~하다"
+    ],
+    [
+      "drive",
+      "욕구"
+    ],
+    [
+      "compound",
+      "화합물"
+    ],
+    [
+      "build up",
+      "쌓이다"
+    ],
+    [
+      "break down",
+      "분해하다"
+    ],
+    [
+      "molecule",
+      "분자"
+    ],
+    [
+      "keep track of",
+      "기록하다, 파악하다"
+    ],
+    [
+      "trigger",
+      "유발하다"
+    ],
+    [
+      "accumulation",
+      "축적"
+    ],
+    [
+      "optimal",
+      "최적의"
+    ],
+    [
+      "sleep debt",
+      "수면 빚"
+    ],
+    [
+      "make up",
+      "메우다, 보충하다"
+    ],
+    [
+      "built-in",
+      "내장된"
+    ],
+    [
+      "accustomed to",
+      "~에 익숙한"
+    ],
+    [
+      "catch up with",
+      "따라잡다, (결국) 대가를 치르게 하다"
+    ]
+  ],
+  "summary": {
+    "en": "Because adenosine builds up while we are awake, lost sleep becomes a debt that eventually has to be paid back.",
+    "ko": "깨어 있는 동안 아데노신이 쌓이기 때문에, 부족한 잠은 빚이 되어 결국 갚아야 한다."
+  },
+  "writing": {
+    "en": "You can't become accustomed to getting less sleep than your body needs.",
+    "ko": "당신은 몸이 필요로 하는 것보다 더 적게 자는 것에 익숙해질 수 없다."
+  },
+  "tip": "빈칸 문장이 Eventually 로 시작하면 첫 문장의 eventually 와 짝을 이루는지 보세요. '잠을 미뤄도 결국 자게 된다 → 결국 잠 부족이 따라잡는다'로 처음과 끝이 이어져요. catch up with 는 '나쁜 일의 결과가 결국 닥친다'는 뜻으로 자주 나와요.",
+  "faq": [
+    [
+      "2025년 9월 고1 모의고사 영어 32번 정답은?",
+      "③ catches up with you 예요. 잠 부족은 결국 수면 빚으로 돌아와 갚게 된다는 뜻이에요."
+    ],
+    [
+      "2025 9월 고1 32번은 어떤 유형인가요?",
+      "빈칸에 들어갈 말을 고르는 빈칸 추론 유형(3점)이에요."
+    ],
+    [
+      "catch up with 는 무슨 뜻인가요?",
+      "'따라잡다'가 기본 뜻이고, 여기처럼 미뤄 둔 문제나 나쁜 결과가 '결국 닥치다'라는 뜻으로도 써요."
+    ]
+  ]
+}

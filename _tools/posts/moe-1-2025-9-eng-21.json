@@ -1,0 +1,193 @@
+{
+  "exam": "moe-1-2025-9",
+  "n": 21,
+  "type": "함축 의미",
+  "points": 2,
+  "answer": 1,
+  "topic": "몸속 원자는 잠시 빌린 것이고 우리 뒤에 다른 존재로 이어진다",
+  "date": "2026-12-08",
+  "keywords": [
+    "2025년 9월 고1 모의고사 영어 21번",
+    "2025 9월 고1 영어 21번 해설",
+    "고1 9월 모의고사 21번 정답",
+    "2025 고1 9모 영어 21번",
+    "고1 모의고사 함축 의미 추론",
+    "There will be many who will follow you 의미",
+    "atoms recycle 지문"
+  ],
+  "lead": "2025년 9월 고1 모의고사 영어 21번은 밑줄 친 There will be many who will follow you의 뜻을 묻는 함축 의미 문항이에요. 우리 몸의 원자는 우주만큼 오래됐고, 우리는 그 원자를 잠시 맡아 두는 사람일 뿐이라 우리 뒤에 그 원자가 다른 존재의 일부가 된다는 뜻이에요. 정답은 ① Atoms will become part of other forms after you예요.",
+  "flow": [
+    [
+      "도입",
+      "몸속 원자 중 많은 것은 우주만큼 오래되었다."
+    ],
+    [
+      "예시: 호흡",
+      "들이쉰 원자 일부는 몸의 일부가 되었다가 여러 방법으로 몸을 떠난다."
+    ],
+    [
+      "주장",
+      "우리는 원자를 '소유'하지 않고 빌린다. 원자는 사람 사이를 계속 돌며 재활용된다."
+    ],
+    [
+      "결론(밑줄)",
+      "당신은 지금 몸속 원자를 맡아 둔 사람일 뿐이고, 당신 뒤에 그 원자를 이어받을 존재가 많을 것이다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "You don't \"own\" the atoms that make up your body; you borrow them.",
+      "ko": "당신은 당신의 몸을 구성하는 원자를 '소유'하지 않고 그것들을 빌린다.",
+      "note": "근거 1. 원자는 잠시 빌린 것이라는 핵심이에요."
+    },
+    {
+      "en": "We all share from the same atom pool because atoms forever travel around, within, and among us.",
+      "ko": "원자는 영원히 우리 주위, 안, 사이를 이동하기 때문에 우리는 모두 같은 원자 저장소를 공유한다.",
+      "note": "근거 2. 원자는 한 사람에게 머물지 않고 계속 옮겨 가요."
+    },
+    {
+      "en": "You're the present caretaker of the atoms in your body.",
+      "ko": "당신은 당신 몸속 원자의 현재 관리인이다.",
+      "note": "근거 3. 밑줄 바로 앞 문장. '지금' 맡은 사람이니 뒤에 이어받을 존재가 있다는 말이에요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① Atoms will become part of other forms after you",
+      "ko": "원자는 당신 이후에 다른 형태의 일부가 될 것이다",
+      "why": "정답. 원자를 빌려 쓰고 넘겨준다는 흐름 그대로예요."
+    },
+    {
+      "en": "② Atoms will remain unique and cannot be shared",
+      "ko": "원자는 고유하게 남아 공유될 수 없을 것이다",
+      "why": "본문은 원자를 모두 같은 저장소에서 공유한다고 해요. 반대예요."
+    },
+    {
+      "en": "③ Atoms will follow their original forms",
+      "ko": "원자는 원래의 형태를 따를 것이다",
+      "why": "follow 단어만 빌린 함정이에요. 원자는 생물·무생물 등 끝없이 다른 형태로 재활용돼요."
+    },
+    {
+      "en": "④ Atoms will never be taken by a new form",
+      "ko": "원자는 결코 새로운 형태에 의해 취해지지 않을 것이다",
+      "why": "원자가 다른 형태로 옮겨 간다는 본문과 반대예요."
+    },
+    {
+      "en": "⑤ Atoms will disappear completely after your lifetime",
+      "ko": "원자는 당신의 생애 후에 완전히 사라질 것이다",
+      "why": "원자는 우주의 처음부터 있었고 계속 재활용된다고 했어요. 사라지지 않아요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "as + 원급 + as",
+      "ex": "Many atoms in your body are nearly as old as the universe itself.",
+      "d": "nearly as old as = 거의 ~만큼 오래된. nearly 가 원급 비교 앞에서 정도를 줄여요."
+    },
+    {
+      "t": "주격 관계대명사 that + 수 일치",
+      "ex": "the atoms that make up your body",
+      "d": "선행사 the atoms 가 복수라 make. make up = 구성하다."
+    },
+    {
+      "t": "to부정사 부사적 용법(결과)",
+      "ex": "The remaining atoms are taken into your body to become part of you",
+      "d": "몸 안으로 들어가서 (그 결과) 당신의 일부가 된다는 흐름이에요."
+    },
+    {
+      "t": "현재완료 계속 + 분사구문",
+      "ex": "atoms in your body that have existed since the first moments of time, recycling throughout the universe",
+      "d": "since 와 함께 현재완료 have existed. recycling 이하는 동시 동작을 나타내는 분사구문이에요."
+    },
+    {
+      "t": "주격 관계대명사 who",
+      "ex": "There will be many who will follow you.",
+      "d": "many(많은 사람·존재)를 who 절이 꾸며요. 여기서 follow 는 '뒤를 잇다'는 뜻이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "atom",
+      "원자"
+    ],
+    [
+      "universe",
+      "우주"
+    ],
+    [
+      "inhale",
+      "들이쉬다"
+    ],
+    [
+      "exhale",
+      "내쉬다"
+    ],
+    [
+      "remaining",
+      "남아 있는"
+    ],
+    [
+      "make up",
+      "구성하다"
+    ],
+    [
+      "pool",
+      "(공동) 저장소"
+    ],
+    [
+      "cycle",
+      "순환하다"
+    ],
+    [
+      "sweat",
+      "땀"
+    ],
+    [
+      "evaporate",
+      "증발시키다"
+    ],
+    [
+      "on a grand scale",
+      "대규모로"
+    ],
+    [
+      "origin",
+      "기원"
+    ],
+    [
+      "exist",
+      "존재하다"
+    ],
+    [
+      "limitless",
+      "무한한"
+    ],
+    [
+      "caretaker",
+      "관리인"
+    ]
+  ],
+  "summary": {
+    "en": "We only borrow the atoms in our bodies for a while, and after us they will become part of other forms.",
+    "ko": "우리는 몸속 원자를 잠시 빌릴 뿐이고, 우리 뒤에 그 원자는 다른 존재의 일부가 된다."
+  },
+  "writing": {
+    "en": "You don't \"own\" the atoms that make up your body; you borrow them.",
+    "ko": "당신은 당신의 몸을 구성하는 원자를 소유하지 않고 빌린다."
+  },
+  "tip": "함축 의미 문제는 밑줄 바로 앞 문장과 글의 주장(소유가 아니라 빌림)을 같이 보세요. present caretaker(현재 관리인) 뒤에 follow you 가 오니 '다음 관리인이 이어받는다'는 뜻이에요. 밑줄의 follow 를 그대로 쓴 ③은 함정이에요.",
+  "faq": [
+    [
+      "2025년 9월 고1 모의고사 영어 21번 정답은?",
+      "① Atoms will become part of other forms after you(원자는 당신 이후에 다른 형태의 일부가 될 것이다)예요."
+    ],
+    [
+      "2025 9월 고1 21번은 어떤 유형인가요?",
+      "밑줄 친 표현이 글에서 의미하는 바를 고르는 함축 의미 추론 유형이에요."
+    ],
+    [
+      "③번은 왜 틀렸나요?",
+      "밑줄의 follow 를 그대로 가져왔지만, 원자는 원래 형태를 따르지 않고 여러 형태로 계속 재활용된다고 했어요."
+    ]
+  ]
+}

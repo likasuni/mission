@@ -1,0 +1,205 @@
+{
+  "exam": "moe-2-2025-9",
+  "n": 35,
+  "type": "무관한 문장",
+  "points": 2,
+  "answer": 4,
+  "topic": "1919년 일식 관측으로 확인된 아인슈타인의 시공간 휘어짐(중력 렌즈)",
+  "date": "2026-12-08",
+  "keywords": [
+    "2025년 9월 고2 모의고사 영어 35번",
+    "2025 9월 고2 영어 35번 해설",
+    "고2 9월 모의고사 35번 정답",
+    "2025 고2 9모 영어 35번",
+    "고2 모의고사 무관한 문장",
+    "gravitational lensing 지문",
+    "1919 solar eclipse Einstein"
+  ],
+  "lead": "2025년 9월 고2 모의고사 영어 35번은 전체 흐름과 관계없는 문장을 고르는 문항이에요. 태양처럼 큰 질량이 시공간을 휘게 한다는 아인슈타인의 이론이 1919년 일식 때 별빛의 위치 변화로 확인되었다는 글인데, ④는 행성 궤도 관측이 날씨 때문에 자주 방해받았다는 엉뚱한 이야기라 정답은 ④예요.",
+  "flow": [
+    [
+      "도입",
+      "아인슈타인 이론에 따르면 태양 같은 큰 질량은 시공간을 휘게 한다. 뉴턴 이론에는 이런 예측이 없다."
+    ],
+    [
+      "①",
+      "시공간 휘어짐은 '중력 렌즈' 현상을 일으켜 먼 별빛이 다른 위치에 있는 것처럼 보인다."
+    ],
+    [
+      "②·③",
+      "낮에는 별이 안 보여 관찰이 어렵지만, 1919년 일식 때 태양 주변 별들이 원래 자리에서 옮겨 간 것처럼 보였다."
+    ],
+    [
+      "⑤",
+      "그 위치 이동은 뉴턴 이론의 예측보다 훨씬 컸고, 아인슈타인 이론의 예측과 정확히 같았다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "a solar eclipse in 1919 allowed scientists to observe what the Sun's gravity was doing to the light from distant stars.",
+      "ko": "1919년의 일식은 과학자들이 태양의 중력이 먼 별에서 오는 빛에 무슨 작용을 하는지 관찰할 수 있게 해 주었다.",
+      "note": "②. 글은 1919년 일식 관측 이야기로 이어져요."
+    },
+    {
+      "en": "④ Despite the consistent efforts to confirm the precise orbit of planets within our solar system, observational schedules were often disrupted by local weather phenomena.",
+      "ko": "태양계 안 행성들의 정확한 궤도를 확인하려는 꾸준한 노력에도 불구하고, 관측 일정은 지역 기상 현상에 의해 자주 방해받았다.",
+      "note": "정답. 행성 궤도·날씨 이야기는 별빛이 휘는 현상과 관계없어요."
+    },
+    {
+      "en": "⑤ The shift was much larger than Newton's theory predicted, but exactly in the positions predicted by Einstein's theory.",
+      "ko": "그 위치 이동은 뉴턴의 이론이 예측한 것보다 훨씬 컸지만, 정확히 아인슈타인의 이론이 예측한 위치에 있었다.",
+      "note": "⑤의 The shift 는 ③의 '별들이 옮겨 간 것처럼 보였다'를 받아요. ④를 빼야 ③과 ⑤가 바로 이어져요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① This bending of space-time leads to phenomena such as 'gravitational lensing' ...",
+      "ko": "시공간 휘어짐이 중력 렌즈 현상을 일으킨다",
+      "why": "적절. 첫 두 문장의 '시공간을 휘게 한다'를 This bending 으로 받아 설명해요."
+    },
+    {
+      "en": "② We don't normally see this lensing because stars aren't visible during the day ...",
+      "ko": "낮엔 별이 안 보이지만 1919년 일식 때 관찰할 수 있었다",
+      "why": "적절. 중력 렌즈를 어떻게 확인했는지로 이어져요."
+    },
+    {
+      "en": "③ The stars around the Sun appeared to have moved from their normal positions in the night sky.",
+      "ko": "태양 주변 별들이 원래 자리에서 옮겨 간 것처럼 보였다",
+      "why": "적절. 일식 때 관찰한 결과예요."
+    },
+    {
+      "en": "④ Despite the consistent efforts to confirm the precise orbit of planets within our solar system, observational schedules were often disrupted by local weather phenomena.",
+      "ko": "행성 궤도 관측이 날씨 때문에 자주 방해받았다",
+      "why": "정답. 관측(observational)이라는 단어만 비슷할 뿐, 별빛이 휘는 현상과 아인슈타인 이론 검증과는 관계없는 내용이에요."
+    },
+    {
+      "en": "⑤ The shift was much larger than Newton's theory predicted, but exactly in the positions predicted by Einstein's theory.",
+      "ko": "위치 이동이 아인슈타인 이론의 예측과 정확히 맞았다",
+      "why": "적절. ③의 위치 이동(The shift)을 받아 결론을 내려요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "관계부사 where (상황)",
+      "ex": "phenomena such as 'gravitational lensing' where the light of distant stars appears to be in different locations",
+      "d": "where 가 장소가 아닌 '현상·상황'을 꾸며요. appear to be = ~인 것처럼 보이다."
+    },
+    {
+      "t": "allow + 목적어 + to부정사",
+      "ex": "a solar eclipse in 1919 allowed scientists to observe what the Sun's gravity was doing",
+      "d": "allow A to V = A가 ~할 수 있게 하다. what 절은 observe 의 목적어예요."
+    },
+    {
+      "t": "완료부정사 to have p.p.",
+      "ex": "The stars around the Sun appeared to have moved from their normal positions",
+      "d": "보인 시점(appeared)보다 움직인 일이 먼저라 to have moved."
+    },
+    {
+      "t": "Despite + 명사",
+      "ex": "Despite the consistent efforts to confirm the precise orbit of planets",
+      "d": "Despite 는 전치사라 뒤에 명사(구). 절이 오면 although 를 써요."
+    },
+    {
+      "t": "비교급 강조 much / 과거분사 후치 수식",
+      "ex": "The shift was much larger than Newton's theory predicted, but exactly in the positions predicted by Einstein's theory.",
+      "d": "much 가 비교급 larger 를 강조. predicted by ~ 는 the positions 를 뒤에서 꾸며요."
+    }
+  ],
+  "vocab": [
+    [
+      "theory",
+      "이론"
+    ],
+    [
+      "mass",
+      "질량"
+    ],
+    [
+      "bend",
+      "휘게 하다"
+    ],
+    [
+      "space-time",
+      "시공간"
+    ],
+    [
+      "prediction",
+      "예측"
+    ],
+    [
+      "phenomenon (pl. phenomena)",
+      "현상"
+    ],
+    [
+      "gravitational lensing",
+      "중력 렌즈 (현상)"
+    ],
+    [
+      "distant",
+      "먼"
+    ],
+    [
+      "visible",
+      "보이는"
+    ],
+    [
+      "solar eclipse",
+      "일식"
+    ],
+    [
+      "observe",
+      "관찰하다"
+    ],
+    [
+      "gravity",
+      "중력"
+    ],
+    [
+      "consistent",
+      "꾸준한, 일관된"
+    ],
+    [
+      "confirm",
+      "확인하다"
+    ],
+    [
+      "precise",
+      "정확한"
+    ],
+    [
+      "orbit",
+      "궤도"
+    ],
+    [
+      "disrupt",
+      "방해하다"
+    ],
+    [
+      "shift",
+      "이동, 변화"
+    ]
+  ],
+  "summary": {
+    "en": "The 1919 solar eclipse showed that the Sun bends starlight exactly as Einstein's theory predicted.",
+    "ko": "1919년 일식은 태양이 아인슈타인의 이론이 예측한 그대로 별빛을 휘게 한다는 것을 보여 주었다."
+  },
+  "writing": {
+    "en": "The stars around the Sun appeared to have moved from their normal positions in the night sky.",
+    "ko": "태양 주위의 별들은 밤하늘의 정상적인 위치에서 움직인 것처럼 보였다."
+  },
+  "tip": "무관한 문장은 앞뒤 문장을 이어 붙여 보세요. ③ '별들이 옮겨 간 것처럼 보였다' 다음에 ⑤ 'The shift(그 이동)'가 오면 자연스럽게 이어지니 사이의 ④가 빠져야 해요. ④는 observational 같은 비슷한 단어로 속이지만 주제(별빛의 휘어짐)가 바뀌었어요.",
+  "faq": [
+    [
+      "2025년 9월 고2 모의고사 영어 35번 정답은?",
+      "④예요. 행성 궤도 관측이 날씨 때문에 방해받았다는 문장이 아인슈타인 이론 검증이라는 흐름과 관계없어요."
+    ],
+    [
+      "2025 9월 고2 35번은 어떤 유형인가요?",
+      "전체 흐름과 관계없는 문장을 고르는 무관한 문장 유형이에요."
+    ],
+    [
+      "⑤의 The shift 는 무엇을 가리키나요?",
+      "③에서 말한, 일식 때 태양 주변 별들이 원래 자리에서 옮겨 간 것처럼 보인 위치 이동이에요."
+    ]
+  ]
+}

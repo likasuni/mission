@@ -1,0 +1,193 @@
+{
+  "exam": "moe-1-2025-9",
+  "n": 31,
+  "type": "빈칸",
+  "points": 2,
+  "answer": 1,
+  "topic": "사람은 좋고 나쁜 일에 적응해 원래 행복 수준으로 돌아간다",
+  "date": "2026-12-08",
+  "keywords": [
+    "2025년 9월 고1 모의고사 영어 31번",
+    "2025 9월 고1 영어 31번 해설",
+    "고1 9월 모의고사 31번 정답",
+    "2025 고1 9모 영어 31번",
+    "고1 모의고사 빈칸 추론",
+    "default level of well-being",
+    "adapt 빈칸"
+  ],
+  "lead": "2025년 9월 고1 모의고사 영어 31번은 행복이 그때그때의 일로만 정해지지 않는다는 빈칸 문항이에요. 사람은 좋은 일과 나쁜 일에 맞춰 적응하고 자기만의 기본 행복 수준으로 돌아가요. 갖고 싶던 장난감을 받은 아이도 결국 어른처럼 '적응한다'는 뜻이라 정답은 ① adapt예요.",
+  "flow": [
+    [
+      "주장",
+      "행복과 슬픔은 매 순간의 경험만으로 정해지지 않는다."
+    ],
+    [
+      "설명",
+      "사람은 새 정보와 사건에 적응하고(adjust) 자기만의 기본 행복 수준으로 돌아간다. 오르내림이 있어도 결국 기준선으로 끌려간다."
+    ],
+    [
+      "예시",
+      "첫사랑의 행복감도 이별의 절망도 옅어진다."
+    ],
+    [
+      "예시: 아이와 장난감(빈칸)",
+      "원하던 것을 받으면 평생 행복할 것 같지만 몇 분뿐이고, 아이도 어른처럼 적응한다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "As humans, we adjust ― to new information and events both good and bad ― and return to our personal default level of well-being.",
+      "ko": "인간으로서 우리는 좋고 나쁜 새로운 정보와 사건 모두에 적응하고, 우리의 개인적인 기본 행복 수준으로 돌아간다.",
+      "note": "근거 1. adjust 가 빈칸 adapt 의 바꿔 말하기예요."
+    },
+    {
+      "en": "over time, like water seeking its own level, we are pulled toward our baseline",
+      "ko": "시간이 지나면서 자기 수위를 찾는 물처럼 우리는 우리의 기준선으로 끌려간다.",
+      "note": "근거 2. 결국 기준선으로 돌아간다는 말이에요."
+    },
+    {
+      "en": "The euphoria of first love fades, and so does the despair of a break-up.",
+      "ko": "첫사랑의 행복감은 옅어지고, 이별의 절망도 그러하다.",
+      "note": "근거 3. 좋은 감정도 나쁜 감정도 원래대로 돌아와요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① adapt",
+      "ko": "적응하다",
+      "why": "정답. 아이도 새 장난감에 익숙해져 기본 수준으로 돌아간다는 흐름이에요."
+    },
+    {
+      "en": "② regret",
+      "ko": "후회하다",
+      "why": "장난감을 받은 것을 후회한다는 내용은 없어요."
+    },
+    {
+      "en": "③ explore",
+      "ko": "탐색하다",
+      "why": "새로운 것을 찾아다닌다는 이야기가 아니에요."
+    },
+    {
+      "en": "④ struggle",
+      "ko": "애쓰다, 고군분투하다",
+      "why": "힘들게 싸운다는 내용과 관계없어요."
+    },
+    {
+      "en": "⑤ celebrate",
+      "ko": "축하하다",
+      "why": "기쁨이 오래가지 않는다는 흐름과 반대예요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "명사절 주어 Whether ~ or ...",
+      "ex": "Whether we feel happy or sad, content or discontent, is not determined merely by ...",
+      "d": "Whether 절 전체가 주어라 단수 동사 is. 수동태 is determined 와 함께 '~인지는 …에 의해 정해지지 않는다'."
+    },
+    {
+      "t": "While 양보",
+      "ex": "While our experiences affect our mood, we are not blown in a completely new direction",
+      "d": "While = ~이긴 하지만. 앞(영향은 준다)과 뒤(완전히 바뀌지는 않는다)가 대조돼요."
+    },
+    {
+      "t": "so + 동사 + 주어 (도치)",
+      "ex": "The euphoria of first love fades, and so does the despair of a break-up.",
+      "d": "앞 문장의 fades 를 받아 '~도 그러하다'. 일반동사라 does 를 써요."
+    },
+    {
+      "t": "관계대명사 what",
+      "ex": "When they get what they've longed for",
+      "d": "what = the thing which. long for(갈망하다)의 목적어 역할이라 for 가 끝에 남아요."
+    },
+    {
+      "t": "생략된 반복 표현",
+      "ex": "And for the first few minutes of the rest of their lives, they are.",
+      "d": "they are (happy) 에서 happy 가 생략됐어요. 앞 문장과 겹치는 말은 빼요."
+    }
+  ],
+  "vocab": [
+    [
+      "content",
+      "만족한"
+    ],
+    [
+      "discontent",
+      "불만족한"
+    ],
+    [
+      "determine",
+      "결정하다"
+    ],
+    [
+      "successive",
+      "연속적인"
+    ],
+    [
+      "mood",
+      "기분"
+    ],
+    [
+      "gust",
+      "돌풍"
+    ],
+    [
+      "adjust",
+      "적응하다, 조정하다"
+    ],
+    [
+      "default",
+      "기본(값)의"
+    ],
+    [
+      "well-being",
+      "행복, 안녕"
+    ],
+    [
+      "baseline",
+      "기준선"
+    ],
+    [
+      "euphoria",
+      "극도의 행복감"
+    ],
+    [
+      "fade",
+      "옅어지다"
+    ],
+    [
+      "despair",
+      "절망"
+    ],
+    [
+      "break-up",
+      "이별"
+    ],
+    [
+      "long for",
+      "갈망하다"
+    ]
+  ],
+  "summary": {
+    "en": "People adapt to both good and bad events and return to their own baseline of happiness.",
+    "ko": "사람은 좋은 일과 나쁜 일 모두에 적응해 자기만의 기본 행복 수준으로 돌아간다."
+  },
+  "writing": {
+    "en": "As humans, we adjust to new information and events both good and bad and return to our personal default level of well-being.",
+    "ko": "인간으로서 우리는 좋고 나쁜 새로운 정보와 사건에 적응하고 개인적인 기본 행복 수준으로 돌아간다."
+  },
+  "tip": "빈칸이 글 끝 예시에 있으면 앞의 주장 문장에서 같은 뜻을 찾으세요. 가운데 문장의 adjust(적응하다)와 return to our default level 이 빈칸의 답이에요. 'like adults(어른처럼)'라는 말도 앞에서 설명한 사람 일반의 성향을 가리켜요.",
+  "faq": [
+    [
+      "2025년 9월 고1 모의고사 영어 31번 정답은?",
+      "① adapt(적응하다)예요."
+    ],
+    [
+      "2025 9월 고1 31번은 어떤 유형인가요?",
+      "빈칸에 들어갈 말을 고르는 빈칸 추론 유형(2점)이에요."
+    ],
+    [
+      "빈칸 근거는 어디인가요?",
+      "본문 가운데 'we adjust ... and return to our personal default level of well-being'이에요. adjust 가 adapt 와 같은 뜻이에요."
+    ]
+  ]
+}

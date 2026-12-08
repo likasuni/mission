@@ -1,0 +1,205 @@
+{
+  "exam": "moe-1-2025-9",
+  "n": 30,
+  "type": "어휘",
+  "points": 2,
+  "answer": 5,
+  "topic": "가진 것이 많아질수록 나누려는 마음이 줄어든다",
+  "date": "2026-12-08",
+  "keywords": [
+    "2025년 9월 고1 모의고사 영어 30번",
+    "2025 9월 고1 영어 30번 해설",
+    "고1 9월 모의고사 30번 정답",
+    "2025 고1 9모 영어 30번",
+    "고1 모의고사 어휘 문제",
+    "문맥상 낱말의 쓰임",
+    "increased decreased 어휘"
+  ],
+  "lead": "2025년 9월 고1 모의고사 영어 30번은 문맥상 낱말의 쓰임이 적절하지 않은 것을 고르는 어휘 문항이에요. 가진 것이 많아질수록 울타리를 높이고 사람을 멀리하며 덜 나누려 한다는 글이라, 보통 사람들과의 접촉은 '줄어든' 것이어야 해요. 정답은 ⑤ increased(→ decreased)예요.",
+  "flow": [
+    [
+      "주장",
+      "자원이 부족하고 위험이 컸던 시대에 태어난 우리의 나누고 협력하는 성향은, 자원이 넉넉하고 위험이 적을 때 복잡해진다."
+    ],
+    [
+      "예시: 유목 부족",
+      "가진 것이 적은 유목 부족은 나누는 것이 이익이고 생존이 달려 있어서 나그네에게 집과 음식을 내준다."
+    ],
+    [
+      "대조",
+      "아이러니하게도 많이 가질수록 울타리는 커지고 보안은 정교해지며 덜 나누려 한다."
+    ],
+    [
+      "결론",
+      "더 갖고 싶은 욕망과 보통 사람들과의 줄어든 교류가 현실과의 단절을 만든다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "When we have less, we tend to be more open to sharing what we have.",
+      "ko": "우리가 더 적게 가질 때, 우리는 가진 것을 나누는 데 더 열린 경향이 있다.",
+      "note": "근거 1. 적게 가질수록 더 나눈다는 기준 문장이에요."
+    },
+    {
+      "en": "the more we have, the bigger our fences, the more sophisticated our security to keep people away and the less we want to share.",
+      "ko": "우리가 더 많이 가질수록 울타리는 더 커지고, 사람들을 멀리하기 위한 보안은 더 정교해지며, 우리는 덜 나누고 싶어 한다.",
+      "note": "근거 2. 많이 가지면 사람을 멀리해요. 그러니 교류는 줄어들어요."
+    },
+    {
+      "en": "Our desire for more, combined with our ⑤increased physical interaction with the \"common folk,\"",
+      "ko": "보통 사람들과의 물리적 교류가 '늘어난' 것과 결합된 더 많은 것에 대한 욕망",
+      "note": "정답 자리. 사람을 멀리한다고 했으니 decreased(줄어든)가 맞아요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① complicated",
+      "ko": "복잡해진",
+      "why": "적절. 넉넉하고 위험이 적을 때 나누는 성향이 단순하지 않게 된다는 뜻이에요."
+    },
+    {
+      "en": "② interest",
+      "ko": "이익",
+      "why": "적절. 유목 부족에게는 나누는 것이 자신들에게 이익이에요."
+    },
+    {
+      "en": "③ survival",
+      "ko": "생존",
+      "why": "적절. 언젠가 자신들도 나그네가 될 수 있어서 생존이 나눔에 달려 있어요."
+    },
+    {
+      "en": "④ more",
+      "ko": "더 많이",
+      "why": "적절. 더 많이 가질수록 덜 나누려 한다는 비교 구문이에요."
+    },
+    {
+      "en": "⑤ increased",
+      "ko": "증가한",
+      "why": "정답. 많이 가지면 사람을 멀리하니 보통 사람들과의 교류는 decreased(줄어든)여야 해요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "the 비교급, the 비교급",
+      "ex": "the more we have, the bigger our fences, ... the less we want to share",
+      "d": "~할수록 더 …하다. 뒤쪽 비교급이 여러 개 이어지고 be동사(are, is)가 생략되었어요."
+    },
+    {
+      "t": "과거분사 후치 수식",
+      "ex": "a species born in a time when resources were limited",
+      "d": "born 이하가 a species 를 꾸며요. when 은 a time 을 꾸미는 관계부사예요."
+    },
+    {
+      "t": "be open to + 동명사",
+      "ex": "we tend to be more open to sharing what we have",
+      "d": "to 가 전치사라 뒤에 동명사 sharing. what we have 는 관계대명사 what 절(우리가 가진 것)이에요."
+    },
+    {
+      "t": "가주어 it ~ to부정사",
+      "ex": "it is in their interest to do so",
+      "d": "to do so(그렇게 하는 것)가 진주어. be in one's interest = ~에게 이익이 되다."
+    },
+    {
+      "t": "combined with (분사구)",
+      "ex": "Our desire for more, combined with our decreased physical interaction ..., starts to create",
+      "d": "콤마 사이 분사구가 주어를 꾸며요. 주어 Our desire 가 단수라 동사는 starts."
+    }
+  ],
+  "vocab": [
+    [
+      "species",
+      "종(種)"
+    ],
+    [
+      "resource",
+      "자원"
+    ],
+    [
+      "tendency",
+      "경향, 성향"
+    ],
+    [
+      "cooperate",
+      "협력하다"
+    ],
+    [
+      "complicated",
+      "복잡한"
+    ],
+    [
+      "plenty",
+      "풍부한"
+    ],
+    [
+      "nomadic",
+      "유목의"
+    ],
+    [
+      "tribe",
+      "부족"
+    ],
+    [
+      "interest",
+      "이익"
+    ],
+    [
+      "happen upon",
+      "우연히 마주치다"
+    ],
+    [
+      "hospitality",
+      "환대"
+    ],
+    [
+      "shelter",
+      "쉼터"
+    ],
+    [
+      "ironically",
+      "아이러니하게도"
+    ],
+    [
+      "sophisticated",
+      "정교한"
+    ],
+    [
+      "security",
+      "보안"
+    ],
+    [
+      "interaction",
+      "교류, 상호 작용"
+    ],
+    [
+      "common folk",
+      "보통 사람들"
+    ],
+    [
+      "disconnection",
+      "단절"
+    ]
+  ],
+  "summary": {
+    "en": "The more we have, the less we want to share, and less contact with ordinary people blinds us to reality.",
+    "ko": "많이 가질수록 덜 나누려 하고, 보통 사람들과의 교류가 줄면서 현실을 보지 못하게 된다."
+  },
+  "writing": {
+    "en": "When we have less, we tend to be more open to sharing what we have.",
+    "ko": "우리가 더 적게 가질 때, 우리는 가진 것을 나누는 데 더 열린 경향이 있다."
+  },
+  "tip": "어휘 문제는 글의 방향(적게 가지면 나눈다 ↔ 많이 가지면 멀리한다)을 먼저 잡고 밑줄을 하나씩 대 보세요. ⑤ 바로 앞 문장이 '사람들을 멀리하기 위한 보안'이라 교류가 늘었다(increased)는 말은 흐름과 반대예요.",
+  "faq": [
+    [
+      "2025년 9월 고1 모의고사 영어 30번 정답은?",
+      "⑤ increased 예요. 가진 것이 많을수록 사람들을 멀리하므로 decreased(줄어든)로 고쳐야 해요."
+    ],
+    [
+      "2025 9월 고1 30번은 어떤 유형인가요?",
+      "문맥상 낱말의 쓰임이 적절하지 않은 것을 고르는 어휘 유형이에요."
+    ],
+    [
+      "①번 complicated 는 왜 맞나요?",
+      "자원이 넉넉하고 위험이 적어지면 원래의 나누고 협력하는 성향이 단순하게 작동하지 않는다는 뜻이라 문맥에 맞아요."
+    ]
+  ]
+}

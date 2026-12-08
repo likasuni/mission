@@ -1,0 +1,209 @@
+{
+  "exam": "moe-1-2025-9",
+  "n": 34,
+  "type": "빈칸",
+  "points": 3,
+  "answer": 2,
+  "topic": "재생 에너지 기반을 지으려면 오히려 화석 연료를 써야 한다",
+  "date": "2026-12-08",
+  "keywords": [
+    "2025년 9월 고1 모의고사 영어 34번",
+    "2025 9월 고1 영어 34번 해설",
+    "고1 9월 모의고사 34번 정답",
+    "2025 고1 9모 영어 34번",
+    "고1 모의고사 빈칸 추론",
+    "renewable energy infrastructure fossil fuels",
+    "Richard Heinberg 지문"
+  ],
+  "lead": "2025년 9월 고1 모의고사 영어 34번은 재생 에너지 전환의 역설을 다룬 3점 빈칸 문항이에요. 태양광 패널·풍력 터빈·콘크리트·철강을 만드는 데 화석 연료가 필요해서, 재생 에너지로 빨리 갈수록 건설 과정에 화석 에너지를 더 빨리 써야 해요. 정답은 ② we have to use fossil energy for the construction process예요.",
+  "flow": [
+    [
+      "주장",
+      "재생 에너지 기반 시설을 짓는 일은 인류 역사상 가장 큰 변화 사업 중 하나다(Heinberg)."
+    ],
+    [
+      "설명",
+      "태양광·풍력뿐 아니라 교통·농업·산업 과정도 새로 지어야 하는데, 이 변화는 화석 연료 없이는 불가능하다."
+    ],
+    [
+      "예시",
+      "콘크리트·철강 생산과 태양광 패널용 광물 채굴에 화석 연료가 필요하다."
+    ],
+    [
+      "결론(빈칸)",
+      "그래서 재생 에너지로 세게 밀어붙일수록 건설에 화석 에너지를 더 빨리 써야 하고, 이는 비싸고 배출 감축 노력도 약하게 만든다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "This transformation cannot happen without fossil fuels.",
+      "ko": "이 변화는 화석 연료 없이는 일어날 수 없다.",
+      "note": "근거 1. 글의 핵심 문장이에요."
+    },
+    {
+      "en": "production of concrete structures and steel elements require amounts of energy that is only possible to produce with fossil energy.",
+      "ko": "콘크리트 구조물과 철강 요소의 생산은 화석 에너지로만 생산할 수 있는 양의 에너지를 필요로 한다.",
+      "note": "근거 2. 건설 과정에 화석 에너지가 들어가요."
+    },
+    {
+      "en": "This is not only expensive, but also an undermining factor for our efforts to cut global emissions.",
+      "ko": "이것은 비쌀 뿐 아니라 전 세계 배출량을 줄이려는 우리의 노력을 약화시키는 요인이다.",
+      "note": "근거 3. 빈칸 뒤 문장. 화석 연료를 더 쓰게 되니 배출 감축을 방해한다는 말이에요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① we are taking full advantage of renewable energy sources",
+      "ko": "우리는 재생 에너지원을 최대한 이용하고 있다",
+      "why": "글은 재생 에너지 전환의 숨은 비용을 말하는데, 이 선택지는 긍정적인 결과만 말해요."
+    },
+    {
+      "en": "② we have to use fossil energy for the construction process",
+      "ko": "우리는 건설 과정에 화석 에너지를 사용해야 한다",
+      "why": "정답. 기반 시설을 짓는 데 화석 연료가 꼭 필요하다는 내용 그대로예요."
+    },
+    {
+      "en": "③ we invest in more natural resources for the environment",
+      "ko": "우리는 환경을 위해 더 많은 천연자원에 투자한다",
+      "why": "'환경을 위해'가 글의 방향(배출 감축을 방해)과 맞지 않아요."
+    },
+    {
+      "en": "④ we are able to decrease the rate of global warming",
+      "ko": "우리는 지구 온난화 속도를 줄일 수 있다",
+      "why": "빈칸 뒤에서 배출 감축 노력을 약화시킨다고 했으니 반대예요."
+    },
+    {
+      "en": "⑤ alternative energy markets become competitive",
+      "ko": "대체 에너지 시장이 경쟁력을 갖게 된다",
+      "why": "시장 경쟁력 이야기는 나오지 않아요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "동격의 콤마",
+      "ex": "Richard Heinberg, an American journalist, argues that ...",
+      "d": "콤마 사이 명사가 앞 사람을 설명해요. 주어는 Richard Heinberg 라 동사는 argues."
+    },
+    {
+      "t": "in + 동명사(~할 때, ~하는 데 있어)",
+      "ex": "in building the renewable energy infrastructure to stop global warming",
+      "d": "in -ing = ~하는 과정에서. to stop 은 목적(~을 막기 위해)이에요."
+    },
+    {
+      "t": "one of the 최상급 + 복수 명사",
+      "ex": "one of the greatest change projects in human history",
+      "d": "one of 뒤에는 복수 명사 projects."
+    },
+    {
+      "t": "분사구문(결과)",
+      "ex": "scarce and expensive minerals which must be excavated, again requiring the use of fossil fuels",
+      "d": "requiring 이하가 앞 내용의 결과를 덧붙여요(그래서 또 화석 연료가 필요하다)."
+    },
+    {
+      "t": "the 비교급, the 비교급 / 계속적 용법 which",
+      "ex": "the harder we push towards a renewable energy system, the faster ... / transition proposals, which tend to focus just on energy supply requirements",
+      "d": "~할수록 더 …하다. 콤마 + which 는 앞 명사(proposals)를 덧붙여 설명해요."
+    }
+  ],
+  "vocab": [
+    [
+      "renewable energy",
+      "재생 에너지"
+    ],
+    [
+      "infrastructure",
+      "기반 시설"
+    ],
+    [
+      "global warming",
+      "지구 온난화"
+    ],
+    [
+      "be involved in",
+      "~에 관여하다"
+    ],
+    [
+      "wind turbine",
+      "풍력 터빈"
+    ],
+    [
+      "alternative",
+      "대체의"
+    ],
+    [
+      "transport",
+      "교통, 운송"
+    ],
+    [
+      "procedure",
+      "절차"
+    ],
+    [
+      "transformation",
+      "변화, 전환"
+    ],
+    [
+      "fossil fuel",
+      "화석 연료"
+    ],
+    [
+      "element",
+      "요소"
+    ],
+    [
+      "scarce",
+      "부족한, 희소한"
+    ],
+    [
+      "mineral",
+      "광물"
+    ],
+    [
+      "excavate",
+      "발굴하다, 캐내다"
+    ],
+    [
+      "undermine",
+      "약화시키다"
+    ],
+    [
+      "emission",
+      "배출(량)"
+    ],
+    [
+      "remark",
+      "말하다"
+    ],
+    [
+      "transition",
+      "전환"
+    ],
+    [
+      "proposal",
+      "제안"
+    ]
+  ],
+  "summary": {
+    "en": "Building renewable energy infrastructure requires fossil fuels, so pushing faster toward renewables means using more fossil energy in construction.",
+    "ko": "재생 에너지 기반 시설을 짓는 데 화석 연료가 필요해서, 재생 에너지로 빨리 갈수록 건설에 화석 에너지를 더 많이 쓰게 된다."
+  },
+  "writing": {
+    "en": "This transformation cannot happen without fossil fuels.",
+    "ko": "이 변화는 화석 연료 없이는 일어날 수 없다."
+  },
+  "tip": "빈칸 앞 Thus 는 앞 예시들(콘크리트·철강·광물 채굴에 화석 연료)을 정리한다는 신호예요. 빈칸 뒤 'This is ... an undermining factor(약화 요인)'까지 보면 긍정적인 ①·④·⑤는 바로 지울 수 있어요.",
+  "faq": [
+    [
+      "2025년 9월 고1 모의고사 영어 34번 정답은?",
+      "② we have to use fossil energy for the construction process(우리는 건설 과정에 화석 에너지를 사용해야 한다)예요."
+    ],
+    [
+      "2025 9월 고1 34번은 어떤 유형인가요?",
+      "빈칸에 들어갈 말을 고르는 빈칸 추론 유형(3점)이에요."
+    ],
+    [
+      "④번은 왜 틀렸나요?",
+      "빈칸 뒤에서 이것이 배출 감축 노력을 약화시킨다고 했으니, 온난화 속도를 줄인다는 ④는 반대예요."
+    ]
+  ]
+}

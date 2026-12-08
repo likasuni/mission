@@ -1,0 +1,189 @@
+{
+  "exam": "moe-1-2025-6",
+  "n": 23,
+  "type": "주제",
+  "points": 2,
+  "answer": 5,
+  "topic": "과학적 이해는 행동으로 옮겨야 문제를 해결한다",
+  "date": "2026-12-08",
+  "keywords": [
+    "2025년 6월 고1 모의고사 영어 23번",
+    "2025 6월 고1 영어 23번 해설",
+    "고1 6월 모의고사 23번 정답",
+    "2025 고1 6모 영어 23번",
+    "고1 모의고사 주제 찾기",
+    "need to act on scientific understanding",
+    "lack of action not lack of knowledge"
+  ],
+  "lead": "2025년 6월 고1 모의고사 영어 23번은 과학 지식과 행동의 관계를 다룬 주제 문항이에요. 과학적 이해만으로는 문제가 풀리지 않고, 사람들이 그 지식을 행동으로 옮길 때 비로소 문제가 해결된다는 글이라 정답은 ⑤ need to act on scientific understanding in solving problems(문제 해결에서 과학적 이해를 행동으로 옮길 필요성)이에요.",
+  "flow": [
+    [
+      "도입",
+      "과학은 물리적 세계에 대한 관찰을 쌓고 이해하는 일이다."
+    ],
+    [
+      "주장",
+      "그 이해만으로는 어떤 문제도 풀리지 않는다. 사람이 그 이해를 행동으로 옮겨야 한다."
+    ],
+    [
+      "예시: 운동",
+      "규칙적인 운동이 심장병 위험을 낮춘다는 사실을 알아도, 실제로 운동하지 않으면 건강에 도움이 안 된다. 기사를 읽기는 쉽지만 운동 습관을 들이기는 어렵다."
+    ],
+    [
+      "결론",
+      "문제는 과학이 준 지식을 사람들이 가져다 쓸 때만 풀린다. 인류의 큰 문제는 지식이 아니라 행동이 부족해서 생긴다."
+    ]
+  ],
+  "evidence": [
+    {
+      "en": "That understanding alone solves no problems.",
+      "ko": "그 이해 단독으로는 어떠한 문제도 해결하지 않는다.",
+      "note": "근거 1. 첫 문장 바로 뒤에서 글쓴이 주장이 나와요."
+    },
+    {
+      "en": "Individual people have to act on that understanding for it to help solve problems.",
+      "ko": "그것이 문제를 해결하는 것을 돕기 위해 개개인은 그 이해를 행동으로 옮겨야 한다.",
+      "note": "근거 2. act on(~을 행동으로 옮기다)이 정답 ⑤의 표현 그대로예요."
+    },
+    {
+      "en": "In fact, many of humanity's biggest problems are caused by lack of action, and not lack of knowledge.",
+      "ko": "실제로, 인류의 가장 큰 문제들 중 다수는 지식의 부족이 아니라 행동의 부족에 의해 야기된다.",
+      "note": "근거 3. 마지막 문장에서 주장을 다시 정리해요."
+    }
+  ],
+  "choices": [
+    {
+      "en": "① advantages of putting strategic plans into action",
+      "ko": "전략적 계획을 실행에 옮기는 것의 이점",
+      "why": "'실행'은 맞지만 이 글이 말하는 것은 전략적 계획이 아니라 과학적 이해예요."
+    },
+    {
+      "en": "② danger of acting against the wisdom of the crowd",
+      "ko": "군중의 지혜에 반하여 행동하는 것의 위험",
+      "why": "군중의 지혜 이야기는 나오지 않아요."
+    },
+    {
+      "en": "③ difficulty in sharing scientific knowledge with the public",
+      "ko": "과학 지식을 대중과 공유하는 것의 어려움",
+      "why": "어려운 것은 지식을 나누는 일이 아니라 지식을 행동으로 옮기는 일이에요."
+    },
+    {
+      "en": "④ problems with lacking specific knowledge about exercising",
+      "ko": "운동에 관한 구체적 지식이 부족한 것의 문제",
+      "why": "운동은 예시일 뿐이고, 글은 오히려 문제가 지식 부족이 아니라고 말해요."
+    },
+    {
+      "en": "⑤ need to act on scientific understanding in solving problems",
+      "ko": "문제 해결에서 과학적 이해를 행동으로 옮길 필요성",
+      "why": "정답. 이해만으로는 문제가 안 풀리고 행동으로 옮겨야 한다는 글 전체 내용이에요."
+    }
+  ],
+  "grammar": [
+    {
+      "t": "be concerned with",
+      "ex": "Science is concerned with accumulating and understanding observations of the physical world.",
+      "d": "be concerned with = ~와 관련이 있다. 전치사 with 뒤라서 동명사 accumulating 과 understanding 이 and 로 병렬돼요."
+    },
+    {
+      "t": "to부정사의 의미상 주어 for + 목적격",
+      "ex": "Individual people have to act on that understanding for it to help solve problems.",
+      "d": "for it 이 to help 의 의미상 주어예요. help 뒤에는 동사원형(solve)이 바로 올 수 있어요."
+    },
+    {
+      "t": "동명사 주어 + 단수 동사",
+      "ex": "Reading an article about exercise is easy. / Getting into an actual routine of regular exercise is harder.",
+      "d": "동명사 주어는 단수 취급이라 is. 두 문장이 easy·harder 로 대조돼요."
+    },
+    {
+      "t": "과거분사의 후치 수식",
+      "ex": "people take the knowledge provided by science and use it.",
+      "d": "provided by science 가 the knowledge 를 뒤에서 꾸며요(과학에 의해 제공된 지식). 지식은 '제공되는' 쪽이라 p.p."
+    },
+    {
+      "t": "A, and not B",
+      "ex": "caused by lack of action, and not lack of knowledge",
+      "d": "not A but B 와 같은 뜻의 대조. 원인은 행동의 부족이지 지식의 부족이 아니라는 말이에요."
+    }
+  ],
+  "vocab": [
+    [
+      "be concerned with",
+      "~와 관련이 있다"
+    ],
+    [
+      "accumulate",
+      "축적하다"
+    ],
+    [
+      "observation",
+      "관찰"
+    ],
+    [
+      "physical world",
+      "물리적 세계"
+    ],
+    [
+      "act on",
+      "~을 행동으로 옮기다, ~에 따라 행동하다"
+    ],
+    [
+      "lower",
+      "낮추다"
+    ],
+    [
+      "risk",
+      "위험"
+    ],
+    [
+      "heart disease",
+      "심장병"
+    ],
+    [
+      "article",
+      "기사"
+    ],
+    [
+      "get into a routine",
+      "습관을 들이다"
+    ],
+    [
+      "in this sense",
+      "이러한 점에서"
+    ],
+    [
+      "provide",
+      "제공하다"
+    ],
+    [
+      "humanity",
+      "인류"
+    ],
+    [
+      "lack",
+      "부족, 결핍"
+    ]
+  ],
+  "summary": {
+    "en": "Scientific understanding alone solves nothing; problems are solved only when people act on that knowledge.",
+    "ko": "과학적 이해만으로는 아무것도 해결되지 않고, 사람들이 그 지식을 행동으로 옮길 때에만 문제가 해결된다."
+  },
+  "writing": {
+    "en": "Problems are only solved when people take the knowledge provided by science and use it.",
+    "ko": "문제는 사람들이 과학에 의해 제공된 지식을 취하여 그것을 사용할 때만 해결된다."
+  },
+  "tip": "주제 문제는 예시 앞뒤의 일반 문장을 보세요. 이 글은 운동 예시를 가운데 두고, 앞(That understanding alone solves no problems)과 뒤(lack of action, and not lack of knowledge)에서 같은 말을 해요. 본문의 act on 이 그대로 들어간 ⑤가 정답이고, 예시 단어(exercising)만 쓴 ④는 함정이에요.",
+  "faq": [
+    [
+      "2025년 6월 고1 모의고사 영어 23번 정답은?",
+      "⑤ need to act on scientific understanding in solving problems(문제 해결에서 과학적 이해를 행동으로 옮길 필요성)이에요."
+    ],
+    [
+      "2025 6월 고1 23번은 어떤 유형인가요?",
+      "글의 주제로 가장 적절한 것을 고르는 주제 찾기 유형(2점)이에요."
+    ],
+    [
+      "④번은 왜 틀렸나요?",
+      "운동은 예시일 뿐이고, 글은 문제의 원인이 지식 부족이 아니라 행동 부족이라고 말해서 ④와 반대예요."
+    ]
+  ]
+}
