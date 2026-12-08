@@ -1,0 +1,181 @@
+{
+  "no": 33,
+  "slug": "both-either-neither-agreement",
+  "stem": "both_either_neither_수일치",
+  "date": "2026-12-10",
+  "name": "both·either·neither 수일치",
+  "level": "중·고등 어법",
+  "tags": [
+    "수일치",
+    "상관접속사",
+    "주어동사일치"
+  ],
+  "title": "both A and B, either A or B, neither A nor B 수일치 워크북 PDF – 동사 단수·복수 구별, 연습문제 20문항",
+  "h1": "both A and B, either A or B, neither A nor B 수일치 워크북 PDF – 연습문제 20문항",
+  "sub": "both는 항상 복수, either·neither는 B(동사에 가까운 쪽)에 맞춰요 — 짝 맞추기까지",
+  "desc": "both A and B는 복수동사, either A or B와 neither A nor B는 B에 동사를 맞추는 수일치 규칙, 짝(either–or, neither–nor) 맞추기, neither의 부정 의미까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "both A and B 수일치",
+    "either A or B 수일치",
+    "neither A nor B 수일치",
+    "상관접속사 수일치",
+    "수일치 문제 pdf",
+    "중학 영어 문법 워크북"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 한 문장 만들기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "<b>both A and B</b>는 두 개를 합친 것이라 항상 <b>복수동사</b>예요. <b>either A or B</b>와 <b>neither A nor B</b>는 둘 중 하나를 가리키므로 동사를 <b>B(동사에 가까운 쪽)</b>에 맞춰요.",
+  "sections": [
+    {
+      "h": "① 세 표현은 동사를 어떻게 맞추나요?",
+      "body": "both는 '둘 다'라서 복수, either·neither는 '둘 중 하나'라서 가까운 B에 맞춰요.",
+      "head": [
+        "형태",
+        "동사 수일치",
+        "예문"
+      ],
+      "rows": [
+        [
+          "both A and B",
+          "항상 복수동사",
+          {
+            "en": "<b class=\"k\">Both Mina and Jisu are</b> on the team.",
+            "ko": "미나와 지수 둘 다 그 팀에 있다."
+          }
+        ],
+        [
+          "either A or B",
+          "B에 일치",
+          {
+            "en": "<b class=\"k\">Either you or Sam has</b> the key.",
+            "ko": "너 아니면 샘이 열쇠를 갖고 있다."
+          }
+        ],
+        [
+          "neither A nor B",
+          "B에 일치",
+          {
+            "en": "<b class=\"k\">Neither my parents nor my sister likes</b> fish.",
+            "ko": "부모님도 언니도 생선을 좋아하지 않는다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② B가 바뀌면 동사도 바뀌어요",
+      "body": "A와 B의 순서를 바꾸면 동사도 따라 바뀌어요. I가 B에 오면 am을 써요.",
+      "head": [
+        "형태",
+        "B",
+        "예문"
+      ],
+      "rows": [
+        [
+          "either A or + 복수",
+          "복수동사",
+          {
+            "en": "Either Sam or <b class=\"k\">his friends are</b> coming.",
+            "ko": "샘이나 그의 친구들이 올 것이다."
+          }
+        ],
+        [
+          "neither A nor + 단수",
+          "단수동사",
+          {
+            "en": "Neither the kids nor <b class=\"k\">their dad was</b> at home.",
+            "ko": "아이들도 아빠도 집에 없었다."
+          }
+        ],
+        [
+          "neither A nor I",
+          "am",
+          {
+            "en": "Neither Jun nor <b class=\"k\">I am</b> hungry.",
+            "ko": "준도 나도 배고프지 않다."
+          }
+        ],
+        [
+          "either A or he",
+          "is",
+          {
+            "en": "Either you or <b class=\"k\">he is</b> wrong.",
+            "ko": "너 아니면 그가 틀렸다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 짝 맞추기와 neither의 부정",
+      "body": "either는 or, neither는 nor와 짝이에요. neither 자체가 부정이라 not을 또 쓰지 않아요.",
+      "head": [
+        "형태",
+        "주의",
+        "예문"
+      ],
+      "rows": [
+        [
+          "neither A nor B",
+          "not을 또 쓰지 않음",
+          {
+            "en": "Neither Tom nor Ann <b class=\"k\">came</b>.",
+            "ko": "톰도 앤도 오지 않았다."
+          }
+        ],
+        [
+          "either ~ or / neither ~ nor",
+          "짝을 바꿔 쓰지 않음",
+          {
+            "en": "<b class=\"k\">Neither</b> rain <b class=\"k\">nor</b> snow stopped us.",
+            "ko": "비도 눈도 우리를 막지 못했다."
+          }
+        ],
+        [
+          "both A and B",
+          "as well 대신 and",
+          {
+            "en": "She speaks <b class=\"k\">both</b> Korean <b class=\"k\">and</b> English.",
+            "ko": "그녀는 한국어와 영어 둘 다 한다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "Both Mina and Jisu (is / are) in my class.",
+      "a": "<b>are</b> — both A and B는 항상 복수"
+    },
+    {
+      "q": "Either you or Tom (has / have) to clean the room.",
+      "a": "<b>has</b> — B(Tom)에 일치"
+    },
+    {
+      "q": "Neither my brother nor I (am / is) good at math.",
+      "a": "<b>am</b> — B(I)에 일치"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: Neither Jake or Mike was at home.",
+      "a": "<b>or → nor</b> — neither는 nor와 짝"
+    }
+  ],
+  "tip": "<b>either·neither 문장에서 A에 동사를 맞추는 실수</b>가 가장 많아요. 동사 바로 앞의 명사(B)에 동그라미를 치고 그 명사에 맞추세요.",
+  "faq": [
+    {
+      "q": "both A and B는 왜 항상 복수동사인가요?",
+      "a": "both A and B는 A와 B 두 개를 합쳐서 '둘 다'를 뜻하기 때문에 주어가 늘 복수예요. 그래서 A, B가 모두 단수여도 are, have, like처럼 복수동사를 써요."
+    },
+    {
+      "q": "either A or B와 neither A nor B는 동사를 어디에 맞추나요?",
+      "a": "둘 다 동사에 더 가까운 B에 맞춰요. Neither the kids nor their dad was ~처럼 B가 단수면 단수동사, Either Sam or his friends are ~처럼 B가 복수면 복수동사예요."
+    },
+    {
+      "q": "both·either·neither 수일치 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

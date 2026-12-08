@@ -1,0 +1,181 @@
+{
+  "no": 34,
+  "slug": "not-only-but-also-agreement",
+  "stem": "not_only_but_also_수일치",
+  "date": "2026-12-10",
+  "name": "not only A but also B 수일치",
+  "level": "중·고등 어법",
+  "tags": [
+    "수일치",
+    "상관접속사",
+    "병렬구조"
+  ],
+  "title": "not only A but also B 수일치 워크북 PDF – B as well as A, 병렬구조·도치, 연습문제 20문항",
+  "h1": "not only A but also B 수일치 워크북 PDF – B as well as A와 연습문제 20문항",
+  "sub": "동사는 B에 맞추고, A와 B는 같은 형태로 — B as well as A와 문장 앞 Not only 도치까지",
+  "desc": "not only A but also B는 B에 동사를 맞추는 수일치 규칙, 같은 뜻의 B as well as A(앞의 B에 일치), A와 B의 병렬구조, 문장 앞 Not only 뒤 도치까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "not only but also 수일치",
+    "B as well as A 수일치",
+    "not only but also 병렬구조",
+    "Not only 도치",
+    "수일치 문제 pdf",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "<b>not only A but also B</b>는 'A뿐만 아니라 B도'로, 강조되는 <b>B에 동사를 맞춰요</b>. 같은 뜻의 <b>B as well as A</b>는 앞에 있는 <b>B</b>에 맞춰요.",
+  "sections": [
+    {
+      "h": "① not only A but also B는 동사를 어디에 맞추나요?",
+      "body": "강조되는 쪽은 B예요. not only A but also B는 뒤의 B, B as well as A는 앞의 B에 맞춰요.",
+      "head": [
+        "형태",
+        "동사 수일치",
+        "예문"
+      ],
+      "rows": [
+        [
+          "not only A but also B",
+          "B에 일치",
+          {
+            "en": "Not only the kids but also <b class=\"k\">their mom was</b> excited.",
+            "ko": "아이들뿐만 아니라 엄마도 신이 났다."
+          }
+        ],
+        [
+          "not only A but also + 복수",
+          "복수동사",
+          {
+            "en": "Not only Jisu but also <b class=\"k\">her friends like</b> K-pop.",
+            "ko": "지수뿐만 아니라 친구들도 K-pop을 좋아한다."
+          }
+        ],
+        [
+          "B as well as A",
+          "앞의 B에 일치",
+          {
+            "en": "<b class=\"k\">The coach as well as</b> the players <b class=\"k\">is</b> tired.",
+            "ko": "선수들뿐만 아니라 코치도 지쳤다."
+          }
+        ],
+        [
+          "not only A but also I",
+          "am",
+          {
+            "en": "Not only Sora but also <b class=\"k\">I am</b> ready.",
+            "ko": "소라뿐만 아니라 나도 준비됐다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② A와 B는 같은 형태로 (병렬구조)",
+      "body": "not only 뒤와 but also 뒤에는 같은 품사·같은 형태를 써요.",
+      "head": [
+        "A / B",
+        "형태",
+        "예문"
+      ],
+      "rows": [
+        [
+          "형용사 / 형용사",
+          "kind (kindly X)",
+          {
+            "en": "She is not only smart but also <b class=\"k\">kind</b>.",
+            "ko": "그녀는 똑똑할 뿐만 아니라 친절하다."
+          }
+        ],
+        [
+          "동사 / 동사",
+          "sings / dances",
+          {
+            "en": "He not only sings but also <b class=\"k\">dances</b> well.",
+            "ko": "그는 노래뿐만 아니라 춤도 잘 춘다."
+          }
+        ],
+        [
+          "to V / to V",
+          "to read / to write",
+          {
+            "en": "I want not only to read but also <b class=\"k\">to write</b> stories.",
+            "ko": "나는 이야기를 읽을 뿐 아니라 쓰고도 싶다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 문장 앞 Not only와 also 생략",
+      "body": "Not only가 문장 맨 앞에 오면 뒤의 주어와 동사 순서가 바뀌어요(도치). also는 생략할 수 있어요.",
+      "head": [
+        "형태",
+        "포인트",
+        "예문"
+      ],
+      "rows": [
+        [
+          "Not only + 조동사 + 주어",
+          "도치",
+          {
+            "en": "<b class=\"k\">Not only did he</b> win, but he also set a record.",
+            "ko": "그는 이겼을 뿐만 아니라 기록도 세웠다."
+          }
+        ],
+        [
+          "Not only + be + 주어",
+          "도치",
+          {
+            "en": "<b class=\"k\">Not only is it</b> cheap, but it is also fast.",
+            "ko": "그것은 쌀 뿐만 아니라 빠르기도 하다."
+          }
+        ],
+        [
+          "not only A but B",
+          "also 생략 가능",
+          {
+            "en": "It was not only cold <b class=\"k\">but</b> windy.",
+            "ko": "춥기만 한 게 아니라 바람도 불었다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "Not only the students but also the teacher (was / were) surprised.",
+      "a": "<b>was</b> — B(the teacher)에 일치"
+    },
+    {
+      "q": "The players as well as the coach (is / are) tired.",
+      "a": "<b>are</b> — 앞의 B(the players)에 일치"
+    },
+    {
+      "q": "She is not only smart but also (kind / kindly).",
+      "a": "<b>kind</b> — 형용사끼리 병렬"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: Not only Tom but also his parents was at the concert.",
+      "a": "<b>was → were</b> — B(his parents) 복수"
+    }
+  ],
+  "tip": "<b>B as well as A에서 뒤의 A에 동사를 맞추는 실수</b>가 가장 많아요. not only ~ but also는 뒤의 B, as well as는 앞의 B — '강조되는 쪽'에 맞춘다고 기억하세요.",
+  "faq": [
+    {
+      "q": "not only A but also B는 동사를 어디에 맞추나요?",
+      "a": "B에 맞춰요. 'A뿐만 아니라 B도'에서 강조되는 쪽이 B이기 때문이에요. 예: Not only the kids but also their mom was excited."
+    },
+    {
+      "q": "B as well as A는 not only A but also B와 수일치가 어떻게 다른가요?",
+      "a": "뜻은 같지만 B가 앞에 와요. 그래서 동사는 앞의 B에 맞춰요. 예: The coach as well as the players is tired."
+    },
+    {
+      "q": "not only A but also B 수일치 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}
