@@ -1,0 +1,233 @@
+{
+  "no": 120,
+  "cat": "vocab",
+  "slug": "confusing-words-20",
+  "stem": "어휘_헷갈리는_어휘_20",
+  "date": "2026-12-09",
+  "name": "헷갈리는 어휘 ⑳ continual·continuous 등 8쌍",
+  "level": "중·고등 어휘",
+  "tags": [
+    "혼동 어휘",
+    "어휘",
+    "수능 어휘"
+  ],
+  "title": "혼동 어휘 워크북 PDF – continual continuous, intensive extensive, classic classical, deliberate delicate 차이와 연습문제 20문항",
+  "h1": "혼동 어휘 워크북 PDF – continual continuous, transparent opaque 차이와 연습문제 20문항",
+  "sub": "철자가 비슷한 형용사 짝 + 뜻이 반대인 형용사 짝 — 구별 요령 + 연습문제 + 정답·해설",
+  "desc": "continual/continuous, intensive/extensive, classic/classical, deliberate/delicate, transparent/opaque, sparse/dense, humble/arrogant, reluctant/eager 8쌍의 뜻 차이와 구별 요령, 모의고사 어휘 문항 형식의 연습문제 20문항과 정답·해설을 담은 수업용 혼동 어휘 워크북 PDF. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "혼동 어휘 워크북",
+    "혼동 어휘 pdf",
+    "continual continuous 차이",
+    "intensive extensive 차이",
+    "classic classical 차이",
+    "deliberate delicate 차이",
+    "transparent opaque 뜻",
+    "sparse dense 뜻",
+    "humble arrogant 뜻",
+    "reluctant eager 뜻"
+  ],
+  "pack_short": "A4 4쪽 · 8쌍 · 20문항",
+  "pack": [
+    "어휘 정리 1쪽 (헷갈리는 8쌍 · 뜻 · 예문 · 구별 요령)",
+    "연습문제 20문항: 알맞은 말 고르기 8 · 쓰임이 틀린 낱말 고치기 5 · 빈칸 채우기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "continual·continuous, intensive·extensive 처럼 철자가 비슷한 짝은 <b>'끊김이 있나', '깊이냐 넓이냐'</b>로 가르고, 반대말 짝은 <b>문장의 분위기(많음·적음, 좋음·나쁨)</b>로 골라요.",
+  "sections": [
+    {
+      "h": "① 철자가 비슷한 형용사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "continual",
+          "자꾸 되풀이되는",
+          {
+            "en": "I'm tired of his <b class=\"k\">continual</b> complaints.",
+            "ko": "나는 그의 잦은 불평에 지쳤다."
+          }
+        ],
+        [
+          "continuous",
+          "끊임없이 이어지는",
+          {
+            "en": "The machine makes a <b class=\"k\">continuous</b> noise.",
+            "ko": "그 기계는 끊임없는 소음을 낸다."
+          }
+        ],
+        [
+          "intensive",
+          "집중적인",
+          {
+            "en": "She took an <b class=\"k\">intensive</b> English course.",
+            "ko": "그녀는 집중 영어 과정을 들었다."
+          }
+        ],
+        [
+          "extensive",
+          "광범위한, 폭넓은",
+          {
+            "en": "The fire caused <b class=\"k\">extensive</b> damage.",
+            "ko": "그 화재는 광범위한 피해를 냈다."
+          }
+        ],
+        [
+          "classic",
+          "대표적인, 명작의",
+          {
+            "en": "That's a <b class=\"k\">classic</b> mistake for beginners.",
+            "ko": "그것은 초보자의 대표적인 실수이다."
+          }
+        ],
+        [
+          "classical",
+          "고전의, 클래식 음악의",
+          {
+            "en": "I listen to <b class=\"k\">classical</b> music when I study.",
+            "ko": "나는 공부할 때 클래식 음악을 듣는다."
+          }
+        ],
+        [
+          "deliberate",
+          "고의적인, 신중한",
+          {
+            "en": "It was a <b class=\"k\">deliberate</b> lie, not a mistake.",
+            "ko": "그것은 실수가 아니라 고의적인 거짓말이었다."
+          }
+        ],
+        [
+          "delicate",
+          "섬세한, 연약한",
+          {
+            "en": "Babies have <b class=\"k\">delicate</b> skin.",
+            "ko": "아기는 연약한 피부를 가지고 있다."
+          }
+        ]
+      ],
+      "tips": [
+        "continual 자꾸 되풀이되는(끊겼다 다시) / continuous 끊김 없이 이어지는",
+        "intensive 집중적인(좁고 깊게) / extensive 광범위한(넓게)",
+        "classic 대표적인·명작의 / classical 고전 시대의·클래식 음악의",
+        "deliberate 고의적인(일부러) / delicate 섬세한·연약한(다치기 쉬움)"
+      ]
+    },
+    {
+      "h": "② 뜻이 반대인 형용사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "transparent",
+          "투명한",
+          {
+            "en": "The bottle is made of <b class=\"k\">transparent</b> plastic.",
+            "ko": "그 병은 투명한 플라스틱으로 만들어졌다."
+          }
+        ],
+        [
+          "opaque",
+          "불투명한",
+          {
+            "en": "The bathroom window has <b class=\"k\">opaque</b> glass.",
+            "ko": "욕실 창문에는 불투명한 유리가 있다."
+          }
+        ],
+        [
+          "sparse",
+          "드문드문한, 희박한",
+          {
+            "en": "Trees are <b class=\"k\">sparse</b> in the desert.",
+            "ko": "사막에는 나무가 드문드문하다."
+          }
+        ],
+        [
+          "dense",
+          "빽빽한, 밀집한",
+          {
+            "en": "We walked through a <b class=\"k\">dense</b> forest.",
+            "ko": "우리는 빽빽한 숲을 걸어 지나갔다."
+          }
+        ],
+        [
+          "humble",
+          "겸손한",
+          {
+            "en": "Despite his success, he stayed <b class=\"k\">humble</b>.",
+            "ko": "성공했지만 그는 겸손했다."
+          }
+        ],
+        [
+          "arrogant",
+          "거만한",
+          {
+            "en": "The <b class=\"k\">arrogant</b> player ignored his teammates.",
+            "ko": "그 거만한 선수는 팀 동료를 무시했다."
+          }
+        ],
+        [
+          "reluctant",
+          "꺼리는, 마지못한",
+          {
+            "en": "She was <b class=\"k\">reluctant</b> to speak in class.",
+            "ko": "그녀는 수업 시간에 말하기를 꺼렸다."
+          }
+        ],
+        [
+          "eager",
+          "간절히 바라는, 열심인",
+          {
+            "en": "The kids were <b class=\"k\">eager</b> to open their gifts.",
+            "ko": "아이들은 선물을 빨리 열고 싶어 했다."
+          }
+        ]
+      ],
+      "tips": [
+        "transparent 투명한(속이 보임) / opaque 불투명한(속이 안 보임)",
+        "sparse 드문드문한(적게 흩어짐) / dense 빽빽한(꽉 들어참)",
+        "humble 겸손한(자신을 낮춤) / arrogant 거만한(자신을 높임)",
+        "reluctant to ~하기를 꺼리는 / eager to 간절히 ~하고 싶은"
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "The (continual / continuous) flow of the river never stops, day or night.",
+      "a": "<b>continuous</b> — 한 번도 끊기지 않고 '이어지는'"
+    },
+    {
+      "q": "He was (reluctant / eager) to lend me his new bike, so he said, \"Maybe next time.\"",
+      "a": "<b>reluctant</b> — 빌려주기를 '꺼리는'"
+    },
+    {
+      "q": "쓰임 고치기: The storm caused <u>intensive</u> damage across the whole country.",
+      "a": "<b>intensive → extensive</b> — 온 나라에 걸친 '광범위한' 피해"
+    },
+    {
+      "q": "쓰임 고치기: Pushing him was a <u>delicate</u> act; she did it on purpose.",
+      "a": "<b>delicate → deliberate</b> — 일부러 한 '고의적인' 행동"
+    }
+  ],
+  "tip": "학생들이 가장 많이 틀리는 건 <b>continual과 continuous</b>예요. 둘 다 '계속되는'이지만 continual 은 <b>끊겼다가 자꾸 되풀이되는</b> 것, continuous 는 <b>한 번도 끊기지 않고 이어지는</b> 것이에요. intensive(집중적인)와 extensive(광범위한)도 <b>깊이 vs 넓이</b>로 기억하세요.",
+  "faq": [
+    {
+      "q": "continual과 continuous는 어떻게 구별하나요?",
+      "a": "continual은 '끊겼다가 자꾸 되풀이되는'(continual complaints 잦은 불평), continuous는 '끊김 없이 계속 이어지는'(a continuous noise 끊임없는 소음)이에요."
+    },
+    {
+      "q": "classic과 classical은 어떻게 구별하나요?",
+      "a": "classic은 '대표적인, 명작의'(a classic example, a classic novel), classical은 '고전 시대의, 클래식 음악의'(classical music)예요. '클래식 음악'은 classical music이라고 써요."
+    },
+    {
+      "q": "워크북은 어떻게 받나요?",
+      "a": "자료실 페이지에서 카카오로 로그인한 뒤 [워크북 PDF 받기]를 누르면 카톡 '나와의 채팅'으로 A4 PDF를 보내 드려요. 문법 워크북 하루 1개, 어휘 워크북 하루 1개를 따로 받을 수 있어요."
+    }
+  ]
+}
