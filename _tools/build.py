@@ -1472,6 +1472,10 @@ def _blog_home():
     # 블로그 첫 화면 '신간 소개' 칸 자리 → 판매교재 홍보 칸 (2026-12-02 원장님)
     d['sale'] = [{k: x[k] for k in ('id', 'kind', 'title', 'tag', 'spec', 'price', 'price_label', 'thumb', 'buy', 'buys', 'points') if k in x} for kk, _, _ in SALE_KINDS for x in sale_of(kk)]
     d['saleKinds'] = [[k, n, sub] for k, n, sub in SALE_KINDS]  # 블로그 홈 칸도 같은 탭 (2026-12-02 원장님)
+    # 자료실 중심 첫 화면 (2026-12-09 원장님): 새로 올라온 해설 6개 · 공지 3개
+    d['posts'] = [[post_url(p), s_name(p['k']), post_no(p), p.get('type', ''), p.get('topic', '')] for p in POSTS if p['subj'] == '영어'][:6]
+    _nf = os.path.join(ROOT, '_tools', 'notices.json')
+    d['notice'] = [[f'{int(n["date"][5:7])}/{int(n["date"][8:10])}', n['title'], n.get('url', '/')] for n in sorted([n for n in (json.load(open(_nf, encoding='utf-8')) if os.path.exists(_nf) else []) if n['date'] <= TODAY], key=lambda n: n['date'], reverse=True)[:3]]
     t = open(os.path.join(ROOT, '_tools', 'blog', 'home.tpl.js'), encoding='utf-8').read()
     i, j = t.index('/*DATA*/'), t.index('/*END*/')
     open(os.path.join(ROOT, 'blog-home.js'), 'w', encoding='utf-8').write(t[:i] + json.dumps(d, ensure_ascii=False) + t[j + 7:])
