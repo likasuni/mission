@@ -323,6 +323,36 @@ g2seo = WRAP0 + '\n' + '\n'.join([
     methods([ENG_METHODS[2], ENG_METHODS[0]]),
     series(2, 'g2seo'), FOOT_Q, CTA])
 
+
+# ---- 검색 최적화(2026-12-09 원장 결정): 학교명 맨 앞 제목, 인사말 앞 한 줄 요약(검색 설명용), 맨 위 썸네일(대표 이미지) ----
+TITLES = {
+    'g1': '이매중 1학년 영어 기말고사 분석 2026｜5점 어법·to부정사 30점이 갈랐다',
+    'g1q8': '이매중 1학년 영어 기말고사 8번 어법 2026｜일곱 문장 중 옳은 것만 모두',
+    'g1q16': '이매중 1학년 영어 기말고사 16번 to부정사 2026｜wanted to sing은 목적이 아니라 목적어',
+    'g1seo': '이매중 1학년 영어 기말고사 논술형 2026｜목적의 to부정사와 재귀대명사 himself',
+    'g2': '이매중 2학년 영어 기말고사 분석 2026｜어법 22점·사역동사가 시험 전체에',
+    'g2q4': '이매중 2학년 영어 기말고사 4번 사역동사 2026｜made us create, got everyone to work',
+    'g2q21': '이매중 2학년 영어 기말고사 21번 어법 2026｜틀린 것만 모두, 수 일치와 관계대명사',
+    'g2seo': '이매중 2학년 영어 기말고사 논술형 2026｜사역동사 + 원급 비교 15단어',
+}
+SUMMARY = {
+    'g1': '이매중 1학년 영어 2학기 기말고사(12/9)는 5점 6문항 중 4문항이 어법·to부정사 문항이라, 문법 판정에서 30점이 갈렸습니다.',
+    'g1q8': '이매중 1학년 영어 기말고사 8번(5점)은 일곱 문장 중 옳은 것만 고르는 어법 문항으로, promised bringing·Because climate change·he always late가 틀려 정답은 ⑤입니다.',
+    'g1q16': '이매중 1학년 영어 기말고사 16번(5점)은 wanted to sing과 쓰임이 같은 to부정사를 고르는 문항으로, 목적어로 쓰인 refused to eat(①)이 정답입니다.',
+    'g1seo': '이매중 1학년 영어 기말고사 논술형(6점)은 보기 8단어에 재귀대명사 himself를 더해 He used unusual colors and shapes to express himself.로 쓰는 조건 영작입니다.',
+    'g2': '이매중 2학년 영어 2학기 기말고사(12/9)는 어법 5문항 22점이 모두 여러 문장 판정형이었고, 사역동사가 객관식과 논술형에 함께 나왔습니다.',
+    'g2q4': '이매중 2학년 영어 기말고사 4번(5점)은 사역동사 어법 문항으로, let us choose와 helped me to find만 옳아 정답은 ④입니다.',
+    'g2q21': '이매중 2학년 영어 기말고사 21번(5점)은 틀린 것만 고르는 어법 문항으로, Sharing save·which ~ them·the person posted it이 틀려 정답은 ③입니다.',
+    'g2seo': '이매중 2학년 영어 기말고사 논술형(6점)은 사역동사와 원급 비교로 Our memories can also make an old item seem as valuable as a new one.을 15단어로 쓰는 문항입니다.',
+}
+THUMB = 'https://data.likasuni.com/img/cocos/2026-12-imaems-eng-thumb-{}.jpg'
+
+
+def top(k):
+    return ('<p class="cocos-summary" style="margin:0 0 14px;font-weight:800;color:#1B2A4A;">' + SUMMARY[k] + '</p>\n'
+            '<div style="' + B + 'margin:0 0 16px;text-align:center;"><img src="' + THUMB.format(k) + '" alt="' + TITLES[k].split('｜')[0]
+            + '" style="max-width:100%;width:480px;height:auto;border-radius:12px;"></div>')
+
 files = {
     'cocos-2026-12-imaems-g1-english.html': g1,
     'cocos-2026-12-imaems-g1-english-q8.html': g1q8,
@@ -333,7 +363,11 @@ files = {
     'cocos-2026-12-imaems-g2-english-q21.html': g2q21,
     'cocos-2026-12-imaems-g2-english-seo.html': g2seo,
 }
+KEY = {'cocos-2026-12-imaems-' + v + '.html': k for k, v in {'g1': 'g1-english', 'g1q8': 'g1-english-q8', 'g1q16': 'g1-english-q16', 'g1seo': 'g1-english-seo',
+       'g2': 'g2-english', 'g2q4': 'g2-english-q4', 'g2q21': 'g2-english-q21', 'g2seo': 'g2-english-seo'}.items()}
+json.dump({f: TITLES[k] for f, k in KEY.items()}, open(os.path.join(Q, 'imaems-g12-english-titles.json'), 'w'), ensure_ascii=False, indent=1)
 for f, s in files.items():
+    s = s.replace(WRAP0 + '\n', WRAP0 + '\n' + top(KEY[f]) + '\n', 1)
     t = re.sub('<[^>]+>', '', s)
     for bad in ['예비', '선행']:
         assert bad not in t, (f, bad)
