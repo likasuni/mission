@@ -225,12 +225,22 @@ LVL = [dict(x, files={l: x['file'].replace(' 순차 단어학습_학생용.pdf',
 LVL_CSS = ('<style>.lv-tbl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 14px}@media(max-width:640px){.lv-tbl{grid-template-columns:1fr}}'
            '.lv-tbl div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff}.lv-tbl b{display:block;color:var(--navy-d)}'
            '.lv-tbl b span{color:#d97706;letter-spacing:1px;margin-left:4px;font-size:.9rem}.lv-tbl small{display:block;color:var(--muted);font-size:.84rem;line-height:1.5;margin-top:2px}'
+           '.lv-pv{display:block;margin:-2px -4px 8px;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:#fff}.lv-pv img{display:block;width:100%;height:auto}'
+           '.lv-ans{display:flex;gap:14px;align-items:center;margin:0 0 14px;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff}.lv-ans .lv-pv{flex:0 0 46%;margin:0}'
+           '.lv-ans p{margin:0;font-size:.9rem;line-height:1.6}.lv-ans b{display:block;color:var(--navy-d)}.lv-ans small{display:block;color:var(--muted);font-size:.8rem;margin-top:4px}'
+           '@media(max-width:640px){.lv-tbl > div{display:grid;grid-template-columns:42% 1fr;column-gap:12px;align-items:start}.lv-tbl > div .lv-pv{grid-row:1 / 3;margin:0}.lv-tbl small{font-size:.8rem}.lv-ans{gap:12px;align-items:start}.lv-ans .lv-pv{flex:0 0 42%}.lv-ans p{font-size:.84rem}}'
            '@media(max-width:640px){#lvl-req .seq-sel select{flex:1 1 calc(50% - 4px);min-width:0}#lvl-req .seq-sel .seq-go{flex:1 1 100%}}</style>')
+LVL_IMG = {'하': 'low', '중': 'mid', '상': 'high'}
+def _lv_cards():  # 난이도 카드 3개 + 카드마다 1쪽 미리보기, 아래에 4쪽 답 정리표 미리보기(정답 줄은 가림). 예시 회차는 2024년 10월 고1 (2026-12-09 원장님)
+    pv = lambda src, alt, w, h: f'<a class="lv-pv" href="/img/{src}" target="_blank" rel="noopener"><img src="/img/{src}" alt="{alt}" loading="lazy" width="{w}" height="{h}"></a>'
+    return ('<div class="lv-tbl">' + ''.join(f'<div>{pv(f"levels-sample-{LVL_IMG[l]}.webp", f"난이도별 모의고사 {l} 1쪽 미리보기", 640, 538)}<b>{l}<span>{st}</span></b><small>{d}</small></div>' for l, st, d in LVLS) + '</div>'
+            '<div class="lv-ans">' + pv('levels-sample-ans.webp', '난이도별 모의고사 4쪽 답 정리표 미리보기', 640, 416)
+            + '<p><b>4쪽 답 정리표</b>문제지에 표시한 답을 옮겨 적고 맞은 개수를 세요. 정답은 같은 쪽 아래에 있어요.<small>미리보기는 2024년 10월 고1 예시예요. 누르면 크게 보여요.</small></p></div>')
 def lvl_pick():
     opts = json.dumps(sorted([[x['g'], x['y'], x['m']] for x in LVL]), separators=(',', ':'))
     return (SEQ_CSS + LVL_CSS + f'<section class="card"><div class="seq-box" id="lvl-req" data-pick=\'{opts}\' style="margin:0"><h3>난이도별 모의고사 <small>하·중·상 문제지 · 답 정리표·정답 포함 PDF · 2022~2026년 고1·고2·고3</small></h3>'
             '<p>한 회차의 독해 문항(18~45번)을 난이도별로 나눠 9~10문항씩 문제지로 만들었어요. 학년·연도·월과 난이도를 고르면 카카오톡으로 보내 드려요.</p>'
-            '<div class="lv-tbl">' + ''.join(f'<div><b>{l}<span>{st}</span></b><small>{d}</small></div>' for l, st, d in LVLS) + '</div>'
+            + _lv_cards() +
             '<div class="seq-sel">' + _seq_selects() + '<select data-k="lv" aria-label="난이도">' + ''.join(f'<option value="{l}">{l} {st}</option>' for l, st, _ in LVLS) + '</select></div>'
             '<p class="seq-act"><button type="button" class="btn btn-gold seq-go" disabled>카톡으로 받기</button></p>'
             '<p class="seq-note meta">카카오 회원 하루 1개 (분석노트·워크북·순차 단어학습과 따로) · 받은 자료는 내 자료함에 남아요.</p><div class="seq-out"></div></div>'
@@ -238,7 +248,7 @@ def lvl_pick():
 def lvl_box(g, y, m):  # 영어 회차 페이지 '난이도별 모의고사' 칸 (그 회차 고정, 난이도만 고름. 광고 없음)
     return (SEQ_CSS + LVL_CSS + f'<section class="card en-sec" id="levels"><h2>난이도별 모의고사 <small>하·중·상 문제지 · 정답 포함</small></h2>'
             f'<div class="seq-box" id="lvl-req" data-g="{g}" data-y="{y}" data-m="{m}" style="margin:0"><p>이 회차 독해 문항을 난이도별로 나눠 9~10문항씩 풀어 보는 문제지예요. 끝에 답 정리표와 정답이 있어요.</p>'
-            '<div class="lv-tbl">' + ''.join(f'<div><b>{l}<span>{st}</span></b><small>{d}</small></div>' for l, st, d in LVLS) + '</div>'
+            + _lv_cards() +
             '<div class="seq-sel"><select data-k="lv" aria-label="난이도">' + ''.join(f'<option value="{l}">{l} {st}</option>' for l, st, _ in LVLS) + '</select>'
             f'<button type="button" class="btn btn-gold seq-go" disabled>{y}년 {m}월 고{g} 카톡으로 받기</button></div>'
             '<p class="seq-note meta">카카오 회원 하루 1개 (분석노트·워크북·순차 단어학습과 따로) · 다른 회차는 <a href="/levels/">난이도별 모의고사</a>에서.</p><div class="seq-out"></div></div></section>')
