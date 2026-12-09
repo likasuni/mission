@@ -1,0 +1,76 @@
+{
+  "slug": "passive-to-active",
+  "stem": "번역_수동태를_능동으로_be_pp_by",
+  "date": "2026-12-10",
+  "kind": "tech",
+  "no": 5,
+  "name": "수동태를 능동으로 (be p.p. by)",
+  "level": "중·고등 해석",
+  "tags": ["수동태 번역", "be p.p. by", "It is said that"],
+  "title": "수동태 해석 – be p.p. by를 '~에 의해 ~되다' 대신 능동으로 자연스럽게 번역하기 · It is said that 뜻",
+  "h1": "수동태 번역 – '~에 의해 ~되었다'를 버리고 by 뒤를 주어로",
+  "sub": "be p.p. by는 by 뒤를 우리말 주어로, by가 없으면 '~라고 한다·~할 것으로 보인다'로 — It is said that·be expected to까지",
+  "desc": "수동태(be p.p. by)를 '~에 의해 ~되었다'로 직역하면 번역 투가 돼요. by 뒤를 우리말 주어로 바꾸는 3단계 번역법, by가 없는 수동태(It is said that, be expected to, be located in)를 옮기는 법, 직접 번역해 보기 4문제를 정리했어요. 표현마다 복사 버튼이 있어요.",
+  "keywords": ["수동태 해석", "수동태 번역", "be p.p. by 해석", "It is said that 뜻", "be expected to 뜻", "be said to 해석", "수동태 능동태로 바꾸기", "영어 번역 기법"],
+  "one": "수동태는 <b>by 뒤를 우리말 주어로</b> 올리고 동사를 능동으로 바꾸면 자연스러워요. by가 없으면 <b>'~라고 한다', '~할 것으로 보인다', '~에 있다'</b>처럼 우리말에서 쓰는 말로 옮겨요.",
+  "memo": "수동태 번역: be p.p. by A → A를 우리말 주어로 + 능동 ('~에 의해 ~되다' X), It is said that → '~라고 한다'",
+  "sections": [
+    {
+      "h": "① 직역과 자연스러운 번역 비교",
+      "body": "'~에 의해 ~되었다'는 우리말에서 거의 쓰지 않는 번역 투예요. 누가 했는지(by 뒤)를 앞으로 꺼내면 읽기 편해져요.",
+      "head": ["영어 문장", "어색한 직역", "자연스러운 번역"],
+      "rows": [
+        ["My school trip was paid for by my grandparents.", {"bad": "나의 수학여행은 조부모님에 의해 지불되었다"}, "할머니 할아버지가 수학여행비를 내 주셨다."],
+        ["The village was hit by a strong typhoon last night.", {"bad": "그 마을은 어젯밤 강한 태풍에 의해 타격되었다"}, "어젯밤 강한 태풍이 그 마을을 덮쳤다."],
+        ["It is said that the old tree is 500 years old.", {"bad": "그 오래된 나무는 500살이라고 말해진다"}, "그 고목은 500년이 되었다고 한다."],
+        ["The festival is expected to draw 10,000 visitors.", {"bad": "축제는 1만 명의 방문객을 끌 것으로 기대되어진다"}, "축제에 1만 명이 찾아올 것으로 보인다."]
+      ]
+    },
+    {
+      "h": "② 번역 순서 3단계",
+      "body": "by 뒤 → 주어, 수동태 동사 → 능동, 원래 주어 → 목적어 순서로 바꿔요. 예문 The village was hit by a strong typhoon.",
+      "head": ["단계", "하는 일", "예"],
+      "rows": [
+        ["1", "by 뒤를 우리말 주어로", "by a strong typhoon → 강한 태풍이"],
+        ["2", "be p.p.를 능동 동사로", "was hit → 덮쳤다"],
+        ["3", "원래 주어를 목적어로", "The village → 그 마을을"]
+      ]
+    },
+    {
+      "h": "③ by가 없는 수동태",
+      "body": "행위자가 없으면 주어를 억지로 만들지 말고, 우리말에서 원래 쓰는 말로 옮겨요.",
+      "head": ["형태", "이렇게 옮겨요", "예문"],
+      "rows": [
+        ["It is said that ~", "~라고 한다", {"en": "It is said that the lake never freezes.", "ko": "그 호수는 절대 얼지 않는다고 한다."}],
+        ["be expected to V", "~할 것으로 보인다", {"en": "Prices are expected to rise next year.", "ko": "내년에는 물가가 오를 것으로 보인다."}],
+        ["be located in ~", "~에 있다", {"en": "The library is located in the city center.", "ko": "도서관은 시내 한가운데에 있다."}],
+        ["be injured in ~", "~로 다치다", {"en": "Two people were injured in the accident.", "ko": "그 사고로 두 명이 다쳤다."}]
+      ]
+    }
+  ],
+  "exprs_h": "④ 능동으로 옮기는 수동태 표현",
+  "exprs": [
+    {"en": "be p.p. by A", "ko": "A가 ~하다 (by 뒤를 주어로)", "ex": "The cake was made by my little sister.", "ex_ko": "그 케이크는 여동생이 만들었다."},
+    {"en": "be paid for by A", "ko": "A가 비용을 내다", "ex": "The new gym was paid for by local companies.", "ex_ko": "새 체육관은 지역 기업들이 돈을 대서 지었다."},
+    {"en": "It is said that ~", "ko": "~라고 한다", "ex": "It is said that this bridge was built 300 years ago.", "ex_ko": "이 다리는 300년 전에 놓였다고 한다."},
+    {"en": "be said to V", "ko": "~하다고 한다", "ex": "The singer is said to practice ten hours a day.", "ex_ko": "그 가수는 하루에 열 시간씩 연습한다고 한다."},
+    {"en": "be expected to V", "ko": "~할 것으로 보인다", "ex": "The new subway line is expected to open in May.", "ex_ko": "새 지하철 노선은 5월에 개통할 것으로 보인다."},
+    {"en": "be known for ~", "ko": "~으로 유명하다", "ex": "This town is known for its fresh strawberries.", "ex_ko": "이 동네는 싱싱한 딸기로 유명하다."},
+    {"en": "be located in ~", "ko": "~에 있다", "ex": "Our school is located near a big park.", "ex_ko": "우리 학교는 큰 공원 근처에 있다."},
+    {"en": "be made up of ~", "ko": "~로 이루어져 있다", "ex": "The team is made up of five students.", "ex_ko": "그 팀은 학생 다섯 명으로 이루어져 있다."},
+    {"en": "be injured in ~", "ko": "~로 다치다", "ex": "Three players were injured in the match.", "ex_ko": "그 경기에서 선수 세 명이 다쳤다."},
+    {"en": "be forced to V", "ko": "어쩔 수 없이 ~하다", "ex": "We were forced to cancel the picnic because of the rain.", "ex_ko": "비 때문에 어쩔 수 없이 소풍을 취소했다."}
+  ],
+  "practice": [
+    {"q": "The window was broken by a baseball.", "a": "야구공에 맞아 창문이 깨졌다."},
+    {"q": "The concert tickets were paid for by my uncle.", "a": "삼촌이 콘서트 표 값을 내 주셨다."},
+    {"q": "It is said that the castle has a secret room.", "a": "그 성에는 비밀의 방이 있다고 한다."},
+    {"q": "The bus fare is expected to go up next month.", "a": "다음 달에 버스 요금이 오를 것으로 보인다."}
+  ],
+  "tip": "be p.p.를 보자마자 '~되었다, ~에 의해'를 붙이는 실수가 가장 많아요. <b>by 뒤가 있으면 그걸 주어로</b>, <b>by가 없으면 '~라고 한다·~할 것으로 보인다·~에 있다'</b>처럼 우리말에서 원래 쓰는 말을 먼저 떠올려 보세요.",
+  "faq": [
+    {"q": "수동태는 항상 능동으로 바꿔야 하나요?", "a": "아니에요. '그는 회장으로 뽑혔다', '도둑이 잡혔다'처럼 우리말에서도 자연스러운 수동 표현은 그대로 둬요. '~에 의해 ~되어지다'처럼 어색할 때만 능동으로 바꿔요."},
+    {"q": "It is said that과 be said to는 뜻이 다른가요?", "a": "뜻은 같고 모양만 달라요. It is said that he is rich. = He is said to be rich. 둘 다 '그는 부자라고 한다'로 옮겨요."},
+    {"q": "분석노트용 전체 복사는 어디에 붙여 쓰나요?", "a": "S 줄은 분석노트 구문 칸에, V 줄은 어휘 칸에 붙여 쓰면 돼요. 지문에 나온 표현만 남기고 나머지는 지우세요."}
+  ]
+}

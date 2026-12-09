@@ -1,0 +1,66 @@
+{
+  "slug": "heat-wave-climate-expressions",
+  "stem": "번역_환경과_기후_heat_wave_extinction",
+  "date": "2026-12-10",
+  "kind": "topic",
+  "no": 6,
+  "name": "환경·기후 표현 (heat wave·on the brink of extinction)",
+  "level": "중·고등 해석",
+  "tags": ["환경·기후", "자연재해", "heat wave"],
+  "title": "heat wave 뜻 · on the brink of extinction 해석 – 환경·기후 영어 표현 번역 (폭염·멸종 위기·온실가스·인재)",
+  "h1": "환경·기후 번역 표현 – heat wave는 '열 파도'가 아니라 '폭염'",
+  "sub": "heat wave·the hottest on record·on the brink of extinction·be prone to·man-made disaster — 환경 지문과 기사 단골 표현을 우리말답게",
+  "desc": "heat wave를 '열의 파도', on the brink of extinction을 '멸종의 가장자리에'로 직역하면 어색해요. 폭염·관측 이래 최고·멸종 위기·온실가스·재생에너지·인재처럼 우리말 기사에서 쓰는 말로 옮기는 법과 earthquake-prone·eco-friendly 같은 복합 형용사, 직접 번역해 보기 4문제를 정리했어요. 표현마다 복사 버튼이 있어요.",
+  "keywords": ["heat wave 뜻", "on the brink of extinction 뜻", "멸종 위기 영어", "the hottest on record 해석", "be prone to 뜻", "man-made disaster 뜻", "brace for 뜻", "환경 영어 표현 번역"],
+  "one": "환경·기후 표현은 단어를 하나씩 옮기지 말고 <b>우리말 기사에서 쓰는 말</b>로 바꿔요. heat wave는 <b>'폭염'</b>, on the brink of extinction은 <b>'멸종 위기에 처한'</b>, the hottest on record는 <b>'관측 이래 가장 더운'</b>이에요.",
+  "memo": "환경·기후 표현: heat wave → '폭염', on the brink of extinction → '멸종 위기에 처한', the hottest on record → '관측 이래 가장 더운', be prone to → '~이 잦다'",
+  "sections": [
+    {
+      "h": "① 직역과 자연스러운 번역 비교",
+      "body": "환경 기사는 굳어진 말이 많아서 단어 뜻을 이어 붙이면 어색해져요. 뉴스에서 실제로 듣는 말을 떠올려 보세요.",
+      "head": ["영어 문장", "어색한 직역", "자연스러운 번역"],
+      "rows": [
+        ["A heat wave hit the whole country last week.", {"bad": "지난주 열 파도가 나라 전체를 때렸다"}, "지난주 전국에 폭염이 덮쳤다."],
+        ["This summer was the hottest on record.", {"bad": "이번 여름은 기록상 가장 뜨거웠다"}, "올여름은 관측 이래 가장 더웠다."],
+        ["Many frogs are on the brink of extinction.", {"bad": "많은 개구리가 멸종의 가장자리에 있다"}, "많은 개구리 종이 멸종 위기에 처해 있다."],
+        ["The island is prone to strong winds.", {"bad": "그 섬은 강한 바람에 기울어져 있다"}, "그 섬은 강풍이 잦다."]
+      ]
+    },
+    {
+      "h": "② -prone · -friendly · -guzzling 복합 형용사",
+      "body": "명사에 하이픈으로 붙은 형용사는 '명사 + 이 잦은 / 에 좋은 / 을 많이 먹는'으로 옮기면 돼요.",
+      "head": ["형태", "이렇게 옮겨요", "예문"],
+      "rows": [
+        ["명사-prone", "~이 잦은, ~에 취약한", {"en": "Japan is an earthquake-prone country.", "ko": "일본은 지진이 잦은 나라다."}],
+        ["eco-friendly / green", "친환경의", {"en": "The school uses eco-friendly cups.", "ko": "그 학교는 친환경 컵을 쓴다."}],
+        ["gas-guzzling", "기름을 많이 먹는", {"en": "He sold his gas-guzzling old car.", "ko": "그는 기름을 많이 먹는 낡은 차를 팔았다."}],
+        ["man-made", "사람이 만든, 인재(人災)인", {"en": "The flood was a man-made disaster.", "ko": "그 홍수는 인재였다."}]
+      ]
+    }
+  ],
+  "exprs_h": "③ 환경·기후 표현 모음",
+  "exprs": [
+    {"en": "a heat wave", "ko": "폭염", "ex": "Schools closed early because of the heat wave.", "ex_ko": "폭염 때문에 학교가 일찍 문을 닫았다."},
+    {"en": "the hottest on record", "ko": "관측 이래 가장 더운", "ex": "Last July was the hottest on record in Seoul.", "ex_ko": "지난 7월은 서울에서 관측 이래 가장 더운 달이었다."},
+    {"en": "greenhouse gases", "ko": "온실가스", "ex": "Cars and factories give off greenhouse gases.", "ex_ko": "자동차와 공장에서 온실가스가 나온다."},
+    {"en": "the world's biggest carbon emitter", "ko": "세계 최대 탄소 배출국", "ex": "Which country is the world's biggest carbon emitter?", "ex_ko": "세계 최대 탄소 배출국은 어느 나라일까?"},
+    {"en": "be on the brink of extinction", "ko": "멸종 위기에 처하다", "ex": "Some sea turtles are on the brink of extinction.", "ex_ko": "일부 바다거북은 멸종 위기에 처해 있다."},
+    {"en": "go extinct", "ko": "멸종하다", "ex": "Many plants could go extinct in the next 50 years.", "ex_ko": "앞으로 50년 안에 많은 식물이 멸종할 수 있다."},
+    {"en": "renewable energy (renewables)", "ko": "재생에너지", "ex": "The town gets half of its power from renewable energy.", "ex_ko": "그 마을은 전력의 절반을 재생에너지로 얻는다."},
+    {"en": "be prone to ~", "ko": "~이 잦다, ~에 취약하다", "ex": "This road is prone to heavy snow in winter.", "ex_ko": "이 도로는 겨울에 폭설이 잦다."},
+    {"en": "a man-made disaster", "ko": "인재(人災)", "ex": "Experts called the fire a man-made disaster.", "ex_ko": "전문가들은 그 화재를 인재라고 했다."},
+    {"en": "brace for ~", "ko": "~에 대비하다", "ex": "Farmers are bracing for a long dry season.", "ex_ko": "농민들은 긴 가뭄에 대비하고 있다."}
+  ],
+  "practice": [
+    {"q": "Elderly people should stay indoors during the heat wave.", "a": "폭염 기간에는 노인들은 실내에 머무는 게 좋다."},
+    {"q": "Polar bears are on the brink of extinction.", "a": "북극곰은 멸종 위기에 처해 있다."},
+    {"q": "The coast is prone to typhoons in late summer.", "a": "그 해안에는 늦여름에 태풍이 잦다."},
+    {"q": "People are bracing for another hot summer.", "a": "사람들은 또 한 번의 무더운 여름에 대비하고 있다."}
+  ],
+  "tip": "환경 지문에서는 단어 뜻을 하나씩 이어 붙이는 실수가 가장 많아요. <b>heat wave = 폭염</b>, <b>on the brink of = ~ 직전, 위기</b>처럼 덩어리로 외우고, 우리말 뉴스에서 같은 상황을 어떻게 말하는지 떠올려 보세요.",
+  "faq": [
+    {"q": "on record는 '기록상'으로 옮기면 틀린가요?", "a": "틀린 건 아니지만 날씨·기온 기사에서는 '관측 이래', '역대'가 더 자연스러워요. the hottest on record → 관측 이래 가장 더운, 역대 가장 더운."},
+    {"q": "be prone to와 be likely to는 어떻게 다른가요?", "a": "be prone to는 '나쁜 일이 자주 일어나는 성질'이라 '~이 잦다, ~에 취약하다'로 옮기고, 뒤에 명사가 와요. be likely to는 '~할 것 같다'는 가능성이고 뒤에 동사원형이 와요."},
+    {"q": "man-made disaster와 natural disaster는 어떻게 옮기나요?", "a": "man-made disaster는 '인재(人災)', natural disaster는 '자연재해(천재)'예요. 사람의 실수나 부주의로 피해가 커졌을 때 man-made를 써요."}
+  ]
+}
