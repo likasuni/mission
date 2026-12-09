@@ -1,0 +1,76 @@
+{
+  "slug": "adjective-noun-compress",
+  "stem": "번역_명사구_압축_rising_prices",
+  "date": "2026-12-09",
+  "kind": "tech",
+  "no": 3,
+  "name": "형용사+명사 → 명사+명사 (rising prices)",
+  "level": "중·고등 해석",
+  "tags": ["명사구 번역", "형용사+명사", "rising prices"],
+  "title": "rising prices 해석 – '올라가는 가격' 대신 '물가 상승'으로, 형용사+명사를 명사+명사로 번역하는 법",
+  "h1": "형용사+명사 번역 – rising prices는 '올라가는 가격'이 아니라 '물가 상승'",
+  "sub": "~ing·p.p. 형용사가 붙은 명사는 우리말 '명사+명사'로 압축 — rising·falling·growing·improved·reduced",
+  "desc": "rising prices를 '올라가는 가격'으로 직역하면 어색해요. 형용사(~ing·p.p.)를 '상승·하락·증가·개선·단축' 같은 우리말 명사로 바꿔 '물가 상승', '출생률 하락'처럼 옮기는 3단계 번역법과 aging population·widening gap·sluggish economy 같은 자주 나오는 명사구, 직접 번역해 보기 4문제를 정리했어요. 표현마다 복사 버튼이 있어요.",
+  "keywords": ["rising prices 해석", "형용사 명사 번역", "명사구 번역", "aging population 뜻", "sluggish economy 뜻", "widening gap 뜻", "영어 번역 기법"],
+  "one": "영어의 <b>형용사+명사</b>는 우리말 <b>명사+명사</b>로 압축해요. rising prices는 '올라가는 가격'이 아니라 <b>'물가 상승'</b>, a falling birth rate는 <b>'출생률 하락'</b>이에요. 형용사를 '상승·하락·증가·개선' 같은 명사로 바꿔 뒤에 붙이면 돼요.",
+  "memo": "형용사+명사 → 명사+명사: rising prices → '물가 상승', a falling birth rate → '출생률 하락' (형용사를 우리말 명사로 바꿔 뒤에)",
+  "sections": [
+    {
+      "h": "① 직역과 자연스러운 번역 비교",
+      "body": "~ing·p.p. 형용사를 '~하는, ~된'으로 그대로 옮기면 문장이 길고 어색해져요. 우리말 신문 기사처럼 명사 두 개로 줄여 보세요.",
+      "head": ["영어 문장", "어색한 직역", "자연스러운 번역"],
+      "rows": [
+        ["Rising oil prices are hurting small shops.", {"bad": "올라가는 기름 가격이 작은 가게들을 아프게 하고 있다"}, "유가 상승으로 소상공인들이 어려움을 겪고 있다."],
+        ["Workers are calling for shorter working hours.", {"bad": "노동자들은 더 짧은 근무 시간을 요구하고 있다"}, "노동자들이 근로 시간 단축을 요구하고 있다."],
+        ["A falling birth rate worries many schools.", {"bad": "떨어지는 출생률이 많은 학교들을 걱정시킨다"}, "출생률 하락으로 많은 학교가 걱정하고 있다."],
+        ["Growing interest in healthy food has changed menus.", {"bad": "커지는 건강한 음식에 대한 관심이 메뉴를 바꿨다"}, "건강식에 대한 관심이 커지면서 메뉴도 바뀌었다."]
+      ]
+    },
+    {
+      "h": "② 번역 순서 3단계",
+      "body": "형용사를 명사로 바꿔 뒤로 보내면 돼요. 예문 Rising oil prices are hurting small shops.",
+      "head": ["단계", "하는 일", "예"],
+      "rows": [
+        ["1", "명사 앞 형용사(~ing·p.p.)를 찾아 우리말 명사로", "rising → 상승"],
+        ["2", "명사를 앞에, 바꾼 명사를 뒤에 붙이기", "oil prices + 상승 → 유가 상승"],
+        ["3", "문장 주어였다면 '~으로, ~하면서'로 이어 쓰기", "유가 상승으로 소상공인들이 …"]
+      ]
+    },
+    {
+      "h": "③ 자주 나오는 형용사와 우리말 명사",
+      "body": "같은 뜻의 형용사끼리 묶어 외워 두면 바로 바꿀 수 있어요.",
+      "head": ["형용사", "우리말 명사", "예문"],
+      "rows": [
+        ["rising · soaring", "상승 · 급등", {"en": "Soaring rents are pushing young people out of the city.", "ko": "임대료 급등으로 청년들이 도시를 떠나고 있다."}],
+        ["falling · declining", "하락 · 감소", {"en": "Declining sales forced the shop to close.", "ko": "매출 감소로 그 가게는 문을 닫았다."}],
+        ["growing · increased", "증가 · 확대", {"en": "Increased demand pushed up egg prices.", "ko": "수요 증가로 달걀값이 올랐다."}],
+        ["improved · reduced", "개선 · 단축(감축)", {"en": "The city promised improved bus service.", "ko": "시는 버스 서비스 개선을 약속했다."}]
+      ]
+    }
+  ],
+  "exprs_h": "④ 명사+명사로 옮기는 표현",
+  "exprs": [
+    {"en": "rising prices", "ko": "물가 상승", "ex": "Rising prices have made school lunches more expensive.", "ex_ko": "물가 상승으로 급식비도 올랐다."},
+    {"en": "a sluggish economy", "ko": "경기 부진, 경기 침체", "ex": "A sluggish economy means fewer part-time jobs for students.", "ex_ko": "경기가 부진하면 학생 아르바이트 자리도 줄어든다."},
+    {"en": "an aging population", "ko": "인구 고령화", "ex": "An aging population will need more hospitals.", "ex_ko": "인구 고령화로 병원이 더 많이 필요해질 것이다."},
+    {"en": "a falling birth rate", "ko": "출생률 하락, 저출생", "ex": "The falling birth rate has closed several village schools.", "ex_ko": "저출생으로 시골 학교 몇 곳이 문을 닫았다."},
+    {"en": "increased demand", "ko": "수요 증가", "ex": "Increased demand for electric cars has helped battery makers.", "ex_ko": "전기차 수요 증가로 배터리 업체들이 덕을 봤다."},
+    {"en": "reduced working hours", "ko": "근로 시간 단축", "ex": "Reduced working hours gave parents more time at home.", "ex_ko": "근로 시간이 단축되면서 부모들이 집에 있는 시간이 늘었다."},
+    {"en": "improved safety", "ko": "안전 강화, 안전 개선", "ex": "Improved safety at crossings has cut accidents near schools.", "ex_ko": "횡단보도 안전이 강화되면서 학교 근처 사고가 줄었다."},
+    {"en": "a widening gap", "ko": "격차 확대", "ex": "The widening gap between rich and poor is a serious problem.", "ex_ko": "빈부 격차 확대는 심각한 문제다."},
+    {"en": "a shrinking workforce", "ko": "노동력 감소, 일손 감소", "ex": "A shrinking workforce is a big worry for farms.", "ex_ko": "농가는 일손 감소가 큰 걱정이다."},
+    {"en": "slowing growth", "ko": "성장 둔화", "ex": "Slowing growth in China affects Korean exports.", "ex_ko": "중국의 성장 둔화는 한국 수출에 영향을 준다."}
+  ],
+  "practice": [
+    {"q": "Rising temperatures are melting glaciers faster.", "a": "기온 상승으로 빙하가 더 빨리 녹고 있다."},
+    {"q": "Parents welcomed the reduced class sizes.", "a": "학부모들은 학급 인원 감축을 반겼다."},
+    {"q": "Growing demand for online classes surprised the school.", "a": "온라인 수업 수요가 늘어나 학교도 놀랐다."},
+    {"q": "A falling number of visitors hurt local shops.", "a": "방문객 감소로 지역 상점들이 타격을 입었다."}
+  ],
+  "tip": "rising·falling·growing을 보자마자 '올라가는, 떨어지는, 커지는'으로 옮기는 실수가 가장 많아요. <b>형용사를 명사로 바꿔 뒤에</b> 붙이고, 그 명사구가 주어라면 <b>'~으로, ~하면서'</b>로 이어 써 보세요.",
+  "faq": [
+    {"q": "rising과 risen은 번역할 때 다른가요?", "a": "rising은 '지금 오르고 있는', risen은 '이미 오른'이라는 차이가 있지만, 명사구로 압축할 때는 둘 다 '상승'으로 옮기는 경우가 많아요. 시점은 문장의 시제로 드러내면 돼요."},
+    {"q": "항상 명사+명사로 바꿔야 하나요?", "a": "기사·설명문에서는 압축이 자연스러워요. 다만 문장이 길어지면 '건강식에 대한 관심이 커지면서'처럼 다시 풀어 쓰는 게 더 읽기 쉬울 때도 있어요."},
+    {"q": "분석노트용 전체 복사는 어디에 붙여 쓰나요?", "a": "S 줄은 분석노트 구문 칸에, V 줄은 어휘 칸에 붙여 쓰면 돼요. 지문에 나온 표현만 남기고 나머지는 지우세요."}
+  ]
+}
