@@ -31,6 +31,7 @@ if (location.pathname.startsWith('/notes') && location.hash === '#etc-req') loca
   wbRequest(user);
   acadRequest(user);
   seqRequest(user);
+  seqRequest(user, 'lvl-req', 'lvl', '난이도별 모의고사'); // 난이도별 모의고사 (2026-12-09, /levels/)
   wbAsk(user);
   readyBanner(user);
   myPage(user);
@@ -457,6 +458,7 @@ async function myPage(user) {
   const again = o => {
     if (o.kind === 'wb') { const w = WB[o.query && o.query.wb]; return w ? `<a class="btn btn-line btn-sm" href="${wbHref(w)}">워크북 다시 받기</a>` : ''; }
     if (o.kind === 'seq' && o.query) { const q = o.query, iy = q.g === 3 && (q.m === 6 || q.m === 9) ? q.y + 1 : q.y; return `<a class="btn btn-line btn-sm" href="/moe/go${q.g}/${iy}-${String(q.m).padStart(2, '0')}/eng/#words">다시 받기</a>`; }
+    if (o.kind === 'lvl' && o.query) { const q = o.query; return `<a class="btn btn-line btn-sm" href="/levels/?g=${q.g}&y=${q.y}&m=${q.m}#lvl-req">다시 받기</a>`; }
     if (o.kind === 'acad') return `<a class="btn btn-line btn-sm" href="/academy/#${esc((o.query && o.query.mat) || '')}">다시 받기</a>`;
     if (o.kind === 'moe' || o.kind === 'book') return `<button type="button" class="btn btn-line btn-sm" data-get='${esc(JSON.stringify({ kind: o.kind, ...(o.query || {}), auto: undefined }))}'>다시 받기</button>`;
     return '';
@@ -896,21 +898,25 @@ function seqFill(box) {
     fill('m', uniq(pick.filter(x => x[0] === g && x[1] === y).map(x => x[2])).sort((a, b) => a - b), v => `${v}월`, first && P.get('m'));
   };
   redraw(true);
-  box.querySelectorAll('select').forEach(el => el.onchange = () => redraw(false));
+  const lv = sel('lv'); if (lv && ['상', '중', '하'].includes(P.get('lv'))) lv.value = P.get('lv');
+  box.querySelectorAll('select[data-k="g"],select[data-k="y"],select[data-k="m"]').forEach(el => el.onchange = () => redraw(false));
   return pick;
 }
 seqFill(document.getElementById('seq-req'));
+seqFill(document.getElementById('lvl-req'));
 
 /* ---------- 순차 단어학습 받기 (회차 영어 페이지 단어 칸 · /notes/ · /words/ 의 #seq-req, 2026-12-06 원장님) ----------
    회차별 '18→45번 순차 단어학습 + 파트별 테스트' PDF. 카카오 회원 하루 1개 (분석노트·워크북과 따로) → 함수 note-request kind 'seq' 가 24시간 /get/?t= 링크를 카톡으로.
-   data-pick 이 있으면 학년·연도·월을 고르는 칸, 없으면 그 회차(data-g·y·m) 고정. 하루 1개는 서버(함수 + DB 트리거)가 막음 */
-async function seqRequest(user) {
-  const box = document.getElementById('seq-req');
+   data-pick 이 있으면 학년·연도·월을 고르는 칸, 없으면 그 회차(data-g·y·m) 고정. 하루 1개는 서버(함수 + DB 트리거)가 막음
+   난이도별 모의고사 (/levels/ 의 #lvl-req, kind 'lvl', 2026-12-09 원장님)도 같은 함수 — 난이도 고르기(select data-k="lv")가 하나 더 있음 */
+async function seqRequest(user, id = 'seq-req', kind = 'seq', nm = '순차 단어학습') {
+  const box = document.getElementById(id);
   if (!box) return;
   const go = box.querySelector('.seq-go'), out = box.querySelector('.seq-out'), note = box.querySelector('.seq-note');
   const pick = seqFill(box);
-  const cur = () => pick ? { g: +box.querySelector('select[data-k="g"]').value, y: +box.querySelector('select[data-k="y"]').value, m: +box.querySelector('select[data-k="m"]').value }
-    : { g: +box.dataset.g, y: +box.dataset.y, m: +box.dataset.m };
+  const lvSel = box.querySelector('select[data-k="lv"]');
+  const cur = () => Object.assign(pick ? { g: +box.querySelector('select[data-k="g"]').value, y: +box.querySelector('select[data-k="y"]').value, m: +box.querySelector('select[data-k="m"]').value }
+    : { g: +box.dataset.g, y: +box.dataset.y, m: +box.dataset.m }, lvSel ? { lv: lvSel.value } : {});
   const isKakao = user && ((user.app_metadata?.providers || [user.app_metadata?.provider]).includes('kakao'));
   if (!isKakao) { note.innerHTML = `카카오로 로그인한 회원만 받을 수 있어요 (하루 1개).${loginButtons()}`; return; }
   async function send(retried) {
@@ -935,7 +941,7 @@ async function seqRequest(user) {
     go.disabled = true; go.textContent = '보내는 중...';
     const { data: { session } } = await sb.auth.getSession();
     if (!session.provider_token && !retried) { // 카톡 발송 권한을 받으러 다녀오면 이어서 받기
-      try { sessionStorage.setItem('seq-pending', JSON.stringify(q)); } catch (e) { /* 무시 */ }
+      try { sessionStorage.setItem(kind + '-pending', JSON.stringify(q)); } catch (e) { /* 무시 */ }
       return login('kakao', 'talk_message');
     }
     let r = {};
@@ -943,25 +949,26 @@ async function seqRequest(user) {
       const res = await fetch(`${SUPABASE_URL}/functions/v1/note-request`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json', apikey: SUPABASE_KEY, Authorization: `Bearer ${session.access_token}` },
-        body: JSON.stringify({ kind: 'seq', ...q, kakao_token: session.provider_token || '' })
+        body: JSON.stringify({ kind, ...q, kakao_token: session.provider_token || '' })
       });
       r = await res.json();
     } catch (e) { r = { error: '요청 중 오류가 났어요. 잠시 후 다시 시도해 주세요.' }; }
     go.disabled = false; go.textContent = label0;
     if (r.error) { out.innerHTML = `<p style="color:var(--danger);margin:6px 0 0">${esc(r.error)}</p>`; return; }
-    try { gtag('event', 'seq_get', { y: q.y, m: q.m, g: q.g }); } catch (e) { /* 무시 */ }
+    try { gtag('event', kind + '_get', { y: q.y, m: q.m, g: q.g, lv: q.lv }); } catch (e) { /* 무시 */ }
     out.innerHTML = `<div class="info-box"><b>${esc(r.label)}</b> — ${r.kakao ? '카카오톡 <b>\'나와의 채팅\'</b>으로 보냈어요!' : '준비됐어요. (카톡 발송이 안 돼서 아래 버튼으로 바로 열어 주세요)'}
-      <br><span class="meta">링크는 ${fmtDate(r.expires_at)}까지(24시간) 열려요. 순차 단어학습은 하루 1개예요.</span>
+      <br><span class="meta">링크는 ${fmtDate(r.expires_at)}까지(24시간) 열려요. ${nm}${kind === 'lvl' ? '는' : '은'} 하루 1개예요.</span>
       <p class="mt"><a class="btn btn-gold btn-sm" href="${esc(r.link)}" target="_blank" rel="noopener">지금 열기</a></p></div>`;
   }
   go.disabled = false; go.onclick = () => send(false);
   try {
-    const p = JSON.parse(sessionStorage.getItem('seq-pending') || 'null');
+    const p = JSON.parse(sessionStorage.getItem(kind + '-pending') || 'null');
     if (p) {
-      sessionStorage.removeItem('seq-pending');
+      sessionStorage.removeItem(kind + '-pending');
       if (pick) ['g', 'y', 'm'].forEach(k => { const el = box.querySelector(`select[data-k="${k}"]`); el.value = p[k]; el.dispatchEvent(new Event('change')); });
+      if (lvSel && p.lv) lvSel.value = p.lv;
       const c = cur();
-      if (c.g === p.g && c.y === p.y && c.m === p.m) { box.scrollIntoView({ block: 'center' }); send(true); }
+      if (c.g === p.g && c.y === p.y && c.m === p.m && c.lv === p.lv) { box.scrollIntoView({ block: 'center' }); send(true); }
     }
   } catch (e) { /* 무시 */ }
 }

@@ -1,11 +1,11 @@
-// 분석노트 요청: 카카오 로그인 회원, 하루 모의고사 1개 · 부교재 1개 (한국 시간 기준) + 워크북 문법 1개 · 어휘 1개 (kind 'wb') + 학원문법자료 1개 (kind 'acad') = 워크북 메뉴 하루 최대 3개 (2026-12-01 원장님) + 순차 단어학습 1개 (kind 'seq', 2026-12-06)
+// 분석노트 요청: 카카오 로그인 회원, 하루 모의고사 1개 · 부교재 1개 (한국 시간 기준) + 워크북 문법 1개 · 어휘 1개 (kind 'wb') + 학원문법자료 1개 (kind 'acad') = 워크북 메뉴 하루 최대 3개 (2026-12-01 원장님) + 순차 단어학습 1개 (kind 'seq', 2026-12-06) + 난이도별 모의고사 1개 (kind 'lvl', 2026-12-09)
 // 구글드라이브 분석노트 폴더에서 파일을 찾아 24시간짜리 링크를 만들고 카카오톡 '나에게 보내기'로 전송
 // 파일이 없으면 'missing'으로 기록 → 관리자 페이지에 알림
 import { createClient } from 'npm:@supabase/supabase-js@2';
 
 const LINK_HOURS = 24;
-const LIMIT: Record<string, number> = { moe: 1, book: 1, wb: 1, acad: 1, seq: 1 }; // 하루에 받을 수 있는 개수 (lib.js NOTE_LIMIT·WB_LIMIT 와 같게)
-const LIMIT_MSG: Record<string, string> = { moe: '모의고사 분석노트는 하루 1개', book: '부교재 분석노트는 하루 1개', wb: '워크북은 문법·어휘 각각 하루 1개', acad: '학원문법자료는 하루 1개', seq: '순차 단어학습은 하루 1개' }; // 워크북은 문법 1개 · 어휘 1개를 따로 셈 (2026-12-01 원장님, 학원문법자료 1개와 합쳐 하루 3개)
+const LIMIT: Record<string, number> = { moe: 1, book: 1, wb: 1, acad: 1, seq: 1, lvl: 1 }; // 하루에 받을 수 있는 개수 (lib.js NOTE_LIMIT·WB_LIMIT 와 같게)
+const LIMIT_MSG: Record<string, string> = { moe: '모의고사 분석노트는 하루 1개', book: '부교재 분석노트는 하루 1개', wb: '워크북은 문법·어휘 각각 하루 1개', acad: '학원문법자료는 하루 1개', seq: '순차 단어학습은 하루 1개', lvl: '난이도별 모의고사는 하루 1개' }; // 워크북은 문법 1개 · 어휘 1개를 따로 셈 (2026-12-01 원장님, 학원문법자료 1개와 합쳐 하루 3개)
 // 문법 워크북 (2026-11-29 원장님): 드라이브 비공개 '기타자료/문법 워크북' 폴더의 '<이름>_워크북.pdf' 를 찾아 24시간 링크로 카톡 발송
 // 자료실 페이지 /workbook/<slug>/ 의 data-wb 값 = 파일 이름에서 '_워크북.pdf' 를 뺀 부분 (build.py _tools/workbooks/*.json 의 stem)
 const WB_FOLDER = '문법 워크북';
@@ -156,7 +156,7 @@ function dayStartIso() {
 async function todayCounts(db: any, uid: string) {
   const dayStart = dayStartIso();
   const { data } = await db.from('note_orders').select('kind').eq('user_id', uid).eq('status', 'sent').gte('created_at', dayStart);
-  const c: Record<string, number> = { moe: 0, book: 0, wb: 0, acad: 0, seq: 0 };
+  const c: Record<string, number> = { moe: 0, book: 0, wb: 0, acad: 0, seq: 0, lvl: 0 };
   for (const r of data || []) c[r.kind] = (c[r.kind] || 0) + 1;
   return c;
 }
@@ -278,60 +278,68 @@ async function academy(req: Request, db: any, user: any, name: string, b: any) {
 }
 
 // 순차 단어학습 받기 (2026-12-06 원장님, kind 'seq'): 모의고사 18→45번 순서 단어학습 + 파트별 테스트 PDF (회차마다 1개, 2022~2026년 고1·고2·고3)
-// 카카오 회원 하루 1개 (분석노트·워크북과 따로). 바로 카톡 발송 (만들 필요 없음). 목록은 자료실 /words/seq.json (빌드가 _tools/seqwords.json 에서 만듦, 파일 이름만)
-// PDF 는 드라이브 비공개 '기타자료/모의고사 단어 워크북(요청)/<연도> 순차 단어학습/' 에서 이름으로 찾음. y·m 은 자료실 화면 표기(시행 연도·월) 그대로
-// 하루 1개는 여기서 먼저 보고, 동시에 눌러도 뚫리지 않게 DB 트리거 note_orders_seq_daily 가 insert 를 최종으로 막음
-const SEQ_FOLDER = '모의고사 단어 워크북(요청)';
-let seqCache: { at: number; list: any[] } | null = null;
+// 난이도별 모의고사 받기 (2026-12-09 원장님, kind 'lvl'): 한 회차 독해 문항을 상·중·하로 나눈 문제지(답 정리표·정답 포함), 회차마다 3개. 같은 통로·같은 규칙
+// 카카오 회원 하루 1개씩 (종류마다 따로, 분석노트·워크북과도 따로). 바로 카톡 발송 (만들 필요 없음). 목록은 자료실 /words/seq.json · /levels/list.json (빌드가 _tools/seqwords.json 에서 만듦, 파일 이름만)
+// PDF 는 드라이브 비공개 '기타자료/모의고사 단어 워크북(요청)/…' · '기타자료/모의고사 난이도 시험지(요청)/<연도> 하중상 분할 모의고사/' 에서 이름으로 찾음. y·m 은 자료실 화면 표기(시행 연도·월) 그대로
+// 하루 1개는 여기서 먼저 보고, 동시에 눌러도 뚫리지 않게 DB 트리거 note_orders_seq_daily(seq·lvl) 가 insert 를 최종으로 막음
+const SEQ_KINDS: Record<string, any> = {
+  seq: { folder: '모의고사 단어 워크북(요청)', list: 'https://data.likasuni.com/words/seq.json', name: '순차 단어학습', topic: '순차 단어학습은', btn: '단어학습 받기' },
+  lvl: { folder: '모의고사 난이도 시험지(요청)', list: 'https://data.likasuni.com/levels/list.json', name: '난이도별 모의고사', topic: '난이도별 모의고사는', btn: '시험지 받기' },
+};
+const seqCache: Record<string, { at: number; list: any[] }> = {};
 async function seqWords(req: Request, db: any, user: any, name: string, b: any) {
-  const y = Number(b.y), m = Number(b.m), g = Number(b.g);
+  const kind = b.kind === 'lvl' ? 'lvl' : 'seq', K = SEQ_KINDS[kind];
+  const y = Number(b.y), m = Number(b.m), g = Number(b.g), lv = kind === 'lvl' ? String(b.lv || '') : '';
   if (!(y >= 2015 && y <= 2035 && m >= 1 && m <= 12 && g >= 1 && g <= 3)) return reply(req, 400, { error: '회차를 확인해 주세요.' });
-  if (!seqCache || Date.now() - seqCache.at > 5 * 60e3) {
-    const j = await (await fetch('https://data.likasuni.com/words/seq.json', { cache: 'no-store' })).json().catch(() => null);
-    if (Array.isArray(j)) seqCache = { at: Date.now(), list: j };
+  if (kind === 'lvl' && !['상', '중', '하'].includes(lv)) return reply(req, 400, { error: '난이도(상·중·하)를 골라 주세요.' });
+  const c = seqCache[kind];
+  if (!c || Date.now() - c.at > 5 * 60e3) {
+    const j = await (await fetch(K.list, { cache: 'no-store' })).json().catch(() => null);
+    if (Array.isArray(j)) seqCache[kind] = { at: Date.now(), list: j };
   }
-  const it = (seqCache?.list || []).find((x: any) => x.y === y && x.m === m && x.g === g);
-  if (!it) return reply(req, 404, { error: '이 회차 순차 단어학습은 아직 없어요. 2022~2026년 회차만 있어요.' });
-  const label = `${y}년 ${m}월 고${g} 순차 단어학습`;
-  const { data: got } = await db.from('note_orders').select('label').eq('user_id', user.id).eq('kind', 'seq').eq('status', 'sent').gte('created_at', dayStartIso());
+  const it = (seqCache[kind]?.list || []).find((x: any) => x.y === y && x.m === m && x.g === g);
+  const file = kind === 'lvl' ? it?.files?.[lv] : it?.file;
+  if (!it || !file) return reply(req, 404, { error: `이 회차 ${K.topic} 아직 없어요. 2022~2026년 회차만 있어요.` });
+  const label = `${y}년 ${m}월 고${g} ${K.name}` + (lv ? ` ${lv}` : '');
+  const { data: got } = await db.from('note_orders').select('label').eq('user_id', user.id).eq('kind', kind).eq('status', 'sent').gte('created_at', dayStartIso());
   const labels = new Set((got || []).map((r: any) => r.label));
-  if (!labels.has(label) && labels.size >= LIMIT.seq) return reply(req, 429, { error: `순차 단어학습은 하루 ${LIMIT.seq}개까지 받을 수 있어요. 오늘 받은 회차는 다시 받을 수 있고, 다른 회차는 내일 받아 주세요.` });
+  if (!labels.has(label) && labels.size >= LIMIT[kind]) return reply(req, 429, { error: `${K.topic} 하루 ${LIMIT[kind]}개까지 받을 수 있어요. 오늘 받은 자료는 다시 받을 수 있고, 다른 자료는 내일 받아 주세요.` });
   const { data: gc } = await db.from('private_config').select('k,v').in('k', ['gas_url', 'gas_key']);
   const url = gc?.find((x: any) => x.k === 'gas_url')?.v, key = gc?.find((x: any) => x.k === 'gas_key')?.v;
   if (!url || !key) return reply(req, 503, { error: '자료 연결 준비 중이에요. 잠시 후 다시 시도해 주세요.' });
   const j = await (await fetch(`${url}?action=list&scope=etc&key=${encodeURIComponent(key)}`)).json().catch(() => null);
-  const want = String(it.file).normalize('NFC');
-  const f = (j?.files || []).find((x: any) => String(x.name).normalize('NFC') === want && (x.path || []).some((p: string) => String(p).normalize('NFC') === SEQ_FOLDER));
+  const want = String(file).normalize('NFC');
+  const f = (j?.files || []).find((x: any) => String(x.name).normalize('NFC') === want && (x.path || []).some((p: string) => String(p).normalize('NFC') === K.folder));
   if (!f) return reply(req, 404, { error: '이 회차 파일은 아직 준비 중이에요. 조금 뒤에 다시 눌러 주세요.' });
 
   const token = Array.from(crypto.getRandomValues(new Uint8Array(16))).map((x) => x.toString(16).padStart(2, '0')).join('');
   const expires = new Date(Date.now() + LINK_HOURS * 3600e3);
   const link = `https://data.likasuni.com/get/?t=${token}`;
   const { error: insErr } = await db.from('note_orders').insert({
-    user_id: user.id, author_name: name, kind: 'seq', label, query: { y, m, g }, status: 'sent',
+    user_id: user.id, author_name: name, kind, label, query: lv ? { y, m, g, lv } : { y, m, g }, status: 'sent',
     drive_id: f.id, file_name: [...(f.path || []), f.name].join('/'), link_token: token, expires_at: expires.toISOString(), kakao_sent: false,
   });
   if (insErr) {
-    if (String(insErr.message || '').includes('seq_daily_limit')) return reply(req, 429, { error: `순차 단어학습은 하루 ${LIMIT.seq}개까지 받을 수 있어요. 다른 회차는 내일 받아 주세요.` });
-    console.log('seq insert fail', insErr.message);
+    if (String(insErr.message || '').includes('seq_daily_limit')) return reply(req, 429, { error: `${K.topic} 하루 ${LIMIT[kind]}개까지 받을 수 있어요. 다른 자료는 내일 받아 주세요.` });
+    console.log(kind + ' insert fail', insErr.message);
     return reply(req, 500, { error: '요청 중 오류가 났어요. 잠시 후 다시 시도해 주세요.' });
   }
   let kakao = false, kakaoError = '';
   if (b.kakao_token) {
     const until = new Date(expires.getTime() + 9 * 3600e3).toISOString().slice(5, 16).replace('-', '/').replace('T', ' ');
     const template = { object_type: 'text', text: `[리카수니 자료실]\n${label}\n\n👉 ${link}\n링크는 ${until}까지(24시간) 열 수 있어요.`.slice(0, 200),
-      link: { web_url: link, mobile_web_url: link }, button_title: '단어학습 받기' };
+      link: { web_url: link, mobile_web_url: link }, button_title: K.btn };
     const k = await fetch('https://kapi.kakao.com/v2/api/talk/memo/default/send', {
       method: 'POST',
       headers: { Authorization: `Bearer ${b.kakao_token}`, 'Content-Type': 'application/x-www-form-urlencoded;charset=utf-8' },
       body: new URLSearchParams({ template_object: JSON.stringify(template) }),
     });
     kakao = k.ok;
-    if (!k.ok) { kakaoError = await k.text(); console.log('kakao send fail (seq)', k.status, kakaoError); }
+    if (!k.ok) { kakaoError = await k.text(); console.log('kakao send fail (' + kind + ')', k.status, kakaoError); }
   }
   if (kakao) await db.from('note_orders').update({ kakao_sent: true }).eq('link_token', token);
   const used = labels.has(label) ? labels.size : labels.size + 1;
-  return reply(req, 200, { ok: true, label, link, left: { seq: Math.max(0, LIMIT.seq - used) }, expires_at: expires.toISOString(), kakao,
+  return reply(req, 200, { ok: true, label, link, left: { [kind]: Math.max(0, LIMIT[kind] - used) }, expires_at: expires.toISOString(), kakao,
     kakao_scope: kakaoError.includes('insufficient') || kakaoError.includes('-402') });
 }
 
@@ -435,7 +443,7 @@ Deno.serve(async (req) => {
   if (b.kind === 'wb') return await workbook(req, db, user, name, b);
   if (b.kind === 'wbreq') return await wbAsk(req, db, user, name, b);
   if (b.kind === 'acad') return await academy(req, db, user, name, b);
-  if (b.kind === 'seq') return await seqWords(req, db, user, name, b);
+  if (b.kind === 'seq' || b.kind === 'lvl') return await seqWords(req, db, user, name, b);
 
   const n = Number(b.n);
   if (!(n >= (b.kind === 'book' ? 0 : 1) && n <= 60)) return reply(req, 400, { error: '문항 번호를 확인해 주세요.' });

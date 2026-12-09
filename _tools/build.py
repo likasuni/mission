@@ -217,6 +217,32 @@ SEQ_CSS = ('<style>.seq-box{margin:14px 0 0;padding:16px 18px;border:1px solid #
            '.seq-act{margin:0 0 6px!important}.seq-note{margin:0!important}.seq-sel{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 12px}.seq-sel select{min-height:42px;padding:6px 10px;border:1px solid var(--line);border-radius:8px;font:inherit}'
            '.card > .ad-slot.seq-ad{margin-top:22px}@media(max-width:640px){.card > .ad-slot.seq-ad{margin-top:44px;padding-top:20px}}</style>')
 
+# 난이도별 모의고사 (2026-12-09 원장님) — 자세한 설명은 아래 /levels/ 부분
+LVLS = [('하', '★☆☆', '목적·심경·주장·도표·내용 일치·안내문·장문(43~45) 등 기본 유형'),
+        ('중', '★★☆', '요지·주제·제목·어법·어휘·무관한 문장·요약문·장문(41~42) 등'),
+        ('상', '★★★', '함축 의미·빈칸·글의 순서·문장 삽입 등 3점 고난도 유형')]
+LVL = [dict(x, files={l: x['file'].replace(' 순차 단어학습_학생용.pdf', f' 모의고사_{l}.pdf') for l, _, _ in LVLS}) for x in SEQ]
+LVL_CSS = ('<style>.lv-tbl{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:0 0 14px}@media(max-width:640px){.lv-tbl{grid-template-columns:1fr}}'
+           '.lv-tbl div{border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:#fff}.lv-tbl b{display:block;color:var(--navy-d)}'
+           '.lv-tbl b span{color:#d97706;letter-spacing:1px;margin-left:4px;font-size:.9rem}.lv-tbl small{display:block;color:var(--muted);font-size:.84rem;line-height:1.5;margin-top:2px}'
+           '@media(max-width:640px){#lvl-req .seq-sel select{flex:1 1 calc(50% - 4px);min-width:0}#lvl-req .seq-sel .seq-go{flex:1 1 100%}}</style>')
+def lvl_pick():
+    opts = json.dumps(sorted([[x['g'], x['y'], x['m']] for x in LVL]), separators=(',', ':'))
+    return (SEQ_CSS + LVL_CSS + f'<section class="card"><div class="seq-box" id="lvl-req" data-pick=\'{opts}\' style="margin:0"><h3>난이도별 모의고사 <small>하·중·상 문제지 · 답 정리표·정답 포함 PDF · 2022~2026년 고1·고2·고3</small></h3>'
+            '<p>한 회차의 독해 문항(18~45번)을 난이도별로 나눠 9~10문항씩 문제지로 만들었어요. 학년·연도·월과 난이도를 고르면 카카오톡으로 보내 드려요.</p>'
+            '<div class="lv-tbl">' + ''.join(f'<div><b>{l}<span>{st}</span></b><small>{d}</small></div>' for l, st, d in LVLS) + '</div>'
+            '<div class="seq-sel">' + _seq_selects() + '<select data-k="lv" aria-label="난이도">' + ''.join(f'<option value="{l}">{l} {st}</option>' for l, st, _ in LVLS) + '</select></div>'
+            '<p class="seq-act"><button type="button" class="btn btn-gold seq-go" disabled>카톡으로 받기</button></p>'
+            '<p class="seq-note meta">카카오 회원 하루 1개 (분석노트·워크북·순차 단어학습과 따로) · 받은 자료는 내 자료함에 남아요.</p><div class="seq-out"></div></div>'
+            + ad(True).replace('class="ad-slot"', 'class="ad-slot seq-ad"', 1) + '</section>')
+def lvl_box(g, y, m):  # 영어 회차 페이지 '난이도별 모의고사' 칸 (그 회차 고정, 난이도만 고름. 광고 없음)
+    return (SEQ_CSS + LVL_CSS + f'<section class="card en-sec" id="levels"><h2>난이도별 모의고사 <small>하·중·상 문제지 · 정답 포함</small></h2>'
+            f'<div class="seq-box" id="lvl-req" data-g="{g}" data-y="{y}" data-m="{m}" style="margin:0"><p>이 회차 독해 문항을 난이도별로 나눠 9~10문항씩 풀어 보는 문제지예요. 끝에 답 정리표와 정답이 있어요.</p>'
+            '<div class="lv-tbl">' + ''.join(f'<div><b>{l}<span>{st}</span></b><small>{d}</small></div>' for l, st, d in LVLS) + '</div>'
+            '<div class="seq-sel"><select data-k="lv" aria-label="난이도">' + ''.join(f'<option value="{l}">{l} {st}</option>' for l, st, _ in LVLS) + '</select>'
+            f'<button type="button" class="btn btn-gold seq-go" disabled>{y}년 {m}월 고{g} 카톡으로 받기</button></div>'
+            '<p class="seq-note meta">카카오 회원 하루 1개 (분석노트·워크북·순차 단어학습과 따로) · 다른 회차는 <a href="/levels/">난이도별 모의고사</a>에서.</p><div class="seq-out"></div></div></section>')
+
 def _seq_selects():  # 스크립트가 불리기 전에도 보이게 기본 선택지(고1 · 가장 최근 연도)를 미리 그려 둠. lib.js seqFill 이 다시 그림
     gs = sorted({x['g'] for x in SEQ}); g = gs[0]
     ys = sorted({x['y'] for x in SEQ if x['g'] == g}, reverse=True); y = ys[0]
@@ -351,7 +377,7 @@ def sale_line(x):  # 영어 회차 페이지 맨 위 작은 안내 한 줄 → /
             f'<b style="color:#b42318">기다리지 않고 바로</b><span>{e(x["title"])} 전 문항 PDF ({e(x["spec"])}) — 판매교재 보기 →</span></a>\n')
 LIM_NOTE = '<p class="lim-note"><b>하루 최대 2개</b><span class="lim-pair"><span class="lim-k">모의고사 1개</span>+<span class="lim-k">부교재 1개</span></span><small>각각 1개씩만 돼요. 모의고사 2개, 부교재 2개는 안 돼요. (요청·받기 모두, 한국 시간 자정에 다시 채워져요)</small></p>'  # 2026-11-27 원장님, lib.js LIM_NOTE 와 같게
 WB_NAV = [('/workbook/', '문법 워크북'), ('/vocab/', '어휘 워크북'), ('/academy/', '학원문법자료'), ('/translate/', '번역')]  # 번역 탭 추가 (2026-12-08 원장님)  # 학원문법자료 탭 추가 (2026-12-01 원장님) · '워크북▾' 한 메뉴로 묶음 (2026-11-30 원장님: 메뉴 줄이기) — 워크북 페이지들에선 아래 줄이 탭 역할
-MOE_NAV = [('/english/', '자료받기'), ('/variants/', '변형문제'), ('/words/', '단어'), ('/posts/', '전자책'), ('/exams/', '전과목 기출')]  # 2026-12-01 원장님: 변형문제·단어를 아래 줄에 넣고 이름을 짧게(휴대폰 한 줄). 페이지 제목은 그대로
+MOE_NAV = [('/english/', '자료받기'), ('/variants/', '변형문제'), ('/words/', '단어'), ('/levels/', '난이도별'), ('/posts/', '전자책'), ('/exams/', '<i class="sx">전과목 </i>기출')]  # 2026-12-01 원장님: 변형문제·단어를 아래 줄에 넣고 이름을 짧게(휴대폰 한 줄). 페이지 제목은 그대로
 #  # /posts/ = 전자책 + 문항별 해설 (옛 '수업자료')
 
 MANUAL_ADS = False  # 전체 페이지 직접 광고 끄기 (원장님 요청 2026-11-05). 다시 켜려면 True
@@ -508,7 +534,7 @@ def page(path, title, desc, body, crumbs=(), active='/', comments=None, extra_ld
   addEventListener('load', function () {{ setTimeout(function () {{ if (window.adsbygoogle && window.adsbygoogle.loaded) return; document.querySelectorAll('.ad-slot').forEach(function (d) {{ d.style.display = 'none'; }}); }}, 8000); }});
   var had = false; try {{ had = !!localStorage.getItem('sb-iiyhmskvdjgstoikonwu-auth-token'); }} catch (e) {{}}
   if (had || location.hash.indexOf('access_token') > -1) {{ go(); return; }}
-  var els = ['note-req', 'wb-req', 'comments', 'recent-cmt', 'talk', 'ns-member', 'my-box', 'wb-ask', 'ac-box', 'seq-req'].map(function (id) {{ return document.getElementById(id); }}).filter(Boolean);
+  var els = ['note-req', 'wb-req', 'comments', 'recent-cmt', 'talk', 'ns-member', 'my-box', 'wb-ask', 'ac-box', 'seq-req', 'lvl-req'].map(function (id) {{ return document.getElementById(id); }}).filter(Boolean);
   if (els.length && 'IntersectionObserver' in window) {{
     var io = new IntersectionObserver(function (es) {{ if (es.some(function (x) {{ return x.isIntersecting; }})) {{ io.disconnect(); go(); }} }}, {{ rootMargin: '600px' }});
     els.forEach(function (el) {{ io.observe(el); }});
@@ -633,6 +659,7 @@ for idx, k in enumerate(keys_sorted):
             wd = WORDS.get(k)
             _vw = VOCAB_WB.get(subj_url(k, '영어'))  # 이 회차 어휘 워크북 (2026-11-30~)
             _seqh = (SEQ_CSS + seq_box(k[1], s_year(k), k[3])) if k[0] == 'moe' and (k[1], s_year(k), k[3]) in SEQ_SET else ''  # 순차 단어학습 (2026-12-06)
+            _lvlh = lvl_box(k[1], s_year(k), k[3]) if k[0] == 'moe' and (k[1], s_year(k), k[3]) in SEQ_SET else ''  # 난이도별 모의고사 그 회차 받기 (2026-12-09 원장님, 광고 없음)
             vwbh = (f'<p style="margin:0 0 8px"><a href="/workbook/{_vw["slug"]}/"><b>어휘 워크북 PDF – 핵심 어휘 정리 + 연습문제 20문항 →</b></a></p>' if _vw else '')
             en_top = (f'''<section class="card en-sec" id="notes"><h2>문항별 분석노트</h2>
 <div class="legend"><span><i class="nb open"></i>바로 보기</span><span><i class="nb req"></i>카톡 요청</span><span><i class="nb off"></i>준비 중</span></div>
@@ -642,7 +669,7 @@ for idx, k in enumerate(keys_sorted):
                    + ''.join(f'<a class="nb var" href="{view(i)}" target="_blank" rel="noopener">{e(n)}번</a>' for n, i in vs0) + '</div></section>'
                    if vs0 else '<section class="card en-sec" id="var"><h2>변형문제</h2><p class="muted">이 회차 변형문제는 준비 중이에요.</p></section>') + ad()
                 + (('<section class="card en-sec" id="words"><h2>영어 단어</h2>' + vwbh + _seqh + '</section>') if _seqh  # 순차 단어학습이 있는 회차는 기존 단어 총정리(미리보기·다운로드)를 뺌 (2026-12-07 원장님: 둘이 붙어 있어 헷갈림)
-                   else ''))  # 단어 제공은 순차 단어학습이 있는 2022~2026년 회차만 (2026-12-07 원장님: 기존 단어 총정리는 모두 안 보이게)
+                   else '') + _lvlh)  # 단어 제공은 순차 단어학습이 있는 2022~2026년 회차만 (2026-12-07 원장님: 기존 단어 총정리는 모두 안 보이게)
         if s == '영어':
             pre = f' data-y="{s_year(k)}" data-m="{k[3]}" data-g="{k[1]}"' if k[0] == 'moe' else f' data-y="{k[2]}" data-m="0" data-g="3"'  # 수능: m=0, y=학년도 (2026-11-20~)
             vs = sorted(dict(VAR.get(k, [])).items(), key=lambda x: vkey(x[0]))
@@ -2056,6 +2083,26 @@ page('/academy/', '학원문법자료 PDF – 리카수니 원장이 학원 수�
      + '<p class="mt"><a href="/workbook/"><b>문법 워크북</b></a> · <a href="/vocab/"><b>어휘 워크북</b></a>도 함께 보세요.</p>',
      [('/', '홈'), ('/academy/', '학원문법자료')], '/academy/')
 
+# ---------- 난이도별 모의고사 /levels/ (2026-12-09 원장님: 워크북 메뉴 다섯 번째 탭) ----------
+# 한 회차 독해 문항을 상·중·하로 나눈 문제지 PDF(4쪽, 답 정리표·정답 포함). 회차는 순차 단어학습과 같은 60개(_tools/seqwords.json), 파일 이름도 같은 꼴
+# ('2026 6월 고3 순차 단어학습_학생용.pdf' → '2026 6월 고3 모의고사_상.pdf'). 드라이브 비공개 '기타자료/모의고사 난이도 시험지(요청)/<연도> 하중상 분할 모의고사/'
+# 받기: 카카오 회원 하루 1개 (다른 자료와 따로) → lib.js seqRequest(…'lvl-req', 'lvl') → 함수 note-request kind 'lvl' → 24시간 /get/?t= 카톡. 목록 /levels/list.json (파일 이름만)
+os.makedirs(os.path.join(ROOT, 'levels'), exist_ok=True)
+with open(os.path.join(ROOT, 'levels', 'list.json'), 'w', encoding='utf-8') as _f:  # 함수 note-request(seqWords, kind 'lvl')가 읽는 목록 (파일 이름만, 드라이브 id 없음)
+    json.dump([{'g': x['g'], 'y': x['y'], 'm': x['m'], 'files': x['files']} for x in LVL], _f, ensure_ascii=False, separators=(',', ':'))
+page('/levels/', '고1·고2·고3 영어 모의고사 난이도별(상·중·하) 문제지 PDF 무료 | 리카수니 자료실',
+     '전국연합학력평가·모의평가 영어 독해 문항을 난이도 하·중·상으로 나눈 문제지 PDF 무료. 답 정리표·정답 포함, 2022~2026년 고1·고2·고3. 리카수니 원장 제작, 카카오 회원 하루 1개.',
+     f'<style>{MEMO_CSS}{WB_CSS}</style><section class="hero"><h1>난이도별 모의고사</h1><p>리카수니 원장이 영어 모의고사 한 회차를 <b>하·중·상</b> 세 묶음으로 나눈 문제지예요. '
+     f'쉬운 유형부터 풀며 실력을 확인하고, 고난도 유형만 따로 모아 연습할 수 있어요. 2022~2026년 고1·고2·고3 {len(LVL)}개 회차, 회차마다 3개씩 있어요.</p></section>'
+     + lvl_pick()
+     + '<div class="card"><h2>이용 방법</h2><ul class="sum">'
+       '<li>문제지 4쪽 끝에 <b>답 정리표(내 답 적기)</b>와 <b>정답</b>이 있어요. 풀고 나서 채점해 보세요.</li>'
+       '<li>틀린 문항은 그 회차 영어 페이지의 <b>문항별 해설</b>로 확인할 수 있어요 (받은 화면에서 바로 이어져요).</li>'
+       '<li>카카오 회원 하루 1개예요. 같은 자료는 그날 다시 받아도 세지 않아요. 한국 시간 자정에 다시 채워져요.</li>'
+       '</ul></div>'
+     + '<p class="mt"><a href="/words/"><b>순차 단어학습</b></a> · <a href="/english/"><b>영어 모의고사 자료받기</b></a>도 함께 보세요.</p>',
+     [('/', '홈'), ('/levels/', '난이도별 모의고사')], '/levels/')
+
 # ---------- 번역 /translate/ (2026-12-08 원장님: 워크북 메뉴 네 번째 탭) ----------
 # 글 파일 _tools/translate/<slug>.json → /translate/<slug>/ (date 가 미래면 그날 공개). 로그인·PDF 없이 누구나 보고 복사.
 # 칸: slug·date·kind(tech 기법 / topic 주제별 표현)·name·level·tags·title·h1·sub·desc·keywords·one·sections(h·body·head·rows)
@@ -2174,7 +2221,7 @@ def _sm_rank(p):
     q = p.strip('/').split('/')
     if p == '/': return 0
     if q[0] == 'naesin': return 1
-    if p in ('/english/', '/posts/', '/books/', '/variants/', '/words/', '/exams/', '/notes/', '/memo/', '/news/', '/workbook/', '/vocab/', '/academy/', '/translate/'): return 2
+    if p in ('/english/', '/posts/', '/books/', '/variants/', '/words/', '/exams/', '/notes/', '/memo/', '/news/', '/workbook/', '/vocab/', '/academy/', '/translate/', '/levels/'): return 2
     if q[0] == 'workbook': return 3  # 문법 워크북
     if q[0] == 'translate': return 3  # 번역 글
     if q[0] == 'news': return 3  # 학원 소식
