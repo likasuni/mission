@@ -125,6 +125,11 @@
       html += btn('btn-navy', '/moe/go' + q.g + '/' + iy + '-' + pad(q.m) + '/eng/', q.y + '년 ' + q.m + '월 고' + q.g + ' 영어 해설·분석노트 보기', 'round');
       html += btn('btn-line', '/words/#seq-req', '다른 회차 순차 단어학습', 'more');
       show(html, '순차 단어학습을 받았어요. 같은 회차 해설과 함께 보면 더 좋아요.');
+    } else if (info.kind === 'lvl' && q.g && q.y && q.m) { // 난이도별 모의고사 (2026-12-09~): 채점 뒤 그 회차 해설로 이어지게
+      var iy2 = (+q.g === 3 && (+q.m === 6 || +q.m === 9)) ? +q.y + 1 : q.y;
+      html += btn('btn-navy', '/moe/go' + q.g + '/' + iy2 + '-' + pad(q.m) + '/eng/#read', q.y + '년 ' + q.m + '월 고' + q.g + ' 영어 문항별 해설 보기', 'round');
+      html += btn('btn-line', '/levels/?g=' + q.g + '&y=' + q.y + '&m=' + q.m + '#lvl-req', '같은 회차 다른 난이도 받기', 'more');
+      show(html, '채점한 뒤 틀린 문항은 해설로 확인해 보세요. 난이도별 모의고사는 하루 1개예요.');
     } else if (info.kind === 'acad') { // 학원문법자료 (2026-12-01~)
       html += btn('btn-navy', '/academy/', '다른 학원문법자료 보기', 'academy');
       html += btn('btn-line', '/workbook/', '문법 워크북 보기', 'workbook');
@@ -168,6 +173,7 @@
     if (info.kind === 'etc') document.getElementById('ttl').textContent = '요청하신 자료가 도착했어요';
     if (info.kind === 'wb') document.getElementById('ttl').textContent = (/^번역 워크북/.test(info.label) ? '번역' : /^어휘 워크북/.test(info.label) ? '어휘' : '문법') + ' 워크북이 도착했어요';
     if (info.kind === 'seq') document.getElementById('ttl').textContent = '순차 단어학습이 도착했어요';
+    if (info.kind === 'lvl') document.getElementById('ttl').textContent = '난이도별 모의고사가 도착했어요';
     if (info.kind === 'acad') document.getElementById('ttl').textContent = '학원문법자료가 도착했어요';
     msg.textContent = until(info.expires_at) + '까지 열 수 있어요.';
     nextLinks(info);
