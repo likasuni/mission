@@ -1,0 +1,233 @@
+{
+  "no": 121,
+  "cat": "vocab",
+  "slug": "confusing-words-21",
+  "stem": "어휘_헷갈리는_어휘_21",
+  "date": "2026-12-10",
+  "name": "헷갈리는 어휘 ㉑ attend·intend 등 8쌍",
+  "level": "중·고등 어휘",
+  "tags": [
+    "혼동 어휘",
+    "어휘",
+    "수능 어휘"
+  ],
+  "title": "혼동 어휘 워크북 PDF – attend intend, obtain retain, respond correspond, prohibit exhibit 차이와 연습문제 20문항",
+  "h1": "혼동 어휘 워크북 PDF – attend intend, conscience consciousness 차이와 연습문제 20문항",
+  "sub": "철자가 비슷한 동사 짝 + 철자가 비슷한 명사 짝 — 구별 요령 + 연습문제 + 정답·해설",
+  "desc": "attend/intend, obtain/retain, respond/correspond, prohibit/exhibit, physician/physicist, trail/trial, phase/phrase, conscience/consciousness 8쌍의 뜻 차이와 구별 요령, 모의고사 어휘 문항 형식의 연습문제 20문항과 정답·해설을 담은 수업용 혼동 어휘 워크북 PDF. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "혼동 어휘 워크북",
+    "혼동 어휘 pdf",
+    "attend intend 차이",
+    "obtain retain 차이",
+    "respond correspond 차이",
+    "prohibit exhibit 차이",
+    "physician physicist 차이",
+    "trail trial 차이",
+    "phase phrase 차이",
+    "conscience consciousness 차이"
+  ],
+  "pack_short": "A4 4쪽 · 8쌍 · 20문항",
+  "pack": [
+    "어휘 정리 1쪽 (헷갈리는 8쌍 · 뜻 · 예문 · 구별 요령)",
+    "연습문제 20문항: 알맞은 말 고르기 8 · 쓰임이 틀린 낱말 고치기 5 · 빈칸 채우기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "attend·intend, obtain·retain 처럼 철자가 비슷한 동사는 <b>'무엇을 하는가(가다·마음먹다, 얻다·지키다)'</b>로 가르고, physician·physicist 같은 명사 짝은 <b>문장 속 장면</b>을 떠올려 골라요.",
+  "sections": [
+    {
+      "h": "① 철자가 비슷한 동사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "attend",
+          "참석하다, 다니다",
+          {
+            "en": "All students must <b class=\"k\">attend</b> the meeting on Friday.",
+            "ko": "모든 학생은 금요일 회의에 참석해야 한다."
+          }
+        ],
+        [
+          "intend",
+          "~할 작정이다, 의도하다",
+          {
+            "en": "I <b class=\"k\">intend</b> to finish this book by Sunday.",
+            "ko": "나는 일요일까지 이 책을 끝낼 작정이다."
+          }
+        ],
+        [
+          "obtain",
+          "얻다, 획득하다",
+          {
+            "en": "You can <b class=\"k\">obtain</b> a ticket at the front desk.",
+            "ko": "안내 데스크에서 표를 얻을 수 있다."
+          }
+        ],
+        [
+          "retain",
+          "유지하다, 계속 지니다",
+          {
+            "en": "This cup helps <b class=\"k\">retain</b> heat for hours.",
+            "ko": "이 컵은 몇 시간 동안 열을 유지하도록 돕는다."
+          }
+        ],
+        [
+          "respond (to)",
+          "대답하다, 반응하다",
+          {
+            "en": "She didn't <b class=\"k\">respond</b> to my text.",
+            "ko": "그녀는 내 문자에 답하지 않았다."
+          }
+        ],
+        [
+          "correspond (with)",
+          "일치하다, 서신을 주고받다",
+          {
+            "en": "His story doesn't <b class=\"k\">correspond</b> with the facts.",
+            "ko": "그의 이야기는 사실과 일치하지 않는다."
+          }
+        ],
+        [
+          "prohibit",
+          "금지하다",
+          {
+            "en": "The rules <b class=\"k\">prohibit</b> eating in the library.",
+            "ko": "규칙은 도서관에서 음식 먹는 것을 금지한다."
+          }
+        ],
+        [
+          "exhibit",
+          "전시하다, (특징을) 보이다",
+          {
+            "en": "The museum will <b class=\"k\">exhibit</b> student paintings.",
+            "ko": "그 박물관은 학생 그림을 전시할 것이다."
+          }
+        ]
+      ],
+      "tips": [
+        "attend 참석하다(자리에 감) / intend 의도하다(마음먹음)",
+        "obtain 얻다(새로 손에 넣음) / retain 유지하다(가진 것을 지킴)",
+        "respond to 대답하다·반응하다 / correspond with 일치하다·서로 맞다",
+        "prohibit 금지하다(못 하게 함) / exhibit 전시하다(보이게 함)"
+      ]
+    },
+    {
+      "h": "② 철자가 비슷한 명사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "physician",
+          "(내과) 의사",
+          {
+            "en": "The <b class=\"k\">physician</b> checked my blood pressure.",
+            "ko": "그 의사는 내 혈압을 쟀다."
+          }
+        ],
+        [
+          "physicist",
+          "물리학자",
+          {
+            "en": "Einstein was a famous <b class=\"k\">physicist</b>.",
+            "ko": "아인슈타인은 유명한 물리학자였다."
+          }
+        ],
+        [
+          "trail",
+          "오솔길, 자국",
+          {
+            "en": "We followed a narrow <b class=\"k\">trail</b> up the hill.",
+            "ko": "우리는 좁은 오솔길을 따라 언덕을 올랐다."
+          }
+        ],
+        [
+          "trial",
+          "재판, 시험(시도)",
+          {
+            "en": "The new medicine is still in its <b class=\"k\">trial</b> stage.",
+            "ko": "그 신약은 아직 시험 단계에 있다."
+          }
+        ],
+        [
+          "phase",
+          "단계, 시기",
+          {
+            "en": "The project is now in its final <b class=\"k\">phase</b>.",
+            "ko": "그 프로젝트는 이제 마지막 단계에 있다."
+          }
+        ],
+        [
+          "phrase",
+          "구, 어구",
+          {
+            "en": "Write down every new <b class=\"k\">phrase</b> you learn today.",
+            "ko": "오늘 배우는 새 어구를 모두 적어 두어라."
+          }
+        ],
+        [
+          "conscience",
+          "양심",
+          {
+            "en": "My <b class=\"k\">conscience</b> told me to return the wallet.",
+            "ko": "양심이 나에게 지갑을 돌려주라고 말했다."
+          }
+        ],
+        [
+          "consciousness",
+          "의식",
+          {
+            "en": "He lost <b class=\"k\">consciousness</b> after the fall.",
+            "ko": "그는 넘어진 뒤 의식을 잃었다."
+          }
+        ]
+      ],
+      "tips": [
+        "physician 의사(병을 고침) / physicist 물리학자(물리를 연구함)",
+        "trail 오솔길·자국(따라가는 길) / trial 재판·시험(해 보는 것)",
+        "phase 단계(과정의 한 시기) / phrase 어구(단어 묶음)",
+        "conscience 양심(옳고 그름) / consciousness 의식(깨어 있음)"
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "I didn't (attend / intend) to hurt your feelings; it was an accident.",
+      "a": "<b>intend</b> — 상처 줄 '의도'가 없었음"
+    },
+    {
+      "q": "If you have a fever for days, you should see a (physician / physicist).",
+      "a": "<b>physician</b> — 병을 고치는 '의사'"
+    },
+    {
+      "q": "쓰임 고치기: After failing the test three times, he finally managed to <u>retain</u> a driver's license.",
+      "a": "<b>retain → obtain</b> — 처음으로 면허를 '얻다'"
+    },
+    {
+      "q": "쓰임 고치기: He found the wallet but kept it, and his <u>consciousness</u> bothered him for days.",
+      "a": "<b>consciousness → conscience</b> — 마음을 괴롭힌 것은 '양심'"
+    }
+  ],
+  "tip": "학생들이 가장 많이 틀리는 건 <b>obtain과 retain</b>이에요. obtain 은 <b>없던 것을 새로 얻는</b> 것, retain 은 <b>이미 가진 것을 계속 지니는</b> 것이에요. conscience(양심)와 consciousness(의식)도 <b>-ness 가 붙으면 의식</b>으로 기억하세요.",
+  "faq": [
+    {
+      "q": "attend와 intend는 어떻게 구별하나요?",
+      "a": "attend는 '참석하다, 다니다'(attend the meeting 회의에 참석하다), intend는 '~할 작정이다, 의도하다'(intend to finish 끝낼 작정이다)예요. intend 뒤에는 보통 to부정사가 와요."
+    },
+    {
+      "q": "conscience와 consciousness는 어떻게 구별하나요?",
+      "a": "conscience는 옳고 그름을 판단하는 '양심'(a guilty conscience 양심의 가책), consciousness는 깨어 있는 '의식'(lose consciousness 의식을 잃다)이에요."
+    },
+    {
+      "q": "워크북은 어떻게 받나요?",
+      "a": "자료실 페이지에서 카카오로 로그인한 뒤 [워크북 PDF 받기]를 누르면 카톡 '나와의 채팅'으로 A4 PDF를 보내 드려요. 문법 워크북 하루 1개, 어휘 워크북 하루 1개를 따로 받을 수 있어요."
+    }
+  ]
+}
