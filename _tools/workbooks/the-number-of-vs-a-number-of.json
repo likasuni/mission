@@ -1,0 +1,181 @@
+{
+  "no": 35,
+  "slug": "the-number-of-vs-a-number-of",
+  "stem": "the_number_of_vs_a_number_of",
+  "date": "2026-12-11",
+  "name": "the number of vs a number of",
+  "level": "중·고등 어법",
+  "tags": [
+    "수일치",
+    "명사",
+    "수량 표현"
+  ],
+  "title": "the number of vs a number of 차이 워크북 PDF – 단수·복수 동사 수일치, 연습문제 20문항",
+  "h1": "the number of vs a number of 차이 워크북 PDF – 수일치 구별과 연습문제 20문항",
+  "sub": "'~의 수'면 단수 동사, '많은 ~'이면 복수 동사 — a large number of, one of까지",
+  "desc": "the number of(~의 수, 단수 동사)와 a number of(많은 ~, 복수 동사)의 차이, a large number of, an amount of, one of + 복수명사 수일치까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "the number of a number of 차이",
+    "the number of 수일치",
+    "a number of 복수동사",
+    "수일치 문제 pdf",
+    "중학 영어 문법 워크북",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "<b>the number of</b> + 복수명사는 '~의 수'라서 <b>단수 동사</b>, <b>a number of</b> + 복수명사는 '많은 ~'(= many)이라서 <b>복수 동사</b>예요. 둘 다 of 뒤에는 복수명사가 와요.",
+  "sections": [
+    {
+      "h": "① the number of와 a number of는 어떻게 다른가요?",
+      "body": "주어의 중심이 '수(number)'인지 '사람·사물들'인지를 보면 동사가 정해져요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "the number of + 복수명사 + 단수동사",
+          "~의 수",
+          {
+            "en": "The number of students in my class <b class=\"k\">is</b> 28.",
+            "ko": "우리 반 학생 수는 28명이다."
+          }
+        ],
+        [
+          "a number of + 복수명사 + 복수동사",
+          "많은 ~ (= many)",
+          {
+            "en": "A number of students <b class=\"k\">are</b> absent today.",
+            "ko": "오늘 많은 학생들이 결석했다."
+          }
+        ],
+        [
+          "the number of + 현재완료",
+          "수가 ~해 왔다",
+          {
+            "en": "The number of visitors <b class=\"k\">has</b> increased.",
+            "ko": "방문객 수가 늘었다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 헷갈리는 짝 구별하기",
+      "body": "a large number of도 '많은 ~'이라 복수 동사예요. 셀 수 없는 명사에는 an amount of를 써요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "a large number of + 복수명사",
+          "아주 많은 ~ (복수동사)",
+          {
+            "en": "A large number of people <b class=\"k\">were</b> waiting.",
+            "ko": "아주 많은 사람들이 기다리고 있었다."
+          }
+        ],
+        [
+          "the number of ~ is rising / falling",
+          "수의 증가·감소",
+          {
+            "en": "The number of cars <b class=\"k\">is</b> decreasing.",
+            "ko": "자동차 수가 줄어들고 있다."
+          }
+        ],
+        [
+          "an amount of + 셀 수 없는 명사",
+          "양 (단수동사)",
+          {
+            "en": "A great amount of water <b class=\"k\">was</b> wasted.",
+            "ko": "많은 양의 물이 낭비되었다."
+          }
+        ],
+        [
+          "a number of = many",
+          "바꿔 쓰기",
+          {
+            "en": "<b class=\"k\">Many</b> books were sold. = <b class=\"k\">A number of</b> books were sold.",
+            "ko": "많은 책이 팔렸다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 비슷한 수일치 표현",
+      "body": "'~ 중 하나', '각각의'처럼 중심이 하나인 주어는 단수 동사예요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "one of + 복수명사 + 단수동사",
+          "~ 중 하나",
+          {
+            "en": "One of my friends <b class=\"k\">lives</b> in Busan.",
+            "ko": "내 친구들 중 한 명은 부산에 산다."
+          }
+        ],
+        [
+          "each / every + 단수명사",
+          "각각의 / 모든 (단수동사)",
+          {
+            "en": "Each student <b class=\"k\">has</b> a locker.",
+            "ko": "학생마다 사물함이 있다."
+          }
+        ],
+        [
+          "the percentage of ~",
+          "~의 비율 (단수동사)",
+          {
+            "en": "The percentage of students who walk to school <b class=\"k\">is</b> 40%.",
+            "ko": "걸어서 등교하는 학생의 비율은 40%이다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "The number of cars on this road (is / are) growing.",
+      "a": "<b>is</b> — 주어의 중심은 number(수)"
+    },
+    {
+      "q": "A number of students (has / have) joined the club.",
+      "a": "<b>have</b> — a number of = many"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: The number of smartphone users are increasing.",
+      "a": "<b>are → is</b> — the number of는 단수 동사"
+    },
+    {
+      "q": "(The / A) number of tourists visit Jeju every summer.",
+      "a": "<b>A</b> — 동사 visit가 복수형"
+    }
+  ],
+  "tip": "<b>of 뒤 복수명사를 보고 are를 고르는 실수</b>가 가장 많아요. the number of의 주어는 number예요. '~의 수가'로 해석되면 단수 동사예요.",
+  "faq": [
+    {
+      "q": "the number of와 a number of의 차이는 무엇인가요?",
+      "a": "the number of는 '~의 수'라서 단수 동사(is, has), a number of는 '많은 ~'(= many)이라서 복수 동사(are, have)를 써요. 둘 다 of 뒤에는 복수명사가 와요."
+    },
+    {
+      "q": "a number of 뒤에 단수명사를 써도 되나요?",
+      "a": "안 돼요. a number of와 the number of 뒤에는 항상 셀 수 있는 명사의 복수형이 와요. 셀 수 없는 명사의 양은 an amount of로 나타내요."
+    },
+    {
+      "q": "the number of vs a number of 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

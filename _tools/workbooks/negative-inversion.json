@@ -1,0 +1,181 @@
+{
+  "no": 36,
+  "slug": "negative-inversion",
+  "stem": "부정어_도치",
+  "date": "2026-12-11",
+  "name": "부정어 도치",
+  "level": "중·고등 어법",
+  "tags": [
+    "도치",
+    "부사",
+    "강조"
+  ],
+  "title": "부정어 도치 Never have I 워크북 PDF – Little, Seldom, Not until, Only 도치, 연습문제 20문항",
+  "h1": "부정어 도치 (Never have I ~) 워크북 PDF – 어순 바꾸기와 연습문제 20문항",
+  "sub": "부정어가 문장 맨 앞에 오면 '조동사 + 주어' 어순 — do/does/did 넣기와 Not until·Only 구문까지",
+  "desc": "Never, Rarely, Seldom, Little, Hardly 같은 부정어가 문장 맨 앞에 올 때의 도치 어순, 일반동사 문장의 do/does/did 도치, Not until·Only 도치까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "부정어 도치",
+    "Never have I 도치",
+    "Little did 도치",
+    "Not until 도치",
+    "도치 문제 pdf",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "<b>Never, Rarely, Seldom, Little, Hardly</b> 같은 부정어가 문장 맨 앞에 오면 <b>조동사(be·have·do) + 주어</b> 어순이 돼요. 일반동사 문장은 <b>do/does/did + 주어 + 동사원형</b>이에요.",
+  "sections": [
+    {
+      "h": "① 부정어 도치는 어떻게 만드나요?",
+      "body": "부정어를 맨 앞으로 보내고, 그 뒤를 의문문 어순처럼 '조동사 + 주어'로 바꿔요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "Never + have + 주어 + p.p.",
+          "결코 ~한 적 없다",
+          {
+            "en": "<b class=\"k\">Never have I</b> seen such a tall tree.",
+            "ko": "나는 그렇게 키 큰 나무를 본 적이 없다."
+          }
+        ],
+        [
+          "Rarely / Seldom + do + 주어 + 원형",
+          "좀처럼 ~ 않다",
+          {
+            "en": "<b class=\"k\">Seldom does he</b> eat breakfast.",
+            "ko": "그는 좀처럼 아침을 먹지 않는다."
+          }
+        ],
+        [
+          "Little + did + 주어 + 원형",
+          "전혀 ~ 않았다",
+          {
+            "en": "<b class=\"k\">Little did she</b> know about the plan.",
+            "ko": "그녀는 그 계획에 대해 전혀 몰랐다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 동사 종류별로 구별하기",
+      "body": "be동사·조동사는 그대로 앞으로, 일반동사는 do/does/did를 새로 넣어요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "부정어 + be + 주어",
+          "be동사 문장",
+          {
+            "en": "<b class=\"k\">Never was he</b> late for class.",
+            "ko": "그는 한 번도 수업에 늦은 적이 없었다."
+          }
+        ],
+        [
+          "부정어 + 조동사 + 주어 + 원형",
+          "will·can 등",
+          {
+            "en": "<b class=\"k\">Never will I</b> forget this day.",
+            "ko": "나는 결코 오늘을 잊지 않을 것이다."
+          }
+        ],
+        [
+          "부정어 + do/does/did + 주어 + 원형",
+          "일반동사 문장",
+          {
+            "en": "<b class=\"k\">Rarely do we</b> see snow here.",
+            "ko": "여기서는 눈을 보기가 드물다."
+          }
+        ],
+        [
+          "Hardly + had + 주어 + p.p. ~ when",
+          "~하자마자 …했다",
+          {
+            "en": "<b class=\"k\">Hardly had I</b> arrived when it began to rain.",
+            "ko": "내가 도착하자마자 비가 오기 시작했다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ Not until · Only 도치",
+      "body": "Not until ~과 Only ~ 덩어리 전체가 앞에 오고, 도치는 그 뒤 주절에서 일어나요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "Not until + 시점/절 + 조동사 + 주어",
+          "~하고 나서야 비로소",
+          {
+            "en": "Not until midnight <b class=\"k\">did he</b> finish his report.",
+            "ko": "자정이 되어서야 그는 보고서를 끝냈다."
+          }
+        ],
+        [
+          "Only + 부사(구·절) + 조동사 + 주어",
+          "오직 ~에야",
+          {
+            "en": "Only then <b class=\"k\">did I</b> understand her words.",
+            "ko": "그때서야 나는 그녀의 말을 이해했다."
+          }
+        ],
+        [
+          "부정어가 맨 앞이 아니면",
+          "도치하지 않음",
+          {
+            "en": "I have <b class=\"k\">never</b> seen such a tall tree.",
+            "ko": "나는 그렇게 키 큰 나무를 본 적이 없다."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "Never (I have / have I) heard such a funny story.",
+      "a": "<b>have I</b> — 부정어 맨 앞 → 조동사 + 주어"
+    },
+    {
+      "q": "Rarely (does she / she does) watch TV on weekdays.",
+      "a": "<b>does she</b> — 일반동사는 does + 주어 + 원형"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: Little did she knew about the surprise party.",
+      "a": "<b>knew → know</b> — did 뒤는 동사원형"
+    },
+    {
+      "q": "Not until he came home (I realized / did I realize) the truth.",
+      "a": "<b>did I realize</b> — Not until 덩어리 뒤 주절 도치"
+    }
+  ],
+  "tip": "<b>도치는 했는데 뒤 동사를 그대로 두는 실수(Little did she knew)</b>가 가장 많아요. did가 시제를 가져가면 뒤 동사는 원형이에요.",
+  "faq": [
+    {
+      "q": "부정어 도치는 언제 일어나나요?",
+      "a": "Never, Rarely, Seldom, Little, Hardly, Not until ~, Only ~ 같은 부정·제한의 말이 강조를 위해 문장 맨 앞에 올 때 일어나요. 이때 '조동사 + 주어' 어순이 돼요."
+    },
+    {
+      "q": "일반동사 문장은 어떻게 도치하나요?",
+      "a": "의문문을 만들 때처럼 do/does/did를 주어 앞에 넣고, 원래 동사는 원형으로 써요. 예: He rarely talks. → Rarely does he talk."
+    },
+    {
+      "q": "부정어 도치 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}
