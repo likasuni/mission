@@ -773,6 +773,14 @@ for p in POSTS:
     pts = f' [{p["points"]}점]' if p.get('points') == 3 else ''
     ans_s = post_ans(p)
     LASTMOD[url] = p.get('updated', p['date'])
+    # 전자책이 나중에 붙은 해설은 그 날짜로 (2026-12-10: 사이트맵 날짜가 첫 공개일에 묶여 구글이 바뀐 걸 모름)
+    _nv = NV.get(nv_key(k, post_no(p).replace('~', '-')))
+    if _nv and _nv.get('v'):
+        _ed = datetime.datetime.fromtimestamp(int(_nv['v']), datetime.timezone(datetime.timedelta(hours=9))).date().isoformat()
+        if LASTMOD[url] < _ed <= TODAY: LASTMOD[url] = _ed
+    # 회차 영어 페이지·회차 페이지는 그 회차 해설 중 가장 최근 날짜로
+    for _u in (subj_url(k, p['subj']), s_url(k)):
+        if LASTMOD.get(_u, '') < LASTMOD[url]: LASTMOD[_u] = LASTMOD[url]
     PUB[url] = p['date']
     # 검색 결과에 정답 번호는 내지 않음 (2026-11-27 원장님: 결과만 보고 떠나지 않게 — 정답은 페이지 안 표에)
     _ld = _re.sub('^' + _re.escape(nm) + '[은는]\\s*', '', p['lead'])
