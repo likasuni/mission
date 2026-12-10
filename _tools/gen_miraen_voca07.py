@@ -1,7 +1,7 @@
 # 교실일지 07 미래엔영어 파워보카 (2026-12-10) — 홈페이지 글 생성
 IMG = 'https://data.likasuni.com/img/cocos/2026-12-miraen-voca-{}.jpg'
-SUMMARY = '미래엔영어 반은 파워보카 2에서 단어 하나를 문장 두 개로 쓰고, 선생님이 철자와 빠진 말을 바로 고친 뒤 리딩 교재에서는 배운 문법으로 이야기를 요약합니다.'
-TITLE = '분당 초등 영어학원 미래엔영어 파워보카｜단어 하나를 문장 두 개로, 철자와 빠진 말까지 고칩니다 (이매동 코코스학원)'
+SUMMARY = '미래엔영어 반은 단어 교재에서 단어 하나를 문장 두 개로 쓰고, 리딩 교재에서는 배운 문법으로 이야기를 요약합니다. 채점하며 철자와 빠진 말을 바로 고칩니다.'
+TITLE = '분당 초등 영어학원 미래엔영어｜초등 영어 문장 쓰기, 단어도 문법도 문장으로 씁니다 (이매동 코코스학원)'
 LABELS = '미래엔영어,이매동 초등영어학원,코코스 교실일지'
 H2 = '<h2 style="font-size:22px;font-weight:800;color:#1f3a8a;border-bottom:2px solid #dbe3f5;padding-bottom:6px;margin:30px 0 12px;">{}</h2>'
 BOX = 'box-sizing:border-box;overflow:hidden;width:100%;max-width:100%;'
@@ -18,7 +18,7 @@ R = lambda t: f'<span style="color:#d6336c;font-weight:700;">{t}</span>'
 parts = [
  f'<div style="{BOX}font-family:\'Pretendard\',\'Malgun Gothic\',\'Apple SD Gothic Neo\',sans-serif;color:#222;line-height:1.85;font-size:17px;word-break:keep-all;">',
  f'<p class="cocos-summary" style="margin:0 0 14px;font-weight:800;color:#1B2A4A;">{SUMMARY}</p>',
- f'<div style="{BOX}margin:0 0 16px;text-align:center;"><img src="{IMG.format("thumb")}" alt="미래엔영어 파워보카 단어 하나를 문장 두 개로" style="max-width:100%;width:480px;height:auto;border-radius:12px;"></div>',
+ f'<div style="{BOX}margin:0 0 16px;text-align:center;"><img src="{IMG.format("thumb2")}" alt="미래엔영어 초등 영어 문장 쓰기 단어도 문법도 문장으로" style="max-width:100%;width:480px;height:auto;border-radius:12px;"></div>',
  '<p style="font-size:14px;font-weight:800;color:#2563eb;margin:0 0 6px;">코코스 교실일지 07</p>',
  '<p>안녕하세요, 분당 이매동 코코스학원 리카수니 원장입니다. 교실일지 06에서는 미래엔영어 반의 구미데이·스위트데이를 보여 드렸습니다. 오늘은 다시 공부 이야기로, 미래엔영어 반 아이들이 쓴 <b>단어 교재 네 쪽과 리딩 교재 세 쪽</b>을 채점한 그대로 보여 드립니다.</p>',
  fig('cover', '미래엔 파워보카 초등 2단계 레벨 2 표지', '미래엔 Power VOCA 초등 2단계 Level 2 (60일 완성)'),
