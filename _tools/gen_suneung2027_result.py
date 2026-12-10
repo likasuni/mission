@@ -18,6 +18,7 @@ parts = [
  f'<div style="{B}font-family:\'Pretendard\',\'Malgun Gothic\',\'Apple SD Gothic Neo\',sans-serif;color:#222;line-height:1.85;font-size:17px;word-break:keep-all;">',
  f'<p class="cocos-summary" style="margin:0 0 14px;font-weight:800;color:#1B2A4A;">{SUMMARY}</p>',
  f'<div style="{B}margin:0 0 16px;text-align:center;"><img src="https://data.likasuni.com/img/cocos/2026-12-suneung2027-result-thumb.jpg" alt="2027학년도 수능 채점 결과 영어 1등급 9.76%" style="max-width:100%;width:480px;height:auto;border-radius:12px;"></div>',
+ f'<div style="{B}background:#fffbe6;border:2px dashed #e6c200;border-radius:10px;padding:12px 16px;margin:0 0 16px;font-size:16px;">📄 12월 11일 성적표를 받았다면 → <a href="https://www.likasuni.com/2026/12/2027.html" target="_blank" rel="noopener" style="color:#1f3a8a;font-weight:800;">2027 수능 성적표 보는 법 (표준점수·백분위·등급)</a></div>',
  '<p>안녕하세요, 분당 이매동 코코스학원 리카수니 원장입니다. 12월 10일(목) 한국교육과정평가원이 2027학년도 수능 채점 결과를 발표했고, 수험생은 12월 11일(금) 성적통지표를 받습니다. 발표 수치를 영역별로 정리했습니다. 숫자는 평가원 발표를 전한 기사들끼리 서로 맞춰 본 것만 실었습니다.</p>',
  f'<div style="{B}background:#1f3a8a;color:#fff;border-radius:12px;padding:18px 20px;margin:22px 0;"><div style="font-size:19px;font-weight:800;margin-bottom:6px;">한 줄로 보면</div><div style="{B}">영어는 지난해보다 쉬워져 1등급이 3배 넘게 늘었고, 국어는 최고점이 내려갔습니다. 수학은 최고점이 그대로이면서 만점자가 줄어 정시에서 차이를 만드는 영역이 됐습니다.</div></div>',
  H2.format('1. 영역별 한눈에 보기'),
