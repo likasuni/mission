@@ -1,0 +1,66 @@
+{
+  "slug": "leave-prompt-cost-inanimate-subject",
+  "stem": "번역_물주구문2_leave_prompt_cost",
+  "date": "2026-12-11",
+  "kind": "tech",
+  "no": 7,
+  "name": "물주구문 ② leave·prompt·cost",
+  "level": "중·고등 해석",
+  "tags": ["물주구문", "무생물 주어", "leave·prompt·cost"],
+  "title": "leave 물주구문 해석 – '남기다' 대신 '~로 인해 ~하게 되었다' · prompt·cost·keep A from 무생물 주어 번역",
+  "h1": "물주구문 ② 번역 – The storm left them homeless는 '폭풍으로 그들이 집을 잃었다'",
+  "sub": "사물이 주어인 leave·prompt·cost·keep·lead는 주어를 '~ 때문에, ~하자'로 풀고 목적어를 우리말 주어로",
+  "desc": "무생물 주어 leave·prompt·cost를 '남기다·촉구하다·비용이 들다'로 직역하면 어색해요. 사물 주어를 '~ 때문에, ~하자, ~ 덕분에'로 풀고 목적어를 우리말 주어로 바꾸는 번역법과 keep A from ~ing, lead A to V, drive A to 같은 물주구문 동사 10개, 직접 번역해 보기 4문제를 정리했어요. 표현마다 복사 버튼이 있어요.",
+  "keywords": ["leave 물주구문", "물주구문 해석", "무생물 주어 번역", "prompt 해석", "prompt A to V 뜻", "cost A B 해석", "keep A from ~ing 해석", "lead A to V 뜻"],
+  "one": "사물이 주어인 leave·prompt·cost는 동사 뜻을 그대로 살리지 말고 <b>주어 → '~ 때문에, ~하자, ~ 덕분에'</b>, <b>목적어 → 우리말 주어</b>로 바꿔요. The storm left them homeless는 <b>'폭풍으로 그들이 집을 잃었다'</b>예요.",
+  "memo": "물주구문 leave·prompt·cost: 사물 주어 → '~ 때문에/~하자', 목적어 → 우리말 주어 (left them homeless → 그들이 집을 잃었다)",
+  "sections": [
+    {
+      "h": "① 직역과 자연스러운 번역 비교",
+      "body": "동사 뜻을 사전 그대로 옮기면 사물이 사람에게 무언가를 시킨 것처럼 들려요. 주어를 이유·계기로 바꿔 보세요.",
+      "head": ["영어 문장", "어색한 직역", "자연스러운 번역"],
+      "rows": [
+        ["The flood left 200 families homeless.", {"bad": "홍수는 200가구를 집 없는 상태로 남겼다"}, "홍수로 200가구가 집을 잃었다."],
+        ["The loud noise prompted us to close the window.", {"bad": "큰 소음은 우리가 창문을 닫도록 촉구했다"}, "소음이 너무 커서 우리는 창문을 닫았다."],
+        ["One careless mistake cost the team the game.", {"bad": "한 번의 부주의한 실수가 그 팀에게 경기를 비용으로 치르게 했다"}, "실수 한 번 때문에 그 팀은 경기에서 졌다."],
+        ["Heavy snow kept the students from going to school.", {"bad": "폭설은 학생들을 학교에 가는 것으로부터 막았다"}, "눈이 많이 와서 학생들은 학교에 가지 못했다."]
+      ]
+    },
+    {
+      "h": "② 동사마다 주어를 푸는 말",
+      "body": "주어를 어떤 말로 풀지는 동사가 알려 줘요. 나쁜 결과면 '~ 때문에', 좋은 결과면 '~ 덕분에'예요.",
+      "head": ["형태", "주어를 이렇게", "예문"],
+      "rows": [
+        ["leave A + 형용사", "~로 (A가 ~하게 되었다)", {"en": "The long walk left me exhausted.", "ko": "오래 걸었더니 녹초가 됐다."}],
+        ["prompt A to V", "~하자, ~을 계기로 (A가 ~했다)", {"en": "Rising prices prompted many families to eat out less.", "ko": "물가가 오르자 외식을 줄이는 가정이 많아졌다."}],
+        ["cost A B", "~ 때문에 (A가 B를 잃었다)", {"en": "Lying cost him his best friend.", "ko": "거짓말 때문에 그는 가장 친한 친구를 잃었다."}],
+        ["keep A from ~ing", "~ 때문에 (A가 ~하지 못했다)", {"en": "A bad cold kept her from singing.", "ko": "감기가 심해서 그녀는 노래를 부르지 못했다."}]
+      ]
+    }
+  ],
+  "exprs_h": "③ 물주구문으로 자주 나오는 동사",
+  "exprs": [
+    {"en": "leave A + 형용사", "ko": "(주어)로 A가 ~하게 되다", "ex": "The earthquake left the town without power.", "ex_ko": "지진으로 마을 전체가 정전되었다."},
+    {"en": "leave A with B", "ko": "(주어) 때문에 A에게 B가 남다", "ex": "The accident left him with a scar on his arm.", "ex_ko": "그 사고로 그의 팔에 흉터가 남았다."},
+    {"en": "prompt A to V", "ko": "(주어)를 계기로 A가 ~하다", "ex": "The news prompted many people to donate money.", "ex_ko": "그 소식을 듣고 많은 사람이 성금을 냈다."},
+    {"en": "cost A B", "ko": "(주어) 때문에 A가 B를 잃다", "ex": "The scandal cost the mayor his job.", "ex_ko": "그 추문으로 시장은 자리에서 물러났다."},
+    {"en": "keep A from ~ing", "ko": "(주어) 때문에 A가 ~하지 못하다", "ex": "Fear kept him from asking questions in class.", "ex_ko": "그는 겁이 나서 수업 시간에 질문을 못 했다."},
+    {"en": "lead A to V", "ko": "(주어) 때문에 A가 ~하게 되다", "ex": "Low pay led many nurses to quit.", "ex_ko": "임금이 낮아서 그만두는 간호사가 많았다."},
+    {"en": "drive A to ~", "ko": "(주어)가 계속되자 A가 ~에 이르다", "ex": "Endless homework drove him to tears.", "ex_ko": "숙제가 끝도 없자 그는 결국 울음을 터뜨렸다."},
+    {"en": "make A + 형용사", "ko": "(주어)에 A가 ~해지다", "ex": "The sad ending made everyone quiet.", "ex_ko": "슬픈 결말에 모두 말이 없어졌다."},
+    {"en": "save A B", "ko": "(주어) 덕분에 A가 B를 아끼다", "ex": "The new subway line saves me thirty minutes a day.", "ex_ko": "새 지하철 노선 덕분에 하루 30분이 줄었다."},
+    {"en": "bring about ~", "ko": "(주어) 때문에 ~이 생기다", "ex": "The internet brought about big changes in shopping.", "ex_ko": "인터넷이 나오면서 쇼핑 방식이 크게 바뀌었다."}
+  ],
+  "practice": [
+    {"q": "The fire left the family homeless.", "a": "화재로 그 가족은 집을 잃었다."},
+    {"q": "A sudden storm prompted the school to cancel the field trip.", "a": "갑자기 폭풍이 불어서 학교는 현장 학습을 취소했다."},
+    {"q": "His knee injury cost him a place on the national team.", "a": "무릎 부상 때문에 그는 국가대표 자리를 놓쳤다."},
+    {"q": "The heavy rain kept us from playing soccer.", "a": "비가 많이 와서 우리는 축구를 하지 못했다."}
+  ],
+  "tip": "leave를 '남기다·떠나다', prompt를 '촉구하다'로 먼저 떠올리면 해석이 꼬여요. <b>사람이 아닌 주어 + 사람 목적어</b>가 보이면 일단 주어 뒤에 '~ 때문에(덕분에)'를 붙이고 목적어부터 우리말 주어로 읽어 보세요. 좋은 결과인지 나쁜 결과인지에 따라 '덕분에'와 '때문에'를 골라요.",
+  "faq": [
+    {"q": "leave는 원래 '떠나다·남기다' 아닌가요?", "a": "leave + 목적어 + 형용사(구)는 '목적어를 ~한 상태로 만들어 놓다'라는 5형식이에요. 사물이 주어면 '(주어)로 목적어가 ~하게 되었다'로 옮기는 게 자연스러워요."},
+    {"q": "cost A B는 돈 이야기만 하나요?", "a": "아니에요. B 자리에 일자리·경기·친구처럼 잃은 것이 오면 '(주어) 때문에 A가 B를 잃었다'로 옮겨요. 돈이 오면 'A가 B만큼 쓰게 되었다'예요."},
+    {"q": "prompt와 lead는 어떻게 다른가요?", "a": "prompt는 어떤 일이 계기가 되어 바로 행동하게 될 때, lead는 원인이 되어 결과로 이어질 때 주로 써요. 우리말로는 prompt '~하자, ~을 계기로', lead '~ 때문에 ~하게 되다'가 잘 맞아요."}
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "diagnosed-infected-health-expressions",
+  "stem": "번역_의료건강_diagnosed_infected",
+  "date": "2026-12-11",
+  "kind": "topic",
+  "no": 8,
+  "name": "의료·건강 표현 (be diagnosed with·be linked to)",
+  "level": "중·고등 해석",
+  "tags": ["의료·건강", "감염병", "be diagnosed with"],
+  "title": "be diagnosed with 뜻 – '진단되다' 대신 '~ 진단을 받다' · be linked to·contract·over the counter 의료 표현 해석",
+  "h1": "의료·건강 번역 표현 – be diagnosed with는 '~ 진단을 받다', be linked to는 '~와 관련이 있다'",
+  "sub": "be diagnosed with·contract·be at higher risk of·side effects·over the counter — 건강 기사와 지문에 자주 나오는 표현을 자연스럽게",
+  "desc": "be diagnosed with를 '~로 진단되다', contract를 '계약하다'로 옮기면 뜻이 어색하거나 틀려요. 의료·건강 지문에 자주 나오는 be diagnosed with, be infected with, contract, be at higher risk of, be linked to, side effects, over the counter, cut down on 같은 표현 10개를 자연스러운 번역과 함께 정리하고 직접 번역해 보기 4문제를 실었어요. 표현마다 복사 버튼이 있어요.",
+  "keywords": ["be diagnosed with 뜻", "be linked to 해석", "contract 질병 뜻", "over the counter 뜻", "be at risk of 해석", "side effects 뜻", "의료 영어 표현", "건강 기사 번역"],
+  "one": "be diagnosed with는 <b>'~ 진단을 받다'</b>, contract는 병 앞에서 <b>'(병에) 걸리다'</b>, be linked to는 <b>'~와 관련이 있다'</b>예요. 연구 결과 문장은 '원인이다'로 단정하지 말고 <b>'관련이 있다, 위험이 높다'</b>로 옮겨요.",
+  "memo": "의료·건강 표현: be diagnosed with → '~ 진단을 받다', contract (병) → '걸리다' ('계약하다' X), be linked to → '~와 관련이 있다'",
+  "sections": [
+    {
+      "h": "① 직역과 자연스러운 번역 비교",
+      "body": "의료 표현은 우리말 병원·뉴스에서 쓰는 말로 바꿔야 자연스러워요. contract처럼 다른 뜻으로 오해하기 쉬운 단어도 있어요.",
+      "head": ["영어 문장", "어색한 직역", "자연스러운 번역"],
+      "rows": [
+        ["She was diagnosed with asthma at age ten.", {"bad": "그녀는 열 살 때 천식으로 진단되었다"}, "그녀는 열 살 때 천식 진단을 받았다."],
+        ["Three workers contracted the virus at the farm.", {"bad": "노동자 세 명이 농장에서 바이러스를 계약했다"}, "농장에서 일하던 세 명이 바이러스에 감염되었다."],
+        ["Too much sugar is linked to heart disease.", {"bad": "너무 많은 설탕은 심장병에 연결되어 있다"}, "설탕을 지나치게 먹는 것은 심장병과 관련이 있다."],
+        ["This medicine is sold over the counter.", {"bad": "이 약은 계산대 너머로 팔린다"}, "이 약은 처방전 없이 살 수 있다."]
+      ]
+    },
+    {
+      "h": "② 감염병과 비감염병 동사 구분",
+      "body": "병의 종류에 따라 어울리는 동사가 달라요. 옮길 때도 '감염되다'와 '걸리다·생기다'를 나눠 쓰면 정확해요.",
+      "head": ["형태", "이렇게 옮겨요", "예문"],
+      "rows": [
+        ["be infected with ~ / contract ~", "(전염병에) 감염되다, 걸리다", {"en": "Many children were infected with the flu last winter.", "ko": "지난겨울 독감에 걸린 아이가 많았다."}],
+        ["catch ~", "(감기 같은 가벼운 병에) 걸리다", {"en": "I caught a cold on the school trip.", "ko": "수학여행에서 감기에 걸렸다."}],
+        ["develop ~", "(비전염병이) 생기다, 발병하다", {"en": "He developed diabetes in his fifties.", "ko": "그는 50대에 당뇨병이 생겼다."}]
+      ]
+    }
+  ],
+  "exprs_h": "③ 의료·건강 표현 모음",
+  "exprs": [
+    {"en": "be diagnosed with ~", "ko": "~ 진단을 받다", "ex": "My grandfather was diagnosed with cancer last year.", "ex_ko": "할아버지는 작년에 암 진단을 받으셨다."},
+    {"en": "be infected with ~", "ko": "(전염병에) 감염되다", "ex": "About fifty people were infected with the new virus.", "ex_ko": "약 50명이 새 바이러스에 감염되었다."},
+    {"en": "contract ~ (병)", "v": "contract", "ko": "(병에) 걸리다, 감염되다", "ex": "Travelers can contract malaria from mosquito bites.", "ex_ko": "여행객은 모기에 물려 말라리아에 걸릴 수 있다."},
+    {"en": "spread from person to person", "ko": "사람 간에 전염되다", "ex": "So far, the disease has not spread from person to person.", "ex_ko": "지금까지 이 병이 사람 간에 옮은 사례는 없다."},
+    {"en": "be at higher risk of ~", "ko": "~할 위험이 더 높다", "ex": "Older people are at higher risk of falling.", "ex_ko": "노인은 넘어질 위험이 더 크다."},
+    {"en": "be linked to ~", "ko": "~와 관련이 있다", "ex": "Poor sleep is linked to weight gain.", "ex_ko": "수면 부족은 체중 증가와 관련이 있다."},
+    {"en": "side effects", "ko": "부작용", "ex": "The new drug has few side effects.", "ex_ko": "이 신약은 부작용이 거의 없다."},
+    {"en": "over the counter", "ko": "처방전 없이 (약국에서)", "ex": "You can buy this pain reliever over the counter.", "ex_ko": "이 진통제는 처방전 없이 살 수 있다."},
+    {"en": "cut down on ~", "ko": "~을 줄이다", "ex": "The doctor told me to cut down on salty food.", "ex_ko": "의사는 짠 음식을 줄이라고 했다."},
+    {"en": "a medical breakthrough", "ko": "의학계의 획기적인 성과", "ex": "The new vaccine was hailed as a medical breakthrough.", "ex_ko": "새 백신은 의학계의 획기적인 성과라는 평가를 받았다."}
+  ],
+  "practice": [
+    {"q": "He was diagnosed with a rare disease at the age of five.", "a": "그는 다섯 살 때 희귀병 진단을 받았다."},
+    {"q": "Eating too much fast food is linked to obesity.", "a": "패스트푸드를 많이 먹는 것은 비만과 관련이 있다."},
+    {"q": "Children are at higher risk of catching the flu.", "a": "아이들은 독감에 걸릴 위험이 더 높다."},
+    {"q": "Some cold medicines are available over the counter.", "a": "감기약 중에는 처방전 없이 살 수 있는 것도 있다."}
+  ],
+  "tip": "contract를 보면 '계약하다'부터 떠올리는 학생이 많아요. <b>뒤에 병 이름(virus, disease, malaria)이 오면 '걸리다'</b>예요. 또 be linked to는 '원인이다'가 아니라 '관련이 있다'라서, 연구 결과 문장을 '~ 때문에 생긴다'로 단정해 옮기면 지나친 번역이 돼요.",
+  "faq": [
+    {"q": "be diagnosed with를 '~로 진단되다'로 쓰면 틀린가요?", "a": "뜻은 통하지만 우리말에서는 '~ 진단을 받다'가 훨씬 자연스러워요. 주어가 사람이니 사람이 진단을 받은 것으로 옮겨요."},
+    {"q": "be linked to와 cause는 어떻게 다른가요?", "a": "cause는 '~을 일으키다(원인)'이고, be linked to는 '~와 관련이 있다(연관)'예요. 연구 기사에서 둘을 섞어 옮기면 내용이 과장돼요."},
+    {"q": "over the counter는 왜 '처방전 없이'인가요?", "a": "약국 계산대에서 바로 살 수 있다는 뜻이라서 '처방전 없이 살 수 있는(일반의약품)'으로 옮겨요. 반대말은 by prescription(처방전이 있어야)이에요."}
+  ]
+}
