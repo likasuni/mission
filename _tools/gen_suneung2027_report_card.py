@@ -4,14 +4,15 @@
 import re
 SP = 'blog_queue/_tpl_likasuni_schedule.html'  # 리카수니 2026/09 일정 총정리 글 원문
 tpl = open(SP).read()
-STYLE = tpl[tpl.index('<style>'):tpl.index('</style>') + 8]
+STYLE = tpl[tpl.index('<style>'):tpl.index('</style>') + 8].replace('max-width:720px;', 'max-width:none;')  # 블로그 목차 상자와 넓이 맞춤 (2026-12-11 원장님)
+STYLE = STYLE.replace('</style>', '.cp-h2-num::before{content:attr(data-n)}</style>')  # 번호를 글자가 아닌 그림으로 → 블로그 목차에 '5. 5…'처럼 두 번 안 나옴
 AD = tpl[tpl.index('<div class="cp-ad-slot">'):tpl.index('</div>', tpl.index('<div class="cp-ad-slot">')) + 6]
 TITLE = '2027 수능 성적표 보는 법｜표준점수·백분위·등급 뜻과 등급컷으로 내 위치 읽기'
 LABELS = '수능,시험일정'
 DESC = '2027 수능 성적표에 나오는 표준점수·백분위·등급의 뜻과, 국어 130점·수학 127점·영어 원점수 90점 1등급 컷으로 내 위치를 읽는 법을 정리했습니다.'
 row = lambda a, b: f'<div class="cp-feature-row"><div class="cp-feature-label">{a}</div><div class="cp-feature-text">{b}</div></div>'
 fbox = lambda rows: '<div class="cp-feature-box">' + ''.join(row(a, b) for a, b in rows) + '</div>'
-h2 = lambda n, t: f'<h2 class="cp-h2"><span class="cp-h2-num">{n}</span>{t}</h2>'
+h2 = lambda n, t: f'<h2 class="cp-h2"><span class="cp-h2-num" data-n="{n}"></span>{t}</h2>'
 q = lambda a, b: f'<div class="cp-stage"><b class="s">Q. {a}</b><br>{b}</div>'
 CARD = lambda n, alt: f'<div class="cp-thumb-box"><img src="https://data.likasuni.com/img/cocos/2026-12-suneung2027-report-card-{n}.jpg" alt="{alt}" loading="lazy"></div>'
 COCOS = 'https://www.cocosedu.co.kr/2026/12/2027-1-976-130-127.html'
