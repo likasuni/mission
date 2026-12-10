@@ -1219,6 +1219,39 @@ page('/news/', '학원 소식 – 이매동 코코스학원 시험 대비 · 수
      + (f'<div class="card"><ul class="nw-list">{"".join(news_line(m) for m in NEWS)}</ul></div>' if NEWS else '<div class="card"><p class="muted">곧 첫 소식이 올라와요.</p></div>'),
      [('/', '홈'), ('/naesin/', '코코스학원'), ('/news/', '학원 소식')], '/news/')
 
+
+# ---------- 수능·입시 소식 칸 (2026-12-11 원장님: 글은 리카수니 블로그 '입시소식' 라벨, 첫 화면엔 최근 글 목록만) ----------
+IPSI_LABEL = '입시소식'
+IPSI_FEED = 'https://www.likasuni.com/feeds/posts/default/-/' + urllib.parse.quote(IPSI_LABEL) + '?alt=json&max-results=10'
+def ipsi_items():
+    cache = os.path.join(ROOT, '_tools', 'ipsi_news.json')
+    items = None
+    try:
+        import urllib.request
+        d = json.load(urllib.request.urlopen(urllib.request.Request(IPSI_FEED, headers={'User-Agent': 'Mozilla/5.0'}), timeout=15))
+        items = [{'title': x['title']['$t'], 'date': x['published']['$t'][:10],
+                  'url': next(l['href'] for l in x['link'] if l['rel'] == 'alternate')} for x in d['feed'].get('entry', [])]
+        json.dump(items, open(cache, 'w'), ensure_ascii=False, indent=1)
+    except Exception as ex:  # 블로그를 못 읽으면 지난번 목록으로
+        print('수능·입시 소식: 블로그 읽기 실패, 저장된 목록 사용 -', ex)
+        items = json.load(open(cache)) if os.path.exists(cache) else []
+    extra = os.path.join(ROOT, '_tools', 'ipsi_extra.json')  # 학원 홈페이지 등 블로그 밖 글 (손으로 추가)
+    if os.path.exists(extra): items = items + json.load(open(extra))
+    seen, out = set(), []
+    for it in sorted(items, key=lambda x: x['date'], reverse=True):
+        if it['url'] not in seen: seen.add(it['url']); out.append(it)
+    return out[:5]
+def home_ipsi():
+    its = ipsi_items()
+    if not its: return ''
+    li = ''.join(f'<li><a href="{e(it["url"])}"><span class="ip-d">{int(it["date"][5:7])}/{int(it["date"][8:10])}</span><b>{e(it["title"])}</b></a></li>' for it in its)
+    more = 'https://www.likasuni.com/search/label/' + urllib.parse.quote(IPSI_LABEL)
+    return ('<style>.ip-list{list-style:none;margin:0;padding:0}.ip-list li{border-bottom:1px solid var(--line)}.ip-list li:last-child{border-bottom:0}'
+            '.ip-list a{display:flex;gap:12px;align-items:baseline;padding:10px 2px;color:inherit;text-decoration:none}.ip-list a:hover b{text-decoration:underline}'
+            '.ip-d{flex:0 0 auto;font-size:.8rem;font-weight:700;color:#0074b5;min-width:34px}.ip-list b{font-weight:600;line-height:1.45}'
+            '.ip-more{margin:8px 0 0;text-align:right;font-size:.88rem}</style>'
+            '<section class="card bx" id="ipsi"><h2 class="bx-h">수능·입시 소식<small>평가원·교육청·대교협 발표 기준</small></h2><div class="bx-b">'
+            f'<ul class="ip-list">{li}</ul><p class="ip-more"><a href="{more}">수능·입시 소식 전체 보기 →</a></p></div></section>\n')
 # ---------- 원장님 노트 (_tools/memos/<slug>.json → /memo/<slug>/) ----------
 # 원장님이 채팅으로 준 분석노트 메모를 Claude 가 JSON 으로 정리. date 가 미래면 그날 공개 (해설과 같게)
 # 원장님이 쓴 설명은 그대로, Claude 가 덧붙인 예문·확인 문제는 'Claude 추가' 표시
@@ -1451,7 +1484,7 @@ body = f'''{HB_CSS}<section class="hband"><div class="hb-t"><p class="hb-chips">
 <li><b>끄기</b>: '알림 켜짐' 버튼을 다시 누르면 꺼져요.</li>
 <li><b>알림이 안 오면</b>: 휴대폰·브라우저 설정에서 data.likasuni.com 알림이 '허용'인지 확인해 주세요.</li>
 </ol></details>
-<section class="card bx"><h2 class="bx-h">최근 영어 모의고사</h2><div class="bx-b"><div class="chips chip-grid">''' + ''.join(
+''' + home_ipsi() + '''<section class="card bx"><h2 class="bx-h">최근 영어 모의고사</h2><div class="bx-b"><div class="chips chip-grid">''' + ''.join(
     f'<a class="chip" href="{subj_url(k, "영어")}">{e(s_name(k))}</a>' for k in sorted(en_sess, key=lambda k: (-s_year(k), -k[3], k[1]))[:6]) + '''</div>
 <p class="hm-links"><a href="/english/"><b>분석노트</b> ''' + f'{note_files}개' + '''</a><a href="/variants/"><b>변형문제</b> ''' + f'{len(var_sess)}회차' + '''</a><a href="/words/"><b>단어</b> ''' + f'{len(SEQ)}회차' + '''</a><a href="/books/"><b>부교재</b> {NBOOKS}권</a><a href="/exams/"><b>전과목 기출</b> 국어·수학·탐구</a></p></div></section>''' + f'''
 <!--WBHOME-->
