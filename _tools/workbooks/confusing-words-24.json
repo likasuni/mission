@@ -1,0 +1,233 @@
+{
+  "no": 124,
+  "cat": "vocab",
+  "slug": "confusing-words-24",
+  "stem": "어휘_헷갈리는_어휘_24",
+  "date": "2026-12-11",
+  "name": "헷갈리는 어휘 ㉔ adverse·averse 등 8쌍",
+  "level": "중·고등 어휘",
+  "tags": [
+    "혼동 어휘",
+    "어휘",
+    "수능 어휘"
+  ],
+  "title": "혼동 어휘 워크북 PDF – adverse averse, ingenious ingenuous, luxurious luxuriant, uninterested disinterested 차이와 연습문제 20문항",
+  "h1": "혼동 어휘 워크북 PDF – adverse averse, mandatory optional 차이와 연습문제 20문항",
+  "sub": "철자가 비슷한 형용사 짝 + 뜻이 반대인 형용사 짝 — 구별 요령 + 연습문제 + 정답·해설",
+  "desc": "adverse/averse, ingenious/ingenuous, luxurious/luxuriant, uninterested/disinterested, mandatory/optional, innocent/guilty, frequent/rare, vivid/dull 8쌍의 뜻 차이와 구별 요령, 모의고사 어휘 문항 형식의 연습문제 20문항과 정답·해설을 담은 수업용 혼동 어휘 워크북 PDF. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "혼동 어휘 워크북",
+    "혼동 어휘 pdf",
+    "adverse averse 차이",
+    "ingenious ingenuous 차이",
+    "luxurious luxuriant 차이",
+    "uninterested disinterested 차이",
+    "mandatory optional 뜻",
+    "innocent guilty 뜻",
+    "frequent rare 뜻",
+    "vivid dull 뜻"
+  ],
+  "pack_short": "A4 4쪽 · 8쌍 · 20문항",
+  "pack": [
+    "어휘 정리 1쪽 (헷갈리는 8쌍 · 뜻 · 예문 · 구별 요령)",
+    "연습문제 20문항: 알맞은 말 고르기 8 · 쓰임이 틀린 낱말 고치기 5 · 빈칸 채우기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "adverse·averse 처럼 철자가 비슷한 형용사는 <b>꾸미는 대상이 상황인가, 사람의 마음인가</b>로 가르고, 반대말 짝은 <b>문장의 결과(꼭 해야 한다·안 해도 된다, 자주·드물게)</b>로 골라요.",
+  "sections": [
+    {
+      "h": "① 철자가 비슷한 형용사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "adverse",
+          "불리한, 해로운",
+          {
+            "en": "The medicine had no <b class=\"k\">adverse</b> effects.",
+            "ko": "그 약은 해로운 부작용이 없었다."
+          }
+        ],
+        [
+          "averse (to)",
+          "싫어하는, 꺼리는",
+          {
+            "en": "My brother is <b class=\"k\">averse</b> to early mornings.",
+            "ko": "내 남동생은 이른 아침을 싫어한다."
+          }
+        ],
+        [
+          "ingenious",
+          "기발한, 독창적인",
+          {
+            "en": "She had an <b class=\"k\">ingenious</b> idea.",
+            "ko": "그녀에게 기발한 생각이 있었다."
+          }
+        ],
+        [
+          "ingenuous",
+          "순진한, 솔직한",
+          {
+            "en": "He has an <b class=\"k\">ingenuous</b> smile.",
+            "ko": "그는 순진한 미소를 지닌다."
+          }
+        ],
+        [
+          "luxurious",
+          "호화로운, 사치스러운",
+          {
+            "en": "They stayed in a <b class=\"k\">luxurious</b> hotel by the sea.",
+            "ko": "그들은 바닷가의 호화로운 호텔에 묵었다."
+          }
+        ],
+        [
+          "luxuriant",
+          "(식물이) 무성한, 풍성한",
+          {
+            "en": "The garden had <b class=\"k\">luxuriant</b> plants.",
+            "ko": "그 정원에는 식물이 무성했다."
+          }
+        ],
+        [
+          "uninterested",
+          "관심 없는",
+          {
+            "en": "He looked <b class=\"k\">uninterested</b> in the movie.",
+            "ko": "그는 그 영화에 관심이 없어 보였다."
+          }
+        ],
+        [
+          "disinterested",
+          "사심 없는, 공정한",
+          {
+            "en": "We need a <b class=\"k\">disinterested</b> judge.",
+            "ko": "우리는 공정한 심판이 필요하다."
+          }
+        ]
+      ],
+      "tips": [
+        "adverse 불리한(상황) / averse to 싫어하는(사람)",
+        "ingenious 기발한(머리가 좋음) / ingenuous 순진한(꾸밈이 없음)",
+        "luxurious 호화로운(장소) / luxuriant 무성한(식물)",
+        "uninterested 관심 없는 / disinterested 공정한"
+      ]
+    },
+    {
+      "h": "② 뜻이 반대인 형용사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "mandatory",
+          "의무적인, 필수의",
+          {
+            "en": "Wearing a helmet is <b class=\"k\">mandatory</b> here.",
+            "ko": "이곳에서는 헬멧 착용이 의무다."
+          }
+        ],
+        [
+          "optional",
+          "선택의",
+          {
+            "en": "The after-school class is <b class=\"k\">optional</b>.",
+            "ko": "방과 후 수업은 선택이다."
+          }
+        ],
+        [
+          "innocent",
+          "무죄의, 결백한",
+          {
+            "en": "The court found the man <b class=\"k\">innocent</b>.",
+            "ko": "법원은 그 남자가 무죄라고 판단했다."
+          }
+        ],
+        [
+          "guilty",
+          "유죄의, 죄책감이 드는",
+          {
+            "en": "I felt <b class=\"k\">guilty</b> about lying to my friend.",
+            "ko": "나는 친구에게 거짓말한 것이 마음에 걸렸다."
+          }
+        ],
+        [
+          "frequent",
+          "잦은, 빈번한",
+          {
+            "en": "There are <b class=\"k\">frequent</b> buses to the airport.",
+            "ko": "공항까지 가는 버스가 자주 있다."
+          }
+        ],
+        [
+          "rare",
+          "드문, 희귀한",
+          {
+            "en": "Snow is <b class=\"k\">rare</b> in this southern city.",
+            "ko": "이 남쪽 도시에서는 눈이 드물다."
+          }
+        ],
+        [
+          "vivid",
+          "생생한, 선명한",
+          {
+            "en": "I still have a <b class=\"k\">vivid</b> memory of that day.",
+            "ko": "나는 그날이 아직도 생생하게 기억난다."
+          }
+        ],
+        [
+          "dull",
+          "지루한, 흐릿한",
+          {
+            "en": "The speech was so <b class=\"k\">dull</b> that I fell asleep.",
+            "ko": "그 연설은 너무 지루해서 나는 잠이 들었다."
+          }
+        ]
+      ],
+      "tips": [
+        "mandatory 의무의(꼭) / optional 선택의(안 해도 됨)",
+        "innocent 무죄의 / guilty 유죄의·죄책감 드는",
+        "frequent 잦은(자주) / rare 드문(가끔)",
+        "vivid 생생한(또렷함) / dull 지루한·흐릿한(밋밋함)"
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "The game was canceled because of (adverse / averse) weather.",
+      "a": "<b>adverse</b> — 경기를 취소시킨 '나쁜·불리한' 날씨"
+    },
+    {
+      "q": "My sister was (uninterested / disinterested) in soccer, so she read a book during the game.",
+      "a": "<b>uninterested</b> — 축구에 '관심 없는'"
+    },
+    {
+      "q": "쓰임 고치기: I am not <u>adverse</u> to trying new food, so let's eat at the Thai restaurant.",
+      "a": "<b>adverse → averse</b> — 사람의 마음 + to → '꺼리는'"
+    },
+    {
+      "q": "쓰임 고치기: Dessert is <u>mandatory</u>, so you can skip it if you are full.",
+      "a": "<b>mandatory → optional</b> — 건너뛸 수 있으니 '선택의'"
+    }
+  ],
+  "tip": "학생들이 가장 많이 틀리는 건 <b>uninterested와 disinterested</b>예요. uninterested 는 <b>관심이 없는</b> 것이고, disinterested 는 <b>어느 편에도 이해관계가 없어 공정한</b> 것이에요. adverse(불리한)와 averse(싫어하는)도 <b>averse 뒤에는 to</b>가 온다고 기억하세요.",
+  "faq": [
+    {
+      "q": "adverse와 averse는 어떻게 구별하나요?",
+      "a": "adverse는 상황·영향이 '불리한·해로운'(adverse weather 나쁜 날씨, adverse effects 부작용), averse는 사람이 '싫어하는·꺼리는'(be averse to ~을 싫어하다)이에요. averse 뒤에는 보통 to가 와요."
+    },
+    {
+      "q": "uninterested와 disinterested는 어떻게 구별하나요?",
+      "a": "uninterested는 '관심 없는'(uninterested in sports), disinterested는 이해관계가 없어 '공정한·사심 없는'(a disinterested judge 공정한 심판)이에요."
+    },
+    {
+      "q": "워크북은 어떻게 받나요?",
+      "a": "자료실 페이지에서 카카오로 로그인한 뒤 [워크북 PDF 받기]를 누르면 카톡 '나와의 채팅'으로 A4 PDF를 보내 드려요. 문법 워크북 하루 1개, 어휘 워크북 하루 1개를 따로 받을 수 있어요."
+    }
+  ]
+}

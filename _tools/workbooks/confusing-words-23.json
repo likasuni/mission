@@ -1,0 +1,233 @@
+{
+  "no": 123,
+  "cat": "vocab",
+  "slug": "confusing-words-23",
+  "stem": "어휘_헷갈리는_어휘_23",
+  "date": "2026-12-11",
+  "name": "헷갈리는 어휘 ㉓ distinguish·extinguish 등 8쌍",
+  "level": "중·고등 어휘",
+  "tags": [
+    "혼동 어휘",
+    "어휘",
+    "수능 어휘"
+  ],
+  "title": "혼동 어휘 워크북 PDF – distinguish extinguish, induce deduce, comprise compromise, pursue persuade 차이와 연습문제 20문항",
+  "h1": "혼동 어휘 워크북 PDF – distinguish extinguish, ancestor descendant 차이와 연습문제 20문항",
+  "sub": "철자가 비슷한 동사 짝 + 뜻이 반대인 명사 짝 — 구별 요령 + 연습문제 + 정답·해설",
+  "desc": "distinguish/extinguish, induce/deduce, comprise/compromise, pursue/persuade, ancestor/descendant, predator/prey, surplus/deficit, majority/minority 8쌍의 뜻 차이와 구별 요령, 모의고사 어휘 문항 형식의 연습문제 20문항과 정답·해설을 담은 수업용 혼동 어휘 워크북 PDF. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "혼동 어휘 워크북",
+    "혼동 어휘 pdf",
+    "distinguish extinguish 차이",
+    "induce deduce 차이",
+    "comprise compromise 차이",
+    "pursue persuade 차이",
+    "ancestor descendant 뜻",
+    "predator prey 뜻",
+    "surplus deficit 뜻",
+    "majority minority 뜻"
+  ],
+  "pack_short": "A4 4쪽 · 8쌍 · 20문항",
+  "pack": [
+    "어휘 정리 1쪽 (헷갈리는 8쌍 · 뜻 · 예문 · 구별 요령)",
+    "연습문제 20문항: 알맞은 말 고르기 8 · 쓰임이 틀린 낱말 고치기 5 · 빈칸 채우기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "distinguish·extinguish 처럼 철자가 비슷한 동사는 <b>목적어가 무엇인지(차이인가, 불인가)</b>로 가르고, 반대말 명사 짝은 <b>문장 속 방향(앞 세대·뒤 세대, 남음·모자람)</b>으로 골라요.",
+  "sections": [
+    {
+      "h": "① 철자가 비슷한 동사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "distinguish",
+          "구별하다",
+          {
+            "en": "Can you <b class=\"k\">distinguish</b> the twins?",
+            "ko": "너는 그 쌍둥이를 구별할 수 있니?"
+          }
+        ],
+        [
+          "extinguish",
+          "(불을) 끄다",
+          {
+            "en": "Firefighters <b class=\"k\">extinguished</b> the fire.",
+            "ko": "소방관들이 불을 껐다."
+          }
+        ],
+        [
+          "induce",
+          "유도하다, 일으키다",
+          {
+            "en": "Warm milk may <b class=\"k\">induce</b> sleep.",
+            "ko": "따뜻한 우유는 잠을 유도할 수 있다."
+          }
+        ],
+        [
+          "deduce",
+          "추론하다",
+          {
+            "en": "She <b class=\"k\">deduced</b> the answer from clues.",
+            "ko": "그녀는 단서로 답을 추론했다."
+          }
+        ],
+        [
+          "comprise",
+          "~로 구성되다",
+          {
+            "en": "The team <b class=\"k\">comprises</b> five players.",
+            "ko": "그 팀은 다섯 명의 선수로 구성된다."
+          }
+        ],
+        [
+          "compromise",
+          "타협하다",
+          {
+            "en": "They <b class=\"k\">compromised</b> on the price.",
+            "ko": "그들은 가격에서 타협했다."
+          }
+        ],
+        [
+          "pursue",
+          "추구하다, 뒤쫓다",
+          {
+            "en": "He moved to Seoul to <b class=\"k\">pursue</b> his dream.",
+            "ko": "그는 꿈을 좇으려고 서울로 이사했다."
+          }
+        ],
+        [
+          "persuade",
+          "설득하다",
+          {
+            "en": "I <b class=\"k\">persuaded</b> my dad to buy a new laptop.",
+            "ko": "나는 아빠를 설득해 새 노트북을 사게 했다."
+          }
+        ]
+      ],
+      "tips": [
+        "distinguish 구별하다 / extinguish (불을) 끄다(ex-)",
+        "induce 일으키다(in- 안으로) / deduce 추론하다(de- 끌어냄)",
+        "comprise 구성되다 / compromise 타협하다(양보)",
+        "pursue 추구하다(목표) / persuade 설득하다(사람)"
+      ]
+    },
+    {
+      "h": "② 뜻이 반대인 명사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "ancestor",
+          "조상",
+          {
+            "en": "Our <b class=\"k\">ancestors</b> lived by farming.",
+            "ko": "우리 조상들은 농사를 지으며 살았다."
+          }
+        ],
+        [
+          "descendant",
+          "후손, 자손",
+          {
+            "en": "He is a <b class=\"k\">descendant</b> of a famous scholar.",
+            "ko": "그는 유명한 학자의 후손이다."
+          }
+        ],
+        [
+          "predator",
+          "포식자",
+          {
+            "en": "Lions are top <b class=\"k\">predators</b>.",
+            "ko": "사자는 최상위 포식자다."
+          }
+        ],
+        [
+          "prey",
+          "먹이, 사냥감",
+          {
+            "en": "The owl watched its <b class=\"k\">prey</b> from a branch.",
+            "ko": "부엉이는 나뭇가지에서 먹잇감을 지켜보았다."
+          }
+        ],
+        [
+          "surplus",
+          "흑자, 남는 양",
+          {
+            "en": "The farm had a <b class=\"k\">surplus</b> of apples this year.",
+            "ko": "그 농장은 올해 사과가 남아돌았다."
+          }
+        ],
+        [
+          "deficit",
+          "적자, 부족",
+          {
+            "en": "The store ended the year with a <b class=\"k\">deficit</b>.",
+            "ko": "그 가게는 한 해를 적자로 마쳤다."
+          }
+        ],
+        [
+          "majority",
+          "대다수, 과반",
+          {
+            "en": "The <b class=\"k\">majority</b> of students chose the trip.",
+            "ko": "대다수의 학생들이 그 여행을 골랐다."
+          }
+        ],
+        [
+          "minority",
+          "소수",
+          {
+            "en": "Only a <b class=\"k\">minority</b> voted against the plan.",
+            "ko": "소수만이 그 계획에 반대표를 던졌다."
+          }
+        ]
+      ],
+      "tips": [
+        "ancestor 조상(앞 세대) / descendant 후손(뒤 세대)",
+        "predator 포식자(잡아먹는 쪽) / prey 먹이(잡아먹히는 쪽)",
+        "surplus 남는 양(많음) / deficit 부족(모자람)",
+        "majority 대다수(큰 쪽) / minority 소수(작은 쪽)"
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "It is hard to (distinguish / extinguish) real news from fake news online.",
+      "a": "<b>distinguish</b> — 진짜와 가짜를 '구별하다'(distinguish A from B)"
+    },
+    {
+      "q": "The country spent more than it earned, so it had a trade (surplus / deficit).",
+      "a": "<b>deficit</b> — 번 돈보다 많이 썼으니 '적자'"
+    },
+    {
+      "q": "쓰임 고치기: I tried to <u>pursue</u> my mom to let me go to the concert, but she said no.",
+      "a": "<b>pursue → persuade</b> — 엄마의 마음을 바꾸려 '설득하다'"
+    },
+    {
+      "q": "쓰임 고치기: Neither side would <u>comprise</u>, so the meeting ended without a deal.",
+      "a": "<b>comprise → compromise</b> — 합의 없이 끝났으니 '타협하다'"
+    }
+  ],
+  "tip": "학생들이 가장 많이 틀리는 건 <b>pursue와 persuade</b>예요. pursue 는 <b>목표·꿈을 좇는</b> 것(pursue a goal), persuade 는 <b>사람의 마음을 바꾸는</b> 것(persuade 사람 to ~)이에요. comprise(구성되다)와 compromise(타협하다)도 <b>-mise 가 붙으면 양보</b>라고 기억하세요.",
+  "faq": [
+    {
+      "q": "distinguish와 extinguish는 어떻게 구별하나요?",
+      "a": "distinguish는 '구별하다'(distinguish A from B A와 B를 구별하다), extinguish는 '(불을) 끄다'(extinguish a fire 불을 끄다)예요. ex-가 붙은 쪽이 불을 '밖으로 꺼 버린다'고 기억하세요."
+    },
+    {
+      "q": "pursue와 persuade는 어떻게 구별하나요?",
+      "a": "pursue는 목표나 꿈을 '추구하다·뒤쫓다'(pursue a dream), persuade는 사람을 '설득하다'(persuade him to come)예요. persuade 뒤에는 보통 사람이 와요."
+    },
+    {
+      "q": "워크북은 어떻게 받나요?",
+      "a": "자료실 페이지에서 카카오로 로그인한 뒤 [워크북 PDF 받기]를 누르면 카톡 '나와의 채팅'으로 A4 PDF를 보내 드려요. 문법 워크북 하루 1개, 어휘 워크북 하루 1개를 따로 받을 수 있어요."
+    }
+  ]
+}
