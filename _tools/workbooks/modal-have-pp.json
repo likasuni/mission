@@ -1,0 +1,181 @@
+{
+  "no": 38,
+  "slug": "modal-have-pp",
+  "stem": "modal_have_pp",
+  "date": "2026-12-12",
+  "name": "조동사 + have p.p.",
+  "level": "중·고등 어법",
+  "tags": [
+    "조동사",
+    "추측",
+    "가정법"
+  ],
+  "title": "조동사 have p.p. 워크북 PDF – should have p.p. must have p.p. 차이, 연습문제 20문항",
+  "h1": "조동사 have p.p. 워크북 PDF – should have p.p. · must have p.p. 차이와 연습문제 20문항",
+  "sub": "과거에 대한 추측은 must·may·can't have p.p., 후회는 should have p.p.",
+  "desc": "must have p.p.(~했음에 틀림없다), may have p.p.(~했을지도 모른다), can't have p.p.(~했을 리가 없다), should have p.p.(~했어야 했는데), shouldn't have p.p., needn't have p.p., could have p.p.와 had to의 구별까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "조동사 have p.p.",
+    "should have p.p. 뜻",
+    "must have p.p. 차이",
+    "can't have p.p.",
+    "조동사 have pp 문제 pdf",
+    "고등 영어 어법"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "<b>조동사 + have p.p.</b>는 <b>과거</b>의 일에 대한 말이에요. <b>must/may/can't have p.p.</b>는 과거 추측, <b>should have p.p.</b>는 '~했어야 했는데(안 했다)'라는 후회예요.",
+  "sections": [
+    {
+      "h": "① 과거 일을 추측할 때",
+      "body": "확신의 정도에 따라 must(틀림없다) > may/might(~일지도) > can't(~일 리 없다)를 골라요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "must have p.p.",
+          "~했음에 틀림없다",
+          {
+            "en": "Her coat is gone. She <b class=\"k\">must have left</b> already.",
+            "ko": "그녀의 코트가 없다. 그녀는 이미 떠났음에 틀림없다."
+          }
+        ],
+        [
+          "may(might) have p.p.",
+          "~했을지도 모른다",
+          {
+            "en": "He <b class=\"k\">may have missed</b> the bus.",
+            "ko": "그는 버스를 놓쳤을지도 모른다."
+          }
+        ],
+        [
+          "can't have p.p.",
+          "~했을 리가 없다",
+          {
+            "en": "She is always polite. She <b class=\"k\">can't have said</b> that.",
+            "ko": "그녀는 늘 예의 바르다. 그런 말을 했을 리가 없다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 과거 일을 후회할 때",
+      "body": "실제로 일어난 일과 반대예요. should have p.p.는 '안 했다', shouldn't have p.p.는 '했다'가 숨은 뜻이에요.",
+      "head": [
+        "형태",
+        "뜻 (실제 사실)",
+        "예문"
+      ],
+      "rows": [
+        [
+          "should have p.p.",
+          "~했어야 했는데 (안 했다)",
+          {
+            "en": "I <b class=\"k\">should have studied</b> harder for the test.",
+            "ko": "시험 공부를 더 열심히 했어야 했는데."
+          }
+        ],
+        [
+          "shouldn't have p.p.",
+          "~하지 말았어야 했는데 (했다)",
+          {
+            "en": "You <b class=\"k\">shouldn't have eaten</b> so much ice cream.",
+            "ko": "너는 아이스크림을 그렇게 많이 먹지 말았어야 했다."
+          }
+        ],
+        [
+          "needn't have p.p.",
+          "~할 필요가 없었는데 (했다)",
+          {
+            "en": "You <b class=\"k\">needn't have brought</b> an umbrella. It didn't rain.",
+            "ko": "우산을 가져올 필요가 없었는데. 비가 오지 않았다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 헷갈리는 짝 구별하기",
+      "body": "have p.p.가 붙으면 과거, 동사원형이면 현재·미래예요. '과거에 ~해야 했다'는 must have p.p.가 아니라 had to예요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "could have p.p.",
+          "~할 수도 있었는데 (못 했다)",
+          {
+            "en": "We <b class=\"k\">could have won</b> the game.",
+            "ko": "우리는 그 경기를 이길 수도 있었는데."
+          }
+        ],
+        [
+          "had to + 동사원형",
+          "~해야 했다 (과거 의무)",
+          {
+            "en": "I <b class=\"k\">had to wait</b> for an hour.",
+            "ko": "나는 한 시간 동안 기다려야 했다."
+          }
+        ],
+        [
+          "should + 동사원형",
+          "~해야 한다 (현재·미래 조언)",
+          {
+            "en": "You <b class=\"k\">should wear</b> a helmet.",
+            "ko": "너는 헬멧을 써야 한다."
+          }
+        ],
+        [
+          "would have p.p.",
+          "~했을 텐데 (가정법 과거완료)",
+          {
+            "en": "If I had known, I <b class=\"k\">would have helped</b> you.",
+            "ko": "내가 알았더라면 너를 도왔을 텐데."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "The ground is wet. It (must rain / must have rained) last night.",
+      "a": "<b>must have rained</b> — 어젯밤(과거) 추측"
+    },
+    {
+      "q": "I failed the test. I (should study / should have studied) harder.",
+      "a": "<b>should have studied</b> — 과거에 대한 후회"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: I should have went to bed earlier.",
+      "a": "<b>went → gone</b> — have 뒤에는 p.p."
+    },
+    {
+      "q": "Jimin is honest. She (can't have lied / must have lied) to us.",
+      "a": "<b>can't have lied</b> — ~했을 리가 없다"
+    }
+  ],
+  "tip": "<b>should have 뒤에 과거형(went, ate)을 쓰는 실수</b>가 가장 많아요. have 뒤에는 무조건 p.p.(gone, eaten)예요.",
+  "faq": [
+    {
+      "q": "should have p.p.와 must have p.p.의 차이는 무엇인가요?",
+      "a": "should have p.p.는 '~했어야 했는데 (안 했다)'는 과거의 후회, must have p.p.는 '~했음에 틀림없다'는 과거에 대한 강한 추측이에요."
+    },
+    {
+      "q": "'과거에 ~해야 했다'는 must have p.p.로 쓰나요?",
+      "a": "아니요. 과거의 의무는 had to + 동사원형으로 써요. must have p.p.는 의무가 아니라 '~했음에 틀림없다'는 추측이에요."
+    },
+    {
+      "q": "조동사 + have p.p. 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}

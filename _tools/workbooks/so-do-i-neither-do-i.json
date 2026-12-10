@@ -1,0 +1,189 @@
+{
+  "no": 37,
+  "slug": "so-do-i-neither-do-i",
+  "stem": "So_do_I_Neither_do_I",
+  "date": "2026-12-12",
+  "name": "So do I · Neither do I",
+  "level": "중·고등 어법",
+  "tags": [
+    "도치",
+    "동의 표현",
+    "조동사"
+  ],
+  "title": "So do I Neither do I 차이 워크북 PDF – So/Neither + 동사 + 주어 도치, 연습문제 20문항",
+  "h1": "So do I Neither do I 차이 워크북 PDF – 동의 표현 도치와 연습문제 20문항",
+  "sub": "긍정에 맞장구는 So, 부정에 맞장구는 Neither — 앞 문장 동사에 맞춰 be·do·조동사 고르기",
+  "desc": "So + 동사 + 주어(나도 그래)와 Neither/Nor + 동사 + 주어(나도 안 그래)의 차이, 앞 문장의 be동사·일반동사·조동사·완료형에 맞춰 동사 고르는 법, So I am과의 구별, Neither 뒤 not 금지까지 정리한 수업용 문법 워크북 PDF. 연습문제 20문항과 정답·해설 포함.",
+  "keywords": [
+    "So do I Neither do I",
+    "So do I 도치",
+    "Neither do I 뜻",
+    "동의 표현 도치",
+    "So Neither 문제 pdf",
+    "중학 영어 문법 워크북"
+  ],
+  "pack_short": "A4 4쪽 · 20문항",
+  "pack": [
+    "개념 정리 1쪽 (표 3개로 핵심 비교)",
+    "연습문제 20문항: 알맞은 것 고르기 8 · 틀린 곳 고치기 5 · 바꿔 쓰기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "앞 문장이 <b>긍정</b>이면 <b>So + 동사 + 주어</b>(~도 그래), <b>부정</b>이면 <b>Neither(Nor) + 동사 + 주어</b>(~도 안 그래)예요. 동사는 앞 문장에 맞춰 <b>be·do/does/did·조동사</b>를 골라요.",
+  "sections": [
+    {
+      "h": "① So do I와 Neither do I는 어떻게 다른가요?",
+      "body": "둘 다 '~도 그렇다'는 맞장구인데, 앞 문장이 긍정이면 So, 부정이면 Neither예요.",
+      "head": [
+        "형태",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "So + 동사 + 주어",
+          "~도 그래 (긍정 동의)",
+          {
+            "en": "A: I love spicy food. B: <b class=\"k\">So do I</b>.",
+            "ko": "A: 나는 매운 음식을 좋아해. B: 나도 그래."
+          }
+        ],
+        [
+          "Neither + 동사 + 주어",
+          "~도 안 그래 (부정 동의)",
+          {
+            "en": "A: I can't swim. B: <b class=\"k\">Neither can I</b>.",
+            "ko": "A: 나는 수영을 못 해. B: 나도 못 해."
+          }
+        ],
+        [
+          "Nor + 동사 + 주어",
+          "Neither와 같은 뜻",
+          {
+            "en": "A: Mina didn't come. B: <b class=\"k\">Nor did Jisu</b>.",
+            "ko": "A: 미나는 안 왔어. B: 지수도 안 왔어."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 동사는 어떻게 고르나요?",
+      "body": "앞 문장의 동사 종류와 시제, 뒤 주어의 인칭·수에 맞춰요.",
+      "head": [
+        "앞 문장의 동사",
+        "So/Neither 뒤",
+        "예문"
+      ],
+      "rows": [
+        [
+          "be동사",
+          "am / is / are / was / were",
+          {
+            "en": "A: I'm tired. B: <b class=\"k\">So am I</b>.",
+            "ko": "A: 나 피곤해. B: 나도."
+          }
+        ],
+        [
+          "일반동사 현재",
+          "do / does",
+          {
+            "en": "She likes jazz, and <b class=\"k\">so does</b> her brother.",
+            "ko": "그녀는 재즈를 좋아하고, 그녀의 오빠도 그렇다."
+          }
+        ],
+        [
+          "일반동사 과거",
+          "did",
+          {
+            "en": "I missed the bus, and <b class=\"k\">so did</b> Tom.",
+            "ko": "나는 버스를 놓쳤고, Tom도 그랬다."
+          }
+        ],
+        [
+          "조동사 · 완료형",
+          "can / will / have 그대로",
+          {
+            "en": "A: I have finished. B: <b class=\"k\">So have we</b>.",
+            "ko": "A: 나 다 끝냈어. B: 우리도."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ 헷갈리는 짝 구별하기",
+      "body": "어순이 바뀌면 뜻이 달라지고, Neither는 이미 부정이라 뒤에 not을 쓰지 않아요.",
+      "head": [
+        "형태",
+        "쓰임",
+        "예문"
+      ],
+      "rows": [
+        [
+          "So + 주어 + 동사",
+          "정말 그래 (맞장구, 같은 사람)",
+          {
+            "en": "A: You look tired. B: <b class=\"k\">So I am</b>.",
+            "ko": "A: 너 피곤해 보여. B: 정말 그래."
+          }
+        ],
+        [
+          "Neither + 긍정 동사",
+          "not을 또 쓰지 않음",
+          {
+            "en": "A: He won't come. B: <b class=\"k\">Neither will she</b>.",
+            "ko": "A: 그는 안 올 거야. B: 그녀도 안 올 거야."
+          }
+        ],
+        [
+          "주어 + 부정 + either",
+          "Neither do I와 같은 뜻",
+          {
+            "en": "A: I don't like horror movies. B: <b class=\"k\">I don't, either</b>.",
+            "ko": "A: 나는 공포 영화를 안 좋아해. B: 나도 안 좋아해."
+          }
+        ],
+        [
+          "Me too / Me neither",
+          "회화에서 짧게",
+          {
+            "en": "A: I'm hungry. B: <b class=\"k\">Me too</b>.",
+            "ko": "A: 배고파. B: 나도."
+          }
+        ]
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "A: I'm not hungry. B: (So / Neither) am I.",
+      "a": "<b>Neither</b> — 앞 문장이 부정"
+    },
+    {
+      "q": "A: Jinho went to the museum. B: So (did / was) his sister.",
+      "a": "<b>did</b> — 일반동사 과거 went"
+    },
+    {
+      "q": "어법상 틀린 곳을 고치세요: A: I'm tired. B: So do I.",
+      "a": "<b>do → am</b> — 앞 문장이 be동사"
+    },
+    {
+      "q": "A: I didn't finish it. B: Neither (did / didn't) I.",
+      "a": "<b>did</b> — Neither 뒤에 not을 또 쓰지 않음"
+    }
+  ],
+  "tip": "<b>앞 문장이 be동사인데 So do I로 답하는 실수</b>가 가장 많아요. 앞 문장 동사를 먼저 찾고 그대로 따라가면 돼요.",
+  "faq": [
+    {
+      "q": "So do I와 Neither do I의 차이는 무엇인가요?",
+      "a": "앞 문장이 긍정이면 So + 동사 + 주어(나도 그래), 부정이면 Neither + 동사 + 주어(나도 안 그래)를 써요. 둘 다 동사가 주어 앞으로 나오는 도치 어순이에요."
+    },
+    {
+      "q": "So 뒤에 do, am, can 중 무엇을 쓰나요?",
+      "a": "앞 문장의 동사를 따라가요. be동사면 be동사, 일반동사면 do/does/did, 조동사나 완료형이면 그 조동사(can, will, have)를 그대로 써요."
+    },
+    {
+      "q": "So do I · Neither do I 워크북 PDF는 어떻게 받나요?",
+      "a": "이 페이지의 '카톡으로 워크북 받기'를 누르고 카카오로 로그인하면 카카오톡 '나와의 채팅'으로 PDF 링크가 와요. 문법 워크북은 하루 2개까지 받을 수 있어요."
+    }
+  ]
+}
