@@ -1,0 +1,75 @@
+{
+  "slug": "noun-phrase-to-clause",
+  "stem": "번역_명사구를_문장으로_noun_phrase",
+  "date": "2026-12-12",
+  "kind": "tech",
+  "no": 9,
+  "name": "명사구를 문장으로 풀기 (the discovery of ~)",
+  "level": "중·고등 해석",
+  "tags": ["명사구 해석", "추상명사", "the discovery of"],
+  "title": "명사구 해석 – the discovery of ~를 '~의 발견' 대신 '~을 발견하다'로 푸는 번역법 · lack of·failure to 뜻",
+  "h1": "명사구 번역 – '~의 발견'을 '~을 발견하다'로, 명사를 동사로 풀기",
+  "sub": "discovery·arrival·failure·lack 같은 명사 속 동사를 찾아 '누가 무엇을 하다'로 — lack of·failure to V·a good swimmer까지",
+  "desc": "the discovery of a new planet을 '새 행성의 발견'으로만 옮기면 '~의'가 이어져 문장이 딱딱해져요. 명사 속에 숨은 동사를 꺼내 '누가 무엇을 하다'로 푸는 방법, of 뒤가 주어인지 목적어인지 구분하는 법, lack of·failure to V·refusal to V 같은 표현 10개와 직접 번역해 보기 4문제를 정리했어요. 표현마다 복사 버튼이 있어요.",
+  "keywords": ["명사구 해석", "명사구 번역", "추상명사 해석", "lack of 뜻", "failure to 해석", "refusal to 뜻", "동사의 명사형 해석", "영어 번역 기법"],
+  "one": "discovery, arrival, failure 같은 명사는 <b>속에 동사가 들어 있는 명사</b>예요. '~의 발견, ~의 도착'으로 두지 말고 <b>'~을 발견하다, ~이 도착하다'</b>처럼 동사로 풀면 우리말이 자연스러워요.",
+  "memo": "명사구 번역: 동사에서 온 명사(discovery·arrival·failure) → 동사로 풀기 ('~의 발견' → '~을 발견하다'), lack of → '~이 부족하다'",
+  "sections": [
+    {
+      "h": "① 직역과 자연스러운 번역 비교",
+      "body": "영어는 명사로 짧게 묶고, 우리말은 동사로 풀어 말해요. '~의'가 두 번 이상 나오면 명사를 동사로 바꿀 차례예요.",
+      "head": ["영어 문장", "어색한 직역", "자연스러운 번역"],
+      "rows": [
+        ["His sudden refusal of the offer surprised us.", {"bad": "그의 갑작스러운 제안의 거절은 우리를 놀라게 했다"}, "그가 갑자기 제안을 거절해서 우리는 놀랐다."],
+        ["We are waiting for the arrival of the last bus.", {"bad": "우리는 마지막 버스의 도착을 기다리고 있다"}, "우리는 막차가 오기를 기다리고 있다."],
+        ["Her lack of sleep worried her parents.", {"bad": "그녀의 잠의 부족은 부모님을 걱정시켰다"}, "그녀가 잠을 잘 못 자서 부모님이 걱정하셨다."],
+        ["My brother is a fast learner.", {"bad": "내 남동생은 빠른 학습자이다"}, "내 남동생은 무엇이든 빨리 배운다."]
+      ]
+    },
+    {
+      "h": "② 번역 순서 3단계",
+      "body": "예: his careful study of old maps (그가 옛 지도를 꼼꼼히 연구한 것)",
+      "head": ["단계", "하는 일", "예"],
+      "rows": [
+        ["1", "명사를 동사로", "study → 연구하다"],
+        ["2", "소유격은 주어, of 뒤는 목적어로", "his → 그가, of old maps → 옛 지도를"],
+        ["3", "형용사를 부사로", "careful → 꼼꼼히"]
+      ]
+    },
+    {
+      "h": "③ of 뒤는 주어일까, 목적어일까",
+      "body": "동사로 바꿔 보면 알 수 있어요. '~이 …하다'가 되면 주어, '~을 …하다'가 되면 목적어예요.",
+      "head": ["of 뒤의 역할", "이렇게 옮겨요", "예문"],
+      "rows": [
+        ["주어 (arrival·growth·death of ~)", "~이 …하다", {"en": "The growth of the city was very fast.", "ko": "그 도시는 아주 빠르게 성장했다."}],
+        ["목적어 (discovery·use·loss of ~)", "~을 …하다", {"en": "The discovery of the cave made the news.", "ko": "그 동굴이 발견되어 뉴스에 나왔다."}],
+        ["to V (failure·refusal to V)", "~하지 못하다, ~하지 않으려 하다", {"en": "His failure to call made her angry.", "ko": "그가 전화하지 않아 그녀는 화가 났다."}]
+      ]
+    }
+  ],
+  "exprs_h": "④ 동사로 풀어 옮기는 명사 표현",
+  "exprs": [
+    {"en": "the discovery of ~", "ko": "~을 발견하다, ~이 발견되다", "ex": "The discovery of gold brought many people to the town.", "ex_ko": "금이 발견되자 많은 사람이 그 마을로 몰려들었다."},
+    {"en": "the arrival of ~", "ko": "~이 도착하다, ~이 오다", "ex": "The children cheered at the arrival of the clown.", "ex_ko": "광대가 나타나자 아이들이 환호했다."},
+    {"en": "a lack of ~", "ko": "~이 부족하다, ~이 없다", "ex": "The plan failed because of a lack of money.", "ex_ko": "돈이 부족해서 그 계획은 실패했다."},
+    {"en": "failure to V", "ko": "~하지 못하다, ~하지 않다", "ex": "Failure to follow the rules can cause accidents.", "ex_ko": "규칙을 지키지 않으면 사고가 날 수 있다."},
+    {"en": "refusal to V", "ko": "~하지 않으려 하다, ~하기를 거부하다", "ex": "Her refusal to give up moved the whole team.", "ex_ko": "그녀가 끝까지 포기하지 않자 팀 전체가 감동했다."},
+    {"en": "a good swimmer (형용사 + ~er)", "v": "a good ~er", "ko": "~을 잘하다", "ex": "My sister is a good swimmer.", "ex_ko": "우리 언니는 수영을 잘한다."},
+    {"en": "the use of ~", "ko": "~을 사용하다", "ex": "The school banned the use of phones in class.", "ex_ko": "학교는 수업 중에 휴대전화를 쓰지 못하게 했다."},
+    {"en": "the loss of ~", "ko": "~을 잃다", "ex": "He never got over the loss of his dog.", "ex_ko": "그는 강아지를 잃은 슬픔에서 끝내 벗어나지 못했다."},
+    {"en": "one's decision to V", "ko": "~하기로 결정하다", "ex": "We all respected his decision to leave the team.", "ex_ko": "우리는 모두 팀을 떠나기로 한 그의 결정을 존중했다."},
+    {"en": "have a look at ~", "ko": "~을 (한번) 보다", "ex": "Can I have a look at your notes?", "ex_ko": "네 필기 좀 봐도 될까?"}
+  ],
+  "practice": [
+    {"q": "The sudden death of the king shocked the country.", "a": "왕이 갑자기 세상을 떠나자 온 나라가 충격에 빠졌다."},
+    {"q": "Her refusal to answer made the teacher curious.", "a": "그녀가 대답하지 않으려 하자 선생님은 궁금해졌다."},
+    {"q": "The team lost because of a lack of practice.", "a": "그 팀은 연습이 부족해서 졌다."},
+    {"q": "My father is a careful driver.", "a": "우리 아버지는 운전을 조심스럽게 하신다."}
+  ],
+  "tip": "명사를 보고 바로 '~의 …'를 붙이는 실수가 가장 많아요. <b>'~의'가 두 번 이상 이어지면 명사를 동사로</b> 바꾸고, 앞의 형용사도 <b>부사(갑작스러운 → 갑자기)</b>로 함께 바꿔 보세요. 단, failure to V는 '~하는 데 실패하다'보다 '~하지 않다, ~하지 못하다'가 맞을 때가 많아요.",
+  "faq": [
+    {"q": "모든 명사구를 동사로 풀어야 하나요?", "a": "아니에요. '신대륙 발견', '물 부족'처럼 우리말에서도 굳어진 말은 명사 그대로 두어도 자연스러워요. '~의'가 이어져 읽기 힘들 때만 풀어요."},
+    {"q": "failure to V는 '실패'라는 뜻이 아닌가요?", "a": "시도했다가 실패한 경우도 있지만, 해야 할 일을 '하지 않은 것'을 뜻할 때도 많아요. failure to pay는 보통 '돈을 내지 않음'으로 옮겨요."},
+    {"q": "서술형 영작에도 도움이 되나요?", "a": "네. 거꾸로 '그가 갑자기 거절해서'를 his sudden refusal로 묶는 연습을 하면 문장을 짧게 바꿔 쓰는 문제에 도움이 돼요. 이때 부사 suddenly가 형용사 sudden으로 바뀌는 것을 꼭 확인하세요."}
+  ]
+}
