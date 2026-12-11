@@ -55,8 +55,8 @@
     + '<a href="' + S + '/levels/"><img src="' + S + '/img/levels-sample-mid.webp" alt="난이도별 모의고사 미리보기" loading="lazy" width="640" height="538"><div><b>난이도별 모의고사</b><small>한 회차 독해 18~45번을 하·중·상 문제지로 · 답 정리표·정답 포함</small><em>고르러 가기 \u203a</em></div></a>'
     + '<a href="' + S + '/words/"><img src="' + S + '/img/seqwords-sample.webp" alt="순차 단어학습 미리보기" loading="lazy" width="640" height="605"><div><b>모의고사 순차 단어학습</b><small>18번부터 45번까지 지문 순서대로 단어 정리 · 파트별 테스트</small><em>고르러 가기 \u203a</em></div></a></div></div>';
   // 워크북 칸: 자료실 첫 화면처럼 [문법 워크북][어휘 워크북][학원문법자료][번역] 버튼 4개 (번역 2026-12-08), 누른 칸만 보임 (2026-12-01 원장님)
-  var WT = [['g', '문법 워크북', '/workbook/'], ['v', '어휘 워크북', '/vocab/'], ['a', '학원문법자료', '/academy/'], ['t', '번역', '/translate/']].filter(function (t) { return (D[t[0]] || []).length; });
-  if (WT.length) h += '<div class="sec"><div class="sec-hd"><b>워크북 PDF 받기</b><span>하루 문법 1개 · 어휘 1개 · 학원문법자료 1개 · 번역 1개, 카톡으로 받기 · 표 내용은 [복사] 버튼으로 바로 복사</span></div>'
+  var WT = [['g', '문법 워크북', '/workbook/'], ['v', '어휘 워크북', '/vocab/'], ['a', '학원문법자료', '/academy/'], ['t', '번역', '/translate/'], ['p', '전치사', '/preposition/']].filter(function (t) { return (D[t[0]] || []).length; });
+  if (WT.length) h += '<div class="sec"><div class="sec-hd"><b>워크북 PDF 받기</b><span>하루 문법 1개 · 어휘 1개 · 학원문법자료 1개 · 번역 1개 · 전치사 1개, 카톡으로 받기 · 표 내용은 [복사] 버튼으로 바로 복사</span></div>'
     + '<style>#lk .wb{display:block!important}#lk .wbt{display:flex;gap:6px;margin:0 0 10px;flex-wrap:wrap}'
     + '#lk .wbt button{font-family:inherit!important;padding:8px 14px;border-radius:6px;background:#fff;border:1px solid #dfe5ee;font-size:15px;font-weight:700;color:#182c44;cursor:pointer;line-height:1.3}'
     + '#lk .wbt button.on{background:#182c44;border-color:#182c44;color:#fff}#lk .wb>div{display:none}#lk .wb>div.on{display:block}'
