@@ -1,0 +1,82 @@
+{
+  "slug": "to-arrive",
+  "stem": "전치사_to_도착점",
+  "date": "2026-12-19",
+  "no": 9,
+  "prep": "to",
+  "name": "to — 도착점까지",
+  "level": "중·고등 문법",
+  "tags": ["전치사 to", "to for 차이", "to 숙어"],
+  "title": "전치사 to 뜻과 쓰임 – '도착점에 가서 닿다' · to for 차이 · arrive at 이유 · go home to 생략 · to 숙어",
+  "h1": "전치사 to – 도착점을 향해 가서 닿다",
+  "sub": "학교·받는 사람·범위의 끝까지, to는 '도착점에 가서 닿는다'는 그림 하나로 풀려요 — 결과·비교·붙임으로 넓어지는 뜻과 헷갈리는 짝까지",
+  "desc": "전치사 to를 '~로, ~에게'로만 외우면 to my surprise, prefer A to B, similar to가 설명되지 않아요. to의 핵심 그림 '도착점을 향해 가서 닿다'에서 결과·비교·붙임 뜻이 나오는 과정, to와 for·toward·at 구별, go home에 to가 없는 이유, look forward to 같은 표현과 빈칸 연습 문제를 정리했어요.",
+  "keywords": ["전치사 to", "to 뜻", "to 쓰임", "to for 차이", "to toward 차이", "arrive at arrive to", "go home to", "prefer A to B 뜻", "영어 전치사 정리"],
+  "one": "to는 <b>'도착점을 향해 가서 닿다'</b>예요. 그래서 가는 곳도 to, 물건이 건너가 닿는 <b>받는 사람</b>도 to, 범위가 끝나는 점(from A <b>to</b> B)도 to예요.",
+  "sections": [
+    {
+      "h": "① 핵심 그림 – 도착점을 향해 가서 닿다",
+      "body": "움직여서 <b>도착점에 닿는 그림</b>이면 to예요. 출발점은 from, 방향만 가리키면 toward예요.",
+      "head": ["도착점", "그림으로 보면", "예문"],
+      "rows": [
+        ["목적지", "그곳까지 가서 닿음", {"en": "I walk <b>to</b> school every morning.", "ko": "나는 매일 아침 걸어서 학교에 간다."}],
+        ["받는 사람", "물건이 그 사람에게 건너가 닿음", {"en": "Can you pass the salt <b>to</b> me?", "ko": "소금 좀 건네줄래?"}],
+        ["듣는 사람", "말이 그 사람에게 가서 닿음", {"en": "I need to talk <b>to</b> you.", "ko": "너랑 할 얘기가 있어."}],
+        ["범위의 끝", "출발점에서 끝나는 점까지", {"en": "I read the book from cover <b>to</b> cover.", "ko": "나는 그 책을 처음부터 끝까지 읽었다."}]
+      ]
+    },
+    {
+      "h": "② 뜻 넓히기 – 가서 닿음에서 나오는 뜻",
+      "body": "도착점에 닿음 → <b>변해서 다다른 결과 · 마음에 닿은 감정 · 견주어 대 보는 기준 · 붙어서 닿아 있음</b>으로 넓어져요.",
+      "head": ["뜻", "우리말", "예문"],
+      "rows": [
+        ["결과·변화", "~로 (변하다)", {"en": "The snow slowly turned <b>to</b> water.", "ko": "눈이 천천히 물로 변했다."}],
+        ["감정의 결과", "~하게도", {"en": "<b>To</b> my surprise, he remembered my name.", "ko": "놀랍게도 그는 내 이름을 기억했다."}],
+        ["비교", "~보다, ~와 (비교해서)", {"en": "I prefer rice <b>to</b> bread.", "ko": "나는 빵보다 밥이 좋다."}],
+        ["붙임", "~에 (붙이다, 매다)", {"en": "She tied the balloon <b>to</b> the chair.", "ko": "그녀는 풍선을 의자에 묶었다."}]
+      ]
+    },
+    {
+      "h": "③ to와 헷갈리는 짝",
+      "body": "시험에 자주 나오는 짝이에요. 왼쪽은 to, 오른쪽은 다른 표현이에요.",
+      "head": ["구분", "to", "짝이 되는 표현"],
+      "rows": [
+        ["주는 동사", "give a gift to her (받는 사람에게 건너감)", "buy a gift for her (그 사람을 위해)"],
+        ["방향", "walk to the park (공원에 도착)", "walk toward the park (공원 쪽으로, 도착은 몰라요)"],
+        ["도착", "get to the station (역에 닿다)", "arrive at the station (arrive to는 틀려요)"],
+        ["집·그곳", "go to school, go to bed", "go home, go there (to 없음)"]
+      ]
+    }
+  ],
+  "exprs_h": "④ 꼭 나오는 to 표현",
+  "exprs": [
+    {"en": "according to", "ko": "~에 따르면", "ex": "According to the news, it will snow tonight.", "ex_ko": "뉴스에 따르면 오늘 밤 눈이 온대."},
+    {"en": "thanks to", "ko": "~ 덕분에", "ex": "Thanks to your help, I finished on time.", "ex_ko": "네 도움 덕분에 제시간에 끝냈어."},
+    {"en": "next to", "ko": "~ 바로 옆에", "ex": "The bakery is next to the bank.", "ex_ko": "빵집은 은행 바로 옆에 있다."},
+    {"en": "to one's surprise", "ko": "놀랍게도", "ex": "To our surprise, the test was easy.", "ex_ko": "놀랍게도 시험이 쉬웠다."},
+    {"en": "look forward to -ing", "ko": "~하기를 기대하다", "ex": "I'm looking forward to meeting you.", "ex_ko": "너를 만나기를 기대하고 있어."},
+    {"en": "be used to -ing", "ko": "~하는 데 익숙하다", "ex": "She is used to getting up early.", "ex_ko": "그녀는 일찍 일어나는 데 익숙하다."},
+    {"en": "prefer A to B", "ko": "B보다 A를 더 좋아하다", "ex": "I prefer summer to winter.", "ex_ko": "나는 겨울보다 여름이 더 좋다."},
+    {"en": "be similar to", "ko": "~와 비슷하다", "ex": "Your idea is similar to mine.", "ex_ko": "네 생각은 내 생각과 비슷해."}
+  ],
+  "practice": [
+    {"q": "I walk ( ) school with my little sister.", "a": "to — 목적지까지 가서 닿음"},
+    {"q": "She sent a long text ( ) her best friend.", "a": "to — send는 받는 사람에게 건너감 (send A to B)"},
+    {"q": "Dad bought a new bike ( ) me.", "a": "for — buy는 '~을 위해' (buy A for B)"},
+    {"q": "What time did you arrive ( ) the airport?", "a": "at — arrive at + 지점 (arrive to는 틀려요)"},
+    {"q": "( ) my surprise, the shy boy won the singing contest.", "a": "To — to my surprise: 놀랍게도"},
+    {"q": "I prefer walking ( ) taking the bus.", "a": "to — prefer A to B: B보다 A를 더 좋아하다"},
+    {"q": "Your new phone is similar ( ) mine.", "a": "to — be similar to: ~와 비슷하다"},
+    {"q": "Close your eyes and count ( ) ten.", "a": "to — 셈이 끝나는 점(범위의 끝)"},
+    {"q": "I'm looking forward ( ) seeing you again.", "a": "to — look forward to + -ing"},
+    {"q": "Please listen ( ) your teacher.", "a": "to — 소리가 듣는 쪽으로 가서 닿음 (listen to)"},
+    {"q": "I got a postcard ( ) my uncle in Canada.", "a": "from — 보낸 사람(출발점)"},
+    {"q": "The baby is sleeping, so please talk ( ) a low voice.", "a": "in — 목소리·방식은 in (in a low voice)"}
+  ],
+  "tip": "<b>give와 buy</b>를 자주 헷갈려요. give·send·show처럼 물건이 <b>상대에게 건너가 닿는</b> 동사는 to, buy·make·cook처럼 <b>그 사람을 위해 해 주는</b> 동사는 for예요. 또 home·there·here는 그 자체가 '~로'라는 뜻을 품고 있어서 <b>go home</b>, go there처럼 to를 쓰지 않아요.",
+  "faq": [
+    {"q": "get to는 되는데 왜 arrive to는 안 돼요?", "a": "arrive는 '움직임'보다 '도착해 있는 지점'에 초점이 있어서 지점은 at, 넓은 도시·나라는 in을 써요(arrive at the station, arrive in Seoul). get to, go to는 움직여서 닿는 그림이라 to예요."},
+    {"q": "look forward to 뒤에는 왜 동사원형이 아니에요?", "a": "여기서 to는 to부정사가 아니라 전치사예요. 전치사 뒤에는 명사나 -ing가 와야 해서 look forward to seeing, be used to getting처럼 써요."},
+    {"q": "to와 toward는 어떻게 달라요?", "a": "to는 도착점에 닿는 것까지, toward는 그쪽 방향으로 가는 것만 말해요. He ran to the door는 문에 도착했고, He ran toward the door는 문 쪽으로 달렸다는 뜻이에요."}
+  ]
+}

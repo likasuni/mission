@@ -1,0 +1,82 @@
+{
+  "slug": "for-toward",
+  "stem": "전치사_for_향해",
+  "date": "2026-12-16",
+  "no": 6,
+  "prep": "for",
+  "name": "for — ~을 향해",
+  "level": "중·고등 문법",
+  "tags": ["전치사 for", "for to 차이", "for 숙어"],
+  "title": "전치사 for 뜻과 쓰임 – '~을 향해'의 핵심 그림 · for during since 차이 · leave for 뜻 · for 숙어",
+  "h1": "전치사 for – 목적·대상 쪽으로 '~을 향해'",
+  "sub": "목적지·목적·받는 사람까지, for는 '~ 쪽을 향해 있다'는 그림 하나로 풀려요 — 기간·교환·찬성으로 넓어지는 뜻과 헷갈리는 짝까지",
+  "desc": "전치사 for를 '~을 위해'로만 외우면 leave for, for two hours, for $10이 설명되지 않아요. for의 핵심 그림 '~을 향해'에서 목적·대상·기간·교환·찬성 뜻이 나오는 과정, for와 to·during·since 구별, look for·for example 같은 표현과 빈칸 연습 문제를 정리했어요.",
+  "keywords": ["전치사 for", "for 뜻", "for 쓰임", "leave for 뜻", "for to 차이", "for during 차이", "for since 차이", "전치사 핵심 이미지", "영어 전치사 정리"],
+  "one": "for는 <b>'~ 쪽을 향해 있다'</b>예요. 그래서 가려는 곳도 leave <b>for</b>, 얻으려는 목적도 <b>for</b> dinner, 마음이 향하는 사람도 <b>for</b> you, 찬성하는 쪽도 <b>for</b>예요.",
+  "sections": [
+    {
+      "h": "① 핵심 그림 – ~을 향해",
+      "body": "몸이나 마음이 <b>어떤 목표 쪽을 바라보고 있으면</b> for예요. 실제로 도착하는 데까지 말하면 to를 써요.",
+      "head": ["향하는 곳", "그림으로 보면", "예문"],
+      "rows": [
+        ["목적지", "가려는 곳을 향해 출발", {"en": "Our flight leaves <b>for</b> Jeju at nine.", "ko": "우리 비행기는 9시에 제주로 떠난다."}],
+        ["목적", "얻으려는 것을 향해", {"en": "Let's have pizza <b>for</b> lunch.", "ko": "점심으로 피자 먹자."}],
+        ["대상·이익", "받을 사람을 향해", {"en": "I made this card <b>for</b> my grandma.", "ko": "할머니를 위해 이 카드를 만들었어."}],
+        ["구하는 것", "원하는 것을 향해 손을 뻗음", {"en": "He asked me <b>for</b> some advice.", "ko": "그는 나에게 조언을 구했다."}]
+      ]
+    },
+    {
+      "h": "② 뜻 넓히기 – 향함에서 나오는 뜻",
+      "body": "~을 향해 → <b>시간이 끝까지 뻗어 감 · 값을 맞바꿈 · 찬성하는 쪽 · 감사·칭찬이 향하는 이유</b>로 넓어져요.",
+      "head": ["뜻", "우리말", "예문"],
+      "rows": [
+        ["기간", "~ 동안 (숫자로 된 길이)", {"en": "We talked on the phone <b>for</b> two hours.", "ko": "우리는 두 시간 동안 통화했다."}],
+        ["교환", "~을 주고, ~의 값으로", {"en": "I sold my old bike <b>for</b> $50.", "ko": "내 낡은 자전거를 50달러에 팔았다."}],
+        ["찬성", "~에 찬성하여 (반대는 against)", {"en": "Are you <b>for</b> or against the idea?", "ko": "너는 그 생각에 찬성이야, 반대야?"}],
+        ["이유", "~ 때문에, ~에 대해", {"en": "Thank you <b>for</b> the kind words.", "ko": "따뜻한 말 고마워."}]
+      ]
+    },
+    {
+      "h": "③ for와 헷갈리는 짝",
+      "body": "시험에 자주 나오는 짝이에요. 왼쪽은 for, 오른쪽은 다른 전치사예요.",
+      "head": ["구분", "for", "짝이 되는 표현"],
+      "rows": [
+        ["방향", "leave for Seoul (서울을 향해 출발)", "go to Seoul (서울까지 가서 도착)"],
+        ["대상", "buy a gift for her (그녀를 위해 사다)", "give a gift to her (그녀에게 건네다)"],
+        ["기간", "for three days (얼마 동안: 길이)", "during the vacation (언제: 특정 기간 중)"],
+        ["완료", "for five years (5년 동안)", "since 2021 (2021년부터 지금까지)"]
+      ]
+    }
+  ],
+  "exprs_h": "④ 꼭 나오는 for 표현",
+  "exprs": [
+    {"en": "look for", "ko": "~을 찾다", "ex": "I'm looking for my car keys.", "ex_ko": "나는 차 열쇠를 찾고 있어."},
+    {"en": "wait for", "ko": "~을 기다리다", "ex": "Can you wait for me at the gate?", "ex_ko": "정문에서 나 좀 기다려 줄래?"},
+    {"en": "be famous for", "ko": "~로 유명하다", "ex": "This town is famous for its peaches.", "ex_ko": "이 마을은 복숭아로 유명하다."},
+    {"en": "be good for", "ko": "~에 좋다", "ex": "Walking is good for your health.", "ex_ko": "걷기는 건강에 좋다."},
+    {"en": "for example", "ko": "예를 들어", "ex": "I like fruit, for example, apples and grapes.", "ex_ko": "나는 과일, 예를 들어 사과와 포도를 좋아해."},
+    {"en": "for a while", "ko": "잠시 동안", "ex": "Let's rest here for a while.", "ex_ko": "여기서 잠시 쉬자."},
+    {"en": "for free", "ko": "무료로, 공짜로", "ex": "Kids can enter the museum for free.", "ex_ko": "어린이는 박물관에 무료로 들어갈 수 있다."},
+    {"en": "for the first time", "ko": "처음으로", "ex": "I saw the ocean for the first time last summer.", "ex_ko": "나는 지난여름 처음으로 바다를 봤다."}
+  ],
+  "practice": [
+    {"q": "They left Seoul ( ) Paris last night.", "a": "for — leave A for B: A를 떠나 B를 향해 출발하다"},
+    {"q": "What do you want ( ) dinner tonight?", "a": "for — 목적 (저녁 식사로)"},
+    {"q": "This cake is ( ) you. Happy birthday!", "a": "for — 받는 사람을 향해 (너를 위한)"},
+    {"q": "I have played the piano ( ) seven years.", "a": "for — 숫자로 된 기간의 길이는 for"},
+    {"q": "I have played the piano ( ) I was six.", "a": "since — 시작 시점부터 지금까지는 since"},
+    {"q": "I fell asleep ( ) the movie.", "a": "during — 특정한 일이 이어지는 동안은 during"},
+    {"q": "I got this jacket ( ) twenty dollars.", "a": "for — 교환 (20달러를 주고)"},
+    {"q": "Most students voted ( ) the plan, but a few voted against it.", "a": "for — 찬성 (반대는 against)"},
+    {"q": "Please hand this note ( ) Ms. Kim.", "a": "to — 건네서 받는 사람에게 도착하면 to"},
+    {"q": "Thank you ( ) inviting me.", "a": "for — 감사의 이유 (thank you for -ing)"},
+    {"q": "We went to the station ( ) bus.", "a": "by — 교통수단은 by (관사 없이 by bus)"},
+    {"q": "Is this train going ( ) Busan?", "a": "to — go 다음 도착지는 to (leave 다음은 for)"}
+  ],
+  "tip": "<b>for</b>와 <b>during</b>을 자주 헷갈려요. for 뒤에는 <b>two hours, three days처럼 길이</b>가, during 뒤에는 <b>the vacation, the movie처럼 어떤 일이나 때</b>가 와요. 또 '5년째'를 말할 때 for five years는 길이, since 2021은 시작점이에요.",
+  "faq": [
+    {"q": "buy for인데 왜 give to예요?", "a": "give·send·show는 물건이 상대에게 실제로 건너가 도착하니 to를 써요. buy·make·cook은 상대를 위해 하는 일이라 for를 써요. I gave a book to him. / I bought a book for him."},
+    {"q": "leave for와 leave는 어떻게 달라요?", "a": "leave Seoul은 '서울을 떠나다', leave for Seoul은 '서울을 향해 떠나다'예요. for가 붙으면 목적지가 돼요."},
+    {"q": "for a long time과 since는 같이 쓸 수 있어요?", "a": "둘 다 현재완료와 잘 어울려요. I have lived here for a long time.(오랫동안) / I have lived here since I was a child.(어릴 때부터) since 뒤에는 시점, for 뒤에는 길이가 와요."}
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "slug": "with-together",
+  "stem": "전치사_with_함께",
+  "date": "2026-12-17",
+  "no": 7,
+  "prep": "with",
+  "name": "with — 함께 붙어 있다",
+  "level": "중·고등 문법",
+  "tags": ["전치사 with", "with by 차이", "with 숙어"],
+  "title": "전치사 with 뜻과 쓰임 – '함께'의 핵심 그림 · with by 차이 · with 부대상황 · with 숙어",
+  "h1": "전치사 with – 옆에 '함께 붙어 있다'",
+  "sub": "친구·긴 머리·칼·추위까지, with는 '함께 붙어 있다'는 그림 하나로 풀려요 — 도구·태도·원인·부대상황으로 넓어지는 뜻과 헷갈리는 짝까지",
+  "desc": "전치사 with를 '~와 함께'로만 외우면 a girl with long hair, with a knife, with his eyes closed가 설명되지 않아요. with의 핵심 그림 '함께 붙어 있다'에서 지님·도구·태도·원인·부대상황 뜻이 나오는 과정, with와 by·in·without 구별, agree with·deal with 같은 표현과 빈칸 연습 문제를 정리했어요.",
+  "keywords": ["전치사 with", "with 뜻", "with 쓰임", "with by 차이", "with 부대상황", "with in 차이", "with without", "전치사 핵심 이미지", "영어 전치사 정리"],
+  "one": "with는 <b>'함께 붙어 있다'</b>예요. 그래서 같이 있는 친구도 <b>with</b>, 몸에 지닌 긴 머리도 <b>with</b>, 손에 쥔 칼도 <b>with</b>, 행동에 따라붙는 상황(<b>with</b> his eyes closed)도 with예요.",
+  "sections": [
+    {
+      "h": "① 핵심 그림 – 함께 붙어 있다",
+      "body": "사람이든 물건이든 <b>무언가가 곁에 함께 붙어 있으면</b> with예요. 붙어 있지 않으면 without이에요.",
+      "head": ["함께 있는 것", "그림으로 보면", "예문"],
+      "rows": [
+        ["사람", "누군가와 나란히 함께", {"en": "I went hiking <b>with</b> my dad.", "ko": "나는 아빠와 함께 등산을 갔다."}],
+        ["특징", "몸에 붙어 있는 모습", {"en": "She is the girl <b>with</b> long hair.", "ko": "그녀가 긴 머리의 그 여자아이야."}],
+        ["가진 물건", "물건을 몸에 지니고", {"en": "A man <b>with</b> a big box came in.", "ko": "큰 상자를 든 남자가 들어왔다."}],
+        ["상대", "서로 마주하고 함께", {"en": "Don't argue <b>with</b> your sister.", "ko": "누나랑 말다툼하지 마."}]
+      ]
+    },
+    {
+      "h": "② 뜻 넓히기 – 함께 붙어 있음에서 나오는 뜻",
+      "body": "함께 붙어 있다 → <b>손에 붙은 도구 · 행동에 붙은 태도 · 몸에 붙은 원인 · 동작에 붙은 상황</b>으로 넓어져요.",
+      "head": ["뜻", "우리말", "예문"],
+      "rows": [
+        ["도구", "~을 가지고, ~로", {"en": "Cut the bread <b>with</b> this knife.", "ko": "이 칼로 빵을 잘라."}],
+        ["태도", "~을 가지고, ~하게", {"en": "Please carry the vase <b>with</b> care.", "ko": "꽃병을 조심해서 옮겨 주세요."}],
+        ["원인", "~ 때문에, ~으로", {"en": "The boy was shaking <b>with</b> cold.", "ko": "그 소년은 추위로 떨고 있었다."}],
+        ["부대상황", "~한 채로 (with + 명사 + 상태)", {"en": "He sat <b>with</b> his eyes closed.", "ko": "그는 눈을 감은 채 앉아 있었다."}]
+      ]
+    },
+    {
+      "h": "③ with와 헷갈리는 짝",
+      "body": "시험에 자주 나오는 짝이에요. 왼쪽은 with, 오른쪽은 다른 전치사예요.",
+      "head": ["구분", "with", "짝이 되는 표현"],
+      "rows": [
+        ["도구·수단", "write with a pen (손에 쥔 도구)", "go by bus (방법·수단, 관사 없음)"],
+        ["수동태", "was cut with scissors (도구)", "was written by Tom (행위자)"],
+        ["모습", "a girl with glasses (지닌 특징)", "a girl in a red dress (옷 안에 들어감)"],
+        ["있음·없음", "tea with sugar (설탕을 넣은)", "tea without sugar (설탕 없는)"]
+      ]
+    }
+  ],
+  "exprs_h": "④ 꼭 나오는 with 표현",
+  "exprs": [
+    {"en": "agree with", "ko": "(사람·의견)에 동의하다", "ex": "I agree with you on that.", "ex_ko": "그 점에서는 네 말에 동의해."},
+    {"en": "deal with", "ko": "~을 다루다, 처리하다", "ex": "She knows how to deal with stress.", "ex_ko": "그녀는 스트레스를 다루는 법을 안다."},
+    {"en": "be filled with", "ko": "~로 가득 차 있다", "ex": "The room was filled with balloons.", "ex_ko": "방은 풍선으로 가득 차 있었다."},
+    {"en": "be covered with", "ko": "~로 덮여 있다", "ex": "The hills were covered with snow.", "ex_ko": "언덕은 눈으로 덮여 있었다."},
+    {"en": "help A with B", "ko": "A가 B 하는 것을 돕다", "ex": "Can you help me with my homework?", "ex_ko": "내 숙제 좀 도와줄래?"},
+    {"en": "be popular with", "ko": "~에게 인기가 있다", "ex": "This song is popular with teenagers.", "ex_ko": "이 노래는 십 대들에게 인기가 있다."},
+    {"en": "be satisfied with", "ko": "~에 만족하다", "ex": "I'm satisfied with my test score.", "ex_ko": "나는 내 시험 점수에 만족해."},
+    {"en": "with care", "ko": "조심해서, 주의 깊게", "ex": "Open the box with care.", "ex_ko": "상자를 조심해서 열어."}
+  ],
+  "practice": [
+    {"q": "I went to the movies ( ) my cousin yesterday.", "a": "with — 사람과 함께"},
+    {"q": "Who is that boy ( ) curly hair?", "a": "with — 몸에 붙어 있는 특징"},
+    {"q": "Cut the paper ( ) these scissors.", "a": "with — 손에 쥔 도구"},
+    {"q": "We traveled to Jeju ( ) plane.", "a": "by — 교통수단은 by (관사 없이 by plane)"},
+    {"q": "The woman ( ) the blue dress is my aunt.", "a": "in — 옷을 입고 있으면 in (옷 안에 몸이 들어감)"},
+    {"q": "I can't read well ( ) my glasses. Where are they?", "a": "without — 안경이 없어서 잘 안 보임"},
+    {"q": "The little girl was shaking ( ) fear.", "a": "with — 몸에 붙은 원인 (두려움으로)"},
+    {"q": "Please handle the eggs ( ) care.", "a": "with — with care: 조심해서 (태도)"},
+    {"q": "He listened to the music ( ) his eyes closed.", "a": "with — with + 명사 + 상태: ~한 채로 (부대상황)"},
+    {"q": "This poem was written ( ) a famous poet.", "a": "by — 수동태에서 행위자는 by"},
+    {"q": "She left the house ( ) saying goodbye.", "a": "without — without -ing: ~하지 않고"},
+    {"q": "Fill the bottle ( ) water before the hike.", "a": "with — fill A with B: A를 B로 채우다"}
+  ],
+  "tip": "<b>with</b>와 <b>by</b>를 자주 헷갈려요. 손에 쥐고 쓰는 <b>도구</b>는 with a pen, with a knife처럼 관사와 함께 with를 써요. 버스·이메일 같은 <b>방법·수단</b>은 by bus, by email처럼 관사 없이 by를 써요. 수동태에서 <b>행동한 사람</b>도 by예요.",
+  "faq": [
+    {"q": "a girl with glasses와 a girl in glasses는 둘 다 맞아요?", "a": "둘 다 써요. with glasses는 안경을 지닌 모습, in glasses는 안경을 착용한 모습에 초점이 있어요. 하지만 옷은 a girl in a red dress처럼 in이 자연스럽고, 머리·눈 같은 몸의 특징은 a girl with long hair처럼 with만 써요."},
+    {"q": "with his eyes closed에서 왜 closed예요?", "a": "눈이 '감겨진' 상태라서 과거분사 closed를 써요. 주어가 스스로 하는 동작이면 with his dog following him처럼 -ing를 써요."},
+    {"q": "agree with와 agree to는 어떻게 달라요?", "a": "agree with 뒤에는 사람이나 의견이 와서 '~와 생각이 같다'예요. agree to 뒤에는 제안·계획이 와서 '~을 받아들이다'예요. I agree with you. / They agreed to the plan."}
+  ]
+}

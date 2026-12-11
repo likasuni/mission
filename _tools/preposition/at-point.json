@@ -1,0 +1,82 @@
+{
+  "slug": "at-point",
+  "stem": "전치사_at_한점",
+  "date": "2026-12-13",
+  "no": 3,
+  "prep": "at",
+  "name": "at — 한 점에 있다",
+  "level": "중·고등 문법",
+  "tags": ["전치사 at", "at in on 구별", "at 숙어"],
+  "title": "전치사 at 뜻과 쓰임 – '한 점에 있다'의 핵심 그림 · at night in the morning 차이 · look at 뜻 · at 숙어",
+  "h1": "전치사 at – 지도 위의 '한 점'에 있다",
+  "sub": "정류장·시각·목표까지, at은 '한 점에 있다'는 그림 하나로 풀려요 — 속도·상태로 넓어지는 뜻과 in·on과 헷갈리는 짝까지",
+  "desc": "전치사 at을 '~에서'로만 외우면 at 100km/h, look at, at work가 설명되지 않아요. at의 핵심 그림 '한 점에 있다'에서 시각·목표·속도·상태 뜻이 나오는 과정, at과 in·on 구별, at first·at least 같은 표현과 빈칸 연습 문제를 정리했어요.",
+  "keywords": ["전치사 at", "at 뜻", "at 쓰임", "at in on 차이", "at night in the morning", "look at 뜻", "at the airport in the airport", "전치사 핵심 이미지", "영어 전치사 정리"],
+  "one": "at은 <b>'한 점에 있다'</b>예요. 그래서 버스 정류장 같은 지점도 at, 시계 위의 한 시각(at 7:30)도 at, 눈길이 꽂히는 <b>목표 지점</b>(look at)도 at이에요.",
+  "sections": [
+    {
+      "h": "① 핵심 그림 – 한 점에 있다",
+      "body": "넓이나 안쪽을 따지지 않고 <b>지도 위의 한 점</b>처럼 보면 at이에요. 안에 들어 있으면 in, 면에 닿아 있으면 on이에요.",
+      "head": ["점으로 본 것", "그림으로 보면", "예문"],
+      "rows": [
+        ["지점", "정류장·문 앞 같은 한 곳", {"en": "I'll wait for you <b>at</b> the bus stop.", "ko": "버스 정류장에서 기다릴게."}],
+        ["행사·모임", "무언가를 하는 자리로서의 한 점", {"en": "I saw Minji <b>at</b> the concert.", "ko": "콘서트에서 민지를 봤어."}],
+        ["주소", "번지까지 콕 찍은 위치", {"en": "She lives <b>at</b> 25 Maple Street.", "ko": "그녀는 메이플가 25번지에 산다."}],
+        ["끝·모서리", "길의 끝이라는 한 점", {"en": "Turn left <b>at</b> the end of the road.", "ko": "길 끝에서 왼쪽으로 돌아."}]
+      ]
+    },
+    {
+      "h": "② 뜻 넓히기 – 한 점에서 나오는 뜻",
+      "body": "공간의 한 점 → <b>시계 위의 한 점 · 겨냥하는 목표 점 · 눈금 위의 한 점 · 지금 하고 있는 일의 자리</b>로 넓어져요.",
+      "head": ["뜻", "우리말", "예문"],
+      "rows": [
+        ["시각", "~에 (시각·때의 한 점)", {"en": "The movie starts <b>at</b> 7:30.", "ko": "영화는 7시 30분에 시작해."}],
+        ["목표", "~을 향해 (look at, aim at)", {"en": "Don't throw stones <b>at</b> the ducks.", "ko": "오리에게 돌을 던지지 마."}],
+        ["속도·가격·나이", "~로 (눈금 위의 한 점)", {"en": "The train runs <b>at</b> 300 km/h.", "ko": "그 기차는 시속 300킬로미터로 달린다."}],
+        ["상태·활동", "~하는 중 (at work, at lunch)", {"en": "My dad is still <b>at</b> work.", "ko": "아빠는 아직 회사에서 일하고 계셔."}]
+      ]
+    },
+    {
+      "h": "③ at과 헷갈리는 짝",
+      "body": "시험에 자주 나오는 짝이에요. 왼쪽은 at, 오른쪽은 in이나 on이에요.",
+      "head": ["구분", "at", "짝이 되는 표현"],
+      "rows": [
+        ["시간", "at 7:00, at noon (시각)", "on Monday (요일), in May (달)"],
+        ["하루", "at night (밤에)", "in the morning (아침에)"],
+        ["장소", "at the airport (만나는 지점)", "in the airport (건물 안)"],
+        ["끝", "at the end of ~ (~의 끝에)", "in the end (결국)"]
+      ]
+    }
+  ],
+  "exprs_h": "④ 꼭 나오는 at 표현",
+  "exprs": [
+    {"en": "at first", "ko": "처음에는", "ex": "At first, the game looked hard.", "ex_ko": "처음에는 그 게임이 어려워 보였다."},
+    {"en": "at last", "ko": "마침내, 드디어", "ex": "At last, the rain stopped.", "ex_ko": "드디어 비가 그쳤다."},
+    {"en": "at least", "ko": "적어도", "ex": "Drink at least five cups of water a day.", "ex_ko": "하루에 적어도 물을 다섯 잔은 마셔."},
+    {"en": "at once", "ko": "즉시, 한꺼번에", "ex": "Come here at once!", "ex_ko": "당장 이리 와!"},
+    {"en": "at the moment", "ko": "지금, 현재", "ex": "She is busy at the moment.", "ex_ko": "그녀는 지금 바쁘다."},
+    {"en": "at home", "ko": "집에(서)", "ex": "I stayed at home all weekend.", "ex_ko": "나는 주말 내내 집에 있었다."},
+    {"en": "be good at", "ko": "~을 잘하다", "ex": "My sister is good at drawing.", "ex_ko": "우리 언니는 그림을 잘 그린다."},
+    {"en": "laugh at", "ko": "~을 비웃다, ~을 보고 웃다", "ex": "Please don't laugh at my mistake.", "ex_ko": "내 실수를 비웃지 말아 줘."}
+  ],
+  "practice": [
+    {"q": "The library closes ( ) 6 p.m. today.", "a": "at — 정확한 시각은 at"},
+    {"q": "We moved to Daejeon ( ) 2019.", "a": "in — 연도는 in"},
+    {"q": "Why are you laughing ( ) me?", "a": "at — laugh at: 목표 점을 향해 웃음"},
+    {"q": "Our school trip is ( ) Friday.", "a": "on — 요일은 on"},
+    {"q": "The bus was going ( ) 80 km/h.", "a": "at — 속도는 눈금 위의 한 점"},
+    {"q": "Owls are awake ( ) night.", "a": "at — at night는 굳어진 표현"},
+    {"q": "Please look ( ) the board.", "a": "at — look at: 눈길을 한 점에 맞춤"},
+    {"q": "The kids played ( ) the garden all afternoon.", "a": "in — 정원이라는 공간 안"},
+    {"q": "Sujin isn't ( ) home right now.", "a": "at — at home: 집이라는 지점"},
+    {"q": "Your name is written ( ) the cover of the book.", "a": "on — 표지 면에 닿아 있음"},
+    {"q": "( ) first, I didn't like kimchi, but now I love it.", "a": "At — at first: 처음에는"},
+    {"q": "I usually take a walk ( ) the evening.", "a": "in — in the morning / afternoon / evening"}
+  ],
+  "tip": "시간에서 at은 <b>시계 위의 한 점</b>이에요. at 3 o'clock, at noon, at midnight처럼 콕 찍을 수 있으면 at, 요일·날짜는 on, 달·계절·연도는 in이에요. 단, '밤에'는 in이 아니라 <b>at night</b>로 굳어진 표현이니 따로 외워 두세요.",
+  "faq": [
+    {"q": "at the airport와 in the airport는 어떻게 달라요?", "a": "at the airport는 공항을 만나거나 들르는 한 지점으로 볼 때, in the airport는 공항 건물 안을 강조할 때 써요. Let's meet at the airport.(공항에서 만나자) / I got lost in the airport.(공항 안에서 길을 잃었어)."},
+    {"q": "look at과 see는 뭐가 달라요?", "a": "look at은 눈길을 한 점에 맞춰 일부러 보는 것, see는 저절로 눈에 들어오는 것이에요. Look at this picture.(이 그림 좀 봐) / I saw a cat on the roof.(지붕 위 고양이가 보였어)."},
+    {"q": "throw at과 throw to는 어떻게 달라요?", "a": "throw at은 목표를 맞히려고 던지는 것, throw to는 받으라고 던져 주는 것이에요. He threw the ball to me.는 나에게 패스한 것이고, He threw the ball at me.는 나를 맞히려고 던진 거예요."}
+  ]
+}

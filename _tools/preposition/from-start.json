@@ -1,0 +1,82 @@
+{
+  "slug": "from-start",
+  "stem": "전치사_from_출발점",
+  "date": "2026-12-18",
+  "no": 8,
+  "prep": "from",
+  "name": "from — 출발점에서",
+  "level": "중·고등 문법",
+  "tags": ["전치사 from", "from since 차이", "from 숙어"],
+  "title": "전치사 from 뜻과 쓰임 – '출발점에서 떨어져 나오다' · from since 차이 · made from made of 차이 · from 숙어",
+  "h1": "전치사 from – 출발점에서 떨어져 나오다",
+  "sub": "출신·시작 시간·보낸 사람까지, from은 '출발점에서 떨어져 나온다'는 그림 하나로 풀려요 — 원료·막음·차이·원인으로 넓어지는 뜻과 헷갈리는 짝까지",
+  "desc": "전치사 from을 '~로부터'로만 외우면 made from, keep ~ from -ing, suffer from이 설명되지 않아요. from의 핵심 그림 '출발점에서 떨어져 나오다'에서 원료·막음·차이·원인 뜻이 나오는 과정, from과 since·of·off 구별, from now on·prevent A from -ing 같은 표현과 빈칸 연습 문제를 정리했어요.",
+  "keywords": ["전치사 from", "from 뜻", "from 쓰임", "from since 차이", "made from made of 차이", "keep from ing 뜻", "suffer from 뜻", "전치사 핵심 이미지", "영어 전치사 정리"],
+  "one": "from은 <b>'출발점에서 떨어져 나오다'</b>예요. 그래서 떠나온 곳·출신도 from, <b>시간이 시작되는 점</b>(from 9)도 from, <b>원료에서 떨어져 나와 다른 것이 되는 것</b>(made from)도 from이에요.",
+  "sections": [
+    {
+      "h": "① 핵심 그림 – 출발점에서 떨어져 나오다",
+      "body": "어떤 점에서 <b>출발해 멀어지는 그림</b>이면 from이에요. 도착하는 점은 to로 받아요.",
+      "head": ["출발점", "그림으로 보면", "예문"],
+      "rows": [
+        ["떠나온 장소", "그 장소에서 출발해 움직임", {"en": "We took the train <b>from</b> Busan.", "ko": "우리는 부산에서 기차를 탔다."}],
+        ["출신", "태어나 자란 곳에서 나옴", {"en": "Our new teacher is <b>from</b> Jeju.", "ko": "새 선생님은 제주 출신이시다."}],
+        ["시작 시간", "그 시각에서 시간이 출발함", {"en": "The bank is open <b>from</b> 9 to 4.", "ko": "은행은 9시부터 4시까지 문을 연다."}],
+        ["출처·보낸 사람", "그 사람에게서 나와 건너옴", {"en": "I got a letter <b>from</b> Mom.", "ko": "엄마에게서 편지를 받았다."}]
+      ]
+    },
+    {
+      "h": "② 뜻 넓히기 – 떨어져 나옴에서 나오는 뜻",
+      "body": "출발점에서 떨어짐 → <b>원료에서 바뀌어 나옴 · 어떤 일에서 떼어 놓음 · 서로 떨어져 다름 · 원인에서 생겨남</b>으로 넓어져요.",
+      "head": ["뜻", "우리말", "예문"],
+      "rows": [
+        ["원료", "~로 만든 (모양이 바뀜)", {"en": "Butter is made <b>from</b> milk.", "ko": "버터는 우유로 만든다."}],
+        ["막음·분리", "~하지 못하게 떼어 놓다", {"en": "The noise kept me <b>from</b> sleeping.", "ko": "소음 때문에 잠을 못 잤다."}],
+        ["차이", "~와 다른 (떨어져 있음)", {"en": "My style is different <b>from</b> my sister's.", "ko": "내 스타일은 언니 것과 다르다."}],
+        ["원인", "~ 때문에, ~로 (고생하다)", {"en": "Grandpa suffers <b>from</b> back pain.", "ko": "할아버지는 허리 통증으로 고생하신다."}]
+      ]
+    },
+    {
+      "h": "③ from과 헷갈리는 짝",
+      "body": "시험에 자주 나오는 짝이에요. 왼쪽은 from, 오른쪽은 다른 전치사예요.",
+      "head": ["구분", "from", "짝이 되는 표현"],
+      "rows": [
+        ["시작 시점", "from Monday (월요일부터, 끝은 따로)", "since Monday (월요일부터 지금까지, 현재완료와)"],
+        ["재료", "made from milk (원료가 바뀌어 안 보임)", "made of wood (재료가 그대로 보임)"],
+        ["떨어짐", "a call from Mom (출처에서 나옴)", "get off the bus (붙어 있던 면에서 떨어짐)"],
+        ["범위", "from 1 to 10 (출발점과 도착점)", "between 1 and 10 (둘 사이)"]
+      ]
+    }
+  ],
+  "exprs_h": "④ 꼭 나오는 from 표현",
+  "exprs": [
+    {"en": "from now on", "ko": "지금부터 계속, 앞으로는", "ex": "From now on, I'll go to bed before eleven.", "ex_ko": "앞으로는 11시 전에 잘 거야."},
+    {"en": "from time to time", "ko": "가끔, 때때로", "ex": "I still visit my old school from time to time.", "ex_ko": "나는 아직도 가끔 예전 학교에 가 본다."},
+    {"en": "prevent A from -ing", "ko": "A가 ~하지 못하게 막다", "ex": "The fence prevents the dog from running away.", "ex_ko": "울타리 덕분에 개가 도망가지 못한다."},
+    {"en": "protect A from B", "ko": "B로부터 A를 지키다", "ex": "Sunglasses protect your eyes from strong light.", "ex_ko": "선글라스는 강한 빛으로부터 눈을 지켜 준다."},
+    {"en": "be different from", "ko": "~와 다르다", "ex": "Life in the city is different from life on a farm.", "ex_ko": "도시 생활은 농장 생활과 다르다."},
+    {"en": "suffer from", "ko": "~로 고생하다, 시달리다", "ex": "Many students suffer from stress before exams.", "ex_ko": "많은 학생이 시험 전에 스트레스에 시달린다."},
+    {"en": "hear from", "ko": "~에게서 연락을 받다", "ex": "Have you heard from Minji lately?", "ex_ko": "요즘 민지한테서 연락 왔어?"},
+    {"en": "far from", "ko": "~에서 먼, 전혀 ~이 아닌", "ex": "My house isn't far from the station.", "ex_ko": "우리 집은 역에서 멀지 않다."}
+  ],
+  "practice": [
+    {"q": "My new classmate is ( ) Canada.", "a": "from — 출신 (be from: ~ 출신이다)"},
+    {"q": "The store is open ( ) 10 a.m. to 9 p.m.", "a": "from — from A to B: A부터 B까지"},
+    {"q": "I have lived in this town ( ) 2019.", "a": "since — 현재완료와 함께 '그때부터 지금까지'"},
+    {"q": "Cheese is made ( ) milk.", "a": "from — 원료의 모양이 바뀌어 안 보임"},
+    {"q": "This old desk is made ( ) wood.", "a": "of — 재료가 그대로 보임"},
+    {"q": "The heavy rain kept us ( ) going outside.", "a": "from — keep A from -ing: A가 ~하지 못하게 하다"},
+    {"q": "My opinion is quite different ( ) yours.", "a": "from — be different from: ~와 다르다"},
+    {"q": "Many people suffer ( ) allergies in spring.", "a": "from — suffer from: ~로 고생하다"},
+    {"q": "Please get ( ) the bus at the next stop.", "a": "off — 붙어 있던 탈것에서 내림 (get off)"},
+    {"q": "I got a birthday card ( ) my aunt.", "a": "from — 보낸 사람(출처)"},
+    {"q": "The movie starts ( ) 7:30.", "a": "at — 정확한 시각은 at"},
+    {"q": "This cream protects your skin ( ) the sun.", "a": "from — protect A from B: B로부터 A를 지키다"}
+  ],
+  "tip": "<b>from과 since</b>를 자주 헷갈려요. from은 <b>시작점만</b> 말하고 끝은 to·until로 따로 붙여요(from Monday to Friday). since는 <b>과거 그때부터 지금까지</b>라서 현재완료와 함께 써요(I have lived here since 2019). 또 <b>made from</b>은 원료가 바뀌어 안 보일 때, <b>made of</b>는 재료가 그대로 보일 때예요.",
+  "faq": [
+    {"q": "made from과 made of는 어떻게 구별해요?", "a": "완성된 물건을 보고 재료가 그대로 보이면 of, 모양이 바뀌어 안 보이면 from이에요. 나무 의자는 나무가 보이니까 made of wood, 종이는 나무가 안 보이니까 made from wood예요."},
+    {"q": "from now와 since now는 둘 다 써요?", "a": "since는 과거의 한 시점에서 지금까지를 말하니까 since now는 쓰지 않아요. '지금부터 앞으로'는 from now on이라고 해요."},
+    {"q": "keep A from -ing와 keep -ing는 뜻이 같아요?", "a": "아니에요. keep A from -ing는 'A가 ~하지 못하게 막다', keep -ing는 '계속 ~하다'예요. The rain kept us from playing.은 비 때문에 못 놀았다는 뜻, We kept playing.은 계속 놀았다는 뜻이에요."}
+  ]
+}
