@@ -1,0 +1,82 @@
+{
+  "slug": "in-inside",
+  "stem": "전치사_in_안에",
+  "date": "2026-12-11",
+  "no": 2,
+  "prep": "in",
+  "name": "in — 경계 안에 들어 있다",
+  "level": "중·고등 문법",
+  "tags": ["전치사 in", "in 시간 뜻", "in 숙어"],
+  "title": "전치사 in 뜻과 쓰임 – '안에'의 핵심 그림 · in ten minutes 뜻 · in time on time 차이 · in 숙어",
+  "h1": "전치사 in – 경계로 둘러싸인 공간 '안에'",
+  "sub": "상자·도시·물속·옷 속까지, in은 '경계 안에 들어 있다'는 그림 하나로 풀려요 — 기간·상태·언어로 넓어지는 뜻과 헷갈리는 짝까지",
+  "desc": "전치사 in을 '~안에'로만 외우면 in ten minutes, in love, in English가 설명되지 않아요. in의 핵심 그림 '경계 안에 들어 있다'에서 기간·~후에·상태·방식 뜻이 나오는 과정, in과 on·at·within 구별, in fact·in advance 같은 표현과 빈칸 연습 문제를 정리했어요.",
+  "keywords": ["전치사 in", "in 뜻", "in 쓰임", "in ten minutes 뜻", "in time on time 차이", "in within 차이", "in the car on the bus", "전치사 핵심 이미지", "영어 전치사 정리"],
+  "one": "in은 <b>'경계로 둘러싸인 공간 안에 들어 있다'</b>예요. 그래서 방·도시·물속도 in, <b>기간이라는 틀 안</b>(in winter)도 in, <b>어떤 상태 속에 빠져 있는 것</b>(in love)도 in이에요.",
+  "sections": [
+    {
+      "h": "① 핵심 그림 – 경계 안에 들어 있다",
+      "body": "벽·테두리·물처럼 <b>둘러싸는 경계 안쪽</b>에 있으면 in이에요. 면에 붙어 있으면 on, 한 지점이면 at이에요.",
+      "head": ["둘러싼 것", "그림으로 보면", "예문"],
+      "rows": [
+        ["상자·방", "벽으로 둘러싸인 공간 안", {"en": "My keys are <b>in</b> my backpack.", "ko": "열쇠는 내 가방 안에 있어."}],
+        ["도시·나라", "경계선이 있는 넓은 지역 안", {"en": "My cousin lives <b>in</b> Busan.", "ko": "내 사촌은 부산에 산다."}],
+        ["물·날씨", "물·비에 둘러싸인 속", {"en": "The kids are swimming <b>in</b> the lake.", "ko": "아이들이 호수에서 수영하고 있다."}],
+        ["옷", "옷 안에 몸이 들어가 있음", {"en": "Who is the man <b>in</b> the black coat?", "ko": "검은 코트를 입은 남자는 누구야?"}]
+      ]
+    },
+    {
+      "h": "② 뜻 넓히기 – 안에 들어 있음에서 나오는 뜻",
+      "body": "공간 안 → <b>기간이라는 틀 안 · 지금부터 그 시간이 다 찬 뒤 · 어떤 상태 속 · 언어·방식이라는 틀 안</b>으로 넓어져요.",
+      "head": ["뜻", "우리말", "예문"],
+      "rows": [
+        ["기간", "~에 (월·계절·연도)", {"en": "The cherry trees bloom <b>in</b> April.", "ko": "벚나무는 4월에 꽃이 핀다."}],
+        ["~후에", "(지금부터) ~ 뒤에", {"en": "Dinner will be ready <b>in</b> twenty minutes.", "ko": "저녁은 20분 뒤에 준비돼."}],
+        ["상태", "~한 상태에 빠져", {"en": "The old bridge is <b>in</b> danger of falling.", "ko": "그 낡은 다리는 무너질 위험에 처해 있다."}],
+        ["언어·방식", "~로 (언어·도구)", {"en": "Please write your name <b>in</b> pencil.", "ko": "이름은 연필로 써 주세요."}]
+      ]
+    },
+    {
+      "h": "③ in과 헷갈리는 짝",
+      "body": "시험에 자주 나오는 짝이에요. 왼쪽은 in, 오른쪽은 다른 전치사예요.",
+      "head": ["구분", "in", "짝이 되는 표현"],
+      "rows": [
+        ["시간", "in ten minutes (10분 뒤에)", "within ten minutes (10분 안에)"],
+        ["제시간", "in time (늦지 않게, 여유 있게)", "on time (정각에)"],
+        ["탈것", "in a car, in a taxi (작은 차)", "on a bus, on a train (넓은 바닥)"],
+        ["장소", "in the park (공원 안에서)", "at the park (만나는 지점으로서의 공원)"]
+      ]
+    }
+  ],
+  "exprs_h": "④ 꼭 나오는 in 표현",
+  "exprs": [
+    {"en": "in fact", "ko": "사실은, 실제로", "ex": "He looks quiet, but in fact he loves to sing.", "ex_ko": "그는 조용해 보이지만 사실 노래 부르기를 아주 좋아한다."},
+    {"en": "in time (for ~)", "ko": "(~에) 늦지 않게", "ex": "We got home in time for dinner.", "ex_ko": "우리는 저녁 시간에 늦지 않게 집에 왔다."},
+    {"en": "in advance", "ko": "미리", "ex": "You should book the tickets in advance.", "ex_ko": "표는 미리 예매하는 게 좋아."},
+    {"en": "in charge (of ~)", "ko": "(~을) 맡고 있는, 책임지는", "ex": "Ms. Park is in charge of the science club.", "ex_ko": "박 선생님이 과학 동아리를 맡고 계신다."},
+    {"en": "in public", "ko": "사람들 앞에서, 공개적으로", "ex": "I get nervous when I speak in public.", "ex_ko": "나는 사람들 앞에서 말할 때 긴장한다."},
+    {"en": "in danger (of ~)", "ko": "(~할) 위험에 처한", "ex": "Many sea turtles are in danger.", "ex_ko": "많은 바다거북이 위험에 처해 있다."},
+    {"en": "in the end", "ko": "결국, 마침내", "ex": "In the end, we decided to stay home.", "ex_ko": "결국 우리는 집에 있기로 했다."},
+    {"en": "in a hurry", "ko": "서둘러, 급하게", "ex": "She left in a hurry and forgot her umbrella.", "ex_ko": "그녀는 급하게 나가느라 우산을 두고 갔다."}
+  ],
+  "practice": [
+    {"q": "Wait here. I'll be back ( ) ten minutes.", "a": "in — 지금부터 10분 뒤에 (10분 안에는 within)"},
+    {"q": "My little brother was born ( ) 2014.", "a": "in — 연도는 in"},
+    {"q": "Look at the girl ( ) the yellow raincoat!", "a": "in — 옷 안에 몸이 들어가 있음 (착용)"},
+    {"q": "The meeting starts ( ) 3 p.m.", "a": "at — 정확한 시각은 at"},
+    {"q": "We usually go skiing ( ) winter.", "a": "in — 계절은 in"},
+    {"q": "Please answer the questions ( ) English.", "a": "in — 언어는 in (in English, in Korean)"},
+    {"q": "There's no milk left ( ) the fridge.", "a": "in — 냉장고라는 공간 안"},
+    {"q": "My birthday is ( ) April 9.", "a": "on — 날짜가 붙으면 on (April만 있으면 in April)"},
+    {"q": "The kids are building a snowman ( ) the snow.", "a": "in — 눈에 둘러싸인 속"},
+    {"q": "She fell ( ) love with the little puppy.", "a": "in — fall in love (with): ~와 사랑에 빠지다 (상태 속)"},
+    {"q": "Let's meet ( ) the bus stop after school.", "a": "at — 만나는 지점은 at"},
+    {"q": "We arrived just ( ) time to catch the last train.", "a": "in — in time (to V): 늦지 않게 ~하다"}
+  ],
+  "tip": "<b>in ten minutes</b>를 '10분 안에'로 해석하는 실수가 가장 많아요. in + 시간은 <b>지금부터 그 시간이 다 찬 뒤</b>, 즉 '10분 뒤에'예요. '10분 이내에'는 <b>within ten minutes</b>예요. 또 '아침에'는 in the morning이지만 '밤에'는 <b>at night</b>로 굳어진 표현이에요.",
+  "faq": [
+    {"q": "in the morning인데 왜 at night예요?", "a": "morning·afternoon·evening은 하루를 나눈 '기간'이라 in을 쓰지만, night는 at night로 굳어진 표현이에요. 그대로 외워 두면 돼요. 단, 특정한 밤을 말하면 on Friday night처럼 on을 써요."},
+    {"q": "그림 속 사람은 in이에요, on이에요?", "a": "그림 안에 그려져 있으면 in(the man in the picture), 그림 자체가 벽 표면에 붙어 있으면 on(the picture on the wall)이에요."},
+    {"q": "in the end와 at the end는 어떻게 달라요?", "a": "in the end는 '결국, 마침내'라는 뜻의 표현이고, at the end (of ~)는 '(~의) 끝 지점에서'예요. at the end of the movie는 영화가 끝날 때, In the end, he won.은 결국 그가 이겼다는 뜻이에요."}
+  ]
+}
