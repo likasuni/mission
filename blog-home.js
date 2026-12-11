@@ -47,8 +47,8 @@
       return '<a href="' + S + esc(x[0]) + '"><b>' + esc(big) + '</b>' + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</a>';
     }).join('') + '</div><p style="margin:12px 0 0;font-size:15px"><a href="' + S + '/exams/" style="color:#0074b5;font-weight:600;text-decoration:none">전과목 기출문제 찾기 (국어·수학·영어·탐구) \u203a</a></p></div>';  // 기출 고르기 화면 입구 (2026-12-01)
   // 수능·입시 소식 (2026-12-11 원장님: '새로 올라온 해설' 자리를 대체. 자료실 첫 화면 #ipsi 와 같은 목록 — 리카수니 '입시소식' 라벨 + 홈페이지 글)
-  if ((D.ipsi || []).length) h += '<div class="sec"><div class="sec-hd"><b>수능·입시 소식</b><span>평가원·교육청·대교협 발표 기준</span><a href="https://www.likasuni.com/search/label/%EC%9E%85%EC%8B%9C%EC%86%8C%EC%8B%9D">전체 입시 소식 \u203a</a></div><div class="ps">'
-    + D.ipsi.map(function (x) { return '<a href="' + esc(x[0]) + '"><b>' + esc(x[1]) + '<i>입시 소식</i></b><small>' + esc(x[2]) + '</small><span>' + esc(x[3]) + '</span></a>'; }).join('') + '</div></div>';
+  if ((D.ipsi || []).length) h += '<div class="sec"><div class="sec-hd"><b>수능·입시 소식</b><span>평가원·교육청·대교협 발표 기준</span><a href="https://www.likasuni.com/search/label/%EC%9E%85%EC%8B%9C%EC%86%8C%EC%8B%9D">전체 입시 소식 \u203a</a></div><style>#lk .ps.ip a b{font-size:16px;line-height:1.45;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}#lk .ps.ip a small{margin-top:6px}@media(max-width:640px){#lk .ps.ip{grid-template-columns:1fr}#lk .ps.ip a b{font-size:15px}}</style><div class="ps ip">'
+    + D.ipsi.map(function (x) { return '<a href="' + esc(x[0]) + '"><b>' + esc(x[3]) + '</b><small>' + esc(x[1]) + ' · ' + esc(x[2]) + '</small></a>'; }).join('') + '</div></div>';
   if (ON_BLOG) h += '<div class="lk-ad" style="box-sizing:border-box;width:100%;max-width:100%;overflow:hidden;margin-top:14px;text-align:center"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3951386769813957" data-ad-slot="8157681795" data-ad-format="auto" data-full-width-responsive="true"></ins></div>';
   // 하루 1개 받기 자료: 난이도별 모의고사 · 순차 단어학습 (미리보기 그림은 자료실 것을 그대로)
   h += '<div class="sec"><div class="sec-hd"><b>하루 1개 받기</b><span>2022~2026년 고1·고2·고3 60개 회차 · 카카오 로그인 후 카톡으로</span></div><div class="dl">'
