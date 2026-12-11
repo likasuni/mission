@@ -89,6 +89,13 @@
 - **첫 화면·블로그 첫 화면 워크북 칸도 버튼 3개** (2026-12-01 원장님): [문법 워크북][어휘 워크북][학원문법자료] — 누른 칸만 보임 (자료실 `build.py` `_wb_home`, 블로그 `_tools/blog/home.tpl.js` + `_blog_home` 의 `a` 목록). 2단(문법·어휘 좌우)은 없앰.
 - 블로그 글은 드라이브 직접 링크·미리보기 없이 자료실 `/academy/#<id>` 로 보내요 (하루 1개 제한을 지키려고). 불규칙동사 글 HTML 은 '평가자료 작업/불규칙동사_시험지/블로그_중등영어_불규칙동사_테스트.html' (2026-12-01 기준 블로그 미게시).
 
+## 전치사 (자료실 `/preposition/`, 2026-12-11 원장님: 카톡으로 요청받는 형식, 샘플 1개부터)
+
+- 메뉴 '워크북▾' 아래줄 다섯 번째 탭 [문법 워크북][어휘 워크북][학원문법자료][번역][**전치사**] (`build.py` `WB_NAV`). 첫 화면 워크북 칸 버튼은 아직 안 넣음.
+- 글 파일 `_tools/preposition/<slug>.json` → `/preposition/<slug>/` (date 가 미래면 그날 공개), 목록 `/preposition/` 검색. 칸: slug·stem(`전치사_…`)·date·no·prep·name·level·tags·title·h1·sub·desc·keywords·one·sections(h·body·head·rows, 예문 칸 {en, ko})·exprs_h·exprs[{en, ko, ex, ex_ko}]·practice[{q, a}](빈칸은 `( )`)·tip·faq. 구성: 핵심 그림 → 뜻 넓히기 → at/on/in 비교 → 표현(복사) → 빈칸 문제 → FAQ → 댓글(page_key `pr-<slug>`). 첫 글 `on-contact`.
+- **PDF 받기**: 번역과 같은 통로(lib.js `wbRequest` → note-request `kind:'wb'`, label '전치사 워크북 …', **카카오 회원 하루 1개, 문법·어휘·번역·학원문법자료와 따로** — SQL `_tools/sql/2026-12-11_note_orders_wb_preposition.sql`). PDF 는 드라이브 비공개 **'기타자료/전치사 워크북/<stem>_워크북.pdf'**, 만들기 `/usr/bin/python3 _tools/prep_gen.py _tools/preposition/<slug>.json` (A4 4쪽, 미리보기 `_tools/preposition/img/<slug>-p1·p2.webp`).
+- 글감: `~/Documents/기타자료/전치사/` 스캔본(출판된 전치사 책)은 **구성 참고만** — 설명·예문은 모두 새로 쓰고 책 문장·그림·출처 이름은 넣지 않아요. 이모티콘 없이.
+
 ## 번역 (자료실 `/translate/`, 2026-12-08 원장님, 질문·답으로 확정)
 
 - 메뉴 '워크북▾' 아래줄 네 번째 탭 [문법 워크북][어휘 워크북][학원문법자료][**번역**] (`build.py` `WB_NAV`). 첫 화면·블로그 첫 화면 워크북 칸에도 [번역] 버튼 (2026-12-08).

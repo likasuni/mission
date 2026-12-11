@@ -386,7 +386,7 @@ def sale_line(x):  # 영어 회차 페이지 맨 위 작은 안내 한 줄 → /
             'border:1px solid #f3d38a;border-radius:10px;background:#fffaf0;color:#7c2d12;text-decoration:none;font-size:.92rem;line-height:1.5">'
             f'<b style="color:#b42318">기다리지 않고 바로</b><span>{e(x["title"])} 전 문항 PDF ({e(x["spec"])}) — 판매교재 보기 →</span></a>\n')
 LIM_NOTE = '<p class="lim-note"><b>하루 최대 2개</b><span class="lim-pair"><span class="lim-k">모의고사 1개</span>+<span class="lim-k">부교재 1개</span></span><small>각각 1개씩만 돼요. 모의고사 2개, 부교재 2개는 안 돼요. (요청·받기 모두, 한국 시간 자정에 다시 채워져요)</small></p>'  # 2026-11-27 원장님, lib.js LIM_NOTE 와 같게
-WB_NAV = [('/workbook/', '문법 워크북'), ('/vocab/', '어휘 워크북'), ('/academy/', '학원문법자료'), ('/translate/', '번역')]  # 번역 탭 추가 (2026-12-08 원장님)  # 학원문법자료 탭 추가 (2026-12-01 원장님) · '워크북▾' 한 메뉴로 묶음 (2026-11-30 원장님: 메뉴 줄이기) — 워크북 페이지들에선 아래 줄이 탭 역할
+WB_NAV = [('/workbook/', '문법 워크북'), ('/vocab/', '어휘 워크북'), ('/academy/', '학원문법자료'), ('/translate/', '번역'), ('/preposition/', '전치사')]  # 전치사 탭 추가 (2026-12-11 원장님)  # 번역 탭 추가 (2026-12-08 원장님)  # 학원문법자료 탭 추가 (2026-12-01 원장님) · '워크북▾' 한 메뉴로 묶음 (2026-11-30 원장님: 메뉴 줄이기) — 워크북 페이지들에선 아래 줄이 탭 역할
 MOE_NAV = [('/english/', '자료받기'), ('/variants/', '변형문제'), ('/words/', '단어'), ('/levels/', '난이도별'), ('/posts/', '전자책'), ('/exams/', '<i class="sx">전과목 </i>기출')]  # 2026-12-01 원장님: 변형문제·단어를 아래 줄에 넣고 이름을 짧게(휴대폰 한 줄). 페이지 제목은 그대로
 #  # /posts/ = 전자책 + 문항별 해설 (옛 '수업자료')
 
@@ -2254,9 +2254,90 @@ page('/translate/', '영어 번역 표현·번역 기법 – 어색한 직역 �
      + '<p class="mt"><a href="/workbook/"><b>문법 워크북</b></a> · <a href="/vocab/"><b>어휘 워크북</b></a>도 함께 보세요.</p>',
      [('/', '홈'), ('/translate/', '번역')], '/translate/')
 
+# ---------- 전치사 /preposition/ (2026-12-11 원장님: 워크북 메뉴 다섯 번째 탭, 카톡으로 PDF 받기) ----------
+# 글 파일 _tools/preposition/<slug>.json → /preposition/<slug>/ (date 가 미래면 그날 공개). 글은 누구나, PDF 는 카카오 회원 하루 1개.
+# 칸: slug·stem(전치사_…)·date·no·prep·name·level·tags·title·h1·sub·desc·keywords·one·sections(h·body·head·rows, 예문 칸 {en, ko})
+#     ·exprs_h·exprs[{en, ko, ex, ex_ko}]·practice[{q, a}](빈칸 '( )')·tip·faq.
+# 원자료(전치사 책 스캔)는 구성 참고만 — 설명·예문은 모두 새로 써요. 출처 이름·학원명 넣지 않음. 이모티콘 없이.
+# PDF: /usr/bin/python3 _tools/prep_gen.py _tools/preposition/<slug>.json → 드라이브 '기타자료/전치사 워크북/<stem>_워크북.pdf' + 미리보기 img/<slug>-p1·p2.webp
+_prd = os.path.join(ROOT, '_tools', 'preposition')
+PRS = sorted([json.load(open(os.path.join(_prd, f), encoding='utf-8')) for f in (sorted(os.listdir(_prd)) if os.path.isdir(_prd) else []) if f.endswith('.json')], key=lambda t: (t['date'], t['slug']), reverse=True)
+PRS = [t for t in PRS if t['date'] <= TODAY]
+def pr_row(i, t):
+    srch = ' '.join([t['name'], t['sub'], t.get('title', ''), t.get('prep', '')] + t.get('tags', []) + t.get('keywords', [])
+                    + [x['en'] for x in t['exprs']] + [x['ko'] for x in t['exprs']]).lower()
+    return (f'<li data-s="{e(srch)}"><a href="/preposition/{t["slug"]}/"><span class="no">{i}</span><span class="tx"><b>{e(t["name"])}</b>'
+            f'<small>{e(t["sub"])}</small></span><span class="tg"><i>{e(t.get("prep", "전치사"))}</i>' + ''.join(f'<i>{e(x)}</i>' for x in t.get('tags', [])[1:2]) + f'</span><span class="go">{"PDF" if t.get("stem") else "보기"}</span></a></li>')
+def _ppv(t):  # 전치사 워크북 미리보기 (_tools/preposition/img/<slug>-p1·p2.webp → /preposition/<slug>/images/)
+    srcs = [os.path.join(ROOT, '_tools', 'preposition', 'img', f'{t["slug"]}-p{i}.webp') for i in (1, 2)]
+    if not all(os.path.exists(x) for x in srcs): return False
+    d = os.path.join(ROOT, 'preposition', t['slug'], 'images'); os.makedirs(d, exist_ok=True)
+    for i, x in enumerate(srcs, 1): shutil.copyfile(x, os.path.join(d, f'p{i}.webp'))
+    return True
+def pr_pack(t):  # 전치사 워크북 PDF 구성 (prep_gen.py 와 같게)
+    nq = len(t['exprs']) + len(t.get('practice', []))
+    return ['1쪽 핵심 그림 · 뜻 넓히기 · at/on/in 비교 표', f'2쪽 꼭 나오는 표현 {len(t["exprs"])}개 (예문·해석)',
+            f'3쪽 연습문제 {nq}문항 (표현 뜻 쓰기 · 빈칸에 알맞은 전치사)', '4쪽 정답과 해설']
+for t in PRS:
+    url = f'/preposition/{t["slug"]}/'
+    LASTMOD[url] = t.get('updated', t['date']); PUB[url] = t['date']
+    h = [f'<style>{MEMO_CSS}{WB_CSS}{TR_CSS}</style><article class="mm card">',
+         f'<div class="mm-tags"><span class="mm-tag bk">전치사</span>' + ''.join(f'<span class="mm-tag">{e(x)}</span>' for x in [t['level']] + t.get('tags', [])) + '</div>',
+         f'<h1>{e(t["h1"])}</h1><p class="sub">{e(t["sub"])}</p>',
+         f'<div class="mm-one"><small>한 줄 정리</small>{t["one"]}</div>']
+    if t.get('stem'):
+        h.append('<div class="wb-pack"><ul>' + ''.join(f'<li>{e(x)}</li>' for x in pr_pack(t)) + '</ul>'
+                 + ('<div class="wb-pv">' + ''.join(f'<a href="images/p{i}.webp" target="_blank" rel="noopener" title="크게 보기"><img src="images/p{i}.webp" width="640" height="905" loading="lazy" alt="{e(t["name"])} 전치사 워크북 미리보기 {i}쪽"><small>{"핵심 그림" if i == 1 else "꼭 나오는 표현"}</small></a>' for i in (1, 2)) + '</div>' if _ppv(t) else '')
+                 + '<div class="wb-go"><a class="btn btn-gold btn-sm" href="#wb-req">전치사 워크북 PDF 받기</a></div></div>')
+    for sec in t.get('sections', []):
+        h.append(f'<h2>{e(sec["h"])}</h2>' + (f'<p>{sec["body"]}</p>' if sec.get('body') else '')
+                 + '<table class="wb-tbl tr-tbl"><thead><tr>' + ''.join(f'<th>{e(x)}</th>' for x in sec['head']) + '</tr></thead><tbody>'
+                 + ''.join('<tr>' + ''.join(f'<td>{tr_cell(c)}</td>' for c in row) + '</tr>' for row in sec['rows']) + '</tbody></table>')
+    h.append(f'<h2>{e(t.get("exprs_h", "꼭 나오는 표현"))}</h2><p>[복사]를 누르면 <b>표현 → 뜻</b> 한 줄이 복사돼요.</p>'
+             '<table class="wb-tbl tr-tbl"><thead><tr><th>표현</th><th>뜻</th><th class="cp">복사</th></tr></thead><tbody>'
+             + ''.join(f'<tr><td><b>{e(x["en"])}</b>' + (f'<span class="ex">{e(x["ex"])}<br>{e(x.get("ex_ko", ""))}</span>' if x.get('ex') else '')
+                       + f'</td><td>{e(x["ko"])}</td><td class="cp"><button type="button" class="tr-cp" data-t="{e(tr_line(x))}">복사</button></td></tr>' for x in t['exprs'])
+             + '</tbody></table>')
+    h.append(ad(True) + '</article>')
+    if t.get('practice'):
+        h.append('<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">빈칸에 알맞은 전치사</h2>'
+                 '<p class="muted">( ) 안에 들어갈 전치사를 먼저 떠올린 뒤 [정답 보기]로 확인하세요.</p>'
+                 + ''.join(f'<div class="mm-q"><p>{i + 1}. {e(q["q"])}</p><details><summary>정답 보기</summary><p>{e(q["a"])}</p></details></div>' for i, q in enumerate(t['practice']))
+                 + (f'<div class="wb-tip"><b>수업에서 가장 많이 틀리는 부분</b><br>{t["tip"]}</div>' if t.get('tip') else '') + '</section>')
+    if t.get('stem'):
+        h.append(f'<section class="mm card" id="wb-req" data-wb="{e(t["stem"])}" data-title="{e(t["name"])} 전치사" style="margin-top:16px"><h2>{e(t["name"])} 전치사 워크북 PDF 받기</h2><p class="muted">불러오는 중...</p></section>')
+    if t.get('faq'):
+        h.append('<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">자주 묻는 질문</h2><div class="faq">'
+                 + ''.join(f'<details><summary>{e(q["q"])}</summary><p>{e(q["a"])}</p></details>' for q in t['faq']) + '</div></section>')
+    others = [x for x in PRS if x is not t][:4]
+    if others:
+        h.append('<section class="mm card" style="margin-top:16px"><h2 style="margin-top:0">다른 전치사 <a href="/preposition/" style="font-size:.85rem;font-weight:700">전체 목록·검색 →</a></h2><ul class="wb-list">'
+                 + ''.join(pr_row(PRS.index(x) + 1, x) for x in others) + '</ul></section>')
+    h.append(TR_JS)
+    ld = [{"@context": "https://schema.org", "@type": "Article", "headline": t['h1'], "description": t['desc'], "datePublished": t['date'],
+           "dateModified": LASTMOD[url], "inLanguage": "ko", "author": {"@type": "Person", "name": "리카수니"},
+           "publisher": {"@type": "Organization", "name": "리카수니 자료실"}, "keywords": ', '.join(t.get('keywords', [])), "mainEntityOfPage": SITE + url}]
+    if t.get('faq'):
+        ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": q['q'], "acceptedAnswer": {"@type": "Answer", "text": q['a']}} for q in t['faq']]})
+    page(url, f'{t["title"]} | 리카수니 자료실', t['desc'], ''.join(h),
+         [('/', '홈'), ('/preposition/', '전치사'), (url, t['name'])], '/preposition/', comments=(f'pr-{t["slug"]}', f'{t["name"]} 전치사'), extra_ld=ld, og_type='article')
+page('/preposition/', '영어 전치사 정리 – 핵심 그림으로 이해하는 on·in·at 뜻과 쓰임 | 리카수니 자료실',
+     '리카수니 원장이 정리한 영어 전치사. 전치사마다 핵심 그림 하나에서 여러 뜻이 나오는 과정을 표로 보고, 자주 나오는 표현과 빈칸 문제로 익혀요. 워크북 PDF는 카톡으로 받아요.',
+     f'<style>{MEMO_CSS}{WB_CSS}{TR_CSS}</style><section class="hero"><h1>전치사</h1><p>전치사를 뜻 여러 개로 외우지 않고, <b>핵심 그림 하나</b>에서 뜻이 넓어지는 과정으로 정리했어요. '
+     '글은 로그인 없이 볼 수 있고, 표현마다 [복사] 버튼이 있어요. <b>A4 전치사 워크북 PDF</b>(연습문제·정답)는 카카오 회원이 하루 1개 카톡으로 받아요.</p></section>'
+     + (f'<div class="card mm"><div class="wb-search"><input id="wb-q" type="search" placeholder="전치사 검색 (예: on, depend on, 제시간에)" aria-label="전치사 검색"></div>'
+        + f'<p class="meta" style="margin:0 0 6px">전체 {len(PRS)}개 · 전치사나 표현, 우리말 뜻으로 찾을 수 있어요.</p>'
+        + '<ul class="wb-list">' + ''.join(pr_row(i + 1, t) for i, t in enumerate(PRS)) + '</ul>'
+        + '<p class="wb-empty" id="wb-empty">찾는 전치사가 아직 없어요. 글 아래 댓글로 알려 주시면 정리해서 올릴게요.</p></div>' + WB_JS
+        if PRS else '<div class="card"><p class="muted">곧 첫 전치사 글이 올라와요.</p></div>')
+     + '<p class="mt"><a href="/workbook/"><b>문법 워크북</b></a> · <a href="/translate/"><b>번역</b></a>도 함께 보세요.</p>',
+     [('/', '홈'), ('/preposition/', '전치사')], '/preposition/')
+
 # ---------- 📦 내 자료함 /my/ (2026-11-30 원장님): 로그인한 학생이 요청·받은 자료를 한곳에서 (내용은 lib.js myPage 가 그림, 검색엔진 제외) ----------
 _WBMAP = json.dumps({**{w['stem']: {'s': w['slug'], 'n': w['name']} for w in WBS},
-                     **{t['stem']: {'s': t['slug'], 'n': t['name'], 'u': f'/translate/{t["slug"]}/'} for t in TRS if t.get('stem')}}, ensure_ascii=False)  # 번역 워크북은 u (2026-12-08)  # 워크북 파일 이름 → 주소·자료실 제목
+                     **{t['stem']: {'s': t['slug'], 'n': t['name'], 'u': f'/translate/{t["slug"]}/'} for t in TRS if t.get('stem')},
+                     **{t['stem']: {'s': t['slug'], 'n': t['name'], 'u': f'/preposition/{t["slug"]}/'} for t in PRS if t.get('stem')}}, ensure_ascii=False)  # 전치사 워크북도 u (2026-12-11)  # 번역 워크북은 u (2026-12-08)  # 워크북 파일 이름 → 주소·자료실 제목
 page('/my/', '내 자료함 | 리카수니 자료실', '내가 요청한 분석노트·워크북과 받은 자료를 한곳에서 확인해요.',
      '<style>.my-sec{margin:0 0 18px}.my-sec h2{font-size:1.05rem;margin:0 0 8px;color:var(--navy-d)}.my-sec h2 small{color:var(--muted);font-weight:600;font-size:.8rem}'
      '.my-list{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}.my-list li{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;padding:10px 2px;border-bottom:1px solid var(--line)}'
@@ -2278,9 +2359,10 @@ def _sm_rank(p):
     q = p.strip('/').split('/')
     if p == '/': return 0
     if q[0] == 'naesin': return 1
-    if p in ('/english/', '/posts/', '/books/', '/variants/', '/words/', '/exams/', '/notes/', '/memo/', '/news/', '/workbook/', '/vocab/', '/academy/', '/translate/', '/levels/'): return 2
+    if p in ('/english/', '/posts/', '/books/', '/variants/', '/words/', '/exams/', '/notes/', '/memo/', '/news/', '/workbook/', '/vocab/', '/academy/', '/translate/', '/preposition/', '/levels/'): return 2
     if q[0] == 'workbook': return 3  # 문법 워크북
     if q[0] == 'translate': return 3  # 번역 글
+    if q[0] == 'preposition': return 3  # 전치사 글
     if q[0] == 'news': return 3  # 학원 소식
     if p in ('/books/news/', '/sale/'): return 2  # 신간 소개 목록 · 판매교재
     if q[0] == 'books' and len(q) == 3 and q[1] == 'news': return 3  # 교재 소식

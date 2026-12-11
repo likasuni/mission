@@ -449,7 +449,7 @@ async function myPage(user) {
   const seen = new Set(), got = (sent || []).filter(o => !seen.has(o.label) && seen.add(o.label));
   const WB = window.WB_MAP || {};
   // 워크북 종류 앞말·주소: '어휘_' 어휘 · '번역_' 번역(주소 /translate/, 2026-12-08) · 나머지 문법
-  const wbPre = (stem) => /^어휘_/.test(stem) ? '어휘 워크북 · ' : /^번역_/.test(stem) ? '번역 워크북 · ' : '문법 워크북 · ';
+  const wbPre = (stem) => /^어휘_/.test(stem) ? '어휘 워크북 · ' : /^번역_/.test(stem) ? '번역 워크북 · ' : /^전치사_/.test(stem) ? '전치사 워크북 · ' : '문법 워크북 · '; // 전치사 2026-12-11
   const wbHref = (w) => (w.u || `/workbook/${w.s || w}/`) + '#wb-req';
   // 요청한 워크북이 완성됨(resolved + query.wb) → 받을 수 있어요 칸에 그 워크북 받기로 (만드는 중에서는 뺌)
   const wbDone = (waits || []).filter(w => w.kind === 'wb' && w.status === 'resolved' && w.query && w.query.wb && WB[w.query.wb]);
@@ -776,7 +776,7 @@ async function wbRequest(user) {
   const stem = card.dataset.wb, title = card.dataset.title || '문법';
   const isKakao = user && ((user.app_metadata?.providers || [user.app_metadata?.provider]).includes('kakao'));
   const head = `<h2>${esc(title)} 워크북 PDF 받기</h2>
-    <p class="muted">카카오로 로그인하면 워크북 PDF(A4)를 <b>카카오톡 '나와의 채팅'</b>으로 보내 드려요. 워크북은 <b>문법 · 어휘 · 번역 · 학원문법자료 하루 ${WB_LIMIT}개씩</b>(따로 세요)까지 받을 수 있어요 (분석노트 한도와 따로).</p>`;
+    <p class="muted">카카오로 로그인하면 워크북 PDF(A4)를 <b>카카오톡 '나와의 채팅'</b>으로 보내 드려요. 워크북은 <b>문법 · 어휘 · 번역 · 전치사 · 학원문법자료 하루 ${WB_LIMIT}개씩</b>(따로 세요)까지 받을 수 있어요 (분석노트 한도와 따로).</p>`;
   if (!isKakao) { card.innerHTML = head + `<p class="muted">카카오로 로그인한 회원만 받을 수 있어요.</p>${loginButtons()}`; return; }
   card.innerHTML = head + `<p class="mt"><button type="button" class="btn btn-gold" id="wb-go">카톡으로 워크북 받기</button></p><div id="wb-out"></div>`;
   const go = document.getElementById('wb-go'), out = document.getElementById('wb-out');
@@ -815,8 +815,8 @@ async function wbRequest(user) {
     if (r.error) { out.innerHTML = `<p style="color:var(--danger)">${esc(r.error)}</p>`; return; }
     try { gtag('event', 'wb_get', { wb: stem }); } catch (e) { /* 무시 */ }
     out.innerHTML = `<div class="info-box"><b>${esc(r.label)}</b> — ${r.kakao ? '카카오톡 <b>\'나와의 채팅\'</b>으로 보냈어요!' : '준비됐어요. (카톡 발송이 안 돼서 아래 버튼으로 바로 열어 주세요)'}
-      <br><span class="meta">링크는 ${fmtDate(r.expires_at)}까지(24시간) 열려요. 오늘 더 받을 수 있는 ${/어휘 워크북/.test(r.label || '') ? '어휘' : /번역 워크북/.test(r.label || '') ? '번역' : '문법'} 워크북: ${r.left ? r.left.wb : 0}개</span>
-      <p class="mt"><a class="btn btn-gold btn-sm" href="${esc(r.link)}" target="_blank" rel="noopener">지금 열기</a> <a class="btn btn-line btn-sm" href="${/^번역_/.test(stem) ? '/translate/' : '/workbook/'}">다른 ${/^번역_/.test(stem) ? '번역 글' : '워크북'} 보기</a></p></div>` + pushAsk('새 워크북이 올라오면 알려 드릴까요?');
+      <br><span class="meta">링크는 ${fmtDate(r.expires_at)}까지(24시간) 열려요. 오늘 더 받을 수 있는 ${/어휘 워크북/.test(r.label || '') ? '어휘' : /번역 워크북/.test(r.label || '') ? '번역' : /전치사 워크북/.test(r.label || '') ? '전치사' : '문법'} 워크북: ${r.left ? r.left.wb : 0}개</span>
+      <p class="mt"><a class="btn btn-gold btn-sm" href="${esc(r.link)}" target="_blank" rel="noopener">지금 열기</a> <a class="btn btn-line btn-sm" href="${/^번역_/.test(stem) ? '/translate/' : /^전치사_/.test(stem) ? '/preposition/' : '/workbook/'}">다른 ${/^번역_/.test(stem) ? '번역 글' : /^전치사_/.test(stem) ? '전치사' : '워크북'} 보기</a></p></div>` + pushAsk('새 워크북이 올라오면 알려 드릴까요?');
   }
   go.onclick = () => send(false);
   try { if (sessionStorage.getItem('wb-pending') === stem) { sessionStorage.removeItem('wb-pending'); send(true); } } catch (e) { /* 무시 */ }

@@ -1,0 +1,264 @@
+{
+  "slug": "on-contact",
+  "stem": "전치사_on_접촉",
+  "date": "2026-12-11",
+  "no": 1,
+  "prep": "on",
+  "name": "on — 닿아 있다",
+  "level": "중·고등 문법",
+  "tags": [
+    "전치사 on",
+    "at on in 구별",
+    "on 숙어"
+  ],
+  "title": "전치사 on 뜻과 쓰임 – '위에'가 아니라 '닿아 있다' · at on in 시간·장소 구별 · on 숙어",
+  "h1": "전치사 on – '위에'가 아니라 '닿아 있다'",
+  "sub": "벽·천장·몸·날짜까지, on은 '표면에 붙어 있다'는 그림 하나로 풀려요 — at·in과 구별, 자주 나오는 on 표현까지",
+  "desc": "전치사 on을 '~위에'로만 외우면 on the wall, on Monday, depend on이 설명되지 않아요. on의 핵심 그림 '표면에 닿아 있다'에서 날짜·계속·의존·주제 뜻이 나오는 과정, at·on·in 시간·장소 구별, on time·on purpose 같은 표현과 빈칸 연습 문제를 정리했어요.",
+  "keywords": [
+    "전치사 on",
+    "on 뜻",
+    "on 쓰임",
+    "at on in 차이",
+    "at on in 시간 장소",
+    "on time in time 차이",
+    "depend on 뜻",
+    "전치사 핵심 이미지",
+    "영어 전치사 정리"
+  ],
+  "one": "on은 <b>'위에'가 아니라 '표면에 닿아 있다'</b>예요. 그래서 벽·천장에 붙은 것도 on, 날짜 칸에 붙은 일정도 on, 무언가에 <b>기대어(붙어서) 사는 것</b>도 depend <b>on</b>이에요.",
+  "sections": [
+    {
+      "h": "① 핵심 그림 – 표면에 닿아 있다",
+      "body": "위·옆·아래 어느 쪽이든 <b>면에 닿아 있으면 on</b>이에요. 떨어져서 위에 있으면 over/above를 써요.",
+      "head": [
+        "닿은 곳",
+        "그림으로 보면",
+        "예문"
+      ],
+      "rows": [
+        [
+          "윗면",
+          "책상 면에 닿아 있음",
+          {
+            "en": "I left my phone <b>on</b> the desk.",
+            "ko": "휴대폰을 책상 위에 두고 왔어."
+          }
+        ],
+        [
+          "옆면·아랫면",
+          "벽·천장에 붙어 있음",
+          {
+            "en": "There is a spider <b>on</b> the ceiling.",
+            "ko": "천장에 거미가 붙어 있어."
+          }
+        ],
+        [
+          "몸",
+          "옷·반지가 몸에 닿아 있음",
+          {
+            "en": "She had a red scarf <b>on</b>.",
+            "ko": "그녀는 빨간 목도리를 두르고 있었다."
+          }
+        ],
+        [
+          "바닥이 넓은 탈것",
+          "버스·기차 바닥을 딛고 있음",
+          {
+            "en": "We met <b>on</b> the subway.",
+            "ko": "우리는 지하철에서 만났다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 뜻 넓히기 – 닿음에서 나오는 뜻",
+      "body": "닿아 있다 → <b>(날짜 칸에) 붙어 있다 · 붙은 채 이어진다 · 기댄다 · 내용이 주제에 붙어 있다</b>로 넓어져요.",
+      "head": [
+        "뜻",
+        "우리말",
+        "예문"
+      ],
+      "rows": [
+        [
+          "날짜·요일",
+          "~에 (그날 칸에 붙은 일정)",
+          {
+            "en": "The concert is <b>on</b> Saturday.",
+            "ko": "공연은 토요일이야."
+          }
+        ],
+        [
+          "계속·작동",
+          "계속 ~하다, 켜져 있다",
+          {
+            "en": "The TV was <b>on</b> all night.",
+            "ko": "TV가 밤새 켜져 있었다."
+          }
+        ],
+        [
+          "의존",
+          "~에 기대다, ~로 먹고살다",
+          {
+            "en": "Koalas live <b>on</b> leaves.",
+            "ko": "코알라는 나뭇잎을 먹고 산다."
+          }
+        ],
+        [
+          "주제",
+          "~에 관한 (전문적인 내용)",
+          {
+            "en": "He gave a talk <b>on</b> ocean plastic.",
+            "ko": "그는 바다 플라스틱에 관해 강연했다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ at · on · in 한눈에",
+      "body": "at은 <b>점</b>, on은 <b>면</b>, in은 <b>공간·기간</b>이에요. 좁은 것에서 넓은 것 순서로 at → on → in.",
+      "head": [
+        "구분",
+        "at (점)",
+        "on (면)",
+        "in (공간·기간)"
+      ],
+      "rows": [
+        [
+          "시간",
+          "at 6:30, at noon",
+          "on Friday, on my birthday",
+          "in March, in 2027"
+        ],
+        [
+          "장소",
+          "at the bus stop",
+          "on the third floor",
+          "in the kitchen"
+        ],
+        [
+          "탈것",
+          "-",
+          "on the bus, on a plane",
+          "in a taxi, in my car"
+        ]
+      ]
+    }
+  ],
+  "exprs_h": "④ 꼭 나오는 on 표현",
+  "exprs": [
+    {
+      "en": "on time",
+      "ko": "정각에, 제시간에",
+      "ex": "The train left right on time.",
+      "ex_ko": "기차는 정확히 제시간에 떠났다."
+    },
+    {
+      "en": "on foot",
+      "ko": "걸어서",
+      "ex": "It takes ten minutes on foot.",
+      "ex_ko": "걸어서 10분 걸린다."
+    },
+    {
+      "en": "on purpose",
+      "ko": "일부러",
+      "ex": "Did you break the cup on purpose?",
+      "ex_ko": "너 컵 일부러 깼어?"
+    },
+    {
+      "en": "on sale",
+      "ko": "할인 중인, 판매 중인",
+      "ex": "These sneakers are on sale this week.",
+      "ex_ko": "이 운동화는 이번 주에 할인 중이다."
+    },
+    {
+      "en": "on the way (to ~)",
+      "ko": "(~로) 가는 길에",
+      "ex": "I bought bread on the way home.",
+      "ex_ko": "집에 오는 길에 빵을 샀다."
+    },
+    {
+      "en": "on fire",
+      "ko": "불이 난",
+      "ex": "The old barn was on fire.",
+      "ex_ko": "낡은 헛간에 불이 났다."
+    },
+    {
+      "en": "depend on",
+      "ko": "~에 달려 있다, ~에 기대다",
+      "ex": "Our plan depends on the weather.",
+      "ex_ko": "우리 계획은 날씨에 달려 있다."
+    },
+    {
+      "en": "focus on",
+      "ko": "~에 집중하다",
+      "ex": "Turn off your phone and focus on the test.",
+      "ex_ko": "휴대폰을 끄고 시험에 집중해."
+    }
+  ],
+  "practice": [
+    {
+      "q": "My grandmother was born ( ) June 3, 1958.",
+      "a": "on — 날짜가 붙으면 on (June만 있으면 in June)"
+    },
+    {
+      "q": "Let's meet ( ) the main gate ( ) 4 o'clock.",
+      "a": "at, at — 만나는 지점, 정확한 시각은 점(at)"
+    },
+    {
+      "q": "There's a poster of my favorite band ( ) my bedroom wall.",
+      "a": "on — 벽 면에 붙어 있음"
+    },
+    {
+      "q": "Most bats sleep during the day and hunt ( ) night.",
+      "a": "at — at night는 굳어진 표현 (in the morning과 구별)"
+    },
+    {
+      "q": "Whether we win depends ( ) how hard we practice.",
+      "a": "on — depend on: ~에 달려 있다"
+    },
+    {
+      "q": "He forgot his wallet, so he came back ( ) a taxi.",
+      "a": "in — 서서 다닐 수 없는 작은 차는 in (bus·train은 on)"
+    },
+    {
+      "q": "The museum is closed ( ) Mondays.",
+      "a": "on — 요일은 on (복수형 Mondays는 '월요일마다')"
+    },
+    {
+      "q": "I usually feel sleepy ( ) the afternoon.",
+      "a": "in — in the morning / afternoon / evening"
+    },
+    {
+      "q": "Please don't sit ( ) the grass.",
+      "a": "on — 잔디 표면에 닿아 앉음"
+    },
+    {
+      "q": "Our class starts ( ) 9:00 sharp.",
+      "a": "at — 정확한 시각은 at"
+    },
+    {
+      "q": "She wrote a report ( ) the history of our town.",
+      "a": "on — '~에 관한' 전문적인 주제 (about도 가능)"
+    },
+    {
+      "q": "Hurry up, or we won't get there ( ) time for the movie.",
+      "a": "in — in time (for ~): 늦지 않게, 시간 안에"
+    }
+  ],
+  "tip": "<b>on time과 in time</b>을 가장 많이 헷갈려요. on time은 <b>정해진 시각에 딱 맞게</b>(늦지도 이르지도 않게), in time은 <b>늦지 않게, 시간 안에</b>(여유 있게 도착)예요. 또 '아침에'는 in the morning이지만 '월요일 아침에'처럼 날짜가 붙으면 <b>on Monday morning</b>이에요.",
+  "faq": [
+    {
+      "q": "on과 above·over는 어떻게 달라요?",
+      "a": "on은 표면에 닿아 있고, above·over는 떨어져서 위에 있어요. The lamp is on the table(탁자에 놓여 있음) / The lamp hangs over the table(탁자 위에 매달려 있음)."
+    },
+    {
+      "q": "버스는 on the bus인데 왜 택시는 in a taxi예요?",
+      "a": "서서 걸어 다닐 수 있는 넓은 바닥이 있는 탈것(bus, train, plane, ship)은 그 바닥을 딛고 있다고 봐서 on, 몸을 굽혀 들어가 앉는 작은 차(car, taxi)는 안에 들어간 공간이라 in을 써요."
+    },
+    {
+      "q": "a book on history와 a book about history는 같은 뜻인가요?",
+      "a": "둘 다 '역사에 관한 책'이지만 on은 전문적이고 깊이 있는 내용, about은 넓고 가벼운 이야기에 자주 써요. 시험에서는 둘 다 '~에 관한'으로 해석하면 돼요."
+    }
+  ]
+}
