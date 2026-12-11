@@ -1,0 +1,42 @@
+[
+  {
+    "key": "b1",
+    "name": "N회독 영어영역 오답률 TOP 100제",
+    "query": "수능기출 N회독 영어영역 오답률 TOP 100제 2027년",
+    "must": [
+      "N회독",
+      "영어",
+      "100"
+    ],
+    "not": [
+      "2026년",
+      "2027 수능",
+      "국어",
+      "수학"
+    ],
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0931331&pageKey=9869129566&itemId=29563943339&vendorItemId=96478015032&traceid=V0-153-815ab88ac9288269&requestid=20261212080232006121379347&token=31850C%7CGM&pt=0&slot=1",
+    "product": "수능기출 N회독 영어영역 오답률 TOP 100제 (2027년) : 2028 수능대비",
+    "image": "https://ads-partners.coupang.com/image1/7hH44Z3XFvodfTRA7mbzLuFxUdjz_bzM-vfi3j1Tw9Ycphcs7f8AeeQtcXYAkFAvs4ExSfUESoTWvNJwbA7TBqbkKRoi9_5Xu5Qu8EvLDxKoeFdQObnFlrcAxVyfZrqVY4qTBqSW7tDgkt8y-N6NQFs80coZTvHF6c_OxQEuTG0FvsWXETzef1IwsMX8TBJQa2145dKp3KJMQAEPdCpNrlj2w-lo8BMO26QA63mhd4VkPx31QVWaKhms6SogVGCyGVABw79WlZA9nByOJhzdv3HU7a2fO1nnmxCzuSAW2wD3n7BHtkYXV7w70m_6W40qO9x_j2K9wY4TGIi_-vJxqsDSUOLxWM1Gejlr6gwnvORspCEeoWqjPpUSz6RR-_VWLiA7bk6io-IQxn6YRTw2KmE0SP4yH5jdRCyE3ABla7u62hlxQvJSZXqET7pi8uoImLfwVKVi_s_ZgGGGtMW5BpyHwcMvw3hIW5vwJaBSv-CDe0jndUGDuGwImXebpPvsA60LKe0Oibmv_-7iJ85rO1Cfs7u1lvAb7tGiHzUQ-ZDR",
+    "checked": "2026-12-12"
+  },
+  {
+    "key": "b2",
+    "name": "N회독 영어영역 고난도 독해 유형 180제",
+    "query": "수능기출 N회독 영어영역 고난도 독해 유형 180제 2027년",
+    "must": [
+      "N회독",
+      "영어",
+      "180"
+    ],
+    "not": [
+      "2026년",
+      "2027 수능",
+      "국어",
+      "수학"
+    ],
+    "url": "https://link.coupang.com/re/AFFSDP?lptag=AF0931331&pageKey=9869129403&itemId=29563942688&vendorItemId=96478014818&traceid=V0-153-04c0d634f7d2c2fc&requestid=20261212080235220248384994&token=31850C%7CGM&pt=0&slot=1",
+    "product": "수능기출 N회독 영어영역 고난도 독해 유형 180제 (2027년) : 2028 수능대비",
+    "image": "https://ads-partners.coupang.com/image1/ASrSRZZScmOodIL2Ab0p7l2nsqHF7_bJFZv5X_WM59kkv1eY39pFIx-6Packqd3tHCeOb2dsXDo0nAt7ZJqWOHpHs0QhsFIAy87TYAezppdcnE73Av1hiBcj5r5MkXE4o8g2Y6oIHXpmoU9lUM_JltqRe6PGRzoPQTEJ5MR68z7DqFHXNaZK8v_EOoL2GHFgpEn0JXp44OpE0S4yqR9BIX4oKW6OTy560pVCkAdL87gxWF197gSSvqN3s0nnAwHb1ub2oD502yk42ypAm7XMiFRCsNN5GWN6W6Uom1Jiex83Xc033hpueSW8MqkxNwBeFgLobf89bNma-A4xfAQptNav9bOQGHbaWP-mlNHAGETSVoEKy8oz8xyYXrZrrtYqttrlA1_wdGX_zzeLVcB2oOYA6kis4Vph86N4pRxDnQK3iG4ZtUE-2qwaejcqbRf4WAO5kbGx610kZ7AEBemrLf4vhxg4gKtmWBA6HFMF5hEqDI57CTCq_zmQvo0zbzMUnPUH9snJzd37gj46H2A0CiVv_l7R57mywnT-Gh5tcw==",
+    "checked": "2026-12-12"
+  }
+]
