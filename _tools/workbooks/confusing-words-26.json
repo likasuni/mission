@@ -1,0 +1,233 @@
+{
+  "no": 126,
+  "cat": "vocab",
+  "slug": "confusing-words-26",
+  "stem": "어휘_헷갈리는_어휘_26",
+  "date": "2026-12-12",
+  "name": "헷갈리는 어휘 ㉖ relevant·relative 등 8쌍",
+  "level": "중·고등 어휘",
+  "tags": [
+    "혼동 어휘",
+    "어휘",
+    "수능 어휘"
+  ],
+  "title": "혼동 어휘 워크북 PDF – relevant relative, appropriate approximate, immense intense, inevitable invisible 차이와 연습문제 20문항",
+  "h1": "혼동 어휘 워크북 PDF – relevant relative, innate acquired 차이와 연습문제 20문항",
+  "sub": "철자가 비슷한 형용사 짝 + 뜻이 반대인 형용사 짝 — 구별 요령 + 연습문제 + 정답·해설",
+  "desc": "relevant/relative, appropriate/approximate, immense/intense, inevitable/invisible, innate/acquired, harsh/mild, positive/negative, ordinary/extraordinary 8쌍의 뜻 차이와 구별 요령, 모의고사 어휘 문항 형식의 연습문제 20문항과 정답·해설을 담은 수업용 혼동 어휘 워크북 PDF. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "혼동 어휘 워크북",
+    "혼동 어휘 pdf",
+    "relevant relative 차이",
+    "appropriate approximate 차이",
+    "immense intense 차이",
+    "inevitable invisible 차이",
+    "innate acquired 뜻",
+    "harsh mild 뜻",
+    "positive negative 뜻",
+    "ordinary extraordinary 뜻"
+  ],
+  "pack_short": "A4 4쪽 · 8쌍 · 20문항",
+  "pack": [
+    "어휘 정리 1쪽 (헷갈리는 8쌍 · 뜻 · 예문 · 구별 요령)",
+    "연습문제 20문항: 알맞은 말 고르기 8 · 쓰임이 틀린 낱말 고치기 5 · 빈칸 채우기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "relevant·relative 처럼 철자가 비슷한 형용사는 <b>무엇을 꾸미는지</b>와 <b>뒤에 오는 말(relevant to)</b>로 가르고, 반대말 짝은 <b>문장 속 이유와 결과</b>로 골라요.",
+  "sections": [
+    {
+      "h": "① 철자가 비슷한 형용사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "relevant",
+          "관련 있는",
+          {
+            "en": "Please ask only <b class=\"k\">relevant</b> questions.",
+            "ko": "관련 있는 질문만 해 주세요."
+          }
+        ],
+        [
+          "relative",
+          "상대적인, 비교적인",
+          {
+            "en": "Happiness is a <b class=\"k\">relative</b> idea.",
+            "ko": "행복은 상대적인 개념이다."
+          }
+        ],
+        [
+          "appropriate",
+          "적절한, 알맞은",
+          {
+            "en": "Wear <b class=\"k\">appropriate</b> shoes for hiking.",
+            "ko": "등산에 알맞은 신발을 신어라."
+          }
+        ],
+        [
+          "approximate",
+          "대략적인",
+          {
+            "en": "The <b class=\"k\">approximate</b> cost is fifty dollars.",
+            "ko": "대략적인 비용은 50달러다."
+          }
+        ],
+        [
+          "immense",
+          "엄청난, 거대한",
+          {
+            "en": "The palace has an <b class=\"k\">immense</b> garden.",
+            "ko": "그 궁전에는 거대한 정원이 있다."
+          }
+        ],
+        [
+          "intense",
+          "강렬한, 극심한",
+          {
+            "en": "I felt an <b class=\"k\">intense</b> pain in my knee.",
+            "ko": "나는 무릎에 극심한 통증을 느꼈다."
+          }
+        ],
+        [
+          "inevitable",
+          "피할 수 없는",
+          {
+            "en": "Some change is <b class=\"k\">inevitable</b>.",
+            "ko": "어떤 변화는 피할 수 없다."
+          }
+        ],
+        [
+          "invisible",
+          "보이지 않는",
+          {
+            "en": "Germs are <b class=\"k\">invisible</b> to the eye.",
+            "ko": "세균은 눈에 보이지 않는다."
+          }
+        ]
+      ],
+      "tips": [
+        "relevant 관련 있는(+ to) / relative 상대적인(비교)",
+        "appropriate 적절한(알맞음) / approximate 대략적인(어림)",
+        "immense 거대한(크기·양) / intense 강렬한(세기·정도)",
+        "inevitable 피할 수 없는 / invisible 보이지 않는(vis = 보다)"
+      ]
+    },
+    {
+      "h": "② 뜻이 반대인 형용사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "innate",
+          "타고난, 선천적인",
+          {
+            "en": "Birds have an <b class=\"k\">innate</b> ability to fly.",
+            "ko": "새는 나는 능력을 타고난다."
+          }
+        ],
+        [
+          "acquired",
+          "습득한, 후천적인",
+          {
+            "en": "Reading is an <b class=\"k\">acquired</b> skill.",
+            "ko": "읽기는 배워서 익힌 기술이다."
+          }
+        ],
+        [
+          "harsh",
+          "혹독한, 가혹한",
+          {
+            "en": "Few plants survive the <b class=\"k\">harsh</b> winter.",
+            "ko": "그 혹독한 겨울을 견디는 식물은 거의 없다."
+          }
+        ],
+        [
+          "mild",
+          "온화한, 가벼운",
+          {
+            "en": "We had a <b class=\"k\">mild</b> winter this year.",
+            "ko": "올해는 겨울이 온화했다."
+          }
+        ],
+        [
+          "positive",
+          "긍정적인",
+          {
+            "en": "Her speech had a <b class=\"k\">positive</b> effect on us.",
+            "ko": "그녀의 연설은 우리에게 긍정적인 영향을 주었다."
+          }
+        ],
+        [
+          "negative",
+          "부정적인",
+          {
+            "en": "Stress has a <b class=\"k\">negative</b> effect on sleep.",
+            "ko": "스트레스는 잠에 부정적인 영향을 준다."
+          }
+        ],
+        [
+          "ordinary",
+          "평범한, 보통의",
+          {
+            "en": "It was just an <b class=\"k\">ordinary</b> Monday.",
+            "ko": "그날은 그저 평범한 월요일이었다."
+          }
+        ],
+        [
+          "extraordinary",
+          "비범한, 놀라운",
+          {
+            "en": "The pianist has <b class=\"k\">extraordinary</b> talent.",
+            "ko": "그 피아니스트는 비범한 재능이 있다."
+          }
+        ]
+      ],
+      "tips": [
+        "innate 타고난(배우지 않음) / acquired 습득한(배워서 얻음)",
+        "harsh 혹독한(심함) / mild 온화한(부드러움)",
+        "positive 긍정적인(좋은 쪽) / negative 부정적인(나쁜 쪽)",
+        "ordinary 평범한 / extraordinary 비범한(extra = 벗어난)"
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "The judge ignored the story because it was not (relevant / relative) to the case.",
+      "a": "<b>relevant</b> — 사건과 '관련 있는'(relevant to)"
+    },
+    {
+      "q": "No one taught the spider to make a web; the skill is (innate / acquired).",
+      "a": "<b>innate</b> — 아무도 가르치지 않았으니 '타고난'"
+    },
+    {
+      "q": "쓰임 고치기: The <u>appropriate</u> number of visitors was 500, but nobody counted exactly.",
+      "a": "<b>appropriate → approximate</b> — 정확히 세지 않았으니 '대략적인'"
+    },
+    {
+      "q": "쓰임 고치기: The <u>mild</u> punishment shocked everyone; he lost his job for being one minute late.",
+      "a": "<b>mild → harsh</b> — 1분 지각에 해고됐으니 '가혹한'"
+    }
+  ],
+  "tip": "특히 조심할 짝은 <b>appropriate와 approximate</b>예요. 앞부분이 app-로 같아서 빨리 읽으면 섞여요. appropriate 는 <b>상황에 알맞은</b> 것, approximate 는 <b>숫자·양을 어림잡은</b> 것이에요. relevant(관련 있는)는 <b>뒤에 to</b>가 온다고 기억하세요.",
+  "faq": [
+    {
+      "q": "relevant와 relative는 어떻게 구별하나요?",
+      "a": "relevant는 '관련 있는'(be relevant to ~와 관련 있다), relative는 '상대적인'(비교해야 정해지는 것)이에요. relative는 명사로 쓰이면 '친척'이라는 뜻도 있어요."
+    },
+    {
+      "q": "appropriate와 approximate는 어떻게 구별하나요?",
+      "a": "appropriate는 상황에 '적절한'(appropriate clothes 알맞은 옷), approximate는 숫자나 양이 '대략적인'(approximate cost 대략적인 비용)이에요. 부사 approximately는 '대략'이라는 뜻으로 숫자 앞에 자주 와요."
+    },
+    {
+      "q": "워크북은 어떻게 받나요?",
+      "a": "자료실 페이지에서 카카오로 로그인한 뒤 [워크북 PDF 받기]를 누르면 카톡 '나와의 채팅'으로 A4 PDF를 보내 드려요. 문법 워크북 하루 1개, 어휘 워크북 하루 1개를 따로 받을 수 있어요."
+    }
+  ]
+}

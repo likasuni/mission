@@ -1,0 +1,233 @@
+{
+  "no": 125,
+  "cat": "vocab",
+  "slug": "confusing-words-25",
+  "stem": "어휘_헷갈리는_어휘_25",
+  "date": "2026-12-12",
+  "name": "헷갈리는 어휘 ㉕ revise·revive 등 8쌍",
+  "level": "중·고등 어휘",
+  "tags": [
+    "혼동 어휘",
+    "어휘",
+    "수능 어휘"
+  ],
+  "title": "혼동 어휘 워크북 PDF – revise revive, assemble resemble, command commend, dissolve resolve 차이와 연습문제 20문항",
+  "h1": "혼동 어휘 워크북 PDF – revise revive, conceal reveal 차이와 연습문제 20문항",
+  "sub": "철자가 비슷한 동사 짝 + 뜻이 반대인 동사 짝 — 구별 요령 + 연습문제 + 정답·해설",
+  "desc": "revise/revive, assemble/resemble, command/commend, dissolve/resolve, conceal/reveal, include/exclude, encourage/discourage, ascend/descend 8쌍의 뜻 차이와 구별 요령, 모의고사 어휘 문항 형식의 연습문제 20문항과 정답·해설을 담은 수업용 혼동 어휘 워크북 PDF. 이매동 코코스학원 리카수니 원장.",
+  "keywords": [
+    "혼동 어휘 워크북",
+    "혼동 어휘 pdf",
+    "revise revive 차이",
+    "assemble resemble 차이",
+    "command commend 차이",
+    "dissolve resolve 차이",
+    "conceal reveal 뜻",
+    "include exclude 뜻",
+    "encourage discourage 뜻",
+    "ascend descend 뜻"
+  ],
+  "pack_short": "A4 4쪽 · 8쌍 · 20문항",
+  "pack": [
+    "어휘 정리 1쪽 (헷갈리는 8쌍 · 뜻 · 예문 · 구별 요령)",
+    "연습문제 20문항: 알맞은 말 고르기 8 · 쓰임이 틀린 낱말 고치기 5 · 빈칸 채우기 3 · 영작 4",
+    "정답과 해설 1쪽 (문항마다 한 줄 근거)",
+    "학교·이름·날짜 칸이 있는 A4 인쇄용 PDF"
+  ],
+  "one": "revise·revive 처럼 철자가 비슷한 동사는 <b>목적어가 무엇인지(글인가, 생명인가)</b>로 가르고, 반대말 동사 짝은 <b>문장의 방향(보이게·안 보이게, 위로·아래로)</b>으로 골라요.",
+  "sections": [
+    {
+      "h": "① 철자가 비슷한 동사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "revise",
+          "수정하다, 고쳐 쓰다",
+          {
+            "en": "I <b class=\"k\">revised</b> my essay twice.",
+            "ko": "나는 에세이를 두 번 고쳐 썼다."
+          }
+        ],
+        [
+          "revive",
+          "되살리다, 회복시키다",
+          {
+            "en": "The rain <b class=\"k\">revived</b> the dry plants.",
+            "ko": "비가 마른 식물을 되살렸다."
+          }
+        ],
+        [
+          "assemble",
+          "조립하다, 모이다",
+          {
+            "en": "We <b class=\"k\">assembled</b> the bookshelf together.",
+            "ko": "우리는 함께 책장을 조립했다."
+          }
+        ],
+        [
+          "resemble",
+          "닮다",
+          {
+            "en": "She <b class=\"k\">resembles</b> her grandmother.",
+            "ko": "그녀는 할머니를 닮았다."
+          }
+        ],
+        [
+          "command",
+          "명령하다",
+          {
+            "en": "The general <b class=\"k\">commanded</b> his men to stop.",
+            "ko": "장군은 부하들에게 멈추라고 명령했다."
+          }
+        ],
+        [
+          "commend",
+          "칭찬하다",
+          {
+            "en": "The teacher <b class=\"k\">commended</b> her for her honesty.",
+            "ko": "선생님은 그녀의 정직함을 칭찬했다."
+          }
+        ],
+        [
+          "dissolve",
+          "녹다, 녹이다",
+          {
+            "en": "Sugar <b class=\"k\">dissolves</b> quickly in hot tea.",
+            "ko": "설탕은 뜨거운 차에서 빨리 녹는다."
+          }
+        ],
+        [
+          "resolve",
+          "해결하다",
+          {
+            "en": "They <b class=\"k\">resolved</b> the problem by talking.",
+            "ko": "그들은 대화로 문제를 해결했다."
+          }
+        ]
+      ],
+      "tips": [
+        "revise 고쳐 쓰다(vis = 보다) / revive 되살리다(viv = 살다)",
+        "assemble 조립하다·모이다 / resemble 닮다",
+        "command 명령하다(사람 to ~) / commend 칭찬하다(사람 for ~)",
+        "dissolve 녹다(물질) / resolve 해결하다(문제·갈등)"
+      ]
+    },
+    {
+      "h": "② 뜻이 반대인 동사 짝",
+      "head": [
+        "단어",
+        "뜻",
+        "예문"
+      ],
+      "rows": [
+        [
+          "conceal",
+          "숨기다, 감추다",
+          {
+            "en": "He <b class=\"k\">concealed</b> the gift under his bed.",
+            "ko": "그는 선물을 침대 밑에 숨겼다."
+          }
+        ],
+        [
+          "reveal",
+          "드러내다, 밝히다",
+          {
+            "en": "The test <b class=\"k\">revealed</b> a serious problem.",
+            "ko": "그 검사는 심각한 문제를 드러냈다."
+          }
+        ],
+        [
+          "include",
+          "포함하다",
+          {
+            "en": "The price <b class=\"k\">includes</b> breakfast.",
+            "ko": "그 가격은 아침 식사를 포함한다."
+          }
+        ],
+        [
+          "exclude",
+          "제외하다",
+          {
+            "en": "The list <b class=\"k\">excludes</b> children under seven.",
+            "ko": "그 명단은 7세 미만 어린이를 제외한다."
+          }
+        ],
+        [
+          "encourage",
+          "격려하다, 북돋우다",
+          {
+            "en": "My coach <b class=\"k\">encouraged</b> me to try again.",
+            "ko": "코치님은 다시 해 보라고 나를 격려했다."
+          }
+        ],
+        [
+          "discourage",
+          "낙담시키다, 막다",
+          {
+            "en": "High prices <b class=\"k\">discourage</b> shoppers.",
+            "ko": "비싼 가격은 손님들의 구매 의욕을 꺾는다."
+          }
+        ],
+        [
+          "ascend",
+          "오르다, 올라가다",
+          {
+            "en": "The climbers <b class=\"k\">ascended</b> the mountain.",
+            "ko": "등반가들은 그 산을 올랐다."
+          }
+        ],
+        [
+          "descend",
+          "내려가다, 내려오다",
+          {
+            "en": "The plane began to <b class=\"k\">descend</b>.",
+            "ko": "비행기가 내려가기 시작했다."
+          }
+        ]
+      ],
+      "tips": [
+        "conceal 숨기다(안 보이게) / reveal 드러내다(보이게)",
+        "include 포함하다(in- 안) / exclude 제외하다(ex- 밖)",
+        "encourage 격려하다(용기를 줌) / discourage 낙담시키다(용기를 뺏음)",
+        "ascend 올라가다(위로) / descend 내려가다(아래로)"
+      ]
+    }
+  ],
+  "preview": [
+    {
+      "q": "The mayor (commanded / commended) the boy for saving a drowning child.",
+      "a": "<b>commended</b> — 아이를 구한 일을 '칭찬하다'(commend 사람 for ~)"
+    },
+    {
+      "q": "The tour fee (includes / excludes) lunch, so you need to bring extra money for food.",
+      "a": "<b>excludes</b> — 밥값이 따로 필요하니 점심을 '제외하다'"
+    },
+    {
+      "q": "쓰임 고치기: The doctors worked hard to <u>revise</u> the man whose heart had stopped.",
+      "a": "<b>revise → revive</b> — 심장이 멈춘 사람을 '되살리다'"
+    },
+    {
+      "q": "쓰임 고치기: The divers slowly <u>ascended</u> to the bottom of the sea.",
+      "a": "<b>ascended → descended</b> — 바다 밑바닥으로 '내려가다'"
+    }
+  ],
+  "tip": "특히 조심할 짝은 <b>command와 commend</b>예요. 글자 하나 차이지만 command 는 <b>명령하는</b> 것(command 사람 to ~), commend 는 <b>칭찬하는</b> 것(commend 사람 for ~)이에요. resemble(닮다)은 <b>뒤에 with 를 쓰지 않고</b> 바로 목적어가 온다는 것도 기억하세요.",
+  "faq": [
+    {
+      "q": "revise와 revive는 어떻게 구별하나요?",
+      "a": "revise는 글이나 계획을 '수정하다'(revise an essay), revive는 생명이나 활기를 '되살리다'(revive a plant)예요. vis는 '보다', viv는 '살다'라는 뜻이라 revise는 다시 보고 고치는 것, revive는 다시 살리는 것으로 기억하세요."
+    },
+    {
+      "q": "command와 commend는 어떻게 구별하나요?",
+      "a": "command는 '명령하다'(command him to stop), commend는 '칭찬하다'(commend her for her honesty)예요. 뒤에 to부정사가 오면 command, for가 오면 commend인 경우가 많아요."
+    },
+    {
+      "q": "워크북은 어떻게 받나요?",
+      "a": "자료실 페이지에서 카카오로 로그인한 뒤 [워크북 PDF 받기]를 누르면 카톡 '나와의 채팅'으로 A4 PDF를 보내 드려요. 문법 워크북 하루 1개, 어휘 워크북 하루 1개를 따로 받을 수 있어요."
+    }
+  ]
+}
