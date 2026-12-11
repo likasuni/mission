@@ -1240,9 +1240,10 @@ def ipsi_items():
     seen, out = set(), []
     for it in sorted(items, key=lambda x: x['date'], reverse=True):
         if it['url'] not in seen: seen.add(it['url']); out.append(it)
-    return out[:5]
+    return out[:6]
+IPSI_CACHE = ipsi_items()
 def home_ipsi():
-    its = ipsi_items()
+    its = IPSI_CACHE[:5]
     if not its: return ''
     li = ''.join(f'<li><a href="{e(it["url"])}"><span class="ip-d">{int(it["date"][5:7])}/{int(it["date"][8:10])}</span><b>{e(it["title"])}</b></a></li>' for it in its)
     more = 'https://www.likasuni.com/search/label/' + urllib.parse.quote(IPSI_LABEL)
@@ -1514,7 +1515,8 @@ def _blog_home():
     d['sale'] = [{k: x[k] for k in ('id', 'kind', 'title', 'tag', 'spec', 'price', 'price_label', 'thumb', 'buy', 'buys', 'points') if k in x} for kk, _, _ in SALE_KINDS for x in sale_of(kk)]
     d['saleKinds'] = [[k, n, sub] for k, n, sub in SALE_KINDS]  # 블로그 홈 칸도 같은 탭 (2026-12-02 원장님)
     # 자료실 중심 첫 화면 (2026-12-09 원장님): 새로 올라온 해설 6개 · 공지 3개
-    d['posts'] = [[post_url(p), s_name(p['k']), post_no(p), p.get('type', ''), p.get('topic', '')] for p in POSTS if p['subj'] == '영어'][:6]
+    # 2026-12-11 원장님: 블로그 첫 화면 '새로 올라온 해설' → '수능·입시 소식'(자료실 #ipsi 와 같은 목록, 6개). 블로그→자료실 유입이 1.7%라 해설 칸 효과가 작음
+    d['ipsi'] = [[it['url'], f'{int(it["date"][5:7])}/{int(it["date"][8:10])}', '코코스학원 홈페이지' if 'cocosedu' in it['url'] else '리카수니 블로그', it['title']] for it in IPSI_CACHE][:6]
     _nf = os.path.join(ROOT, '_tools', 'notices.json')
     d['notice'] = [[f'{int(n["date"][5:7])}/{int(n["date"][8:10])}', n['title'], n.get('url', '/')] for n in sorted([n for n in (json.load(open(_nf, encoding='utf-8')) if os.path.exists(_nf) else []) if n['date'] <= TODAY], key=lambda n: n['date'], reverse=True)[:3]]
     t = open(os.path.join(ROOT, '_tools', 'blog', 'home.tpl.js'), encoding='utf-8').read()

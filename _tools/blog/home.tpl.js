@@ -37,7 +37,7 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
   function li(a) { return a.map(function (x) { return '<li><a href="' + S + esc(x[0]) + '">' + esc(x[1]) + '</a></li>'; }).join(''); }
   var h = HERO;
-  // 직접 광고: 2026-12-09 원장님 개편 뒤 '새로 올라온 해설' 아래 (처음 2026-12-03 은 세 사이트 입구 아래). 블로그(likasuni.com)에서만, 슬롯은 요청 게시판과 같은 8157681795
+  // 직접 광고: 2026-12-11 부터 '수능·입시 소식' 아래 (2026-12-09 원장님 개편 땐 '새로 올라온 해설' 아래) (처음 2026-12-03 은 세 사이트 입구 아래). 블로그(likasuni.com)에서만, 슬롯은 요청 게시판과 같은 8157681795
   var ON_BLOG = /(^|\.)likasuni\.com$/.test(location.hostname) && location.hostname !== 'data.likasuni.com';
   if ((D.notice || []).length) h += '<div class="nt"><b>공지</b><ul>' + D.notice.map(function (x) { return '<li><a href="' + S + esc(x[2]) + '"><small>' + esc(x[0]) + '</small>' + esc(x[1]) + '</a></li>'; }).join('') + '</ul></div>';
   if (D.moe.length) h += '<div class="sec"><div class="sec-hd"><b>최근 영어 모의고사</b><span>해설 · 분석노트 · 변형문제 · 단어</span><a href="' + S + '/english/">전체 회차 \u203a</a></div><div class="moe">'
@@ -46,9 +46,9 @@
       var big = m[2] ? m[2] + (m[3] ? ' ' + m[3] : '') : x[1], sub = m[1] ? m[1] + (m[2] === '수능' ? '학년도' : '년') + ' · 영어' : '';
       return '<a href="' + S + esc(x[0]) + '"><b>' + esc(big) + '</b>' + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</a>';
     }).join('') + '</div><p style="margin:12px 0 0;font-size:15px"><a href="' + S + '/exams/" style="color:#0074b5;font-weight:600;text-decoration:none">전과목 기출문제 찾기 (국어·수학·영어·탐구) \u203a</a></p></div>';  // 기출 고르기 화면 입구 (2026-12-01)
-  // 새로 올라온 해설 (2026-12-09 원장님: 해설 페이지가 자료실 수익 중심이라 회차 칸 바로 아래)
-  if ((D.posts || []).length) h += '<div class="sec"><div class="sec-hd"><b>새로 올라온 해설</b><span>문항별 해설 · 하루 5개씩 공개</span><a href="' + S + '/posts/">전체 해설 \u203a</a></div><div class="ps">'
-    + D.posts.map(function (x) { return '<a href="' + S + esc(x[0]) + '"><b>' + esc(x[2]) + '번<i>' + esc(x[3]) + '</i></b><small>' + esc(x[1]) + '</small><span>' + esc(x[4]) + '</span></a>'; }).join('') + '</div></div>';
+  // 수능·입시 소식 (2026-12-11 원장님: '새로 올라온 해설' 자리를 대체. 자료실 첫 화면 #ipsi 와 같은 목록 — 리카수니 '입시소식' 라벨 + 홈페이지 글)
+  if ((D.ipsi || []).length) h += '<div class="sec"><div class="sec-hd"><b>수능·입시 소식</b><span>평가원·교육청·대교협 발표 기준</span><a href="https://www.likasuni.com/search/label/%EC%9E%85%EC%8B%9C%EC%86%8C%EC%8B%9D">전체 입시 소식 \u203a</a></div><div class="ps">'
+    + D.ipsi.map(function (x) { return '<a href="' + esc(x[0]) + '"><b>' + esc(x[1]) + '<i>입시 소식</i></b><small>' + esc(x[2]) + '</small><span>' + esc(x[3]) + '</span></a>'; }).join('') + '</div></div>';
   if (ON_BLOG) h += '<div class="lk-ad" style="box-sizing:border-box;width:100%;max-width:100%;overflow:hidden;margin-top:14px;text-align:center"><ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-3951386769813957" data-ad-slot="8157681795" data-ad-format="auto" data-full-width-responsive="true"></ins></div>';
   // 하루 1개 받기 자료: 난이도별 모의고사 · 순차 단어학습 (미리보기 그림은 자료실 것을 그대로)
   h += '<div class="sec"><div class="sec-hd"><b>하루 1개 받기</b><span>2022~2026년 고1·고2·고3 60개 회차 · 카카오 로그인 후 카톡으로</span></div><div class="dl">'
