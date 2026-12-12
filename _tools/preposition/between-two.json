@@ -1,0 +1,267 @@
+{
+  "slug": "between-two",
+  "stem": "전치사_between_사이",
+  "date": "2026-12-19",
+  "no": 16,
+  "prep": "between",
+  "name": "between — 둘 사이에",
+  "level": "중·고등 문법",
+  "tags": [
+    "전치사 between",
+    "between among 차이",
+    "between 숙어"
+  ],
+  "title": "전치사 between 뜻과 쓰임 – '둘 사이에' 핵심 그림 · between among 차이 · between A and B · between from to 차이 · between 숙어",
+  "h1": "전치사 between – 둘 사이에",
+  "sub": "은행과 학교·두 시와 세 시·너와 나까지, between은 '둘 사이에'라는 그림 하나로 풀려요 — 관계·차이·선택으로 넓어지는 뜻과 among·from 구별까지",
+  "desc": "전치사 between을 '~사이에'로만 외우면 among과 구별하기 어려워요. between의 핵심 그림 '둘 사이에'에서 관계·차이·나눔·선택의 뜻이 나오는 과정, between과 among·from A to B 구별, between you and me 같은 표현과 빈칸 연습 문제를 정리했어요.",
+  "keywords": [
+    "전치사 between",
+    "between 뜻",
+    "between 쓰임",
+    "between among 차이",
+    "between A and B",
+    "between you and me 뜻",
+    "difference between",
+    "in between 뜻",
+    "between from to 차이",
+    "전치사 핵심 이미지",
+    "영어 전치사 정리"
+  ],
+  "one": "between은 <b>'둘 사이에'</b>예요. 두 건물 <b>사이</b>(between the bank and the school)도 between, 두 시각 <b>사이</b>(between two and three)도 between, 두 사람 <b>사이</b>의 관계나 차이도 between이에요.",
+  "sections": [
+    {
+      "h": "① 핵심 그림 – 둘 사이에",
+      "body": "<b>양쪽이 하나하나 뚜렷하면</b> between이에요. 여럿이 섞인 무리 속이면 among이에요.",
+      "head": [
+        "사이에 낀 것",
+        "그림으로 보면",
+        "예문"
+      ],
+      "rows": [
+        [
+          "장소",
+          "두 건물 가운데에 있음",
+          {
+            "en": "The bank is <b>between</b> the school and the park.",
+            "ko": "은행은 학교와 공원 사이에 있다."
+          }
+        ],
+        [
+          "시간",
+          "두 시각 가운데 어느 때",
+          {
+            "en": "Call me <b>between</b> two and three.",
+            "ko": "2시에서 3시 사이에 전화해."
+          }
+        ],
+        [
+          "수",
+          "두 숫자 가운데",
+          {
+            "en": "Pick a number <b>between</b> one and ten.",
+            "ko": "1과 10 사이의 수를 하나 골라라."
+          }
+        ],
+        [
+          "오가는 길",
+          "두 곳을 왔다 갔다 함",
+          {
+            "en": "This bus runs <b>between</b> the two cities.",
+            "ko": "이 버스는 두 도시를 오간다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "② 뜻 넓히기 – 사이에서 나오는 뜻",
+      "body": "둘 사이에 있다 → <b>둘의 관계 · 둘의 차이 · 둘이 나눔 · 둘 가운데 고름</b>으로 넓어져요.",
+      "head": [
+        "뜻",
+        "우리말",
+        "예문"
+      ],
+      "rows": [
+        [
+          "관계",
+          "~ 사이의",
+          {
+            "en": "The friendship <b>between</b> the two girls is strong.",
+            "ko": "두 소녀 사이의 우정은 두텁다."
+          }
+        ],
+        [
+          "차이",
+          "~의 차이",
+          {
+            "en": "I see no difference <b>between</b> the twins.",
+            "ko": "나는 그 쌍둥이의 차이를 모르겠다."
+          }
+        ],
+        [
+          "나눔",
+          "둘이서 나누어",
+          {
+            "en": "We shared the pizza <b>between</b> us.",
+            "ko": "우리는 둘이서 피자를 나누어 먹었다."
+          }
+        ],
+        [
+          "선택",
+          "둘 중에서",
+          {
+            "en": "I chose <b>between</b> soccer and music.",
+            "ko": "나는 축구와 음악 중에 하나를 골랐다."
+          }
+        ]
+      ]
+    },
+    {
+      "h": "③ between과 헷갈리는 짝",
+      "body": "시험에 자주 나오는 짝이에요. 왼쪽은 between, 오른쪽은 비슷하지만 그림이 다른 표현이에요.",
+      "head": [
+        "구분",
+        "between",
+        "짝이 되는 표현"
+      ],
+      "rows": [
+        [
+          "수",
+          "between the two trees (나무 두 그루 사이)",
+          "among the trees (여러 나무 가운데)"
+        ],
+        [
+          "시간",
+          "between 2 and 4 (2시와 4시 사이 어느 때)",
+          "from 2 to 4 (2시부터 4시까지 쭉)"
+        ],
+        [
+          "짝 단어",
+          "between A and B (and와 짝)",
+          "from A to B (to와 짝)"
+        ],
+        [
+          "위치",
+          "between the two houses (두 집 사이)",
+          "behind the house (집 뒤)"
+        ]
+      ]
+    }
+  ],
+  "exprs_h": "④ 꼭 나오는 between 표현",
+  "exprs": [
+    {
+      "en": "between A and B",
+      "ko": "A와 B 사이에",
+      "ex": "I sat between Mina and Jun.",
+      "ex_ko": "나는 미나와 준 사이에 앉았다."
+    },
+    {
+      "en": "the difference between A and B",
+      "ko": "A와 B의 차이",
+      "ex": "What's the difference between a lake and a pond?",
+      "ex_ko": "호수와 연못의 차이가 뭐야?"
+    },
+    {
+      "en": "choose between A and B",
+      "ko": "A와 B 중에서 고르다",
+      "ex": "Choose between tea and coffee.",
+      "ex_ko": "차와 커피 중에서 골라라."
+    },
+    {
+      "en": "the relationship between A and B",
+      "ko": "A와 B의 관계",
+      "ex": "He studies the relationship between sleep and memory.",
+      "ex_ko": "그는 잠과 기억의 관계를 연구한다."
+    },
+    {
+      "en": "in between",
+      "ko": "그 사이에, 중간에",
+      "ex": "I have two classes and lunch in between.",
+      "ex_ko": "수업 두 개와 그 사이에 점심시간이 있다."
+    },
+    {
+      "en": "between you and me",
+      "ko": "우리끼리 얘기인데",
+      "ex": "Between you and me, I'm a little scared.",
+      "ex_ko": "우리끼리 얘기인데, 나 조금 무서워."
+    },
+    {
+      "en": "between classes",
+      "ko": "쉬는 시간에, 수업 사이에",
+      "ex": "We play cards between classes.",
+      "ex_ko": "우리는 쉬는 시간에 카드놀이를 한다."
+    },
+    {
+      "en": "between meals",
+      "ko": "끼니 사이에",
+      "ex": "He never eats between meals.",
+      "ex_ko": "그는 끼니 사이에 절대 먹지 않는다."
+    }
+  ],
+  "practice": [
+    {
+      "q": "The library is ( ) the bank and the post office.",
+      "a": "between — between A and B: A와 B 사이에"
+    },
+    {
+      "q": "What is the difference ( ) a frog and a toad?",
+      "a": "between — the difference between A and B: A와 B의 차이"
+    },
+    {
+      "q": "I had to choose ( ) the red bag and the blue one.",
+      "a": "between — 둘 중에서 고름"
+    },
+    {
+      "q": "I found my photo ( ) hundreds of old papers.",
+      "a": "among — 여럿이 섞인 무리 가운데"
+    },
+    {
+      "q": "It's only two kilometers from here ( ) the station.",
+      "a": "to — from A to B: A에서 B까지"
+    },
+    {
+      "q": "Please come ( ) three and four o'clock.",
+      "a": "between — 두 시각 사이 (and와 짝)"
+    },
+    {
+      "q": "My sister sat ( ) Mom and Dad in the photo.",
+      "a": "between — 두 사람 사이"
+    },
+    {
+      "q": "Someone is hiding ( ) the door. I can see his feet under it.",
+      "a": "behind — 문 뒤에"
+    },
+    {
+      "q": "The doctor told him not to eat snacks ( ) meals.",
+      "a": "between — between meals: 끼니 사이에"
+    },
+    {
+      "q": "( ) you and me, I don't like this food.",
+      "a": "Between — between you and me: 우리끼리 얘기인데"
+    },
+    {
+      "q": "Class starts ( ) exactly nine o'clock.",
+      "a": "at — 시각 한 점은 at"
+    },
+    {
+      "q": "The river runs ( ) the two countries.",
+      "a": "between — 두 나라 사이"
+    }
+  ],
+  "tip": "<b>between A to B</b>는 틀린 표현이에요. between은 <b>and</b>와, from은 <b>to</b>와 짝이에요. 그래서 between 2 and 4, from 2 to 4라고 써요. 또 between 뒤에는 목적격을 써서 between you and I가 아니라 <b>between you and me</b>예요.",
+  "faq": [
+    {
+      "q": "셋 이상이면 무조건 among이에요?",
+      "a": "꼭 그렇지는 않아요. 셋 이상이라도 하나하나를 따로 떼어 말하면 between을 써요(an agreement between the three countries). 섞인 무리로 보면 among이에요."
+    },
+    {
+      "q": "between 뒤에 단수 명사를 쓸 수 있어요?",
+      "a": "between 뒤에는 둘이 있어야 해서 A and B나 복수 명사(the two houses)를 써요."
+    },
+    {
+      "q": "among과 amongst는 달라요?",
+      "a": "뜻은 같아요. amongst는 주로 영국에서 쓰는 조금 옛스러운 말이에요. 시험에서는 among을 쓰면 돼요."
+    }
+  ]
+}
