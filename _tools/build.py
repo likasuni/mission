@@ -411,6 +411,12 @@ def cp_news(body, d, top=False):
     bs = [b for b in (json.load(open(f, encoding='utf-8')) if os.path.exists(f) else []) if b.get('url')]
     dis = ('<p style="font-size:14.5px;color:#92400e;background:#fffaf0;border:1px solid #f3d38a;border-radius:8px;padding:10px 14px;margin:0 0 16px;width:100%;max-width:100%;box-sizing:border-box;overflow:hidden;">'
            '이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>') if bs else ''
+    if top and '<!--BUY:' in body and ',' in ''.join(_re.findall(r'<!--BUY:([\w,-]+)-->', body)):  # 여러 권 추천 글(2026-12-12 원장님): 맨 위 큰 구매 상자 대신 책마다 작은 버튼, 수수료 문구는 맨 위 한 번
+        by = {b.get('key'): b for b in bs}
+        def mini(mm):
+            xs = [by[k] for k in mm.group(1).split(',') if k in by]
+            return ('<div class="cp-mini">' + ''.join(f'<a href="{e(b["url"])}" target="_blank" rel="sponsored nofollow noopener" data-cp="{e(b["name"])}" data-pos="list">{e(b["name"])} 구매하기</a>' for b in xs) + '</div>') if xs else ''
+        return _re.sub(r'<!--BUY:([\w,-]+)-->', mini, body).replace('<!--CPDIS-->', dis).replace('<!--CPNOTE-->', '')
     if top:
         box = ('<div class="cp-top"><p class="cp-top-h">교재 구매하기</p><div class="cp-cards big">' + ''.join(cp_card(b) for b in bs) + '</div></div>') if bs else ''
         body = _re.sub(r'\s*<!--(?:BUY:[\w-]+|BUYBOX)-->', '', body)
@@ -970,7 +976,7 @@ def news_line(m, req=False):
     _cf = os.path.join(m['_dir'], 'coupang.json')
     _cp = json.load(open(_cf, encoding='utf-8')) if os.path.exists(_cf) else []
     # 신간 소개 목록 썸네일 = 쿠팡 상품 사진(교재 표지, 쿠팡 서버에서 바로 불러옴 — 우리 서버엔 저장 안 함). 없으면 남색 썸네일. og:image 도 표지 (2026-11-29 원장님, 글 본문엔 썸네일 없음)
-    cover = next((b['image'] for b in _cp if b.get('url') and b.get('image')), '') if m.get('cat') == 'book' else ''
+    cover = next((b['image'] for b in _cp if b.get('url') and b.get('image')), '') if m.get('cat') == 'book' and not m.get('pin') else ''
     img = (f'<img class="nw-cover" src="{e(cover)}" alt="{e(main)} 표지" loading="lazy" width="84" height="84" referrerpolicy="no-referrer">' if cover
            else f'<img src="{nurl(m)}thumb.png" alt="" loading="lazy" width="84" height="84">' if th else '')
     dt = f' data-t="{e("|".join(book_types(m)))}"' if m.get('cat') == 'book' else ''
@@ -1101,15 +1107,15 @@ for m in NEWS + BOOKNEWS:
     th_html = (f'<div style="box-sizing:border-box;margin:0 0 16px;max-width:100%;overflow:hidden;text-align:center;width:100%;"><img src="thumb.png" alt="{e(m["title"])}" width="1080" height="1080" loading="eager" style="border-radius:10px;height:auto;max-width:560px;width:100%;"></div>') if has_th and not isbook else ''
     # 교재 소식(2026-11-29 원장님): 본문 맨 위 남색 썸네일은 빼고, 대표 이미지(og:image)는 책 표지(쿠팡 상품 사진, 목록과 같은 것). 표지가 없으면 남색 썸네일
     _cf = os.path.join(m['_dir'], 'coupang.json')
-    cover = next((b['image'] for b in json.load(open(_cf, encoding='utf-8')) if b.get('url') and b.get('image')), '') if isbook and os.path.exists(_cf) else ''
+    cover = next((b['image'] for b in json.load(open(_cf, encoding='utf-8')) if b.get('url') and b.get('image')), '') if isbook and not m.get('pin') and os.path.exists(_cf) else ''
     og_img = cover or ((SITE + url + 'thumb.png') if has_th else None)
     body = body.replace('<!--THUMB-->', th_html).replace('<!--AD-->', ad())
     body = cp_news(body, m['_dir'], isbook)
     if isbook:  # 신간교재 요청 상자: 끝 표기(※) 바로 앞, 없으면 글 끝
         mm = _re.search(r'<p[^>]*>\s*※', body)
-        tail = cp_end(m['_dir']) + ask_box(m)
+        tail = '' if m.get('pin') else cp_end(m['_dir']) + ask_box(m)  # pin = 여러 권 추천 글
         body = (body[:mm.start()] + tail + body[mm.start():] if mm else body + tail) + CP_JS
-    others =[x for x in (BOOKNEWS if isbook else NEWS) if x is not m][:5]
+    others = sorted([x for x in (BOOKNEWS if isbook else NEWS) if x is not m], key=lambda x: not x.get('pin'))[:5]  # 고정 글(교재 추천)을 맨 앞에
     body = f'<div class="card">{body}</div>' + (f'<div class="card"><style>{NEWS_CSS}</style><h2 style="font-size:1rem;margin:0 0 4px">{"다른 교재 소식" if isbook else "다른 학원 소식"}</h2><ul class="nw-list">{"".join(news_line(x) for x in others)}</ul></div>' if others else '')
     ld = [{"@context": "https://schema.org", "@type": "Article", "headline": m['title'], "description": m['desc'], "datePublished": m['date'],
            "dateModified": LASTMOD[url], "inLanguage": "ko", "author": {"@type": "Person", "name": "리카수니"},
@@ -1123,11 +1129,13 @@ for m in NEWS + BOOKNEWS:
           [('/', '홈'), ('/naesin/', '코코스학원'), ('/news/', '학원 소식'), (url, m.get('tag', '학원 소식'))]), '/books/news/' if isbook else '/news/', extra_ld=ld, og_type='article',
          og_image=og_img)
     if has_th: shutil.copyfile(os.path.join(m['_dir'], 'thumb.png'), os.path.join(ROOT, url.strip('/'), 'thumb.png'))
+_bn = [m for m in BOOKNEWS if not m.get('pin')]
 page('/books/news/', '신간 소개 – 고등 영어 부교재 신간 · 개정 교재 정리 | 리카수니 자료실',
      '고등 영어 부교재 신간·개정 소식을 리카수니 원장이 요약해 알려 드려요. 교재 구성과 대상, 출판사 이벤트 정보.',
      f'<style>{NEWS_CSS}</style><section class="hero"><h1>신간 소개</h1><p>고등 영어 부교재 신간·개정 교재를 리카수니 원장이 정리해요. 책 구성과 고르는 법을 보고, 필요한 책은 글 안에서 바로 구매할 수 있어요.</p></section>'
+     + ''.join(f'<div class="card bk-pin"><ul class="nw-list">{news_line(m)}</ul></div>' for m in BOOKNEWS if m.get('pin'))  # 교재 추천 글 맨 위 고정 (2026-12-12 원장님, meta.json "pin": true)
      + '<div class="ask-box ask-band"><b>원하는 신간 교재가 있나요?</b><p>새로 나온 교재의 분석노트·단어 시험지·변형문제가 필요하면 <b>신간교재 요청</b>에 남겨 주세요. 원장님이 답글로 알려 드리고, 가능한 자료는 요청 목록에 추가해요.</p><a class="btn btn-navy" href="/#talk">신간교재 요청 남기기</a></div>'  # 2026-11-23 원장님
-     + (f'<div class="card">{book_tabs(BOOKNEWS)}{book_groups(BOOKNEWS, one=True)}</div>' if BOOKNEWS else '<div class="card"><p class="muted">곧 첫 소식이 올라와요.</p></div>'),
+     + (f'<div class="card">{book_tabs(_bn)}{book_groups(_bn, one=True)}</div>' if BOOKNEWS else '<div class="card"><p class="muted">곧 첫 소식이 올라와요.</p></div>'),
      [('/', '홈'), ('/books/news/', '신간 소개')], '/books/news/')
 # ---------- 판매교재 /sale/ (2026-12-02 원장님) ----------
 # 회차별 분석노트 PDF 단건 판매. 구매 버튼은 네이버 프리미엄콘텐츠(새 창)로만. 구매 전 안내(신중한 구매·환불 불가·개인 학습용)는 꼭 보이게

@@ -826,6 +826,8 @@ textarea:focus, input:focus { outline-color: var(--navy); }
 .cp-cards.big .cp-card i { font-size: 1rem; padding: 9px 18px; border-radius: 9px; margin-top: 8px; }
 .cp-end { box-sizing: border-box; width: 100%; max-width: 100%; overflow: hidden; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 22px 0 0; padding: 12px 16px; border: 1px solid #f5c2b8; border-radius: 12px; background: #fff5f3; }  /* 교재 소식 글 끝 구매 한 줄 (2026-12-07) */
 .cp-end b { color: #b42318; margin-right: 4px; } .cp-end a { padding: 6px 12px; border-radius: 8px; background: #e8402e; color: #fff; font-weight: 700; font-size: .9rem; text-decoration: none; }
+.cp-mini { display: flex; flex-wrap: wrap; gap: 8px; } .cp-mini a { display: inline-flex; align-items: center; min-height: 40px; padding: 4px 14px; border-radius: 8px; background: #e8402e; color: #fff !important; font-weight: 700; font-size: .92rem; text-decoration: none; }  /* 여러 권 추천 글: 책마다 작은 구매 버튼 (2026-12-12) */
+.bk-pin { border: 2px solid #0074b5; } .bk-pin .nw-list a { padding: 2px 0; } .bk-pin .nw-list img { width: 104px; height: 104px; }
 .ask-box { box-sizing: border-box; width: 100%; max-width: 100%; overflow: hidden; margin: 22px 0 14px; padding: 16px 18px; border: 2px solid #c7d2fe; border-radius: 14px; background: #eef2ff; }
 .ask-box > b { display: block; font-size: 1.05rem; color: #1e3a8a; }
 .ask-box p { margin: 6px 0 12px; font-size: .95rem; color: #374151; }
