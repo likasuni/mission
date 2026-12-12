@@ -27,6 +27,8 @@ case $JOB in
     cd _tools
     $PY sync_drive.py            || fail "드라이브 동기화"
     $PY classify.py | tee classify.log >/dev/null || fail "분류"
+    # 요청받은 모의고사 번호의 빠진 전자책 채우기 (실패해도 계속). PDF·그림 도구(pypdf·Pillow)는 맥 기본 python3 에 있어요
+    PYTHONUTF8=1 /usr/bin/python3 note_auto.py 2>&1 | while IFS= read -r l; do say "$l"; done
     $PY build.py | tail -1       || fail "빌드"
     BID=$(sec BLOGGER_CLIENT_ID)
     if [[ -n $BID ]]; then
