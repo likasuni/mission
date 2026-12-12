@@ -12,7 +12,7 @@ import glob, os, subprocess, sys, tempfile, unicodedata
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BASE = os.path.expanduser('~/Library/CloudStorage/GoogleDrive-*/내 드라이브/깃허브 홈페이지 자료실')
 DRIVE = os.path.join(BASE, '모의고사 분석노트')
-CHROME = '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+CHROME = next(iter(sorted(glob.glob('/Applications/Google Chrome*.app/Contents/MacOS/Google Chrome'), key=len)), '')  # 'Google Chrome 2.app' 처럼 이름이 바뀌어 있어도
 W, H = 1100, 760  # 첫 쪽(1100×1556)의 위쪽 절반 정도
 
 HTML = '''<!doctype html><meta charset="utf-8"><style>
@@ -38,8 +38,10 @@ def main():
     if sys.argv[1] == 'book':  # 부교재: 드라이브 '부교재 분석노트/<책 이름으로 시작하는 폴더>/<강>-<번호>.pdf'
         book, u, n = sys.argv[2], int(sys.argv[3]), int(sys.argv[4])
         # 드라이브 폴더 이름이 한글 자모 분리(NFD)로 저장돼 있을 수 있어서 이름을 맞춰(NFC) 비교
-        src = [os.path.join(d, f'{u}-{n}.pdf') for d in glob.glob(os.path.join(BASE, '부교재 분석노트', '*'))
-               if unicodedata.normalize('NFC', os.path.basename(d)).startswith(book) and os.path.exists(os.path.join(d, f'{u}-{n}.pdf'))]
+        names = (f'{u}-{n}.pdf', f'{u}회 {n}번.pdf', f'{u}강 {n}번.pdf')  # 하루 6개 모의고사는 '1회 2번.pdf' 꼴
+        src = [os.path.join(d, f) for d in glob.glob(os.path.join(BASE, '부교재 분석노트', '*'))
+               if unicodedata.normalize('NFC', os.path.basename(d)).startswith(book) and os.path.isdir(d)
+               for f in os.listdir(d) if unicodedata.normalize('NFC', f).strip() in names]
         name, key = f'{book} {u}강 {n}번', f'bk-{book.replace(" ", "")}-{u}-{n}'
     else:
         g, y, m, n = sys.argv[1:5]
